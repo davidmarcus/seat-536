@@ -1,0 +1,5 @@
+{% macro badge(bill, vote_class) -%}
+{% if bill.status == "published" %}<span class="vote {{ vote_class[bill.decision.vote] }}">{{ bill.decision.vote }}</span>
+{% elif bill.status == "held" %}<span class="vote held">Held back</span>
+{% else %}<span class="vote held">Not analyzed</span>{% endif %}
+{%- endmacro %}

@@ -1,0 +1,70 @@
+name: Analyze and publish
+
+on:
+  schedule:
+    # Weekdays at 14:00 UTC (9 or 10 a.m. Eastern). Unchanged bills are skipped, so
+    # extra runs cost nothing; they catch schedule and text updates before votes.
+    - cron: "0 14 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      week:
+        description: "Monday of a week to analyze, YYYY-MM-DD (blank = this week)"
+        required: false
+  push:
+    branches: [main]
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+concurrency:
+  group: seat536
+  cancel-in-progress: false
+
+jobs:
+  analyze-and-build:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+
+      - name: Analyze this week's bills
+        if: github.event_name != 'push'
+        env:
+          ANTHROPIC_API_KEY: ${{ secrets.ANTHROPIC_API_KEY }}
+          WEEK: ${{ github.event.inputs.week }}
+        run: |
+          if [ -z "$ANTHROPIC_API_KEY" ]; then
+            echo "::warning::ANTHROPIC_API_KEY secret is not set; skipping analysis."
+            exit 0
+          fi
+          if [ -n "$WEEK" ]; then python -m seat536.run --week "$WEEK"; else python -m seat536.run; fi
+
+      - name: Commit new data
+        if: github.event_name != 'push'
+        run: |
+          git config user.name "seat-536-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -m "Update analyses $(date -u +%F)" && git push)
+
+      - name: Build site
+        run: python -m seat536.site
+
+      - uses: actions/upload-pages-artifact@v3
+        with:
+          path: _site
+
+  deploy:
+    needs: analyze-and-build
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4

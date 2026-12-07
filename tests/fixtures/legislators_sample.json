@@ -1,0 +1,156 @@
+[
+ {
+  "name": {
+   "first": "Maria",
+   "last": "Cantwell",
+   "official_full": "Maria Cantwell"
+  }
+ },
+ {
+  "name": {
+   "first": "Amy",
+   "middle": "Jean",
+   "last": "Klobuchar",
+   "official_full": "Amy Klobuchar"
+  }
+ },
+ {
+  "name": {
+   "first": "Bernard",
+   "last": "Sanders",
+   "nickname": "Bernie",
+   "official_full": "Bernard Sanders"
+  }
+ },
+ {
+  "name": {
+   "first": "Sheldon",
+   "last": "Whitehouse",
+   "official_full": "Sheldon Whitehouse"
+  }
+ },
+ {
+  "name": {
+   "first": "John",
+   "middle": "A.",
+   "last": "Barrasso",
+   "official_full": "John Barrasso"
+  }
+ },
+ {
+  "name": {
+   "first": "Roger",
+   "middle": "F.",
+   "last": "Wicker",
+   "official_full": "Roger F. Wicker"
+  }
+ },
+ {
+  "name": {
+   "first": "Susan",
+   "middle": "M.",
+   "last": "Collins",
+   "official_full": "Susan M. Collins"
+  }
+ },
+ {
+  "name": {
+   "first": "John",
+   "last": "Cornyn",
+   "official_full": "John Cornyn"
+  }
+ },
+ {
+  "name": {
+   "first": "Richard",
+   "middle": "J.",
+   "last": "Durbin",
+   "official_full": "Richard J. Durbin"
+  }
+ },
+ {
+  "name": {
+   "first": "Mitch",
+   "last": "McConnell",
+   "official_full": "Mitch McConnell"
+  }
+ },
+ {
+  "name": {
+   "first": "Jeff",
+   "last": "Merkley",
+   "official_full": "Jeff Merkley"
+  }
+ },
+ {
+  "name": {
+   "first": "John",
+   "middle": "F.",
+   "last": "Reed",
+   "nickname": "Jack",
+   "official_full": "Jack Reed"
+  }
+ },
+ {
+  "name": {
+   "first": "James",
+   "middle": "E.",
+   "last": "Risch",
+   "official_full": "James E. Risch"
+  }
+ },
+ {
+  "name": {
+   "first": "Jeanne",
+   "last": "Shaheen",
+   "official_full": "Jeanne Shaheen"
+  }
+ },
+ {
+  "name": {
+   "first": "Mark",
+   "middle": "R.",
+   "last": "Warner",
+   "official_full": "Mark R. Warner"
+  }
+ },
+ {
+  "name": {
+   "first": "Kirsten",
+   "middle": "E.",
+   "last": "Gillibrand",
+   "official_full": "Kirsten E. Gillibrand"
+  }
+ },
+ {
+  "name": {
+   "first": "Christopher",
+   "middle": "Andrew",
+   "last": "Coons",
+   "official_full": "Christopher A. Coons"
+  }
+ },
+ {
+  "name": {
+   "first": "Robert",
+   "last": "Aderholt",
+   "official_full": "Robert B. Aderholt",
+   "middle": "B."
+  }
+ },
+ {
+  "name": {
+   "first": "Tammy",
+   "last": "Baldwin",
+   "official_full": "Tammy Baldwin"
+  }
+ },
+ {
+  "name": {
+   "first": "Michael",
+   "middle": "F.",
+   "last": "Bennet",
+   "official_full": "Michael F. Bennet"
+  }
+ }
+]
