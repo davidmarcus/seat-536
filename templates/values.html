@@ -12,19 +12,51 @@
 </div>
 
 <h2 id="weights">{{ "How the voters weigh each value" if voters|length > 1 else "Weights" }}</h2>
-<p class="muted small">Weights out of {{ "{:,}".format(default_voter.current.budget or 1000) }}. A zero means the voter doesn't count that value at all.</p>
-<div class="table-scroll">
-<table class="scores weights">
-<thead><tr><th scope="col">Value</th>{% for v in voters %}<th scope="col" class="num">{{ v.short }}</th>{% endfor %}</tr></thead>
-<tbody>
-{% set top = weights|map(attribute="weights")|map("max")|max %}
-{% for r in weights %}
-<tr><td><strong>{{ r.value.name }}</strong><br><span class="muted small">{{ r.value.question }}</span></td>
-{% for w in r.weights %}<td class="num"><span class="wbar" style="--w:{{ (w / top)|round(3) }}"></span>{{ w }}</td>{% endfor %}</tr>
-{% endfor %}
-</tbody>
-</table>
+<p class="muted small">Each dot is one voter's weight, out of {{ "{:,}".format(default_voter.current.budget or 1000) }}. A zero means the voter doesn't count that value at all. Hover a value for its question; the full list is in the catalog below.</p>
+{% set top = weights|map(attribute="weights")|map("max")|max %}{% set scale = ((top / 25)|round(0, "ceil") * 25)|int %}
+<div class="db" id="weights-chart">
+  <div class="db-top">
+    <div class="db-legend">{% for v in voters %}<span><i class="db-key vc-{{ v.idx }}"></i>{{ v.name }}</span>{% endfor %}</div>
+    <div class="db-sort" role="group" aria-label="Sort values">Sort by
+      {% if voters|length > 1 %}<button type="button" class="f-vote on" data-sort="gap" aria-pressed="true">Biggest gap</button>{% endif %}
+      {% for v in voters %}<button type="button" class="f-vote{{ ' on' if voters|length == 1 }}" data-sort="{{ loop.index0 }}" aria-pressed="{{ 'true' if voters|length == 1 else 'false' }}">{{ v.short }}</button>{% endfor %}
+    </div>
+  </div>
+  <div class="db-axis" aria-hidden="true"><span></span><span class="db-ticks">{% for k in range(0, scale + 1, 25) %}<span style="left:{{ k / scale * 100 }}%">{{ k }}</span>{% endfor %}</span><span></span></div>
+  <div class="db-rows">
+  {% for r in weights %}{% set lo = r.weights|min %}{% set hi = r.weights|max %}
+    <div class="db-row" data-gap="{{ hi - lo }}" data-w="{{ r.weights|join(',') }}" data-order="{{ loop.index }}">
+      <span class="db-label" title="{{ r.value.question }}">{{ r.value.name }}</span>
+      <span class="db-track" style="--ticks:{{ (scale / 25)|int }}" role="img" aria-label="{{ r.value.name }}: {% for v in voters %}{{ v.short }} {{ r.weights[loop.index0] }}{{ ', ' if not loop.last }}{% endfor %}">
+        {% if voters|length > 1 %}<span class="db-line" style="left:{{ lo / scale * 100 }}%; width:{{ (hi - lo) / scale * 100 }}%"></span>{% endif %}
+        {% for v in voters %}<span class="db-dot vc-{{ v.idx }}" style="left:{{ r.weights[loop.index0] / scale * 100 }}%" title="{{ v.name }}: {{ r.weights[loop.index0] }}"></span>{% endfor %}
+      </span>
+      <span class="db-nums">{% for v in voters %}<span class="vc-{{ v.idx }}" title="{{ v.name }}">{{ r.weights[loop.index0] }}</span>{% endfor %}</span>
+    </div>
+  {% endfor %}
+  </div>
 </div>
+<script>
+(function () {
+  var box = document.getElementById("weights-chart"); if (!box) return;
+  var list = box.querySelector(".db-rows"), rows = [].slice.call(list.children);
+  function sort(by) {
+    rows.sort(function (a, b) {
+      var k = by === "gap" ? (+b.dataset.gap - +a.dataset.gap)
+        : (+b.dataset.w.split(",")[+by] - +a.dataset.w.split(",")[+by]);
+      return k || (+a.dataset.order - +b.dataset.order);
+    });
+    rows.forEach(function (r) { list.appendChild(r); });
+  }
+  box.querySelectorAll("[data-sort]").forEach(function (b) {
+    b.addEventListener("click", function () {
+      box.querySelectorAll("[data-sort]").forEach(function (x) { x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b); });
+      sort(b.dataset.sort);
+    });
+  });
+  var first = box.querySelector("[data-sort].on"); if (first) sort(first.dataset.sort);
+})();
+</script>
 
 <h2>How the vote is decided</h2>
 {% if default_voter.current.scoring_rule %}<p>{{ default_voter.current.scoring_rule }}</p>{% endif %}

@@ -417,6 +417,8 @@ def build() -> None:
     # Only voters with at least one verdict appear on the site.
     have = {vid for w in weeks for b in w["bills"] for vid in b["records"]}
     voters = [v for v in voters_all if v["id"] in have] or voters_all[:1]
+    for i, v in enumerate(voters):
+        v["idx"] = i  # fixed color slot, in voter order
     by_voter = {v["id"]: v for v in voters}
     default = voters[0]
     any_two_pass = False

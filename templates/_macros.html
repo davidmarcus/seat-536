@@ -63,7 +63,7 @@
 {%- endmacro %}
 
 {% macro avatar(voter, size="") -%}
-<span class="avatar {{ size }} av-{{ voter.id }}" aria-hidden="true">{{ voter.avatar }}</span>
+<span class="avatar {{ size }} vc-{{ voter.idx }}" aria-hidden="true">{{ voter.avatar }}</span>
 {%- endmacro %}
 
 {% macro picker(voters, label="Show votes by") -%}
