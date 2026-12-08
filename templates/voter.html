@@ -2,7 +2,7 @@
 {% from "_macros.html" import avatar %}
 {% block title %}{{ voter.name }}: values v{{ values.version }} · {{ site_name }}{% endblock %}
 {% block main %}
-<p class="crumbs"><a href="{{ root }}values.html">← All voters</a></p>
+<p class="crumbs"><a href="{{ root }}values.html">← All personas</a></p>
 <h1 class="voter-h1">{{ avatar(voter) }}{{ voter.name }}</h1>
 <p class="lede">{{ voter.tagline }}</p>
 {% if voter.explainer %}<p class="muted">{{ voter.explainer }}</p>{% endif %}
@@ -12,7 +12,7 @@
 
 <h2>Criteria and weights</h2>
 {% if values.weighting_rule %}<p>{{ values.weighting_rule }}</p>{% endif %}
-{% if values.budget %}<p>The values come from Seat 536's shared <a href="{{ root }}values.html#catalog">catalog of values</a> (v{{ catalog.version }}). Every voter spends the same {{ "{:,}".format(values.budget) }}-point budget across the catalog; a value it doesn't care about gets zero.</p>{% endif %}
+{% if values.budget %}<p>The values come from Seat 536's shared <a href="{{ root }}values.html#catalog">catalog of values</a> (v{{ catalog.version }}). Every persona spends the same {{ "{:,}".format(values.budget) }}-point budget across the catalog; a value it doesn't care about gets zero.</p>{% endif %}
 <table class="scores">
 <thead><tr><th>Value</th><th>Weight{% if values.budget %} (of {{ "{:,}".format(values.budget) }}){% endif %}</th><th>Based on</th></tr></thead>
 <tbody>

@@ -6,7 +6,7 @@
   <div class="hero-art">{% include "capitol.svg" %}</div>
   <p class="eyebrow">The 536th seat in Congress</p>
   <h1>How would an AI vote?</h1>
-  <p class="lede">Congress has 535 voting members. Seat 536 shows how AI voters would vote on major bills before the U.S. House. Each voter follows its own <a href="values.html">published set of values</a>, and every voter works from the same analysis of each bill.</p>
+  <p class="lede">Congress has 535 voting members. Seat 536 shows how AI personas would vote on major bills before the U.S. House. Each persona follows its own <a href="values.html">published set of values</a>, and every persona works from the same analysis of each bill.</p>
   <p class="lede muted">Every vote rests on values. Seat 536 puts them on the table, so the debate can move from bills to values: which ones should count, and how much.</p>
   <h2 class="voters-title">The Personas</h2>
   <div class="voters">
@@ -55,7 +55,7 @@
 <section class="impact only-{{ voter.id }}" aria-labelledby="impact-head-{{ voter.id }}">
   <div class="section-top">
     <h2 id="impact-head-{{ voter.id }}">Biggest impact{% if voters|length > 1 %} for {{ voter.name }}{% endif %}</h2>
-    <p class="muted small">The bills that help or hurt {{ "these" if voters|length == 1 else "this voter's" }} values most. <a href="values.html#impact">How impact works</a></p>
+    <p class="muted small">The bills that help or hurt {{ "these" if voters|length == 1 else "this persona's" }} values most. <a href="values.html#impact">How impact works</a></p>
   </div>
   <div class="ichart" role="list" style="--neg:{{ chart.neg_share }}fr; --pos:{{ 100 - chart.neg_share }}fr">
     <div class="ichart-axis" aria-hidden="true"><span>← Hurts</span><span>Helps →</span></div>
@@ -76,8 +76,8 @@
 {% if voters|length > 1 %}
 <section class="disagree only-compare" aria-labelledby="dis-head">
   <div class="section-top">
-    <h2 id="dis-head">Where the voters disagree</h2>
-    <p class="muted small">{% set no = disagreements|selectattr("split", "equalto", "opposite")|list|length %}{% set nd = disagreements|selectattr("split", "equalto", "differ")|list|length %}{{ no }} bill{{ "s" if no != 1 }} get{{ "s" if no == 1 }} opposite votes{% if nd %}, and on {{ nd }} more one voter is undecided while the other takes a side{% endif %}. Every voter sees the same facts, so the differences come from their values.</p>
+    <h2 id="dis-head">Where the personas disagree</h2>
+    <p class="muted small">{% set no = disagreements|selectattr("split", "equalto", "opposite")|list|length %}{% set nd = disagreements|selectattr("split", "equalto", "differ")|list|length %}{{ no }} bill{{ "s" if no != 1 }} get{{ "s" if no == 1 }} opposite votes{% if nd %}, and on {{ nd }} more one persona is undecided while the other takes a side{% endif %}. Every persona sees the same facts, so the differences come from their values.</p>
   </div>
   {% if disagreements %}
   <ul class="dis-list">
@@ -89,7 +89,7 @@
   {% endfor %}
   </ul>
   {% if disagreements|length > 8 %}<p class="small muted">{{ disagreements|length - 8 }} more: use the "Votes differ" filter below.</p>{% endif %}
-  {% else %}<p class="muted">The voters agree on every bill so far.</p>{% endif %}
+  {% else %}<p class="muted">The personas agree on every bill so far.</p>{% endif %}
 </section>
 {% endif %}
 
@@ -108,7 +108,7 @@
     </span>
     {% endfor %}
     {% if voters|length > 1 %}
-    <span class="fgroup only-compare" role="group" aria-label="Filter by agreement between voters">
+    <span class="fgroup only-compare" role="group" aria-label="Filter by agreement between personas">
       <button type="button" class="f-vote on" data-split="all" aria-pressed="true">All</button>
       <button type="button" class="f-vote" data-split="differ" aria-pressed="false">Votes differ <span>{{ split_counts.differ + split_counts.opposite }}</span></button>
       <button type="button" class="f-vote" data-split="opposite" aria-pressed="false">Opposite votes <span>{{ split_counts.opposite }}</span></button>
@@ -176,7 +176,7 @@
         {% if b.shared_line %}<p class="why">{{ b.shared_line }}</p>{% endif %}
         <ul class="cmp-votes">{% for v in b.votes %}<li>{{ badge(v, vote_class, "sm") }}<span><b>{{ v.voter.name }}</b>{% if v.brief %} · net {{ v.brief.score|signed }} · impact {{ v.brief.impact_label }}{% endif %}{% if b.shared_line %}{% if v.drivers %}<br><span class="muted">Moved most by: {{ v.drivers }}</span>{% endif %}{% elif v.brief and v.brief.bottom_line %}<br><span class="muted">{{ v.brief.bottom_line }}</span>{% endif %}</span></li>{% endfor %}</ul>
         {% if b.compare.reasons and b.split != "same" %}<p class="small"><b>Why they differ:</b> {% for r in b.compare.reasons %}{{ r.name }} counts {{ r.hi }} for {{ b.compare.hi.voter.short }} and {{ r.lo }} for {{ b.compare.lo.voter.short }} ({{ r.why }}){{ "; " if not loop.last else "." }}{% endfor %}</p>
-        {% elif b.split == "same" %}<p class="small muted">Same verdict from every voter.</p>{% endif %}
+        {% elif b.split == "same" %}<p class="small muted">Same verdict from every persona.</p>{% endif %}
       </div>
       {% endif %}
       {% if b.analysis and b.analysis.summary %}

@@ -8,7 +8,7 @@
 
 {% if bill.status == "published" %}
 {% set a = bill.analysis %}
-<section class="votes-strip" id="votes" aria-label="How each voter would vote">
+<section class="votes-strip" id="votes" aria-label="How each persona would vote">
   {% for v in bill.votes %}
   <div class="vs-item {{ v.cls }}" data-identity="{{ v.voter.id }}">
     <p class="who">{{ avatar(v.voter, "sm") }}<a href="{{ root }}voters/{{ v.voter.id }}.html">{{ v.voter.name }}</a><span class="muted">&nbsp;· values v{{ v.vals.version }}</span></p>
@@ -36,11 +36,11 @@
   <p>{{ c.hi.voter.name }} ends up at {{ c.hi.brief.score|signed }} ({{ c.hi.vote }}) and {{ c.lo.voter.name }} at {{ c.lo.brief.score|signed }} ({{ c.lo.vote }}). Both start from the same effects; the gap comes from how much each one weighs them.</p>
   {% if c.reasons %}<ul class="reasons">{% for r in c.reasons %}<li><b>{{ r.name }}</b> ({{ r.effect }}): counts {{ r.hi }} for {{ c.hi.voter.short }} and {{ r.lo }} for {{ c.lo.voter.short }}, because {{ r.why }}.</li>{% endfor %}</ul>{% endif %}
   {% else %}
-  <p>Every voter reaches {{ c.hi.vote }}, with net directions from {{ c.lo.brief.score|signed }} to {{ c.hi.brief.score|signed }}.</p>
+  <p>Every persona reaches {{ c.hi.vote }}, with net directions from {{ c.lo.brief.score|signed }} to {{ c.hi.brief.score|signed }}.</p>
   {% endif %}
   <div class="table-scroll">
   <table class="cmp-table">
-    <caption class="muted small">What each value adds to each voter's net direction (weight in brackets). The rows add up to the net direction.</caption>
+    <caption class="muted small">What each value adds to each persona's net direction (weight in brackets). The rows add up to the net direction.</caption>
     <thead><tr><th scope="col">Value</th><th scope="col">Effect</th>{% for vt in c.voters %}<th scope="col">{{ vt.short }}</th>{% endfor %}</tr></thead>
     <tbody>
     {% for r in c.top %}
@@ -92,7 +92,7 @@
   {% endfor %}
   </ul>
   {% if a.untouched %}<p class="muted small">Not touched by the bill: {% for i in a.untouched %}{{ (catalog_by_id.get(i) or {"name": i}).name }}{% if not loop.last %}, {% endif %}{% endfor %}.</p>{% endif %}
-  <p class="muted small">Each effect counts weight × size (small 1, moderate 3, large 10, major 30 points), signed by its direction. Net direction = signed total ÷ unsigned total. Yes at +{{ yes_threshold }} or above, Lean Yes from +{{ lean_threshold }}, Toss-up in between, Lean No from -{{ lean_threshold }}, No at {{ no_threshold }} or below. Impact = signed total ÷ 10. Minor values count only at medium or high confidence. The model describes each effect once for every voter; code, not the model, applies each voter's weights{% if bill.votes|selectattr('decision.discount_rate')|list %} and long-run discount{% endif %}.</p>
+  <p class="muted small">Each effect counts weight × size (small 1, moderate 3, large 10, major 30 points), signed by its direction. Net direction = signed total ÷ unsigned total. Yes at +{{ yes_threshold }} or above, Lean Yes from +{{ lean_threshold }}, Toss-up in between, Lean No from -{{ lean_threshold }}, No at {{ no_threshold }} or below. Impact = signed total ÷ 10. Minor values count only at medium or high confidence. The model describes each effect once for every persona; code, not the model, applies each persona's weights{% if bill.votes|selectattr('decision.discount_rate')|list %} and long-run discount{% endif %}.</p>
 </details>
 {% else %}
 <details class="panel">
@@ -158,7 +158,7 @@
   <summary><span>Show your work</span><span class="hint">Sources, raw output, prompt</span></summary>
   <ul>
     <li>Bill text used: <a href="{{ bill.source_url }}">official source</a> · <a href="{{ root }}data/texts/{{ bill.week_of }}/{{ bill.slug }}.txt">extracted text</a> (sha256 {{ bill.text_sha256[:12] }}…)</li>
-    <li>Analyzed {{ bill.analyzed_at }}. Cost: ${{ "%.2f"|format(bill.cost_usd or 0) }}{% if bill.fx %}, shared by every voter{% endif %}.{% for v in bill.votes %} {{ v.voter.name }} used values v{{ v.vals.version }}{% if v.vals.version != v.voter.current.version %} (current: v{{ v.voter.current.version }}; past verdicts are never re-scored){% endif %}.{% endfor %}</li>
+    <li>Analyzed {{ bill.analyzed_at }}. Cost: ${{ "%.2f"|format(bill.cost_usd or 0) }}{% if bill.fx %}, shared by every persona{% endif %}.{% for v in bill.votes %} {{ v.voter.name }} used values v{{ v.vals.version }}{% if v.vals.version != v.voter.current.version %} (current: v{{ v.voter.current.version }}; past verdicts are never re-scored){% endif %}.{% endfor %}</li>
     <li>{% for v in bill.votes %}<a href="{{ root }}data/weeks/{{ bill.week }}/{{ v.voter.id }}/{{ bill.slug }}.json">{{ v.voter.short }} verdict (JSON)</a> · {% endfor %}{% if bill.fx %}<a href="{{ root }}data/{{ bill.effects_file }}">Effects, pass 1 (JSON)</a>{% endif %}</li>
   </ul>
   {% for t in bill.attempts %}
