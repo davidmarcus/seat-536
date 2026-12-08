@@ -59,12 +59,13 @@ The Action authenticates to the Claude API with Workload Identity Federation: Gi
    |---|---|
    | Subject (exact, no `*`) | `repo:davidmarcus/seat-536:environment:claude-api` |
    | Audience | `https://api.anthropic.com` |
-   | Claim `repository_owner` | `davidmarcus` |
+   | Claim `repository_owner_id` | `1891034` (the numeric ID survives an account rename) |
    | Claim `ref` | `refs/heads/main` |
    | Claim `job_workflow_ref` | `davidmarcus/seat-536/.github/workflows/run.yml@refs/heads/main` |
+   | Condition (CEL) | `claims.event_name in ["schedule", "workflow_dispatch"]` |
    | Workspace | `seat-536` |
-   | OAuth scope | `workspace:inference` (Messages and Models only) |
-   | Token lifetime | `900` seconds |
+   | OAuth scope | `workspace:developer` (the Console offers no narrower scope; `workspace:inference` can only be set through the Admin API) |
+   | Token lifetime | 1 hour (the SDK refreshes it on its own) |
 
 4. Note the rule ID (`fdrl_...`), service account ID (`svac_...`), workspace ID (`wrkspc_...`) and organization ID (a UUID).
 
@@ -77,7 +78,7 @@ The Action authenticates to the Claude API with Workload Identity Federation: Gi
 
 Local runs use `ant auth login` instead; no key needed there either.
 
-**What this protects against, and what it doesn't.** A pull request, a fork or another branch can't get a token: the rule only matches the `analyze` job on `main`. What remains is who can change `main`: anyone who can merge a change to `run.yml` or to the code that job runs could use the token, so it can only ever reach Claude inference in the `seat-536` workspace, capped by that workspace's spend limit. `.github/CODEOWNERS` marks the workflow, auth code, constitution and prompts as needing the owner's review; turn on a branch ruleset for `main` before giving anyone write access.
+**What this protects against, and what it doesn't.** A pull request, a fork or another branch can't get a token: the rule only matches the `analyze` job on `main`. What remains is who can change `main`: anyone who can merge a change to `run.yml` or to the code that job runs could use the token, so it can only ever reach the `seat-536` workspace (Messages, Files, Skills and similar, no admin access), capped by that workspace's spend limit. `.github/CODEOWNERS` marks the workflow, auth code, constitution and prompts as needing the owner's review; turn on a branch ruleset for `main` before giving anyone write access.
 
 ## Cost
 
