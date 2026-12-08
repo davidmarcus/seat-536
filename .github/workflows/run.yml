@@ -26,6 +26,10 @@ on:
         description: "One-time, logged: re-analyze one-pass verdicts with the two-pass method (use run_budget as a cap)"
         type: boolean
         default: false
+      add_horizons:
+        description: "One-time: add time horizons to effects analyzed before pass 1 asked for them (cheap; no bill text)"
+        type: boolean
+        default: false
       dry_run:
         description: "Only list the bills that would be analyzed; no API calls, nothing committed"
         type: boolean
@@ -74,6 +78,7 @@ jobs:
           RESCORE: ${{ github.event.inputs.rescore }}
           RESCORE_NOTE: ${{ github.event.inputs.rescore_note }}
           MIGRATE: ${{ github.event.inputs.migrate }}
+          ADD_HORIZONS: ${{ github.event.inputs.add_horizons }}
         run: |
           args=()
           if [ -n "$WEEK" ]; then args+=(--weeks "$WEEK"); fi
@@ -83,6 +88,7 @@ jobs:
           for r in $RESCORE; do args+=(--rescore "$r"); done
           if [ -n "$RESCORE" ]; then args+=(--rescore-note "$RESCORE_NOTE"); fi
           if [ "$MIGRATE" = "true" ]; then args+=(--migrate); fi
+          if [ "$ADD_HORIZONS" = "true" ]; then args+=(--add-horizons); fi
           python -m seat536.run "${args[@]}"
 
       - name: Commit new data
