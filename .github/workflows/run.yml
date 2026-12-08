@@ -104,10 +104,44 @@ jobs:
           done
           exit 1
 
-  build:
+  # Recorded House votes on covered bills, from clerk.house.gov. Plain code, no Claude
+  # access: whole-House totals only, cached in data/rollcalls/ and fetched slowly.
+  outcomes:
+    if: always() && github.event_name != 'push' && github.ref == 'refs/heads/main'
     needs: analyze
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    permissions:
+      contents: write   # commit data/rollcalls/
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main   # include data the analyze job just committed
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m seat536.outcomes
+      - name: Commit roll calls
+        if: always()
+        run: |
+          git config user.name "seat-536-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/rollcalls
+          git diff --cached --quiet && exit 0
+          git commit -m "Update House votes $(date -u +%F)"
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            git pull --rebase origin main || { git rebase --abort; exit 1; }
+            sleep $((i * 5))
+          done
+          exit 1
+
+  build:
+    needs: [analyze, outcomes]
     # Runs after analyze, or on its own when analyze is skipped (push to main).
     if: always() && needs.analyze.result != 'failure' && github.ref == 'refs/heads/main'
+    # A failed House-votes fetch doesn't block publishing; the site just shows the last ones.
     runs-on: ubuntu-latest
     permissions:
       contents: read

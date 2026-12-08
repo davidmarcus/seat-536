@@ -35,3 +35,17 @@
 </div>
 {% endif %}
 {%- endmacro %}
+
+{% macro house_tag(b) -%}
+{% if b.outcome %}<span class="house {{ 'passed' if b.outcome.passed else 'failed' }}">House: {{ 'passed' if b.outcome.passed else 'failed' }} {{ b.outcome.yea }}–{{ b.outcome.nay }}</span>{% if b.outcome.agree %}<span class="agree {{ b.outcome.agree }}">{{ '✓ Agrees' if b.outcome.agree == 'agrees' else '✗ Disagrees' }}</span>{% endif %}{% endif %}
+{%- endmacro %}
+
+{% macro house_line(b, identity) -%}
+{% if b.outcome %}{% set o = b.outcome %}
+<p class="house-line">
+  <span class="hl-label">House vote</span>
+  <span><b class="{{ 'passed' if o.passed else 'failed' }}">{{ 'Passed' if o.passed else 'Failed' }}</b> {{ o.yea }}–{{ o.nay }}{% if o.present %}, {{ o.present }} present{% endif %} on {{ o.date_label }} (<a href="{{ o.url }}">roll call {{ o.roll }}</a>).
+  {% if o.agree == 'agrees' %}{{ identity.name }} would have voted the same way.{% elif o.agree == 'disagrees' %}{{ identity.name }} would have voted the other way.{% else %}{{ identity.name }} called it a toss-up.{% endif %}</span>
+</p>
+{% endif %}
+{%- endmacro %}
