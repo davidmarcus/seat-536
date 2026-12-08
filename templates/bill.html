@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import badge, chips, gauge %}
+{% from "_macros.html" import house_line, badge, chips, gauge %}
 {% block title %}{{ bill.legis_num }}: {{ bill.title }} · {{ site_name }}{% endblock %}
 {% block main %}
 <p class="crumbs"><a href="{{ root }}index.html#{{ bill.slug }}">← All votes</a><span>Week of {{ week.week_of }}</span></p>
@@ -19,6 +19,7 @@
       <p class="muted small">{{ bill.decision.confidence|capitalize }} confidence{% if bill.preliminary %} · Preliminary, based on the text posted before the vote{% endif %}</p>
     </div>
   </div>
+  {{ house_line(bill, identity) }}
   <h2 class="mini">How it got there</h2>
   {% if br.bottom_line %}<p class="why lg">{{ br.bottom_line }}</p>{% endif %}
   <p class="why">{{ br.effects }} {{ br.why }}</p>

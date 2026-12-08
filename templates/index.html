@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import badge, chips, gauge %}
+{% from "_macros.html" import badge, chips, gauge, house_tag, house_line %}
 {% block main %}
 <section class="hero">
   <p class="eyebrow">An AI's vote, with its reasons on the table</p>
@@ -47,6 +47,13 @@
       <option value="pos">Most positive</option>
       <option value="neg">Most negative</option>
     </select>
+    {% set nv = bills|selectattr("outcome")|list|length %}{% if nv %}
+    <select id="f-house" class="f-value house-f" aria-label="Filter by House outcome">
+      <option value="">Any House outcome</option>
+      <option value="agrees">Agrees with the House ({{ bills|selectattr("outcome")|selectattr("outcome.agree", "equalto", "agrees")|list|length }})</option>
+      <option value="disagrees">Disagrees with the House ({{ bills|selectattr("outcome")|selectattr("outcome.agree", "equalto", "disagrees")|list|length }})</option>
+      <option value="pending">No recorded House vote yet ({{ bills|length - nv }})</option>
+    </select>{% endif %}
     <select id="f-value" class="f-value value-f" aria-label="Filter by value">
       <option value="">All values</option>
       {% for v in value_options %}<option value="{{ v.id }}">{{ v.name }} ({{ v.count }})</option>{% endfor %}
@@ -57,18 +64,19 @@
   {% for b in bills %}
     {% if loop.first or b.month_key != loop.previtem.month_key %}<h3 class="month" data-month="{{ b.month_key }}">{{ b.month_label }}</h3>{% endif %}
     {% set cls = vote_class.get(b.decision.vote, 'held') if b.decision else 'held' %}
-    <details class="bill-row {{ cls }}" id="{{ b.slug }}" data-vote="{{ cls }}" data-month="{{ b.month_key }}" data-order="{{ loop.index }}" data-impact="{{ b.brief.impact if b.brief else 0 }}"
+    <details class="bill-row {{ cls }}" id="{{ b.slug }}" data-vote="{{ cls }}" data-month="{{ b.month_key }}" data-order="{{ loop.index }}" data-impact="{{ b.brief.impact if b.brief else 0 }}" data-house="{{ (b.outcome.agree or 'voted') if b.outcome else 'pending' }}"
       data-values="{{ (b.brief.value_ids if b.brief else [])|join(' ') }}" data-search="{{ (b.legis_num ~ ' ' ~ b.title)|lower }}">
       <summary>
         {{ badge(b, vote_class) }}
         <span class="row-main">
           <span class="row-title" title="{{ b.title }}">{{ b.short_title }}</span>
-          <span class="row-meta">{% if b.key_vote %}<span class="key">Key vote</span>{% endif %}{% if b.brief %}<span class="imp {{ 'pos' if b.brief.impact > 0 else ('neg' if b.brief.impact < 0 else '') }}">Impact {{ b.brief.impact_label }}</span>{% endif %}<span>{{ b.legis_num }}</span><span>{{ b.date_label }}</span>
+          <span class="row-meta">{% if b.key_vote %}<span class="key">Key vote</span>{% endif %}{% if b.brief %}<span class="imp {{ 'pos' if b.brief.impact > 0 else ('neg' if b.brief.impact < 0 else '') }}">Impact {{ b.brief.impact_label }}</span>{% endif %}<span>{{ b.legis_num }}</span><span>{{ b.date_label }}</span>{{ house_tag(b) }}
           {% if b.brief %}{% for r in b.brief.top %}<span class="tag {{ 'up' if r.score > 0 else ('down' if r.score < 0 else 'even') }}">{{ r.name }} {{ r.label }}</span>{% endfor %}{% endif %}
           {% if b.brief and b.brief.concern %}<span class="tag flag" title="For information; it doesn't change the vote.">Raises constitutional concerns</span>{% endif %}</span>
         </span>
       </summary>
       <div class="row-body">
+      {{ house_line(b, identity) }}
       {% if b.short_title != b.title %}<p class="muted small official">Official title: {{ b.title }}</p>{% endif %}
       {% if b.status == "published" %}
         <p class="why">{{ b.brief.bottom_line or b.brief.effects }}</p>
@@ -94,7 +102,7 @@
 {% endif %}
 <script>
 (function () {
-  var PAGE = {{ page_size }}, limit = PAGE, vote = "all", value = "", q = "", sort = "impact";
+  var PAGE = {{ page_size }}, limit = PAGE, vote = "all", value = "", q = "", sort = "impact", hv = "";
   var list = document.getElementById("bill-list");
   var cm = document.getElementById("chart-more");
   if (cm) cm.addEventListener("click", function () {
@@ -135,7 +143,8 @@
     rows.forEach(function (r) {
       var ok = (vote === "all" || r.dataset.vote === vote)
         && (!value || (" " + r.dataset.values + " ").indexOf(" " + value + " ") >= 0)
-        && (!q || r.dataset.search.indexOf(q) >= 0);
+        && (!q || r.dataset.search.indexOf(q) >= 0)
+        && (!hv || r.dataset.house === hv);
       if (ok) matched++;
       r.hidden = !(ok && matched <= limit);
     });
@@ -157,13 +166,15 @@
     });
   });
   document.getElementById("sort").addEventListener("change", function (e) { sort = e.target.value; limit = PAGE; reorder(); apply(); });
+  var fh = document.getElementById("f-house");
+  if (fh) fh.addEventListener("change", function (e) { hv = e.target.value; limit = PAGE; apply(); });
   document.getElementById("f-value").addEventListener("change", function (e) { value = e.target.value; limit = PAGE; apply(); });
   document.getElementById("q").addEventListener("input", function (e) { q = e.target.value.trim().toLowerCase(); limit = PAGE; apply(); });
   more.addEventListener("click", function () { limit += PAGE; apply(); });
   function openFromHash() {
     var el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
     if (!el || !el.classList.contains("bill-row")) return;
-    vote = "all"; value = ""; q = ""; limit = Math.max(limit, rows.indexOf(el) + 1); apply();
+    vote = "all"; value = ""; q = ""; hv = ""; limit = Math.max(limit, rows.indexOf(el) + 1); apply();
     el.open = true; el.scrollIntoView();
   }
   window.addEventListener("hashchange", openFromHash);

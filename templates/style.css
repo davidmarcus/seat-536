@@ -274,3 +274,14 @@ footer { margin-top:64px; padding-top:24px; padding-bottom:48px; border-top:1px 
   .ichart-axis { font-size:.66rem; }
   .sort { margin-left:0; }
 }
+
+/* What the House did */
+.house { font-weight:600; color:var(--ink-2); }
+.house.failed { color:var(--muted); }
+.agree { font-size:.72rem; font-weight:700; border-radius:6px; padding:1px 7px; }
+.agree.agrees { color:var(--ink-2); background:var(--surface-2); }
+.agree.disagrees { color:var(--accent); background:var(--accent-soft); }
+.house-line { margin:0; display:flex; gap:10px; align-items:baseline; flex-wrap:wrap; font-size:.92rem; color:var(--ink-2); padding:10px 12px; background:var(--surface-2); border-radius:10px; }
+.hl-label { font-size:.7rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); }
+.house-line b.passed { color:var(--ink); } .house-line b.failed { color:var(--ink); }
+.house-f { margin-left:0; }

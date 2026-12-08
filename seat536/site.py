@@ -7,7 +7,7 @@ import shutil
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import checks, config, effects, house, identities, scoring
+from . import checks, config, effects, house, identities, outcomes, scoring
 
 VOTE_CLASS = {"Yes": "yes", "Lean Yes": "lean-yes", "Toss-up": "tossup", "Lean No": "lean-no", "No": "no",
               "Abstain": "tossup"}  # Abstain: verdicts made before values 2026.3
@@ -323,6 +323,19 @@ def build() -> None:
             for b in w["bills"]:
                 if b.get("brief") and not b["brief"]["two_pass"]:
                     b["brief"].update(impact=0, impact_label="—")
+
+    # What the House actually did (recorded final-passage votes; whole-House totals only).
+    rollcalls = outcomes.load_all()
+    for w in weeks:
+        for b in w["bills"]:
+            v = outcomes.find_vote(b["legis_num"], rollcalls)
+            if v:
+                v["agree"] = (outcomes.agreement(b["decision"]["vote"], v["result"])
+                              if b.get("decision") else None)
+                v["passed"] = v["result"].lower().startswith(("passed", "agreed"))
+                y, m, d = (int(x) for x in v["date"].split("-"))
+                v["date_label"] = f"{MONTHS[m - 1][:3]} {d}, {y}"
+            b["outcome"] = v
 
     env = Environment(loader=FileSystemLoader(config.TEMPLATE_DIR),
                       autoescape=select_autoescape(["html"]))
