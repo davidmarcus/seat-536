@@ -10,8 +10,10 @@ Locally, the client uses `ant auth login` (or ANTHROPIC_API_KEY if you set one).
 """
 from __future__ import annotations
 
+import base64
 import json
 import os
+import sys
 import urllib.request
 
 import anthropic
@@ -19,6 +21,27 @@ from anthropic.lib.credentials import WorkloadIdentityCredentials
 
 AUDIENCE = "https://api.anthropic.com"
 FEDERATION_VARS = ("ANTHROPIC_FEDERATION_RULE_ID", "ANTHROPIC_ORGANIZATION_ID")
+# Identity claims that are safe to print, to debug a rule that doesn't match.
+LOGGED_CLAIMS = ("sub", "aud", "ref", "event_name", "environment", "job_workflow_ref",
+                 "repository", "repository_owner", "repository_owner_id")
+_logged = False
+
+
+def token_claims(jwt: str) -> dict:
+    """Decode the JWT payload without verifying it (for logging only)."""
+    payload = jwt.split(".")[1]
+    payload += "=" * (-len(payload) % 4)
+    return json.loads(base64.urlsafe_b64decode(payload))
+
+
+def log_claims_once(jwt: str) -> None:
+    global _logged
+    if _logged:
+        return
+    _logged = True
+    claims = token_claims(jwt)
+    shown = {k: claims.get(k) for k in LOGGED_CLAIMS}
+    print("GitHub OIDC claims presented to Anthropic:", json.dumps(shown), file=sys.stderr)
 
 
 def github_oidc_token() -> str:
@@ -28,7 +51,12 @@ def github_oidc_token() -> str:
         url, headers={"Authorization": "Bearer " + os.environ["ACTIONS_ID_TOKEN_REQUEST_TOKEN"]}
     )
     with urllib.request.urlopen(req, timeout=30) as r:
-        return json.load(r)["value"]
+        jwt = json.load(r)["value"]
+    try:
+        log_claims_once(jwt)
+    except Exception:  # never let logging break auth
+        pass
+    return jwt
 
 
 def in_github_actions_with_federation() -> bool:

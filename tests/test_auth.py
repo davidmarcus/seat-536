@@ -57,3 +57,9 @@ def test_oidc_token_requests_anthropic_audience(clean_env):
     assert auth.github_oidc_token() == "jwt"
     assert seen["url"].endswith("&audience=https://api.anthropic.com")
     assert seen["auth"] == "Bearer req-token"
+
+
+def test_token_claims_decodes_payload():
+    import base64
+    body = base64.urlsafe_b64encode(json.dumps({"sub": "repo:a/b:environment:x"}).encode()).decode().rstrip("=")
+    assert auth.token_claims(f"h.{body}.s")["sub"] == "repo:a/b:environment:x"
