@@ -3,7 +3,7 @@
 {% block title %}Values · {{ site_name }}{% endblock %}
 {% block main %}
 <h1>Values</h1>
-<p class="lede">Seat 536's voters share one <a href="#catalog">catalog of values</a>: outcome goals such as affordable housing or safe communities. Each voter spends the same {{ "{:,}".format(default_voter.current.budget or 1000) }}-point budget across that catalog. The weights are the only thing that differs between voters.</p>
+<p class="lede">Seat 536's personas share one <a href="#catalog">catalog of values</a>: outcome goals such as affordable housing or safe communities. Each persona spends the same {{ "{:,}".format(default_voter.current.budget or 1000) }}-point budget across that catalog. The weights are the only thing that differs between personas.</p>
 
 <div class="voters">
 {% for v in voters %}
@@ -11,8 +11,8 @@
 {% endfor %}
 </div>
 
-<h2 id="weights">{{ "How the voters weigh each value" if voters|length > 1 else "Weights" }}</h2>
-<p class="muted small">Each dot is one voter's weight, out of {{ "{:,}".format(default_voter.current.budget or 1000) }}. A zero means the voter doesn't count that value at all. Hover a value for its question; the full list is in the catalog below.</p>
+<h2 id="weights">{{ "How the personas weigh each value" if voters|length > 1 else "Weights" }}</h2>
+<p class="muted small">Each dot is one persona's weight, out of {{ "{:,}".format(default_voter.current.budget or 1000) }}. A zero means the persona doesn't count that value at all. Hover a value for its question; the full list is in the catalog below.</p>
 {% set top = weights|map(attribute="weights")|map("max")|max %}{% set scale = ((top / 25)|round(0, "ceil") * 25)|int %}
 <div class="db" id="weights-chart">
   <div class="db-top">
@@ -62,10 +62,10 @@
 {% if default_voter.current.scoring_rule %}<p>{{ default_voter.current.scoring_rule }}</p>{% endif %}
 
 <h3 id="two-pass">Two passes</h3>
-<p>Pass 1 is the only step that uses the model. It reads the bill once and says, for every value in the catalog, whether the bill touches it and, if so, which way, how much, how sure the evidence is, and what in the bill text shows it. That is stored and shared by every voter. Pass 2 is plain arithmetic: each voter applies its own weights to the same effects. So when two voters disagree about a bill, it is because they weigh values differently, never because they were told different facts.</p>
+<p>Pass 1 is the only step that uses the model. It reads the bill once and says, for every value in the catalog, whether the bill touches it and, if so, which way, how much, how sure the evidence is, and what in the bill text shows it. That is stored and shared by every persona. Pass 2 is plain arithmetic: each persona applies its own weights to the same effects. So when two personas disagree about a bill, it is because they weigh values differently, never because they were told different facts.</p>
 
 <h3 id="impact">Impact: how much a bill matters</h3>
-<p>The verdict answers "which way does this bill push?" Impact answers "how much does it matter?" For each value a bill touches, the model estimates how big the effect is for the country: small, moderate, large or major. Code counts those as {% for k, v in size_points.items() %}{{ v }}{% if not loop.last %}, {% endif %}{% endfor %} points, multiplies by the value's weight and adds them up, signed by direction, then divides by {{ impact_divisor }}. The scale is steep on purpose: one major effect on an important value outweighs many small effects. Impact never changes a verdict. Each voter's five bills with the largest impact either way are marked as key votes.</p>
+<p>The verdict answers "which way does this bill push?" Impact answers "how much does it matter?" For each value a bill touches, the model estimates how big the effect is for the country: small, moderate, large or major. Code counts those as {% for k, v in size_points.items() %}{{ v }}{% if not loop.last %}, {% endif %}{% endfor %} points, multiplies by the value's weight and adds them up, signed by direction, then divides by {{ impact_divisor }}. The scale is steep on purpose: one major effect on an important value outweighs many small effects. Impact never changes a verdict. Each persona's five bills with the largest impact either way are marked as key votes.</p>
 
 <h2 id="catalog">The catalog</h2>
 <p class="muted">Catalog v{{ catalog.version }}{% if catalog.published %}, published {{ catalog.published }}{% endif %}. {{ catalog.summary }} <a href="values/catalog.json">Machine-readable version</a>.</p>
