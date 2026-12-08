@@ -1,3 +1,89 @@
 # Seat 536
 
-An AI 536th member of Congress that votes on House bills by a published set of values. Work in progress.
+Congress has 535 voting members. Seat 536 is an AI that shows how it would vote on major bills before the U.S. House, following a published, versioned set of values (its [constitution](constitution/v1.json)) based on what Americans tell pollsters matters most, with constitutional rights as a floor.
+
+The point isn't the AI's vote. It's to make the values behind a vote explicit, so the debate can be about which values should count, and how much.
+
+Everything is automated and nothing is reviewed by a person before it's published, so the safeguards are in code:
+
+- Bills are picked by a fixed rule, not by a person.
+- Sponsor names are removed from the bill text before analysis.
+- Every quote must appear in the bill text, or the analysis is thrown out.
+- The analysis may not name any member of Congress, refer to anyone by title, or mention a party.
+- The model scores each criterion; code combines the scores into a vote.
+
+## How it works
+
+```
+docs.house.gov floor schedule ─► curation rule ─► official bill text (XML or PDF)
+      ─► Claude scores it against the constitution (structured JSON, with quotes)
+      ─► checks: quotes match the text, no people or parties (one retry, then held)
+      ─► code computes the vote ─► data/weeks/<week>/<bill>.json ─► static site
+```
+
+A GitHub Action runs every weekday, commits new results to `data/`, and deploys the site to GitHub Pages. Bills whose text hasn't changed are skipped, so repeat runs cost nothing.
+
+| Path | What it is |
+|---|---|
+| `constitution/v1.json` | Criteria, weights, the poll data behind them, rights floor, changelog |
+| `prompts/analyze.md` | The exact instructions given to the model |
+| `seat536/house.py` | Floor schedule, curation rule, bill text extraction |
+| `seat536/analyze.py` | The Claude call and the retry on failed checks |
+| `seat536/checks.py` | Quote check and people/party check |
+| `seat536/scoring.py` | Scores to vote, including the rights floor |
+| `seat536/site.py`, `templates/` | Static site |
+| `data/` | Every analysis, the extracted bill text, monthly API spend |
+
+## Running it
+
+```bash
+pip install -r requirements.txt
+python -m pytest -q                       # offline tests
+python -m seat536.run --dry-run           # which bills would be analyzed this week
+ant auth login                            # or set ANTHROPIC_API_KEY
+python -m seat536.run --week 2026-12-07   # analyze a week (Monday's date)
+python -m seat536.site                    # build the site into _site/
+```
+
+## Setup on GitHub (no stored API key)
+
+The Action authenticates to the Claude API with Workload Identity Federation: GitHub issues a short-lived OIDC token for the job, and Anthropic swaps it for a short-lived access token only if it comes from the `analyze` job in `.github/workflows/run.yml`, on `main`, in the `claude-api` environment. There is no API key to leak, rotate or exfiltrate. See [Use WIF with GitHub Actions](https://platform.claude.com/docs/en/manage-claude/wif-providers/github-actions).
+
+**In the Claude Console** (an organization admin does this once):
+
+1. Optional but recommended: create a workspace `seat-536` and give it a monthly spend limit.
+2. Go to [Workload identity](https://platform.claude.com/keys/workload-identity) → **Connect workload** → **GitHub Actions**. The wizard registers the issuer `https://token.actions.githubusercontent.com` (JWKS discovery) and creates a service account, e.g. `seat-536-ci` with the Developer role.
+3. Create the federation rule with these values:
+
+   | Field | Value |
+   |---|---|
+   | Subject (exact, no `*`) | `repo:davidmarcus/seat-536:environment:claude-api` |
+   | Audience | `https://api.anthropic.com` |
+   | Claim `repository_owner_id` | `1891034` (the numeric ID survives an account rename) |
+   | Claim `ref` | `refs/heads/main` |
+   | Claim `job_workflow_ref` | `davidmarcus/seat-536/.github/workflows/run.yml@refs/heads/main` |
+   | Condition (CEL) | `claims.event_name in ["schedule", "workflow_dispatch"]` |
+   | Workspace | `seat-536` |
+   | OAuth scope | `workspace:developer` (the Console offers no narrower scope; `workspace:inference` can only be set through the Admin API) |
+   | Token lifetime | 1 hour (the SDK refreshes it on its own) |
+
+4. Note the rule ID (`fdrl_...`), service account ID (`svac_...`), workspace ID (`wrkspc_...`) and organization ID (a UUID).
+
+**In GitHub:**
+
+1. Settings → Environments → **New environment** `claude-api`. Under *Deployment branches and tags*, choose *Selected branches and tags* and add `main`.
+2. In that environment, add these **variables** (not secrets; they are identifiers, not credentials): `ANTHROPIC_FEDERATION_RULE_ID`, `ANTHROPIC_ORGANIZATION_ID`, `ANTHROPIC_SERVICE_ACCOUNT_ID`, `ANTHROPIC_WORKSPACE_ID`.
+3. Settings → Pages → Source: **GitHub Actions**.
+4. Run the "Analyze and publish" workflow by hand, optionally for a past week to backfill.
+
+Local runs use `ant auth login` instead; no key needed there either.
+
+**What this protects against, and what it doesn't.** A pull request, a fork or another branch can't get a token: the rule only matches the `analyze` job on `main`. What remains is who can change `main`: anyone who can merge a change to `run.yml` or to the code that job runs could use the token, so it can only ever reach the `seat-536` workspace (Messages, Files, Skills and similar, no admin access), capped by that workspace's spend limit. `.github/CODEOWNERS` marks the workflow, auth code, constitution and prompts as needing the owner's review; turn on a branch ruleset for `main` before giving anyone write access.
+
+## Cost
+
+The model is pinned to `claude-opus-5-5` ($4 / $20 per million input/output tokens). A typical bill costs roughly $0.10–$0.50 to analyze, a very long one up to about $1.50. At 3–5 bills a week that's about $5–25 a month. The pipeline also stops itself once `SEAT536_MONTHLY_BUDGET_USD` (default $40) is reached.
+
+## License
+
+Code: MIT (`LICENSE`). Constitution, prompts and analyses: CC BY 4.0 (`LICENSE-CONTENT.md`). Bill text: public domain.

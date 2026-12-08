@@ -1,0 +1,36 @@
+{% extends "base.html" %}
+{% block title %}About · {{ site_name }}{% endblock %}
+{% block main %}
+<h1>About Seat 536</h1>
+<p>Seat 536 is a proof of concept by {{ author }}: if an AI voted in Congress, how would it vote, and why? Every verdict is generated automatically and is not reviewed by a person before it's published. Treat it as an argument to check, not advice.</p>
+
+<h2>How it works</h2>
+<ol>
+  <li>Every weekday, a scheduled job reads the House floor schedule from docs.house.gov.</li>
+  <li>It picks bills by a fixed rule (below), so no person chooses which bills get covered.</li>
+  <li>It downloads the official bill text, removing sponsor and cosponsor names so the analysis can't be swayed by who is behind a bill.</li>
+  <li>{{ model }} scores the bill against each criterion in the <a href="constitution.html">constitution</a>, quoting the bill text, and writes the strongest case for and against.</li>
+  <li>Code checks that every quote appears in the bill text and that the analysis names no lawmaker, person or party. If any check fails twice, nothing is published.</li>
+  <li>Code, not the model, combines the scores with the published weights into a vote.</li>
+</ol>
+<p>Verdicts are preliminary: they're issued before the vote, based on the text posted at the time. If the text changes, the analysis is redone and the earlier verdict is noted.</p>
+
+<h2 id="curation">Which bills are covered</h2>
+<p>{{ curation_rule }}</p>
+
+<h2>What Seat 536 doesn't do</h2>
+<ul>
+  <li>It doesn't make claims about any lawmaker, candidate or party.</li>
+  <li>It doesn't cover procedural votes or the Senate yet.</li>
+  <li>It doesn't chat or answer questions.</li>
+</ul>
+
+<h2>Corrections</h2>
+{% if corrections %}
+<ul>{% for c in corrections %}<li>{{ c.date }}, {{ c.bill }}: {{ c.correction }}</li>{% endfor %}</ul>
+{% else %}<p>None so far.</p>{% endif %}
+<p>Found a mistake? <a href="{{ repo_url }}/issues/new?labels=error-report&title=Error+report">Report an error</a>.</p>
+
+<h2>License</h2>
+<p>The code is under the MIT License. The constitution and the published analyses are under Creative Commons Attribution 4.0 (CC BY 4.0). Bill text is a U.S. government work in the public domain.</p>
+{% endblock %}

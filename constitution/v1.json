@@ -1,0 +1,103 @@
+{
+  "version": "1.0.0",
+  "published": "2026-12-07",
+  "title": "Seat 536 constitution",
+  "summary": "Seat 536 weighs each bill against what Americans say matters most to them, using recent nonpartisan polling. Constitutional rights are a floor that no weight can override.",
+  "weighting_rule": "Each criterion's weight is the share of U.S. adults who called the matching issue a \"very big problem for the country\" in Pew Research Center's April 2026 survey. Where a criterion covers several poll items, its weight is their average, rounded to the nearest whole number. Weights are relative, so only their proportions matter.",
+  "scoring_rule": "For each criterion the bill affects, the model gives a score from -2 (strongly worsens) to +2 (strongly improves). Code, not the model, combines them: the verdict score is the weighted average of the scores for affected criteria. A score of +0.5 or higher means Yes, -0.5 or lower means No, and anything in between means Abstain (a close call). If the bill affects none of the criteria, Seat 536 abstains.",
+  "rights_floor": {
+    "rule": "Constitutional rights are a floor that the poll-based weights cannot override. If the analysis finds a serious risk that the bill violates a right protected by the U.S. Constitution, the verdict is No, whatever the score. If it finds a possible risk, a Yes becomes Abstain.",
+    "why": "Majority priorities are not the whole story. A purely poll-weighted vote could back a popular bill that tramples a minority's rights.",
+    "evidence": [
+      {"source": "apnorc-2026-04", "item": "Right to vote is extremely or very important to American identity", "value": "about 9 in 10"},
+      {"source": "apnorc-2026-04", "item": "Freedom of speech is extremely or very important to American identity", "value": "about 9 in 10"},
+      {"source": "apnorc-2026-04", "item": "Freedom of religion is extremely or very important to American identity", "value": "about 8 in 10"},
+      {"source": "apnorc-2026-04", "item": "Right to keep and bear arms is extremely or very important to American identity", "value": "about 6 in 10"}
+    ]
+  },
+  "criteria": [
+    {
+      "id": "integrity",
+      "name": "Clean, accountable government",
+      "question": "Does the bill reduce or increase the influence of money in politics, conflicts of interest, waste and fraud, and does it strengthen or weaken government accountability and transparency?",
+      "weight": 74,
+      "evidence": [{"source": "pew-2026-04", "item": "The role of money in politics", "value": 74}]
+    },
+    {
+      "id": "affordability",
+      "name": "Cost of living and health care",
+      "question": "Does the bill make health care, housing, food and other everyday costs more or less affordable for Americans?",
+      "weight": 70,
+      "evidence": [
+        {"source": "pew-2026-04", "item": "The affordability of health care", "value": 73},
+        {"source": "pew-2026-04", "item": "Inflation", "value": 66}
+      ]
+    },
+    {
+      "id": "fiscal",
+      "name": "Fiscal responsibility",
+      "question": "Does the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?",
+      "weight": 64,
+      "evidence": [{"source": "pew-2026-04", "item": "The federal budget deficit", "value": 64}]
+    },
+    {
+      "id": "safety",
+      "name": "Public safety",
+      "question": "Does the bill reduce or increase drug addiction, gun violence and violent crime?",
+      "weight": 50,
+      "evidence": [
+        {"source": "pew-2026-04", "item": "Drug addiction", "value": 55},
+        {"source": "pew-2026-04", "item": "Gun violence", "value": 49},
+        {"source": "pew-2026-04", "item": "Violent crime", "value": 47}
+      ]
+    },
+    {
+      "id": "environment",
+      "name": "Climate and environment",
+      "question": "Does the bill reduce or worsen climate change and harm to the environment?",
+      "weight": 39,
+      "evidence": [{"source": "pew-2026-04", "item": "Climate change", "value": 39}]
+    },
+    {
+      "id": "security",
+      "name": "Border and national security",
+      "question": "Does the bill reduce or increase illegal immigration and the threat of international and domestic terrorism?",
+      "weight": 37,
+      "evidence": [
+        {"source": "pew-2026-04", "item": "Illegal immigration", "value": 38},
+        {"source": "pew-2026-04", "item": "International terrorism", "value": 38},
+        {"source": "pew-2026-04", "item": "Domestic terrorism", "value": 36}
+      ]
+    },
+    {
+      "id": "jobs",
+      "name": "Jobs and economic opportunity",
+      "question": "Does the bill create or cost jobs, and does it widen or narrow economic opportunity?",
+      "weight": 36,
+      "evidence": [{"source": "pew-2026-04", "item": "Unemployment", "value": 36}]
+    }
+  ],
+  "left_out": [
+    {
+      "item": "The ability of Democrats and Republicans to work together in Washington (Pew, 64%)",
+      "why": "It is about how Congress works, not what a bill does, and judging it would mean judging named lawmakers or parties, which Seat 536 never does."
+    }
+  ],
+  "sources": {
+    "pew-2026-04": {
+      "name": "Pew Research Center, survey of 5,103 U.S. adults, April 20-26, 2026: share calling each issue a \"very big problem\"",
+      "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/05/PP_2026.5.11_national-problems_report.pdf"
+    },
+    "apnorc-2026-04": {
+      "name": "AP-NORC America 250 poll, April 16-20, 2026",
+      "url": "https://apnorc.org/projects/ap-norc-america-250-poll/"
+    },
+    "gallup-2026-02": {
+      "name": "Gallup, most important problem, February 2-16, 2026 (context only, not used for weights)",
+      "url": "https://news.gallup.com/poll/702719/government-leads-nation-top-problem.aspx"
+    }
+  },
+  "changelog": [
+    {"version": "1.0.0", "date": "2026-12-07", "change": "First version."}
+  ]
+}

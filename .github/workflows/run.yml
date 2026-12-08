@@ -1,0 +1,92 @@
+name: Analyze and publish
+
+on:
+  schedule:
+    # Weekdays at 14:00 UTC (9 or 10 a.m. Eastern). Unchanged bills are skipped, so
+    # extra runs cost nothing; they catch schedule and text updates before votes.
+    - cron: "0 14 * * 1-5"
+  workflow_dispatch:
+    inputs:
+      week:
+        description: "Monday of a week to analyze, YYYY-MM-DD (blank = this week)"
+        required: false
+  push:
+    branches: [main]
+
+# Nothing by default; each job asks only for what it needs.
+permissions: {}
+
+concurrency:
+  group: seat536
+  cancel-in-progress: false
+
+jobs:
+  # The only job that can reach the Claude API. It authenticates with GitHub OIDC
+  # (Workload Identity Federation): no API key is stored anywhere. The federation
+  # rule in the Claude Console only accepts tokens from this job, in this workflow
+  # file, on main, in the claude-api environment.
+  analyze:
+    if: github.event_name != 'push' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    environment: claude-api
+    permissions:
+      contents: write   # commit new results to data/
+      id-token: write   # request the GitHub OIDC token
+    env:
+      ANTHROPIC_FEDERATION_RULE_ID: ${{ vars.ANTHROPIC_FEDERATION_RULE_ID }}
+      ANTHROPIC_ORGANIZATION_ID: ${{ vars.ANTHROPIC_ORGANIZATION_ID }}
+      ANTHROPIC_SERVICE_ACCOUNT_ID: ${{ vars.ANTHROPIC_SERVICE_ACCOUNT_ID }}
+      ANTHROPIC_WORKSPACE_ID: ${{ vars.ANTHROPIC_WORKSPACE_ID }}
+    steps:
+      - uses: actions/checkout@v5
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+
+      - name: Analyze this week's bills
+        env:
+          WEEK: ${{ github.event.inputs.week }}
+        run: |
+          if [ -n "$WEEK" ]; then python -m seat536.run --week "$WEEK"; else python -m seat536.run; fi
+
+      - name: Commit new data
+        run: |
+          git config user.name "seat-536-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data
+          git diff --cached --quiet || (git commit -m "Update analyses $(date -u +%F)" && git push)
+
+  build:
+    needs: analyze
+    # Runs after analyze, or on its own when analyze is skipped (push to main).
+    if: always() && needs.analyze.result != 'failure' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main   # pick up data committed by the analyze job
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m seat536.site
+      - uses: actions/upload-pages-artifact@v4
+        with:
+          path: _site
+
+  deploy:
+    needs: build
+    if: always() && needs.build.result == 'success'
+    runs-on: ubuntu-latest
+    permissions:
+      pages: write
+      id-token: write   # required by deploy-pages; this token can't match the Claude rule
+    environment:
+      name: github-pages
+      url: ${{ steps.deployment.outputs.page_url }}
+    steps:
+      - id: deployment
+        uses: actions/deploy-pages@v4
