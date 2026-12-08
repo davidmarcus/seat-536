@@ -36,7 +36,7 @@ def month_spend(usage: dict, month: str) -> float:
     return usage.get(month, 0.0)
 
 
-def run_week(monday: date, client, constitution, member_names, usage, dry_run: bool) -> None:
+def run_week(monday: date, client, values, member_names, usage, dry_run: bool) -> None:
     xml = house.fetch_schedule(monday)
     if xml is None:
         return
@@ -64,7 +64,8 @@ def run_week(monday: date, client, constitution, member_names, usage, dry_run: b
         base = {
             "legis_num": item.legis_num, "title": item.title, "category": item.category,
             "week_of": monday.isoformat(), "slug": item.slug,
-            "constitution_version": constitution["version"],
+            "values_version": values["version"],
+            "prompt_sha256": hashlib.sha256(config.PROMPT_PATH.read_bytes()).hexdigest(),
         }
         try:
             got = house.get_bill_text(item)
@@ -78,8 +79,9 @@ def run_week(monday: date, client, constitution, member_names, usage, dry_run: b
             continue
         text, source_url = got
         sha = hashlib.sha256(text.encode()).hexdigest()
-        if old and old.get("text_sha256") == sha and old.get("constitution_version") == constitution["version"] \
-                and old.get("status") in {"published", "held"}:
+        # A verdict is never re-scored under newer values or a newer prompt. Only a new
+        # version of the bill text gets a fresh analysis (under the current values).
+        if old and old.get("text_sha256") == sha and old.get("status") in {"published", "held"}:
             print("    unchanged, skipping")
             continue
         (config.DATA_DIR / "texts" / monday.isoformat()).mkdir(parents=True, exist_ok=True)
@@ -102,11 +104,11 @@ def run_week(monday: date, client, constitution, member_names, usage, dry_run: b
             continue
 
         from .analyze import analyze_bill
-        record = analyze_bill(client, constitution, item.legis_num, item.title, text, member_names)
+        record = analyze_bill(client, values, item.legis_num, item.title, text, member_names)
         usage[month] = round(month_spend(usage, month) + record["cost_usd"], 4)
         write_json(config.DATA_DIR / "usage.json", usage)
         if record["status"] == "published":
-            record["decision"] = scoring.decide(record["analysis"], constitution)
+            record["decision"] = scoring.decide(record["analysis"], values)
         write_json(path, {**base, **record})
         print(f"    {record['status']}, ${record['cost_usd']:.2f}"
               + (f", vote {record['decision']['vote']}" if record.get("decision") else ""))
@@ -120,7 +122,7 @@ def main(argv=None):
 
     weeks = [house.week_monday(date.fromisoformat(w)) for w in args.week] if args.week \
         else weeks_to_run(date.today())
-    constitution = json.loads(config.CONSTITUTION_PATH.read_text())
+    values = json.loads(config.VALUES_PATH.read_text())
     usage = load_json(config.DATA_DIR / "usage.json", {})
     client = None
     member_names: list[str] = []
@@ -129,7 +131,7 @@ def main(argv=None):
         client = auth.make_client()
         member_names = checks.load_member_names()  # fail closed: no list, no run
     for monday in weeks:
-        run_week(monday, client, constitution, member_names, usage, args.dry_run)
+        run_week(monday, client, values, member_names, usage, args.dry_run)
 
 
 if __name__ == "__main__":

@@ -1,1 +1,7 @@
-[]
+[
+  {
+    "date": "2026-12-08",
+    "bill": "All bills for the week of November 30, 2026",
+    "correction": "The first verdicts were a pilot run under values v2026.1, which too often scored trade-offs as a wash and abstained. Before launch they were re-analyzed under values v2026.2, which judges outcomes by evidence. This is a one-time exception: from now on, published verdicts are never re-scored under newer values. The pilot records remain in the project's Git history."
+  }
+]

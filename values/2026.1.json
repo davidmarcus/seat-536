@@ -1,7 +1,7 @@
 {
-  "version": "1.0.0",
+  "version": "2026.1",
   "published": "2026-12-07",
-  "title": "Seat 536 constitution",
+  "title": "Seat 536 values",
   "summary": "Seat 536 weighs each bill against what Americans say matters most to them, using recent nonpartisan polling. Constitutional rights are a floor that no weight can override.",
   "weighting_rule": "Each criterion's weight is the share of U.S. adults who called the matching issue a \"very big problem for the country\" in Pew Research Center's April 2026 survey. Where a criterion covers several poll items, its weight is their average, rounded to the nearest whole number. Weights are relative, so only their proportions matter.",
   "scoring_rule": "For each criterion the bill affects, the model gives a score from -2 (strongly worsens) to +2 (strongly improves). Code, not the model, combines them: the verdict score is the weighted average of the scores for affected criteria. A score of +0.5 or higher means Yes, -0.5 or lower means No, and anything in between means Abstain (a close call). If the bill affects none of the criteria, Seat 536 abstains.",
@@ -9,10 +9,26 @@
     "rule": "Constitutional rights are a floor that the poll-based weights cannot override. If the analysis finds a serious risk that the bill violates a right protected by the U.S. Constitution, the verdict is No, whatever the score. If it finds a possible risk, a Yes becomes Abstain.",
     "why": "Majority priorities are not the whole story. A purely poll-weighted vote could back a popular bill that tramples a minority's rights.",
     "evidence": [
-      {"source": "apnorc-2026-04", "item": "Right to vote is extremely or very important to American identity", "value": "about 9 in 10"},
-      {"source": "apnorc-2026-04", "item": "Freedom of speech is extremely or very important to American identity", "value": "about 9 in 10"},
-      {"source": "apnorc-2026-04", "item": "Freedom of religion is extremely or very important to American identity", "value": "about 8 in 10"},
-      {"source": "apnorc-2026-04", "item": "Right to keep and bear arms is extremely or very important to American identity", "value": "about 6 in 10"}
+      {
+        "source": "apnorc-2026-04",
+        "item": "Right to vote is extremely or very important to American identity",
+        "value": "about 9 in 10"
+      },
+      {
+        "source": "apnorc-2026-04",
+        "item": "Freedom of speech is extremely or very important to American identity",
+        "value": "about 9 in 10"
+      },
+      {
+        "source": "apnorc-2026-04",
+        "item": "Freedom of religion is extremely or very important to American identity",
+        "value": "about 8 in 10"
+      },
+      {
+        "source": "apnorc-2026-04",
+        "item": "Right to keep and bear arms is extremely or very important to American identity",
+        "value": "about 6 in 10"
+      }
     ]
   },
   "criteria": [
@@ -21,7 +37,13 @@
       "name": "Clean, accountable government",
       "question": "Does the bill reduce or increase the influence of money in politics, conflicts of interest, waste and fraud, and does it strengthen or weaken government accountability and transparency?",
       "weight": 74,
-      "evidence": [{"source": "pew-2026-04", "item": "The role of money in politics", "value": 74}]
+      "evidence": [
+        {
+          "source": "pew-2026-04",
+          "item": "The role of money in politics",
+          "value": 74
+        }
+      ]
     },
     {
       "id": "affordability",
@@ -29,8 +51,16 @@
       "question": "Does the bill make health care, housing, food and other everyday costs more or less affordable for Americans?",
       "weight": 70,
       "evidence": [
-        {"source": "pew-2026-04", "item": "The affordability of health care", "value": 73},
-        {"source": "pew-2026-04", "item": "Inflation", "value": 66}
+        {
+          "source": "pew-2026-04",
+          "item": "The affordability of health care",
+          "value": 73
+        },
+        {
+          "source": "pew-2026-04",
+          "item": "Inflation",
+          "value": 66
+        }
       ]
     },
     {
@@ -38,7 +68,13 @@
       "name": "Fiscal responsibility",
       "question": "Does the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?",
       "weight": 64,
-      "evidence": [{"source": "pew-2026-04", "item": "The federal budget deficit", "value": 64}]
+      "evidence": [
+        {
+          "source": "pew-2026-04",
+          "item": "The federal budget deficit",
+          "value": 64
+        }
+      ]
     },
     {
       "id": "safety",
@@ -46,9 +82,21 @@
       "question": "Does the bill reduce or increase drug addiction, gun violence and violent crime?",
       "weight": 50,
       "evidence": [
-        {"source": "pew-2026-04", "item": "Drug addiction", "value": 55},
-        {"source": "pew-2026-04", "item": "Gun violence", "value": 49},
-        {"source": "pew-2026-04", "item": "Violent crime", "value": 47}
+        {
+          "source": "pew-2026-04",
+          "item": "Drug addiction",
+          "value": 55
+        },
+        {
+          "source": "pew-2026-04",
+          "item": "Gun violence",
+          "value": 49
+        },
+        {
+          "source": "pew-2026-04",
+          "item": "Violent crime",
+          "value": 47
+        }
       ]
     },
     {
@@ -56,7 +104,13 @@
       "name": "Climate and environment",
       "question": "Does the bill reduce or worsen climate change and harm to the environment?",
       "weight": 39,
-      "evidence": [{"source": "pew-2026-04", "item": "Climate change", "value": 39}]
+      "evidence": [
+        {
+          "source": "pew-2026-04",
+          "item": "Climate change",
+          "value": 39
+        }
+      ]
     },
     {
       "id": "security",
@@ -64,9 +118,21 @@
       "question": "Does the bill reduce or increase illegal immigration and the threat of international and domestic terrorism?",
       "weight": 37,
       "evidence": [
-        {"source": "pew-2026-04", "item": "Illegal immigration", "value": 38},
-        {"source": "pew-2026-04", "item": "International terrorism", "value": 38},
-        {"source": "pew-2026-04", "item": "Domestic terrorism", "value": 36}
+        {
+          "source": "pew-2026-04",
+          "item": "Illegal immigration",
+          "value": 38
+        },
+        {
+          "source": "pew-2026-04",
+          "item": "International terrorism",
+          "value": 38
+        },
+        {
+          "source": "pew-2026-04",
+          "item": "Domestic terrorism",
+          "value": 36
+        }
       ]
     },
     {
@@ -74,7 +140,13 @@
       "name": "Jobs and economic opportunity",
       "question": "Does the bill create or cost jobs, and does it widen or narrow economic opportunity?",
       "weight": 36,
-      "evidence": [{"source": "pew-2026-04", "item": "Unemployment", "value": 36}]
+      "evidence": [
+        {
+          "source": "pew-2026-04",
+          "item": "Unemployment",
+          "value": 36
+        }
+      ]
     }
   ],
   "left_out": [
@@ -98,6 +170,10 @@
     }
   },
   "changelog": [
-    {"version": "1.0.0", "date": "2026-12-07", "change": "First version."}
+    {
+      "version": "2026.1",
+      "date": "2026-12-07",
+      "change": "First version (published as constitution v1.0.0)."
+    }
   ]
 }

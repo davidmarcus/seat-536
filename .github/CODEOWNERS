@@ -1,5 +1,5 @@
 # Changes to workflows, the auth code and the published values need the owner's review.
 /.github/            @davidmarcus
 /seat536/auth.py     @davidmarcus
-/constitution/       @davidmarcus
+/values/             @davidmarcus
 /prompts/            @davidmarcus

@@ -7,8 +7,8 @@ CONFIDENCE_VALUE = {"low": 1, "medium": 2, "high": 3}
 CONFIDENCE_NAME = {1: "low", 2: "medium", 3: "high"}
 
 
-def decide(analysis: dict, constitution: dict) -> dict:
-    weights = {c["id"]: c["weight"] for c in constitution["criteria"]}
+def decide(analysis: dict, values: dict) -> dict:
+    weights = {c["id"]: c["weight"] for c in values["criteria"]}
     rows = []
     total_w = 0.0
     weighted = 0.0
@@ -28,7 +28,7 @@ def decide(analysis: dict, constitution: dict) -> dict:
             "vote": "Abstain",
             "score": None,
             "confidence": "high",
-            "reason": "The bill does not materially affect any criterion in the constitution.",
+            "reason": "The bill does not materially affect any of the outcomes in the values.",
             "rights_override": False,
             "rows": rows,
         }

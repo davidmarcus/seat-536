@@ -38,9 +38,11 @@ def iter_prose(analysis: dict):
         yield p.get("description", "")
     for c in analysis.get("criteria", []):
         yield c.get("reasoning", "")
+        yield c.get("evidence", "")
     rf = analysis.get("rights_floor", {})
     yield rf.get("reasoning", "")
     yield from rf.get("rights_involved", [])
+    yield analysis.get("verdict_brief", "")
     yield analysis.get("case_for", "")
     yield analysis.get("case_against", "")
     yield from analysis.get("uncertainties", [])

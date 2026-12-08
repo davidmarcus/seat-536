@@ -17,19 +17,22 @@
 
 {% if bill.status == "published" %}
 {% set a = bill.analysis %}
+{% if a.verdict_brief %}<p class="brief"><strong>Why:</strong> {{ a.verdict_brief }}</p>{% endif %}
+
 <h2>What the bill does</h2>
 <p>{{ a.summary }}</p>
 <ul class="provisions">
 {% for p in a.key_provisions %}<li>{{ p.description }}<blockquote>“{{ p.quote }}”</blockquote></li>{% endfor %}
 </ul>
 
-<h2>Scored against the constitution</h2>
+<h2>Scored against the values</h2>
 <table class="scores">
 <thead><tr><th>Criterion</th><th>Weight</th><th>Score</th><th>Confidence</th></tr></thead>
 <tbody>
 {% for c in a.criteria %}{% set crit = criteria_by_id[c.id] %}
 <tr class="{{ 'affected' if c.affected else 'unaffected' }}">
   <td><strong>{{ crit.name }}</strong><br><span class="muted">{{ c.reasoning }}</span>
+  {% if c.evidence %}<br><span class="muted"><em>Evidence:</em> {{ c.evidence }}</span>{% endif %}
   {% for q in c.quotes %}<blockquote>“{{ q }}”</blockquote>{% endfor %}</td>
   <td>{{ crit.weight }}</td>
   <td class="score">{% if c.affected %}{{ "%+d"|format(c.score) }}{% else %}not affected{% endif %}</td>
@@ -68,7 +71,7 @@
 <summary>Show your work</summary>
 <ul>
   <li>Bill text used: <a href="{{ bill.source_url }}">official source</a> · <a href="{{ root }}data/texts/{{ bill.week_of }}/{{ bill.slug }}.txt">extracted text</a> (sha256 {{ bill.text_sha256[:12] }}…)</li>
-  <li>Analyzed {{ bill.analyzed_at }} with constitution v{{ bill.constitution_version }}. Cost: ${{ "%.2f"|format(bill.cost_usd) }}.</li>
+  <li>Analyzed {{ bill.analyzed_at }} with values v{{ bill_values.version }}{% if bill_values.version != values.version %} (current values are v{{ values.version }}; past verdicts are never re-scored){% endif %}. Cost: ${{ "%.2f"|format(bill.cost_usd) }}.</li>
   <li><a href="{{ root }}data/weeks/{{ bill.week_of }}/{{ bill.slug }}.json">Full record (JSON)</a></li>
 </ul>
 {% for t in bill.attempts %}
