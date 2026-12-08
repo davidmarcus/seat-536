@@ -19,18 +19,36 @@ def _names(rows: list[dict]) -> str:
     return ", ".join(names[:-1]) + " and " + names[-1]
 
 
+def gauge_position(score: float) -> float:
+    """Place a score on the gauge, 0-100. The five verdict bands get equal width so their
+    labels line up with them; within a band the position is linear in the score."""
+    edges = [-2.0, scoring.NO_THRESHOLD, -scoring.LEAN_THRESHOLD, scoring.LEAN_THRESHOLD,
+             scoring.YES_THRESHOLD, 2.0]
+    score = max(-2.0, min(2.0, score))
+    for i in range(5):
+        lo, hi = edges[i], edges[i + 1]
+        if score <= hi or i == 4:
+            return round(20 * i + 20 * (score - lo) / (hi - lo), 2)
+    return 100.0
+
+
 def brief(bill: dict, criteria_by_id: dict) -> dict:
     """A short, code-generated account of how the verdict was reached.
 
     Built only from the published scores and weights, so it can never disagree with the vote.
     """
     decision = bill["decision"]
+    analysis_by_id = {c["id"]: c for c in (bill.get("analysis") or {}).get("criteria", [])}
+    counted = [r for r in decision["rows"] if r["affected"] and r.get("counted", True)]
+    total_w = sum(r["weight"] for r in counted)
     rows = []
-    for r in decision["rows"]:
-        if not r["affected"] or not r.get("counted", True):
-            continue
+    for r in counted:
         crit = criteria_by_id.get(r["id"], {"name": r["id"]})
-        rows.append({**r, "name": crit["name"], "pull": r["weight"] * r["score"]})
+        a = analysis_by_id.get(r["id"], {})
+        rows.append({**r, "name": crit["name"], "pull": r["weight"] * r["score"],
+                     "total_weight": total_w,
+                     "contribution": r["weight"] * r["score"] / total_w if total_w else 0.0,
+                     "evidence": a.get("evidence") or a.get("reasoning", "")})
     # Strongest pull first, so the chips read in order of influence.
     rows.sort(key=lambda r: (-abs(r["pull"]), -r["weight"]))
     helps = [r for r in rows if r["score"] > 0]
@@ -63,9 +81,9 @@ def brief(bill: dict, criteria_by_id: dict) -> dict:
         short += " Rights floor applied."
     if vote.startswith("Lean") and decision.get("confidence") == "low":
         short += " Low confidence."
-    gauge = None if score is None else max(0.0, min(100.0, (score + 2) / 4 * 100))
+    gauge = None if score is None else gauge_position(score)
     return {"effects": " ".join(parts), "why": why, "short": short, "helps": helps, "hurts": hurts,
-            "mixed": mixed, "gauge": gauge,
+            "mixed": mixed, "gauge": gauge, "score": score,
             "bottom_line": (bill.get("analysis") or {}).get("verdict_brief")}
 
 
@@ -87,16 +105,6 @@ def load_weeks(identity: str) -> list[dict]:
         meta["bills"] = bills
         weeks.append(meta)
     return weeks
-
-
-def tally(weeks: list[dict]) -> dict:
-    t = {v: 0 for v in scoring.VOTES}
-    for w in weeks:
-        for b in w["bills"]:
-            if b.get("status") == "published":
-                v = b["decision"]["vote"]
-                t["Toss-up" if v == "Abstain" else v] += 1
-    return t
 
 
 # Records written before "constitution" was renamed to "values".
@@ -166,7 +174,7 @@ def build() -> None:
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(html)
 
-    render("index.html", "index.html", weeks=weeks, tally=tally(weeks))
+    render("index.html", "index.html", weeks=weeks)
     render("values.html", "values.html", diffs=diffs, versions=versions[::-1],
            system_prompt=analyze.render_system_prompt(values))
     render("about.html", "about.html", corrections=corrections)
