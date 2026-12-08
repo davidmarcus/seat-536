@@ -1,7 +1,7 @@
 {% macro badge(bill, vote_class, size="") -%}
 {% if bill.status == "published" %}<span class="vote {{ vote_class[bill.decision.vote] }} {{ size }}">{{ bill.decision.vote }}</span>
 {% elif bill.status == "held" %}<span class="vote held {{ size }}">Held back</span>
-{% else %}<span class="vote held {{ size }}">Not analyzed</span>{% endif %}
+{% else %}<span class="vote held {{ size }}" title="Not analyzed: {{ bill.reason or 'no verdict for this bill' }}">Skipped</span>{% endif %}
 {%- endmacro %}
 
 {% macro chip(r, cls, key) -%}
@@ -77,7 +77,7 @@
 {%- endmacro %}
 
 {% macro vpills(b, vote_class, voters) -%}
-<span class="vpills">{% for voter in voters %}{% set v = b.by.get(voter.id) %}<span class="vpill" title="{{ voter.name }}: {{ (v.vote if v else None) or 'not analyzed' }}"><span class="vpill-name">{{ voter.short }}</span>{% if v %}{{ badge(v, vote_class, "sm") }}{% else %}<span class="vote held sm">Not analyzed</span>{% endif %}</span>{% endfor %}</span>
+<span class="vpills">{% for voter in voters %}{% set v = b.by.get(voter.id) %}<span class="vpill" title="{{ voter.name }}: {{ (v.vote if v else None) or 'not analyzed' }}"><span class="vpill-name">{{ voter.short }}</span>{% if v %}{{ badge(v, vote_class, "sm") }}{% else %}<span class="vote held sm" title="Not analyzed">Skipped</span>{% endif %}</span>{% endfor %}</span>
 {%- endmacro %}
 
 {% macro split_tag(b) -%}
