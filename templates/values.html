@@ -1,0 +1,56 @@
+{% extends "base.html" %}
+{% block title %}Values v{{ values.version }} · {{ site_name }}{% endblock %}
+{% block main %}
+<h1>Seat 536 values, v{{ values.version }}</h1>
+<p class="muted">Published {{ values.published }}. <a href="values/{{ identity.id }}/{{ values.version }}.json">Machine-readable version</a>.</p>
+<p>{{ values.summary }}</p>
+<p>{{ values.method }}</p>
+
+<h2>Criteria and weights</h2>
+<p>{{ values.weighting_rule }}</p>
+<table class="scores">
+<thead><tr><th>Criterion</th><th>Weight</th><th>Based on</th></tr></thead>
+<tbody>
+{% for c in values.criteria %}
+<tr><td><strong>{{ c.name }}</strong><br><span class="muted">{{ c.question }}</span></td><td>{{ c.weight }}</td>
+<td>{% for e in c.evidence %}{{ e.item }}: {{ e.value }}%<br>{% endfor %}</td></tr>
+{% endfor %}
+</tbody>
+</table>
+
+<h2>How the vote is decided</h2>
+<p>{{ values.scoring_rule }}</p>
+
+<h2>Rights floor</h2>
+<p>{{ values.rights_floor.rule }}</p>
+<p>{{ values.rights_floor.why }}</p>
+<ul>{% for e in values.rights_floor.evidence %}<li>{{ e.item }}: {{ e.value }}</li>{% endfor %}</ul>
+
+<h2>Left out, and why</h2>
+<ul>{% for l in values.left_out %}<li>{{ l.item }}. {{ l.why }}</li>{% endfor %}</ul>
+
+<h2>Known limits</h2>
+<ul>
+  <li>Polls measure what people call a problem, not how they trade one goal against another. The weights are a starting point for debate, not a claim about the right answer.</li>
+  <li>Choosing the criteria is itself a value judgment. You can disagree with these and still check whether each verdict follows from them.</li>
+  <li>Language models have known political leanings. The fixed criteria, mechanical scoring and published reasoning are there so any lean is visible.</li>
+</ul>
+
+<h2>Sources</h2>
+<ul>{% for key, s in values.sources.items() %}<li><a href="{{ s.url }}">{{ s.name }}</a></li>{% endfor %}</ul>
+
+<h2>How the values change</h2>
+<p>{{ values.versioning }}</p>
+{% for d in diffs %}
+<h3>v{{ d.from }} to v{{ d.to }}</h3>
+<p>{{ d.note }}</p>
+<ul>
+{% for c in d.added %}<li>Added: <strong>{{ c.name }}</strong> (weight {{ c.weight }})</li>{% endfor %}
+{% for c in d.removed %}<li>Removed: <strong>{{ c.name }}</strong> (weight {{ c.weight }})</li>{% endfor %}
+{% for c in d.changed %}<li>Changed: <strong>{{ c.new.name }}</strong>{% if c.old.name != c.new.name %} (was {{ c.old.name }}){% endif %}{% if c.weight_changed %}, weight {{ c.old.weight }} to {{ c.new.weight }}{% endif %}{% if c.question_changed %}, question reworded{% endif %}</li>{% endfor %}
+</ul>
+{% endfor %}
+<p>All versions: {% for v in versions %}<a href="values/{{ identity.id }}/{{ v }}.json">v{{ v }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+
+<details class="work"><summary>The exact instructions given to the model</summary><pre>{{ system_prompt }}</pre></details>
+{% endblock %}

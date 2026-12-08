@@ -124,6 +124,8 @@ ul.crit { list-style:none; margin:0; padding:0; }
 ul.crit li { padding:16px 0; border-top:1px solid var(--line); }
 ul.crit li.unaffected { color:var(--muted); }
 ul.crit li.unaffected p { margin:.3em 0 0; font-size:.92rem; }
+.evidence { font-size:.92rem; color:var(--ink-2); }
+.evidence span { font-size:.72rem; font-weight:700; text-transform:uppercase; letter-spacing:.08em; color:var(--accent); margin-right:6px; }
 .crit-head { display:flex; align-items:center; gap:10px; flex-wrap:wrap; }
 .crit-head .w { font-size:.8rem; color:var(--muted); }
 .score { font-weight:700; font-size:.85rem; border-radius:6px; padding:2px 8px; background:var(--surface-2); }

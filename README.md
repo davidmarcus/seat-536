@@ -1,6 +1,6 @@
 # Seat 536
 
-Congress has 535 voting members. Seat 536 is an AI that shows how it would vote on major bills before the U.S. House, following a published, versioned set of values (its [constitution](constitution/v1.json)) based on what Americans tell pollsters matters most, with constitutional rights as a floor.
+Congress has 535 voting members. Seat 536 is an AI that shows how it would vote on major bills before the U.S. House, following a published, versioned set of values (its [values](values/2026.2.json)) based on what Americans tell pollsters matters most, with constitutional rights as a floor.
 
 The point isn't the AI's vote. It's to make the values behind a vote explicit, so the debate can be about which values should count, and how much.
 
@@ -16,7 +16,7 @@ Everything is automated and nothing is reviewed by a person before it's publishe
 
 ```
 docs.house.gov floor schedule ─► curation rule ─► official bill text (XML or PDF)
-      ─► Claude scores it against the constitution (structured JSON, with quotes)
+      ─► Claude scores it against the values (structured JSON, with quotes)
       ─► checks: quotes match the text, no people or parties (one retry, then held)
       ─► code computes the vote ─► data/weeks/<week>/<bill>.json ─► static site
 ```
@@ -25,7 +25,7 @@ A GitHub Action runs every weekday, commits new results to `data/`, and deploys 
 
 | Path | What it is |
 |---|---|
-| `constitution/v1.json` | Criteria, weights, the poll data behind them, rights floor, changelog |
+| `values/<identity>/` | One folder per AI identity: `identity.json` plus one file per values version (criteria, weights, poll data, rights floor, changelog) |
 | `prompts/analyze.md` | The exact instructions given to the model |
 | `seat536/house.py` | Floor schedule, curation rule, bill text extraction |
 | `seat536/analyze.py` | The Claude call and the retry on failed checks |
@@ -33,6 +33,14 @@ A GitHub Action runs every weekday, commits new results to `data/`, and deploys 
 | `seat536/scoring.py` | Scores to vote, including the rights floor |
 | `seat536/site.py`, `templates/` | Static site |
 | `data/` | Every analysis, the extracted bill text, monthly API spend |
+
+## Values and versions
+
+- Values are goals (lower health care costs, affordable housing), not political leanings. The model predicts each bill's real effect on them from the best available evidence.
+- Seat 536 can host several AI identities, each with its own values. The first, `popularist`, weights goals by national polling. Verdicts live in `data/weeks/<week>/<identity>/`.
+- Each values version is a file in `values/<identity>/`, named by year (`2026.2`). Goals and weights change only on schedule, about once a year when new polling is in. Evidence and prompt improvements can land anytime.
+- Every verdict records the values version and a hash of the prompt it used. Published verdicts are never re-scored; only a new version of a bill's text gets a fresh analysis.
+- The site's values page lists what changed between versions.
 
 ## Running it
 
@@ -78,7 +86,7 @@ The Action authenticates to the Claude API with Workload Identity Federation: Gi
 
 Local runs use `ant auth login` instead; no key needed there either.
 
-**What this protects against, and what it doesn't.** A pull request, a fork or another branch can't get a token: the rule only matches the `analyze` job on `main`. What remains is who can change `main`: anyone who can merge a change to `run.yml` or to the code that job runs could use the token, so it can only ever reach the `seat-536` workspace (Messages, Files, Skills and similar, no admin access), capped by that workspace's spend limit. `.github/CODEOWNERS` marks the workflow, auth code, constitution and prompts as needing the owner's review; turn on a branch ruleset for `main` before giving anyone write access.
+**What this protects against, and what it doesn't.** A pull request, a fork or another branch can't get a token: the rule only matches the `analyze` job on `main`. What remains is who can change `main`: anyone who can merge a change to `run.yml` or to the code that job runs could use the token, so it can only ever reach the `seat-536` workspace (Messages, Files, Skills and similar, no admin access), capped by that workspace's spend limit. `.github/CODEOWNERS` marks the workflow, auth code, values and prompts as needing the owner's review; turn on a branch ruleset for `main` before giving anyone write access.
 
 ## Cost
 
@@ -86,4 +94,4 @@ The model is pinned to `claude-opus-5-5` ($4 / $20 per million input/output toke
 
 ## License
 
-Code: MIT (`LICENSE`). Constitution, prompts and analyses: CC BY 4.0 (`LICENSE-CONTENT.md`). Bill text: public domain.
+Code: MIT (`LICENSE`). Values, prompts and analyses: CC BY 4.0 (`LICENSE-CONTENT.md`). Bill text: public domain.

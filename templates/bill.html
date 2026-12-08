@@ -9,7 +9,7 @@
 {% if bill.status == "published" %}
 {% set a = bill.analysis %}{% set br = bill.brief %}
 <section class="verdict {{ vote_class[bill.decision.vote] }}" data-identity="{{ identity.id }}">
-  <p class="who"><span class="avatar sm" aria-hidden="true">P</span>{{ identity.name }}<span class="muted" title="{{ identity.explainer }}"> · follows what the public says it wants</span></p>
+  <p class="who"><span class="avatar sm" aria-hidden="true">P</span>{{ identity.name }}<span class="muted" title="{{ identity.explainer }}">&nbsp;· values v{{ bill_values.version }}</span></p>
   <div class="verdict-head">
     {{ badge(bill, vote_class, "lg") }}
     <div>
@@ -40,6 +40,7 @@
         {% else %}<span class="score na">not affected</span>{% endif %}
       </div>
       <p>{{ c.reasoning }}</p>
+      {% if c.evidence %}<p class="evidence"><span>Evidence</span> {{ c.evidence }}</p>{% endif %}
       {% for q in c.quotes %}<blockquote>“{{ q }}”</blockquote>{% endfor %}
     </li>
   {% endfor %}
@@ -87,8 +88,8 @@
   <summary><span>Show your work</span><span class="hint">Sources, raw output, prompt</span></summary>
   <ul>
     <li>Bill text used: <a href="{{ bill.source_url }}">official source</a> · <a href="{{ root }}data/texts/{{ bill.week_of }}/{{ bill.slug }}.txt">extracted text</a> (sha256 {{ bill.text_sha256[:12] }}…)</li>
-    <li>Analyzed {{ bill.analyzed_at }} with constitution v{{ bill.constitution_version }}. Cost: ${{ "%.2f"|format(bill.cost_usd) }}.</li>
-    <li><a href="{{ root }}data/weeks/{{ bill.week_of }}/{{ bill.slug }}.json">Full record (JSON)</a></li>
+    <li>Analyzed {{ bill.analyzed_at }} with values v{{ bill_values.version }}{% if bill_values.version != values.version %} (current values are v{{ values.version }}; past verdicts are never re-scored){% endif %}. Cost: ${{ "%.2f"|format(bill.cost_usd) }}.</li>
+    <li><a href="{{ root }}data/weeks/{{ bill.week_of }}/{{ identity.id }}/{{ bill.slug }}.json">Full record (JSON)</a></li>
   </ul>
   {% for t in bill.attempts %}
   <h3>Attempt {{ loop.index }}: model {{ t.model }}</h3>
