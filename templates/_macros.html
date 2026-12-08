@@ -1,5 +1,27 @@
-{% macro badge(bill, vote_class) -%}
-{% if bill.status == "published" %}<span class="vote {{ vote_class[bill.decision.vote] }}">{{ bill.decision.vote }}</span>
-{% elif bill.status == "held" %}<span class="vote held">Held back</span>
-{% else %}<span class="vote held">Not analyzed</span>{% endif %}
+{% macro badge(bill, vote_class, size="") -%}
+{% if bill.status == "published" %}<span class="vote {{ vote_class[bill.decision.vote] }} {{ size }}">{{ bill.decision.vote }}</span>
+{% elif bill.status == "held" %}<span class="vote held {{ size }}">Held back</span>
+{% else %}<span class="vote held {{ size }}">Not analyzed</span>{% endif %}
+{%- endmacro %}
+
+{% macro chips(b) -%}
+<ul class="chips" aria-label="Values affected">
+{% for r in b.helps %}<li class="chip up" title="Weight {{ r.weight }}">{{ r.name }} <b>{{ "%+d"|format(r.score) }}</b></li>{% endfor %}
+{% for r in b.hurts %}<li class="chip down" title="Weight {{ r.weight }}">{{ r.name }} <b>{{ "%+d"|format(r.score) }}</b></li>{% endfor %}
+{% for r in b.mixed %}<li class="chip even" title="Weight {{ r.weight }}">{{ r.name }} <b>±0</b></li>{% endfor %}
+</ul>
+{%- endmacro %}
+
+{% macro gauge(b, yes_threshold, no_threshold) -%}
+{% if b.gauge is not none %}
+<div class="gauge" role="img" aria-label="Weighted score {{ '%+.2f'|format((b.gauge / 100 * 4) - 2) }} on a scale from -2 to +2">
+  <div class="track">
+    <span class="zone no" style="width:{{ (no_threshold + 2) / 4 * 100 }}%"></span>
+    <span class="zone abstain" style="width:{{ (yes_threshold - no_threshold) / 4 * 100 }}%"></span>
+    <span class="zone yes"></span>
+    <span class="marker" style="left:{{ '%.1f'|format(b.gauge) }}%"></span>
+  </div>
+  <div class="scale"><span>−2 No</span><span>Abstain</span><span>Yes +2</span></div>
+</div>
+{% endif %}
 {%- endmacro %}

@@ -5,22 +5,25 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% block title %}{{ site_name }}{% endblock %}</title>
 <meta name="description" content="Seat 536 shows how an AI would vote on bills before the U.S. House if it followed a published set of values. AI-generated, not human-reviewed.">
+<meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="{{ root }}style.css">
 </head>
 <body>
 <header class="site">
-  <a class="brand" href="{{ root }}index.html">Seat&nbsp;536</a>
-  <nav>
-    <a href="{{ root }}index.html">Votes</a>
-    <a href="{{ root }}constitution.html">Constitution</a>
-    <a href="{{ root }}about.html">About</a>
-  </nav>
+  <div class="wrap bar">
+    <a class="brand" href="{{ root }}index.html"><span class="mark">536</span><span>Seat&nbsp;536</span></a>
+    <nav>
+      <a href="{{ root }}index.html">Votes</a>
+      <a href="{{ root }}constitution.html">Constitution</a>
+      <a href="{{ root }}about.html">About</a>
+    </nav>
+  </div>
 </header>
-<div class="label">AI-generated, not human-reviewed. Every verdict follows the published <a href="{{ root }}constitution.html">constitution v{{ constitution.version }}</a>. <a href="{{ repo_url }}/issues/new?labels=error-report&title=Error+report">Report an error</a>.</div>
-<main>
+<div class="wrap"><p class="label"><span class="dot" aria-hidden="true"></span>AI-generated, not human-reviewed. Every verdict follows the published <a href="{{ root }}constitution.html">constitution v{{ constitution.version }}</a>. <a href="{{ repo_url }}/issues/new?labels=error-report&title=Error+report">Report an error</a></p></div>
+<main class="wrap">
 {% block main %}{% endblock %}
 </main>
-<footer>
+<footer class="wrap">
   <p>Seat 536 is an open-source project by {{ author }}. Code under the MIT License; analyses and constitution under CC BY 4.0. <a href="{{ repo_url }}">Source on GitHub</a>.</p>
   <p>Seat 536 analyzes bills, not people. It makes no claims about any lawmaker and does not support or oppose any candidate or party.</p>
 </footer>
