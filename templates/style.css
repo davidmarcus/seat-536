@@ -400,3 +400,11 @@ body[data-voter="compare"] .bill-row > summary { grid-template-columns:minmax(0,
   .bill-row > summary .row-badge { grid-row:1; grid-column:1; justify-self:start; }
   .bill-row > summary .row-main { grid-row:2; }
 }
+
+/* Support bar in the House result: share of Yes votes, tick where it needed to be */
+.outcome:not(.none) { flex-direction:column; align-items:stretch; gap:3px; padding:3px 10px 5px; border-radius:10px; min-width:118px; }
+.o-txt { display:flex; align-items:center; gap:5px; }
+.o-bar { position:relative; display:block; height:4px; border-radius:2px; background:var(--line); }
+.o-bar i { position:absolute; inset:0 auto 0 0; width:var(--y); border-radius:2px; background:var(--ink-2); }
+.o-bar b { position:absolute; top:-2px; bottom:-2px; left:var(--t); width:2px; margin-left:-1px; background:var(--muted); border-radius:1px; box-shadow:0 0 0 1px var(--surface); }
+.list-note { margin:-6px 0 12px; }

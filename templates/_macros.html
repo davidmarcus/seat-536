@@ -37,7 +37,7 @@
 {%- endmacro %}
 
 {% macro house_tag(b, upcoming=False) -%}
-{% if b.outcome %}<span class="outcome {{ 'passed' if b.outcome.passed else 'failed' }}" title="House vote on {{ b.outcome.date_label }}, roll call {{ b.outcome.roll }}"><span aria-hidden="true">{{ '✓' if b.outcome.passed else '✗' }}</span> {{ 'Passed' if b.outcome.passed else 'Failed' }} {{ b.outcome.yea }}–{{ b.outcome.nay }}</span>{% elif not upcoming %}<span class="outcome none" title="The House Clerk has no recorded roll call on passage: it may have passed by voice vote or not come up yet.">No roll call</span>{% endif %}
+{% if b.outcome %}{% set o = b.outcome %}<span class="outcome {{ 'passed' if o.passed else 'failed' }}" title="House vote on {{ o.date_label }}, roll call {{ o.roll }}: {{ o.yea_pct|round|int }}% Yes; it needed {{ o.needed_label }}."><span class="o-txt"><span aria-hidden="true">{{ '✓' if o.passed else '✗' }}</span> {{ 'Passed' if o.passed else 'Failed' }} {{ o.yea }}–{{ o.nay }}</span><span class="o-bar" aria-hidden="true" style="--y:{{ o.yea_pct }}%; --t:{{ o.needed_pct }}%"><i></i><b></b></span></span>{% elif not upcoming %}<span class="outcome none" title="The House Clerk has no recorded roll call on passage: it may have passed by voice vote or not come up yet.">No roll call</span>{% endif %}
 {%- endmacro %}
 
 {% macro agree_tag(v) -%}
