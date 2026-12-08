@@ -40,6 +40,10 @@ nav a:hover { background:var(--surface-2); color:var(--ink); }
 .eyebrow { text-transform:uppercase; letter-spacing:.12em; font-size:.75rem; font-weight:700; color:var(--accent); margin:0 0 10px; }
 .hero h1 { font-family:var(--serif); font-size:clamp(2.2rem, 5vw, 3.4rem); font-weight:700; letter-spacing:-.025em; margin:0 0 18px; }
 .lede { font-size:1.12rem; color:var(--ink-2); margin:0 0 12px; }
+.identity { display:flex; gap:12px; align-items:center; margin-top:22px; padding:14px 16px; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); font-size:.95rem; }
+.avatar { display:inline-grid; place-items:center; flex:none; width:36px; height:36px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; }
+.avatar.sm { width:22px; height:22px; font-size:.72rem; margin-right:8px; }
+.who { display:flex; align-items:center; margin:0 0 -4px; font-weight:600; font-size:.9rem; }
 .tally { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:12px; margin-top:28px; }
 .tally div { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:14px 16px; }
 .tally b { display:block; font-size:1.6rem; line-height:1.1; }

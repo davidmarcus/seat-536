@@ -121,7 +121,7 @@ def build() -> None:
         "site_name": config.SITE_NAME, "site_url": config.SITE_URL, "repo_url": config.REPO_URL,
         "author": config.AUTHOR_NAME, "constitution": constitution, "vote_class": VOTE_CLASS,
         "model": config.MODEL, "effort": config.EFFORT, "criteria_by_id": criteria_by_id,
-        "curation_rule": house.CURATION_RULE,
+        "curation_rule": house.CURATION_RULE, "identity": config.IDENTITY,
         "yes_threshold": scoring.YES_THRESHOLD, "no_threshold": scoring.NO_THRESHOLD,
     }
 

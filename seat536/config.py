@@ -37,3 +37,12 @@ SITE_NAME = "Seat 536"
 SITE_URL = os.environ.get("SEAT536_SITE_URL", "https://davidmarcus.github.io/seat-536/")
 REPO_URL = "https://github.com/davidmarcus/seat-536"
 AUTHOR_NAME = os.environ.get("SEAT536_AUTHOR", "David Marcus")
+
+# The AI identity whose verdicts the site shows. More identities, each with its own
+# values, may come later; templates take an identity so they can be shown side by side.
+IDENTITY = {
+    "id": "popularist",
+    "name": "The Popularist",
+    "explainer": ("Popularism means following what the public says it wants, rather than "
+                  "persuading people to want something else. It isn't populism."),
+}

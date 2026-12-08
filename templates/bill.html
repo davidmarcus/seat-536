@@ -8,11 +8,12 @@
 
 {% if bill.status == "published" %}
 {% set a = bill.analysis %}{% set br = bill.brief %}
-<section class="verdict {{ vote_class[bill.decision.vote] }}">
+<section class="verdict {{ vote_class[bill.decision.vote] }}" data-identity="{{ identity.id }}">
+  <p class="who"><span class="avatar sm" aria-hidden="true">P</span>{{ identity.name }}<span class="muted" title="{{ identity.explainer }}"> · follows what the public says it wants</span></p>
   <div class="verdict-head">
     {{ badge(bill, vote_class, "lg") }}
     <div>
-      <p class="verdict-line">Seat 536 would vote <strong>{{ bill.decision.vote }}</strong> on final passage</p>
+      <p class="verdict-line">{{ identity.name }} would vote <strong>{{ bill.decision.vote }}</strong> on final passage</p>
       <p class="muted small">{{ bill.decision.confidence|capitalize }} confidence{% if bill.preliminary %} · Preliminary, based on the text posted before the vote{% endif %}</p>
     </div>
   </div>
