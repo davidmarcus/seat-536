@@ -8,8 +8,18 @@ on:
   workflow_dispatch:
     inputs:
       week:
-        description: "Monday of a week to analyze, YYYY-MM-DD (blank = this week)"
+        description: "Week(s) to analyze: a Monday (YYYY-MM-DD), several separated by spaces, or a range START..END (blank = this week)"
         required: false
+      max_new:
+        description: "Backfill cap: stop after this many new analyses (blank = no cap)"
+        required: false
+      run_budget:
+        description: "Backfill cap: stop once this run has spent this many USD (blank = no cap)"
+        required: false
+      dry_run:
+        description: "Only list the bills that would be analyzed; no API calls, nothing committed"
+        type: boolean
+        default: false
   push:
     branches: [main]
 
@@ -28,6 +38,7 @@ jobs:
   analyze:
     if: github.event_name != 'push' && github.ref == 'refs/heads/main'
     runs-on: ubuntu-latest
+    timeout-minutes: 330   # a 30-bill backfill takes a couple of hours
     environment: claude-api
     permissions:
       contents: write   # commit new results to data/
@@ -47,10 +58,19 @@ jobs:
       - name: Analyze this week's bills
         env:
           WEEK: ${{ github.event.inputs.week }}
+          MAX_NEW: ${{ github.event.inputs.max_new }}
+          RUN_BUDGET: ${{ github.event.inputs.run_budget }}
+          DRY_RUN: ${{ github.event.inputs.dry_run }}
         run: |
-          if [ -n "$WEEK" ]; then python -m seat536.run --week "$WEEK"; else python -m seat536.run; fi
+          args=()
+          if [ -n "$WEEK" ]; then args+=(--weeks "$WEEK"); fi
+          if [ -n "$MAX_NEW" ]; then args+=(--max-new "$MAX_NEW"); fi
+          if [ -n "$RUN_BUDGET" ]; then args+=(--run-budget "$RUN_BUDGET"); fi
+          if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          python -m seat536.run "${args[@]}"
 
       - name: Commit new data
+        if: github.event.inputs.dry_run != 'true'
         run: |
           git config user.name "seat-536-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

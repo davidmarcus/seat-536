@@ -50,6 +50,8 @@ python -m pytest -q                       # offline tests
 python -m seat536.run --dry-run           # which bills would be analyzed this week
 ant auth login                            # or set ANTHROPIC_API_KEY
 python -m seat536.run --week 2026-12-07   # analyze a week (Monday's date)
+python -m seat536.run --weeks 2026-09-07..2026-11-23 --max-new 30 --run-budget 23
+                                          # backfill past weeks, newest first, with caps
 python -m seat536.site                    # build the site into _site/
 ```
 
@@ -82,7 +84,7 @@ The Action authenticates to the Claude API with Workload Identity Federation: Gi
 1. Settings → Environments → **New environment** `claude-api`. Under *Deployment branches and tags*, choose *Selected branches and tags* and add `main`.
 2. In that environment, add these **variables** (not secrets; they are identifiers, not credentials): `ANTHROPIC_FEDERATION_RULE_ID`, `ANTHROPIC_ORGANIZATION_ID`, `ANTHROPIC_SERVICE_ACCOUNT_ID`, `ANTHROPIC_WORKSPACE_ID`.
 3. Settings → Pages → Source: **GitHub Actions**.
-4. Run the "Analyze and publish" workflow by hand, optionally for a past week to backfill.
+4. Run the "Analyze and publish" workflow by hand, optionally for past weeks to backfill (a range like `2026-09-07..2026-11-23`, with caps on new analyses and spend; tick "dry run" first to see what would be picked).
 
 Local runs use `ant auth login` instead; no key needed there either.
 
