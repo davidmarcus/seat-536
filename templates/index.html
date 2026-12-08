@@ -12,6 +12,26 @@
 {% if not bills %}
 <p>No bills analyzed yet. The House posts each week's floor schedule in advance; Seat 536 checks it every weekday.</p>
 {% else %}
+<section class="impact" aria-labelledby="impact-head">
+  <div class="impact-top">
+    <h2 id="impact-head">Biggest impact</h2>
+    <p class="muted small">The bills that help or hurt the values most. <a href="values.html#impact">How impact works</a></p>
+  </div>
+  <div class="ichart" role="list" style="--neg:{{ chart.neg_share }}fr; --pos:{{ 100 - chart.neg_share }}fr">
+    <div class="ichart-axis" aria-hidden="true"><span>← Hurts</span><span>Helps →</span></div>
+    {% for r in chart.rows %}{% set b = r.bill %}
+    <a role="listitem" class="ibar{{ '' if r.shown else ' extra' }}{{ ' gap-after' if (loop.index0 + 1) in chart.gap }}" href="#{{ b.slug }}" title="{{ b.short_title }}: impact {{ '%+d'|format(r.impact) }}, vote {{ b.decision.vote }}">
+      <span class="ibar-label"><span class="ibar-title">{{ b.short_title }}</span>{{ badge(b, vote_class, "sm") }}</span>
+      <span class="ibar-track">
+        <span class="ibar-half neg">{% if r.impact < 0 %}<span class="ibar-fill neg" style="--p:{{ r.pct / 100 }}"></span><span class="ibar-val">{{ '%+d'|format(r.impact)|replace('-', '−') }}</span>{% endif %}</span>
+        <span class="ibar-half pos">{% if r.impact > 0 %}<span class="ibar-fill pos" style="--p:{{ r.pct / 100 }}"></span><span class="ibar-val">{{ '%+d'|format(r.impact) }}</span>{% elif r.impact == 0 %}<span class="ibar-val">0</span>{% endif %}</span>
+      </span>
+    </a>
+    {% endfor %}
+  </div>
+  {% if chart.hidden %}<button type="button" class="more-btn" id="chart-more">Show all {{ chart.rows|length }}</button>{% endif %}
+</section>
+
 <section class="bills" aria-labelledby="bills-head">
   <div class="bills-top">
     <h2 id="bills-head">Bills <span class="count" id="bill-count">{{ bills|length }}</span></h2>
@@ -21,7 +41,13 @@
     <button type="button" class="f-vote on" data-vote="all" aria-pressed="true">All</button>
     {% for label, cls in verdicts %}{% set n = bills|selectattr("decision")|selectattr("decision.vote", "equalto", label)|list|length %}{% if n %}
     <button type="button" class="f-vote {{ cls }}" data-vote="{{ cls }}" aria-pressed="false">{{ label }} <span>{{ n }}</span></button>{% endif %}{% endfor %}
-    <select id="f-value" class="f-value" aria-label="Filter by value">
+    <select id="sort" class="f-value sort" aria-label="Sort bills">
+      <option value="impact">Biggest impact</option>
+      <option value="newest">Newest</option>
+      <option value="pos">Most positive</option>
+      <option value="neg">Most negative</option>
+    </select>
+    <select id="f-value" class="f-value value-f" aria-label="Filter by value">
       <option value="">All values</option>
       {% for v in value_options %}<option value="{{ v.id }}">{{ v.name }} ({{ v.count }})</option>{% endfor %}
     </select>
@@ -31,13 +57,13 @@
   {% for b in bills %}
     {% if loop.first or b.month_key != loop.previtem.month_key %}<h3 class="month" data-month="{{ b.month_key }}">{{ b.month_label }}</h3>{% endif %}
     {% set cls = vote_class.get(b.decision.vote, 'held') if b.decision else 'held' %}
-    <details class="bill-row {{ cls }}" id="{{ b.slug }}" data-vote="{{ cls }}" data-month="{{ b.month_key }}"
+    <details class="bill-row {{ cls }}" id="{{ b.slug }}" data-vote="{{ cls }}" data-month="{{ b.month_key }}" data-order="{{ loop.index }}" data-impact="{{ b.brief.impact if b.brief else 0 }}"
       data-values="{{ (b.brief.value_ids if b.brief else [])|join(' ') }}" data-search="{{ (b.legis_num ~ ' ' ~ b.title)|lower }}">
       <summary>
         {{ badge(b, vote_class) }}
         <span class="row-main">
           <span class="row-title" title="{{ b.title }}">{{ b.short_title }}</span>
-          <span class="row-meta"><span>{{ b.legis_num }}</span><span>{{ b.date_label }}</span>
+          <span class="row-meta">{% if b.key_vote %}<span class="key">Key vote</span>{% endif %}{% if b.brief %}<span class="imp {{ 'pos' if b.brief.impact > 0 else ('neg' if b.brief.impact < 0 else '') }}">Impact {{ '%+d'|format(b.brief.impact)|replace('-', '−') if b.brief.impact else '0' }}</span>{% endif %}<span>{{ b.legis_num }}</span><span>{{ b.date_label }}</span>
           {% if b.brief %}{% for r in b.brief.top %}<span class="tag {{ 'up' if r.score > 0 else ('down' if r.score < 0 else 'even') }}">{{ r.name }} {{ "%+d"|format(r.score) if r.score else "±0" }}</span>{% endfor %}{% endif %}
           {% if b.brief and b.brief.concern %}<span class="tag flag" title="For information; it doesn't change the vote.">Raises constitutional concerns</span>{% endif %}</span>
         </span>
@@ -68,12 +94,42 @@
 {% endif %}
 <script>
 (function () {
-  var PAGE = {{ page_size }}, limit = PAGE, vote = "all", value = "", q = "";
+  var PAGE = {{ page_size }}, limit = PAGE, vote = "all", value = "", q = "", sort = "impact";
+  var list = document.getElementById("bill-list");
+  var cm = document.getElementById("chart-more");
+  if (cm) cm.addEventListener("click", function () {
+    var open = document.querySelector(".ichart").classList.toggle("all");
+    cm.textContent = open ? "Show fewer" : "Show all " + document.querySelectorAll(".ibar").length;
+  });
   var rows = [].slice.call(document.querySelectorAll(".bill-row"));
   var months = [].slice.call(document.querySelectorAll(".month"));
   var more = document.getElementById("more"), empty = document.getElementById("empty");
   var count = document.getElementById("bill-count");
   if (!rows.length) return;
+  function key(r) {
+    var i = +r.dataset.impact, o = +r.dataset.order;
+    if (sort === "newest") return o;
+    if (sort === "pos") return [-i, o];
+    if (sort === "neg") return [i, o];
+    return [-Math.abs(i), o];
+  }
+  function cmp(a, b) {
+    var x = key(a), y = key(b);
+    if (typeof x === "number") return x - y;
+    return x[0] - y[0] || x[1] - y[1];
+  }
+  function reorder() {
+    rows.sort(cmp);
+    var placed = {};
+    rows.forEach(function (r) {
+      if (sort === "newest" && !placed[r.dataset.month]) {
+        placed[r.dataset.month] = true;
+        months.forEach(function (m) { if (m.dataset.month === r.dataset.month) list.appendChild(m); });
+      }
+      list.appendChild(r);
+    });
+    list.classList.toggle("by-date", sort === "newest");
+  }
   function apply() {
     var matched = 0;
     rows.forEach(function (r) {
@@ -84,7 +140,7 @@
       r.hidden = !(ok && matched <= limit);
     });
     months.forEach(function (m) {
-      m.hidden = !rows.some(function (r) { return !r.hidden && r.dataset.month === m.dataset.month; });
+      m.hidden = sort !== "newest" || !rows.some(function (r) { return !r.hidden && r.dataset.month === m.dataset.month; });
     });
     more.hidden = matched <= limit;
     more.textContent = "Show more (" + (matched - limit) + " left)";
@@ -100,6 +156,7 @@
       apply();
     });
   });
+  document.getElementById("sort").addEventListener("change", function (e) { sort = e.target.value; limit = PAGE; reorder(); apply(); });
   document.getElementById("f-value").addEventListener("change", function (e) { value = e.target.value; limit = PAGE; apply(); });
   document.getElementById("q").addEventListener("input", function (e) { q = e.target.value.trim().toLowerCase(); limit = PAGE; apply(); });
   more.addEventListener("click", function () { limit += PAGE; apply(); });
@@ -110,7 +167,7 @@
     el.open = true; el.scrollIntoView();
   }
   window.addEventListener("hashchange", openFromHash);
-  apply(); openFromHash();
+  reorder(); apply(); openFromHash();
 })();
 </script>
 {% endblock %}

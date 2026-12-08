@@ -21,6 +21,9 @@
 <h2>How the vote is decided</h2>
 <p>{{ values.scoring_rule }}</p>
 
+<h3 id="impact">Impact: how much a bill matters</h3>
+<p>The verdict answers "which way does this bill push?", so it averages over the values a bill touches. Impact answers "how much does it matter?" It adds up score × weight for every value the bill affects, without dividing by the total. A bill that strongly helps several heavily weighted values gets a large positive impact; a narrow bill gets a small one, even if its verdict is a clear Yes. Impact is computed by code from the same published scores, so it never changes a verdict. The five bills with the largest impact either way are marked as key votes. Big bills that touch many values, like spending packages, naturally rank high.</p>
+
 {% if values.rights_floor %}
 <h2>Rights floor</h2>
 <p>{{ values.rights_floor.rule }}</p>

@@ -83,6 +83,7 @@ def brief(bill: dict, criteria_by_id: dict) -> dict:
     gauge = None if score is None else gauge_position(score)
     return {"effects": " ".join(parts), "why": why, "short": short, "helps": helps, "hurts": hurts,
             "mixed": mixed, "gauge": gauge, "score": score, "top": rows[:3],
+            "impact": sum(r["weight"] * r["score"] for r in rows),
             "value_ids": [r["id"] for r in rows],
             "bottom_line": (bill.get("analysis") or {}).get("verdict_brief"),
             "concern": rights if rights != "none" and not decision.get("rights_override") else None}
@@ -111,6 +112,8 @@ def load_weeks(identity: str) -> list[dict]:
 
 
 PAGE_SIZE = 25
+KEY_VOTES = 5
+CHART_ROWS = 10
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
           "September", "October", "November", "December"]
 
@@ -133,7 +136,42 @@ def bill_list(weeks: list[dict]) -> tuple[list[dict], list[dict]]:
                 seen[vid]["count"] += 1
             bills.append(b)
     options = sorted((v for v in seen.values() if v["count"]), key=lambda v: (-v["count"], v["name"]))
+    # Key votes: the bills with the largest impact either way.
+    scored = sorted((b for b in bills if b.get("brief") and b["brief"]["impact"]),
+                    key=lambda b: -abs(b["brief"]["impact"]))
+    for i, b in enumerate(scored):
+        b["impact_rank"] = i + 1
+        b["key_vote"] = i < KEY_VOTES
     return bills, options
+
+
+def impact_chart(bills: list[dict]) -> dict:
+    """Rows for the diverging impact chart, most positive to most negative. By default it shows
+    the CHART_ROWS // 2 most helpful and most harmful bills; the rest open with "Show all"."""
+    rows = sorted((b for b in bills if b.get("brief")), key=lambda b: -b["brief"]["impact"])
+    pos_max = max([b["brief"]["impact"] for b in rows] + [0])
+    neg_max = max([-b["brief"]["impact"] for b in rows] + [0])
+    total = (pos_max + neg_max) or 1
+    # Each side's width is proportional to its largest bar, so one scale covers both sides;
+    # a small floor leaves room for the value labels.
+    neg_share = min(max(neg_max / total, 0.14), 0.86)
+    half = CHART_ROWS // 2
+    pos = [b for b in rows if b["brief"]["impact"] > 0]
+    neg = [b for b in rows if b["brief"]["impact"] < 0]
+    shown = {id(b) for b in pos[:half] + neg[-half:]}
+    if len(shown) < CHART_ROWS:  # one side is short: fill from the other
+        extra = [b for b in pos[half:] + neg[:-half or None][::-1] if id(b) not in shown]
+        shown |= {id(b) for b in extra[:CHART_ROWS - len(shown)]}
+    out = []
+    for b in rows:
+        i = b["brief"]["impact"]
+        # Same units per pixel on both sides: each side's capacity follows its share of the width.
+        cap = (pos_max or 1) if i > 0 else (pos_max or neg_max or 1) * neg_share / (1 - neg_share)
+        out.append({"bill": b, "impact": i, "shown": id(b) in shown,
+                    "pct": round(min(abs(i) / cap, 1) * 100, 1)})
+    return {"rows": out, "neg_share": round(neg_share * 100, 1),
+            "hidden": sum(1 for r in out if not r["shown"]),
+            "gap": [k for k in range(1, len(out)) if out[k - 1]["shown"] and not out[k]["shown"]]}
 
 
 def short_title(title: str) -> str:
@@ -218,6 +256,7 @@ def build() -> None:
     bills, value_options = bill_list(weeks)
     not_analyzed = sum(len(w.get("not_analyzed") or []) for w in weeks)
     render("index.html", "index.html", bills=bills, value_options=value_options,
+           chart=impact_chart(bills), chart_rows=CHART_ROWS, key_votes=KEY_VOTES,
            not_analyzed=not_analyzed, page_size=PAGE_SIZE)
     render("values.html", "values.html", diffs=diffs, versions=versions[::-1],
            system_prompt=analyze.render_system_prompt(values))

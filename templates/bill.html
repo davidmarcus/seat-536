@@ -14,6 +14,7 @@
     {{ badge(bill, vote_class, "lg") }}
     <div>
       <p class="verdict-line">{{ identity.name }} would vote <strong>{{ bill.decision.vote }}</strong> on final passage</p>
+      {% if br.impact is defined %}<p class="small impact-line"><span class="imp {{ 'pos' if br.impact > 0 else ('neg' if br.impact < 0 else '') }}">Impact {{ '%+d'|format(br.impact)|replace('-', '−') if br.impact else '0' }}</span>{% if bill.impact_rank %} · ranks {{ bill.impact_rank }} of all bills by size of impact{% endif %}{% if bill.key_vote %} · <span class="key">Key vote</span>{% endif %} · <a href="{{ root }}values.html#impact">what's this?</a></p>{% endif %}
       {% if br and br.concern %}<p class="flag-note small">⚖ Raises constitutional concerns (details below). This doesn't change the vote.</p>{% endif %}
       <p class="muted small">{{ bill.decision.confidence|capitalize }} confidence{% if bill.preliminary %} · Preliminary, based on the text posted before the vote{% endif %}</p>
     </div>

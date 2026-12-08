@@ -228,3 +228,49 @@ footer { margin-top:64px; padding-top:24px; padding-bottom:48px; border-top:1px 
 }
 .tag.flag, .flag-note { color:var(--ink-2); background:var(--surface-2); border:1px dashed var(--line); }
 .flag-note { display:inline-block; padding:4px 10px; border-radius:8px; margin:0 0 10px; }
+
+/* Impact chart: diverging bars, length = |impact|, side = direction */
+.impact { margin-top:40px; }
+.impact-top { display:flex; align-items:baseline; justify-content:space-between; gap:6px 16px; flex-wrap:wrap; margin-bottom:12px; }
+.impact-top h2 { margin:0; font-size:1.35rem; }
+.impact-top p { margin:0; }
+.ichart { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); padding:10px 8px 12px; }
+.ichart-axis { display:grid; grid-template-columns:minmax(0,38%) minmax(6em, var(--neg)) var(--pos); font-size:.72rem; font-weight:600; color:var(--muted); padding:2px 12px 8px; }
+.ichart-axis span:first-child { grid-column:2; text-align:right; padding-right:8px; white-space:nowrap; min-width:0; }
+.ichart-axis span:last-child { padding-left:8px; white-space:nowrap; }
+.ichart:not(.all) .ibar.gap-after { margin-bottom:10px; border-bottom:1px dashed var(--line); border-radius:8px 8px 0 0; }
+.ibar { display:grid; grid-template-columns:minmax(0,38%) 1fr; align-items:center; gap:12px; padding:5px 12px; border-radius:8px; color:var(--ink); text-decoration:none; }
+.ibar:hover, .ibar:focus-visible { background:var(--surface-2); }
+.ibar.extra { display:none; }
+.ichart.all .ibar.extra { display:grid; }
+.ibar-label { display:flex; align-items:center; justify-content:flex-end; gap:8px; min-width:0; font-size:.86rem; font-weight:550; }
+.ibar-title { overflow:hidden; text-overflow:ellipsis; white-space:nowrap; min-width:0; }
+.ibar-label .vote { flex:none; }
+.ibar-track { display:grid; grid-template-columns:minmax(6em, var(--neg)) var(--pos); height:22px; }
+.ibar-half { position:relative; display:flex; align-items:center; gap:6px; }
+.ibar-half.neg { flex-direction:row-reverse; border-right:1px solid var(--muted); }
+.ibar-fill { height:14px; flex:none; }
+.ibar-fill.pos { background:var(--yes); border-radius:0 4px 4px 0; }
+.ibar-fill.neg { background:var(--no); border-radius:4px 0 0 4px; }
+.ibar-val { font-size:.74rem; font-weight:600; color:var(--ink-2); font-variant-numeric:tabular-nums; white-space:nowrap; }
+.ibar-half.pos .ibar-val:only-child { padding-left:6px; }
+/* Leave room for the value label at the end of the longest bar */
+.ibar-fill { width:calc((100% - 3.4em) * var(--p)); min-width:2px; }
+#chart-more { margin-top:12px; }
+
+/* Impact on rows */
+.imp { font-weight:700; font-variant-numeric:tabular-nums; color:var(--ink-2); }
+.imp.pos { color:var(--yes); } .imp.neg { color:var(--no); }
+.key { font-size:.68rem; font-weight:700; text-transform:uppercase; letter-spacing:.06em; color:var(--accent); background:var(--accent-soft); border-radius:6px; padding:2px 7px; }
+.bill-list .bill-row:first-of-type { border-top:0; }
+.sort { margin-left:auto; }
+.sort + .value-f { margin-left:0; }
+
+@media (max-width:640px) {
+  .ibar { grid-template-columns:1fr; gap:3px; padding:6px 8px; }
+  .ibar-label { justify-content:flex-end; flex-direction:row-reverse; }
+  .ichart-axis { grid-template-columns:minmax(6em, var(--neg)) var(--pos); padding:2px 8px 6px; }
+  .ichart-axis span:first-child { grid-column:1; }
+  .ichart-axis { font-size:.66rem; }
+  .sort { margin-left:0; }
+}
