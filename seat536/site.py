@@ -136,6 +136,14 @@ def bill_list(weeks: list[dict]) -> tuple[list[dict], list[dict]]:
                 seen[vid]["count"] += 1
             bills.append(b)
     options = sorted((v for v in seen.values() if v["count"]), key=lambda v: (-v["count"], v["name"]))
+    # Different bills can share a popular name (e.g. a reintroduced or combined version):
+    # add the bill number so they can't be mistaken for one bill shown twice.
+    names: dict[str, int] = {}
+    for b in bills:
+        names[b["short_title"]] = names.get(b["short_title"], 0) + 1
+    for b in bills:
+        if names[b["short_title"]] > 1:
+            b["short_title"] = f'{b["short_title"]} ({b["legis_num"]})'
     # Key votes: the bills with the largest impact either way.
     scored = sorted((b for b in bills if b.get("brief") and b["brief"]["impact"]),
                     key=lambda b: -abs(b["brief"]["impact"]))
