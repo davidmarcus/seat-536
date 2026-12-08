@@ -80,8 +80,6 @@ def brief(bill: dict, criteria_by_id: dict) -> dict:
                 if rights == "serious" else
                 " A possible constitutional rights concern lowers it to a Toss-up.")
         short += " Rights floor applied."
-    if vote.startswith("Lean") and decision.get("confidence") == "low":
-        short += " Low confidence."
     gauge = None if score is None else gauge_position(score)
     return {"effects": " ".join(parts), "why": why, "short": short, "helps": helps, "hurts": hurts,
             "mixed": mixed, "gauge": gauge, "score": score, "top": rows[:3],
