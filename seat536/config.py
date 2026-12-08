@@ -38,7 +38,7 @@ def prices(model: str, input_tokens: int = 0) -> tuple[float, float]:
 
 # Hard monthly cap on API spend. The pipeline stops analyzing once it's reached.
 # Also set a spend limit on the API key in the Claude Console.
-MONTHLY_BUDGET_USD = float(os.environ.get("SEAT536_MONTHLY_BUDGET_USD", "40"))
+MONTHLY_BUDGET_USD = float(os.environ.get("SEAT536_MONTHLY_BUDGET_USD", "100"))
 
 # Curation.
 MAX_BILLS_PER_WEEK = 5

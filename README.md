@@ -101,7 +101,7 @@ Local runs use `ant auth login` instead; no key needed there either.
 
 ## Cost
 
-The model is pinned to `claude-opus-5-5` ($4 / $20 per million input/output tokens). A typical bill costs roughly $0.10–$0.50 to analyze, a very long one up to about $1.50. A giant bill analyzed in parts (the NDAA, an omnibus) costs roughly $5–10 and is capped at $15. At 3–5 bills a week that's about $5–25 a month. The pipeline also stops itself once `SEAT536_MONTHLY_BUDGET_USD` (default $40) is reached.
+The model is pinned to `claude-opus-5-5` ($4 / $20 per million input/output tokens). A typical bill costs roughly $0.10–$0.50 to analyze, a very long one up to about $1.50. A giant bill analyzed in parts (the NDAA, an omnibus) costs roughly $5–10 and is capped at $15. At 3–5 bills a week that's about $5–25 a month. The pipeline also stops itself once `SEAT536_MONTHLY_BUDGET_USD` (default $100) is reached.
 
 ## License
 
