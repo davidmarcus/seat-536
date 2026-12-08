@@ -15,9 +15,16 @@
 <section class="week">
   <h2 class="week-head">{% if loop.first %}<span class="pill">Latest</span>{% endif %}Week of {{ w.week_of }}</h2>
   {% if not w.bills %}<p class="muted">No bills on this week's schedule met the <a href="about.html#curation">curation rule</a>.</p>{% endif %}
+  {% if w.bills|length > 1 %}
+  <ol class="week-index" aria-label="This week's bills">
+  {% for b in w.bills %}
+    <li><a href="#{{ b.slug }}">{{ badge(b, vote_class) }}<span class="wi-num">{{ b.legis_num }}</span><span class="wi-title">{{ b.title }}</span></a></li>
+  {% endfor %}
+  </ol>
+  {% endif %}
   <div class="cards">
   {% for b in w.bills %}
-    <article class="card {{ vote_class.get(b.decision.vote, 'held') if b.decision else 'held' }}">
+    <article id="{{ b.slug }}" class="card {{ vote_class.get(b.decision.vote, 'held') if b.decision else 'held' }}">
       <div class="card-top">
         {{ badge(b, vote_class) }}
         <span class="num">{{ b.legis_num }}</span>

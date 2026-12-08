@@ -49,6 +49,14 @@ nav a:hover { background:var(--surface-2); color:var(--ink); }
 .week-head { display:flex; align-items:center; gap:10px; font-size:1.25rem; margin:0 0 16px; }
 .pill { font-size:.7rem; text-transform:uppercase; letter-spacing:.08em; background:var(--accent-soft); color:var(--accent); padding:4px 8px; border-radius:999px; }
 .cards { display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 460px), 1fr)); gap:18px; }
+.week-index { list-style:none; margin:0 0 20px; padding:6px; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); }
+.week-index a { display:grid; grid-template-columns:100px 15.5em minmax(0,1fr); align-items:center; gap:12px; padding:10px 12px; border-radius:10px; color:var(--ink); text-decoration:none; }
+.week-index a:hover { background:var(--surface-2); }
+.week-index .vote { justify-content:center; white-space:nowrap; }
+.wi-num { font-size:.85rem; color:var(--muted); font-weight:600; }
+.wi-title { font-weight:600; overflow:hidden; text-overflow:ellipsis; white-space:nowrap; }
+.card { scroll-margin-top:84px; }
+@media (max-width:640px) { .wi-num { display:none; } .week-index a { grid-template-columns:104px minmax(0,1fr); gap:10px; padding:9px 8px; } }
 .card { position:relative; display:flex; flex-direction:column; gap:12px; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:20px 22px; box-shadow:var(--shadow); transition:transform .15s ease, box-shadow .15s ease; }
 .card::before { content:""; position:absolute; inset:0 auto 0 0; width:4px; border-radius:var(--radius) 0 0 var(--radius); background:var(--held); }
 .card.yes::before { background:var(--yes); } .card.no::before { background:var(--no); } .card.abstain::before { background:var(--abstain); }
