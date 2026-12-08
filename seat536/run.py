@@ -181,6 +181,11 @@ def move_from_earlier_weeks(slug: str, monday: date) -> None:
 
 # --- pass 1: effects, shared by every voter, cached by bill text ---
 
+def is_giant(text: str) -> bool:
+    """Too long for one pass: analyzed in parts (seat536/giant.py)."""
+    return len(text) / 4 > config.MAX_BILL_TOKENS
+
+
 def effects_path(sha: str):
     return config.DATA_DIR / "effects" / f"{sha[:16]}.json"
 
@@ -201,12 +206,25 @@ def get_effects(meta: dict, text: str, sha: str, all_identities: list[dict], cli
         return None
     cat = identities.catalog()
     value_ids = identities.scored_value_ids(all_identities)
-    record = effects.score_bill(client, cat, value_ids, meta["legis_num"], meta["title"], text,
-                                member_names)
+    if is_giant(text):
+        from . import giant
+        cap = config.GIANT_BILL_CAP_USD
+        cap = min(cap, config.MONTHLY_BUDGET_USD - month_spend(usage, month))
+        if limits.budget_usd is not None:
+            cap = min(cap, limits.budget_usd - limits.spent)
+        record = giant.score_giant(client, cat, value_ids, meta["legis_num"], meta["title"], text,
+                                   member_names, cap_usd=round(cap, 2))
+    else:
+        record = effects.score_bill(client, cat, value_ids, meta["legis_num"], meta["title"], text,
+                                    member_names)
     limits.new += 1
     limits.spent += record["cost_usd"]
     usage[month] = round(month_spend(usage, month) + record["cost_usd"], 4)
     write_json(config.DATA_DIR / "usage.json", usage)
+    if record["status"] == "over_budget":
+        # Nothing to publish and nothing cached: the bill is tried again once there is budget.
+        print(f"    pass 1 not finished: {record['reason']} (spent ${record['cost_usd']:.2f})")
+        return None
     full = {"legis_num": meta["legis_num"], "title": meta["title"], "text_sha256": sha,
             "text_path": meta.get("text_path"), "source_url": meta.get("source_url"),
             "catalog_version": cat["version"], "values_considered": value_ids,
@@ -279,14 +297,14 @@ def run_bill(monday: date, item, got, all_identities: list[dict], client, member
                               "values_version": ident["values"]["version"],
                               "status": "skipped", "reason": reason})
 
-    if len(text) / 4 > config.MAX_BILL_TOKENS:
-        skip("The bill is too long for this proof of concept to analyze in one pass.")
-        return
     meta = {**base, "text_path": str(text_path.relative_to(config.DATA_DIR))}
     fx = get_effects(meta, text, sha, all_identities, client, member_names, usage, limits)
     if fx is None:
         if month_spend(usage, date.today().strftime("%Y-%m")) >= config.MONTHLY_BUDGET_USD:
             skip("The monthly analysis budget was reached.")
+        elif is_giant(text):
+            skip("This very long bill is analyzed in parts, and that would have gone over the "
+                 "budget left this month. It will be analyzed when there is budget.")
         return
     for ident, path, old in pending:
         rec = verdict(base, fx, ident)

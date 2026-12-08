@@ -21,13 +21,29 @@ FALLBACK_BETA = "server-side-fallback-2026-07-01"
 PRICE_IN = 4.00
 PRICE_OUT = 20.00
 
+# Bills too long for one pass (NDAA, omnibus spending bills) are split into parts; a cheap
+# model first sorts out the parts that can't matter to any value (seat536/giant.py).
+TRIAGE_MODEL = "claude-haiku-5-5"
+TRIAGE_EFFORT = "low"
+GIANT_PART_CHARS = 200_000     # about 50,000-65,000 tokens per part
+GIANT_BILL_CAP_USD = 15.0      # most one giant bill may cost; it stops before going over
+
+
+def prices(model: str, input_tokens: int = 0) -> tuple[float, float]:
+    """USD per million input and output tokens."""
+    if model == TRIAGE_MODEL:
+        # Haiku 5.5 costs more for prompts over 100,000 tokens.
+        return (0.50, 2.50) if input_tokens > 100_000 else (0.10, 0.50)
+    return PRICE_IN, PRICE_OUT
+
 # Hard monthly cap on API spend. The pipeline stops analyzing once it's reached.
 # Also set a spend limit on the API key in the Claude Console.
 MONTHLY_BUDGET_USD = float(os.environ.get("SEAT536_MONTHLY_BUDGET_USD", "40"))
 
 # Curation.
 MAX_BILLS_PER_WEEK = 5
-# Skip bills longer than this (rough estimate: 4 characters per token).
+# Bills longer than this are analyzed in parts (seat536/giant.py). Rough estimate: 4
+# characters per token.
 MAX_BILL_TOKENS = 300_000
 
 HOUSE_SCHEDULE_URL = "https://docs.house.gov/billsthisweek/{d}/{d}.xml"

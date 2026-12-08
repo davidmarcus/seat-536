@@ -126,23 +126,28 @@ def structural_errors(analysis: dict, value_ids: list[str]) -> list[str]:
     return errors
 
 
-def cost_usd(usage) -> float:
+def cost_usd(usage, model: str = config.MODEL) -> float:
     cache_write = getattr(usage, "cache_creation_input_tokens", 0) or 0
     cache_read = getattr(usage, "cache_read_input_tokens", 0) or 0
     fresh = usage.input_tokens or 0
-    input_cost = (fresh + 1.25 * cache_write + 0.1 * cache_read) * config.PRICE_IN
-    return (input_cost + (usage.output_tokens or 0) * config.PRICE_OUT) / 1_000_000
+    price_in, price_out = config.prices(model, fresh + cache_write + cache_read)
+    input_cost = (fresh + 1.25 * cache_write + 0.1 * cache_read) * price_in
+    return (input_cost + (usage.output_tokens or 0) * price_out) / 1_000_000
 
 
-def call_model(client, system: str, schema: dict, content: list[dict]):
+def call_model(client, system: str, schema: dict, content: list[dict], model: str = config.MODEL,
+               effort: str = config.EFFORT):
+    kw = {}
+    if model == config.MODEL:
+        # Server-side fallback when a safety classifier declines; not offered for Haiku.
+        kw = {"betas": [config.FALLBACK_BETA], "fallbacks": "default"}
     with client.beta.messages.stream(
-        model=config.MODEL,
+        model=model,
         max_tokens=config.MAX_OUTPUT_TOKENS,
         system=system,
         messages=[{"role": "user", "content": content}],
-        output_config={"effort": config.EFFORT, "format": {"type": "json_schema", "schema": schema}},
-        betas=[config.FALLBACK_BETA],
-        fallbacks="default",
+        output_config={"effort": effort, "format": {"type": "json_schema", "schema": schema}},
+        **kw,
     ) as stream:
         return stream.get_final_message()
 

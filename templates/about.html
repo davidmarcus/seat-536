@@ -9,7 +9,7 @@
   <li>Every weekday, a scheduled job reads the House floor schedule from docs.house.gov.</li>
   <li>It picks bills by a fixed rule (below), so no person chooses which bills get covered.</li>
   <li>It downloads the official bill text, removing sponsor and cosponsor names so the analysis can't be swayed by who is behind a bill.</li>
-  <li>Pass 1: {{ model }} reads the bill once and, for every value in the shared <a href="values.html">catalog of values</a>, says whether the bill touches it, which way it moves it, how big the effect is and on what evidence, quoting the bill text. It also writes the strongest case for and against.</li>
+  <li>Pass 1: {{ model }} reads the bill once and, for every value in the shared <a href="values.html">catalog of values</a>, says whether the bill touches it, which way it moves it, how big the effect is and on what evidence, quoting the bill text. It also writes the strongest case for and against. A bill too long to read at once, such as the annual defense authorization, is split at its titles: a smaller model ({{ triage_model }}) sets aside routine parts such as reports and funding tables, {{ model }} analyzes each remaining part, and one final pass combines them into the same format, sizing each effect by its real-world size rather than by how many provisions touch it.</li>
   <li>Code checks that every quote appears in the bill text and that the analysis names no lawmaker, person or party. If any check fails twice, nothing is published.</li>
   <li>Pass 2: code, not the model, applies each voter's published weights to those effects to get its vote and the bill's impact.</li>
 </ol>
