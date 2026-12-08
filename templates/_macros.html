@@ -36,8 +36,8 @@
 {% endif %}
 {%- endmacro %}
 
-{% macro house_tag(b) -%}
-{% if b.outcome %}<span class="house {{ 'passed' if b.outcome.passed else 'failed' }}">House: {{ 'passed' if b.outcome.passed else 'failed' }} {{ b.outcome.yea }}–{{ b.outcome.nay }}</span>{% endif %}
+{% macro house_tag(b, upcoming=False) -%}
+{% if b.outcome %}<span class="outcome {{ 'passed' if b.outcome.passed else 'failed' }}" title="House vote on {{ b.outcome.date_label }}, roll call {{ b.outcome.roll }}"><span aria-hidden="true">{{ '✓' if b.outcome.passed else '✗' }}</span> {{ 'Passed' if b.outcome.passed else 'Failed' }} {{ b.outcome.yea }}–{{ b.outcome.nay }}</span>{% elif not upcoming %}<span class="outcome none" title="The House Clerk has no recorded roll call on passage: it may have passed by voice vote or not come up yet.">No roll call</span>{% endif %}
 {%- endmacro %}
 
 {% macro agree_tag(v) -%}
