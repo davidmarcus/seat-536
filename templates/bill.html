@@ -14,6 +14,7 @@
     {{ badge(bill, vote_class, "lg") }}
     <div>
       <p class="verdict-line">{{ identity.name }} would vote <strong>{{ bill.decision.vote }}</strong> on final passage</p>
+      {% if br and br.concern %}<p class="flag-note small">⚖ Raises constitutional concerns (details below). This doesn't change the vote.</p>{% endif %}
       <p class="muted small">{{ bill.decision.confidence|capitalize }} confidence{% if bill.preliminary %} · Preliminary, based on the text posted before the vote{% endif %}</p>
     </div>
   </div>
@@ -55,10 +56,12 @@
   </ul>
 </details>
 
+{% set cc = a.constitutional_concerns or a.rights_floor %}
 <details class="panel">
-  <summary><span>Rights floor</span><span class="hint">Concern: {{ a.rights_floor.concern }}</span></summary>
-  <p>{% if a.rights_floor.rights_involved %}<strong>{{ a.rights_floor.rights_involved|join(", ") }}.</strong> {% endif %}{{ a.rights_floor.reasoning }}</p>
-  {% for q in a.rights_floor.quotes %}<blockquote>“{{ q }}”</blockquote>{% endfor %}
+  <summary><span>{{ "Rights floor" if a.rights_floor else "Constitutional concerns" }}</span><span class="hint">{{ {"none": "None found", "possible": "Possible concern", "serious": "Serious concern"}[cc.concern] }}</span></summary>
+  {% if not a.rights_floor %}<p class="muted small">Shown for information. Under values v{{ bill.values_version }}, rights count only through the weighted rights values; this doesn't change the vote.</p>{% endif %}
+  <p>{% if cc.rights_involved %}<strong>{{ cc.rights_involved|join(", ") }}.</strong> {% endif %}{{ cc.reasoning }}</p>
+  {% for q in cc.quotes %}<blockquote>“{{ q }}”</blockquote>{% endfor %}
 </details>
 
 <details class="panel">
@@ -101,6 +104,9 @@
 {% endif %}
 </div>
 
+{% if bill.rescored %}
+<p class="muted small">Re-analyzed {{ bill.analyzed_at[:10] }} under values v{{ bill.values_version }}. {{ bill.rescored.note }} The earlier analysis (values v{{ bill.rescored.previous.values_version }}) voted {{ bill.rescored.previous.decision.vote }}. See <a href="{{ root }}about.html#corrections">corrections</a>.</p>
+{% endif %}
 {% if bill.previous and bill.previous.decision %}
 <p class="muted small">An earlier analysis of a different version of the text ({{ bill.previous.analyzed_at }}) voted {{ bill.previous.decision.vote }}.</p>
 {% endif %}

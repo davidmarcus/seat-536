@@ -226,3 +226,5 @@ footer { margin-top:64px; padding-top:24px; padding-bottom:48px; border-top:1px 
   .search { width:100%; }
   .month { padding:8px 14px 6px; }
 }
+.tag.flag, .flag-note { color:var(--ink-2); background:var(--surface-2); border:1px dashed var(--line); }
+.flag-note { display:inline-block; padding:4px 10px; border-radius:8px; margin:0 0 10px; }

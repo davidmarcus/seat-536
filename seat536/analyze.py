@@ -12,11 +12,35 @@ def render_system_prompt(values: dict) -> str:
     for c in values["criteria"]:
         tier = " [minor]" if c.get("tier") in {"minor", "majority"} else ""
         lines.append(f'- {c["id"]} ({c["name"]}){tier}: {c["question"]}')
+    if "rights_floor" in values:  # values up to 2026.3: a hard floor that overrides the score
+        rights_note = "Rights floor: " + values["rights_floor"]["rule"]
+        concern_rule = (
+            'Rights floor: say whether the bill raises a constitutional rights concern: "none", '
+            '"possible" (a reasonable legal argument exists that it infringes a constitutional right) '
+            'or "serious" (it plainly restricts a constitutional right in a way courts would likely '
+            'strike down). Name the rights involved and quote the relevant text, or leave the lists '
+            'empty for "none".')
+    else:
+        rights_note = ("Constitutional rights: effects on rights count only through the rights values "
+                       "above, scored like any other value. There is no separate override.")
+        concern_rule = (
+            'Constitutional concerns: separately from scoring, say whether the bill raises a '
+            'constitutional concern: "none", "possible" (a reasonable legal argument exists that it '
+            'infringes a constitutional right or exceeds Congress\'s powers) or "serious" (it plainly '
+            'does so in a way courts would likely strike down). Name the rights or limits involved and '
+            'quote the relevant text, or leave the lists empty for "none". This is shown to readers '
+            'as a flag and does not change the vote; if the concern also affects a rights value, score '
+            'that value as usual.')
     return template.format(
         version=values["version"],
         criteria="\n".join(lines),
-        rights_floor=values["rights_floor"]["rule"],
+        rights_note=rights_note,
+        concern_rule=concern_rule,
     )
+
+
+def concern_key(values: dict) -> str:
+    return "rights_floor" if "rights_floor" in values else "constitutional_concerns"
 
 
 def output_schema(values: dict) -> dict:
@@ -52,7 +76,7 @@ def output_schema(values: dict) -> dict:
                     "additionalProperties": False,
                 },
             },
-            "rights_floor": {
+            concern_key(values): {
                 "type": "object",
                 "properties": {
                     "concern": {"type": "string", "enum": ["none", "possible", "serious"]},
@@ -68,7 +92,7 @@ def output_schema(values: dict) -> dict:
             "case_against": {"type": "string"},
             "uncertainties": str_list,
         },
-        "required": ["summary", "key_provisions", "criteria", "rights_floor", "verdict_brief",
+        "required": ["summary", "key_provisions", "criteria", concern_key(values), "verdict_brief",
                      "case_for", "case_against", "uncertainties"],
         "additionalProperties": False,
     }

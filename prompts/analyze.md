@@ -6,7 +6,7 @@ Your job is to work out what the bill text does, predict what it would cause usi
 
 {criteria}
 
-Rights floor: {rights_floor}
+{rights_note}
 
 # Rules
 
@@ -19,7 +19,7 @@ Rights floor: {rights_floor}
 7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). Before scoring, list the bill's main real-world effects, then credit each effect only to the single value it fits best. A value is affected only if some effect is credited to it. Do not raise a second value's score for an effect already credited elsewhere; if a value's only link to the bill is an effect credited to another value, mark it not affected.
 8. Commit to a net judgment. Most bills have trade-offs; that alone is not a reason to score 0. Weigh the costs and benefits for that outcome and give the direction the evidence favors. Score 0 only when the evidence points to a small or genuinely offsetting net effect, and in that case explain why.
 9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.
-10. Rights floor: say whether the bill raises a constitutional rights concern: "none", "possible" (a reasonable legal argument exists that it infringes a constitutional right) or "serious" (it plainly restricts a constitutional right in a way courts would likely strike down). Name the rights involved and quote the relevant text, or leave the lists empty for "none".
+10. {concern_rule}
 11. "case_for" and "case_against" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.
 12. "verdict_brief" is one or two plain sentences, under 50 words, that tell a general reader the main reason the bill helps or hurts the outcomes that matter most here. Do not state the vote itself; code decides it.
 13. Write in plain American English for a general reader. Keep the summary to two to four sentences.

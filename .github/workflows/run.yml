@@ -16,6 +16,12 @@ on:
       run_budget:
         description: "Backfill cap: stop once this run has spent this many USD (blank = no cap)"
         required: false
+      rescore:
+        description: "Logged correction only: WEEK/SLUG of published verdicts to re-analyze under the current values, separated by spaces"
+        required: false
+      rescore_note:
+        description: "Why the re-score (goes in the corrections log; required with rescore)"
+        required: false
       dry_run:
         description: "Only list the bills that would be analyzed; no API calls, nothing committed"
         type: boolean
@@ -61,12 +67,16 @@ jobs:
           MAX_NEW: ${{ github.event.inputs.max_new }}
           RUN_BUDGET: ${{ github.event.inputs.run_budget }}
           DRY_RUN: ${{ github.event.inputs.dry_run }}
+          RESCORE: ${{ github.event.inputs.rescore }}
+          RESCORE_NOTE: ${{ github.event.inputs.rescore_note }}
         run: |
           args=()
           if [ -n "$WEEK" ]; then args+=(--weeks "$WEEK"); fi
           if [ -n "$MAX_NEW" ]; then args+=(--max-new "$MAX_NEW"); fi
           if [ -n "$RUN_BUDGET" ]; then args+=(--run-budget "$RUN_BUDGET"); fi
           if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
+          for r in $RESCORE; do args+=(--rescore "$r"); done
+          if [ -n "$RESCORE" ]; then args+=(--rescore-note "$RESCORE_NOTE"); fi
           python -m seat536.run "${args[@]}"
 
       - name: Commit new data

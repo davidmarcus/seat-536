@@ -25,7 +25,7 @@
   <li>It doesn't chat or answer questions.</li>
 </ul>
 
-<h2>Corrections</h2>
+<h2 id="corrections">Corrections</h2>
 {% if corrections %}
 <ul>{% for c in corrections %}<li>{{ c.date }}, {{ c.bill }}: {{ c.correction }}</li>{% endfor %}</ul>
 {% else %}<p>None so far.</p>{% endif %}
