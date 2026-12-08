@@ -139,7 +139,7 @@
     <details class="bill-row" id="{{ b.slug }}" data-month="{{ b.month_key }}" data-order="{{ loop.index }}" data-v="{{ b.vdata|tojson|forceescape }}" data-split="{{ b.split }}" data-voted="{{ 'yes' if b.outcome else 'no' }}"
       data-values="{{ b.value_ids|join(' ') }}" data-search="{{ (b.legis_num ~ ' ' ~ b.title)|lower }}">
       <summary>
-        {% for voter in voters %}{% set v = b.by.get(voter.id) %}<span class="only-{{ voter.id }} row-badge">{% if v %}{{ badge(v, vote_class) }}{% else %}<span class="vote held">Not analyzed</span>{% endif %}</span>{% endfor %}
+        {% for voter in voters %}{% set v = b.by.get(voter.id) %}<span class="only-{{ voter.id }} row-badge">{% if v %}{{ badge(v, vote_class) }}{% else %}<span class="vote held" title="Not analyzed: {{ b.reason or 'no verdict for this bill' }}">Skipped</span>{% endif %}</span>{% endfor %}
         <span class="row-main">
           <span class="row-title" title="{{ b.title }}">{{ b.short_title }}</span>
           <span class="row-meta">
