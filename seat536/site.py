@@ -6,12 +6,12 @@ import shutil
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import analyze, config, house
+from . import analyze, config, house, identities
 
 VOTE_CLASS = {"Yes": "yes", "No": "no", "Abstain": "abstain"}
 
 
-def load_weeks() -> list[dict]:
+def load_weeks(identity: str) -> list[dict]:
     weeks = []
     root = config.DATA_DIR / "weeks"
     if not root.exists():
@@ -23,7 +23,7 @@ def load_weeks() -> list[dict]:
         meta = json.loads(meta_path.read_text())
         bills = []
         for slug in meta["picked"]:
-            p = wdir / f"{slug}.json"
+            p = wdir / identity / f"{slug}.json"
             if p.exists():
                 bills.append(json.loads(p.read_text()))
         meta["bills"] = bills
@@ -33,15 +33,6 @@ def load_weeks() -> list[dict]:
 
 # Records written before "constitution" was renamed to "values".
 LEGACY_VERSIONS = {"1.0.0": "2026.1"}
-
-
-def load_all_values() -> dict[str, dict]:
-    """Every published values version, oldest first, keyed by version."""
-    out = {}
-    for path in sorted(config.VALUES_DIR.glob("*.json"), key=lambda p: [int(x) for x in p.stem.split(".")]):
-        v = json.loads(path.read_text())
-        out[v["version"]] = v
-    return out
 
 
 def values_diff(old: dict, new: dict) -> dict:
@@ -67,19 +58,21 @@ def values_diff(old: dict, new: dict) -> dict:
 
 
 def build() -> None:
-    all_values = load_all_values()
-    values = all_values[config.VALUES_VERSION]
+    # Only the default identity has pages so far; the data for every identity is published.
+    ident = identities.load(config.DEFAULT_IDENTITY)
+    all_values = ident["versions"]
+    values = ident["values"]
     criteria_by_id = {c["id"]: c for c in values["criteria"]}
     versions = list(all_values)
     diffs = [values_diff(all_values[a], all_values[b]) for a, b in zip(versions, versions[1:])][::-1]
     corrections = json.loads((config.DATA_DIR / "corrections.json").read_text())
-    weeks = load_weeks()
+    weeks = load_weeks(ident["id"])
 
     env = Environment(loader=FileSystemLoader(config.TEMPLATE_DIR),
                       autoescape=select_autoescape(["html"]))
     common = {
         "site_name": config.SITE_NAME, "site_url": config.SITE_URL, "repo_url": config.REPO_URL,
-        "author": config.AUTHOR_NAME, "values": values, "vote_class": VOTE_CLASS,
+        "author": config.AUTHOR_NAME, "values": values, "identity": ident, "vote_class": VOTE_CLASS,
         "model": config.MODEL, "effort": config.EFFORT, "criteria_by_id": criteria_by_id,
         "curation_rule": house.CURATION_RULE,
     }

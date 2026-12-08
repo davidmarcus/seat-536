@@ -5,7 +5,8 @@ from types import SimpleNamespace
 from seat536 import analyze, checks, config, house, scoring
 
 FIX = Path(__file__).parent / "fixtures"
-VALUES = json.loads(config.VALUES_PATH.read_text())
+from seat536 import identities
+VALUES = identities.current_values()
 BILL_TEXT = house.xml_to_text((FIX / "bill_hr2385ih.xml").read_bytes())
 QUOTE = "Access to the computational resources and datasets necessary for artificial intelligence research"
 
@@ -189,18 +190,18 @@ def test_people_check_covers_evidence_and_brief():
 
 
 def test_values_files_are_consistent():
-    from seat536 import site
-    allv = site.load_all_values()
-    assert config.VALUES_VERSION in allv
-    for ver, v in allv.items():
-        assert v["version"] == ver
-        assert len({c["id"] for c in v["criteria"]}) == len(v["criteria"])
-        assert v["changelog"][0]["version"] == ver
+    for i in identities.ids():
+        ident = identities.load(i)
+        assert ident["id"] == i and ident["current_version"] in ident["versions"]
+        for ver, v in ident["versions"].items():
+            assert v["version"] == ver and v["identity"] == i
+            assert len({c["id"] for c in v["criteria"]}) == len(v["criteria"])
+            assert v["changelog"][0]["version"] == ver
 
 
 def test_values_diff_lists_added_removed_changed():
     from seat536 import site
-    allv = site.load_all_values()
+    allv = identities.load("popularist")["versions"]
     d = site.values_diff(allv["2026.1"], allv["2026.2"])
     added = {c["id"] for c in d["added"]}
     removed = {c["id"] for c in d["removed"]}
@@ -220,10 +221,11 @@ def test_published_verdict_not_rescored_when_values_change(tmp_path, monkeypatch
     monkeypatch.setattr(run.house, "curate", lambda items: items)
     monkeypatch.setattr(run.house, "get_bill_text", lambda it: (BILL_TEXT, "https://example.test/bill"))
     import hashlib
-    wd = tmp_path / "weeks" / monday.isoformat()
+    wd = tmp_path / "weeks" / monday.isoformat() / "popularist"
     wd.mkdir(parents=True)
     old = {"status": "published", "values_version": "2026.1",
            "text_sha256": hashlib.sha256(BILL_TEXT.encode()).hexdigest()}
     (wd / f"{item.slug}.json").write_text(json.dumps(old))
-    run.run_week(monday, client=None, values=VALUES, member_names=[], usage={}, dry_run=False)
+    ident = identities.load("popularist")
+    run.run_week(monday, client=None, identities=[ident], member_names=[], usage={}, dry_run=False)
     assert json.loads((wd / f"{item.slug}.json").read_text()) == old
