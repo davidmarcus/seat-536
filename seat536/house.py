@@ -49,13 +49,22 @@ def fetch(url: str, timeout: int = 60) -> bytes:
         return r.read()
 
 
-def fetch_schedule(monday: date) -> bytes | None:
-    d = monday.strftime("%Y%m%d")
-    try:
-        return fetch(config.HOUSE_SCHEDULE_URL.format(d=d))
-    except Exception as e:  # no schedule posted yet, or a recess week
-        print(f"No schedule for week of {monday}: {e}")
-        return None
+def fetch_schedule(monday: date) -> tuple[bytes, str] | None:
+    """Return (xml, url) for the week's floor schedule, or None (recess, or not posted yet).
+
+    docs.house.gov files a week under the date of its first day in session, so a week
+    that starts after a Monday holiday (Labor Day, Columbus Day) sits under Tuesday or
+    later. Try Monday through Thursday."""
+    last = None
+    for offset in range(4):
+        d = (monday + timedelta(days=offset)).strftime("%Y%m%d")
+        url = config.HOUSE_SCHEDULE_URL.format(d=d)
+        try:
+            return fetch(url), url
+        except Exception as e:
+            last = e
+    print(f"No schedule for week of {monday}: {last}")
+    return None
 
 
 def clean(s: str | None) -> str:

@@ -235,7 +235,7 @@ def test_published_verdict_not_rescored_when_values_change(tmp_path, monkeypatch
     monday = date(2026, 9, 14)
     item = house.curate(house.parse_schedule((FIX / "floor_20260914.xml").read_bytes()))[0]
     monkeypatch.setattr(config, "DATA_DIR", tmp_path)
-    monkeypatch.setattr(run.house, "fetch_schedule", lambda m: b"<schedule/>")
+    monkeypatch.setattr(run.house, "fetch_schedule", lambda m: (b"<schedule/>", "https://example.test/s"))
     monkeypatch.setattr(run.house, "parse_schedule", lambda xml: [item])
     monkeypatch.setattr(run.house, "curate", lambda items: items)
     monkeypatch.setattr(run.house, "get_bill_text", lambda it: (BILL_TEXT, "https://example.test/bill"))
@@ -263,7 +263,7 @@ def test_backfill_cap_stops_and_records_unanalyzed(tmp_path, monkeypatch):
     items = house.curate(house.parse_schedule((FIX / "floor_20260914.xml").read_bytes()))
     assert len(items) >= 2
     monkeypatch.setattr(config, "DATA_DIR", tmp_path)
-    monkeypatch.setattr(run.house, "fetch_schedule", lambda m: b"<schedule/>")
+    monkeypatch.setattr(run.house, "fetch_schedule", lambda m: (b"<schedule/>", "https://example.test/s"))
     monkeypatch.setattr(run.house, "parse_schedule", lambda xml: items)
     monkeypatch.setattr(run.house, "curate", lambda its: its)
     monkeypatch.setattr(run.house, "get_bill_text", lambda it: (BILL_TEXT + it.slug, "https://example.test/b"))
@@ -278,3 +278,32 @@ def test_backfill_cap_stops_and_records_unanalyzed(tmp_path, monkeypatch):
     assert meta["not_analyzed"] == [i.slug for i in items[1:]]
     assert not (tmp_path / "weeks" / "2026-09-07").exists()  # cap reached: older week untouched
     assert limits.new == 1 and limits.spent == 1.0
+
+
+def test_bill_shows_only_in_latest_week(tmp_path, monkeypatch):
+    from datetime import date
+    from seat536 import run
+    item = house.curate(house.parse_schedule((FIX / "floor_20260914.xml").read_bytes()))[0]
+    monkeypatch.setattr(config, "DATA_DIR", tmp_path)
+    monkeypatch.setattr(run.house, "fetch_schedule", lambda m: (b"<schedule/>", "https://example.test/s"))
+    monkeypatch.setattr(run.house, "parse_schedule", lambda xml: [item])
+    monkeypatch.setattr(run.house, "curate", lambda its: its)
+    monkeypatch.setattr(run.house, "get_bill_text", lambda it: (BILL_TEXT, "https://example.test/b"))
+    calls = []
+    import seat536.analyze as an
+    monkeypatch.setattr(an, "analyze_bill", lambda *a, **k: calls.append(1) or {"status": "held", "cost_usd": 1.0})
+    ident = identities.load("popularist")
+    early, late = date(2026, 9, 7), date(2026, 9, 14)
+    # Live order: early week first, then the bill is scheduled again.
+    run.run_week(early, None, [ident], [], {}, False)
+    run.run_week(late, None, [ident], [], {}, False)
+    assert len(calls) == 1  # same text: carried over, not re-scored
+    e = json.loads((tmp_path / "weeks" / early.isoformat() / "week.json").read_text())
+    l = json.loads((tmp_path / "weeks" / late.isoformat() / "week.json").read_text())
+    assert e["picked"] == [] and e["moved_to_later_week"] == {item.slug: late.isoformat()}
+    assert l["picked"] == [item.slug]
+    assert (tmp_path / "weeks" / early.isoformat() / "popularist" / f"{item.slug}.json").exists()
+    # Backfill order: the early week is re-run after the later one; it stays out.
+    run.run_week(early, None, [ident], [], {}, False)
+    e = json.loads((tmp_path / "weeks" / early.isoformat() / "week.json").read_text())
+    assert e["picked"] == [] and len(calls) == 1
