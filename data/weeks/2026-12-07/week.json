@@ -1,0 +1,365 @@
+{
+  "week_of": "2026-12-07",
+  "schedule_url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
+  "curation_rule": "Each week Seat 536 takes the House floor schedule published at docs.house.gov and keeps every bill or joint resolution that is not listed under suspension of the rules. Bills under suspension are usually uncontroversial and often pass by voice vote; the rest are the ones that get debated and get recorded votes. Simple House resolutions (H. Res.) are left out, because they are mostly procedural rules or concern individual members, and so are concurrent resolutions (H. Con. Res., S. Con. Res.), which don't become law. Items are taken in schedule order, up to 5 a week. Items later removed from the schedule are dropped.",
+  "considered": [
+    {
+      "legis_num": "S. 2682",
+      "title": "Captain Paul W. 'Bud' Bucha VA Medical Center Act of 2025",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 1964",
+      "title": "Las Cruces Bataan Memorial Clinic Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8597",
+      "title": "Air Traffic Situational Awareness Enhancement Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 3257",
+      "title": "John A. Hauser Mental Health in Aviation Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 3258",
+      "title": "Aviation Medication Transparency Act of 2026",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 5645",
+      "title": "Pray Safe Act of 2025, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8225",
+      "title": "To designate the facility of the United States Postal Service located at 111 South Tremont Street in Tremonton, Utah, as the \"Sorensen-Estrada Post Office\".",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 6099",
+      "title": "To designate the facility of the United States Postal Service located at 2200 South Salina Street in Syracuse, New York, as the \"Wallie Howard Jr. Post Office Building\".",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 2488",
+      "title": "To designate the facility of the United States Postal Service located at 3817 Marysville Boulevard in Sacramento, California, as the \"Grantland Johnson Post Office\".",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 9026",
+      "title": "To designate the facility of the United States Postal Service located at 80 Atlantic Avenue in Oceanside, New York, as the \"Detective Luis G. Alvarez Post Office\".",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8359",
+      "title": "To change the address of the postal facility designated in honor of Specialist Jeffrey L. White, Jr.",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8945",
+      "title": "To designate the facility of the United States Postal Service located at 86-014 Farrington Highway in Wai'anae, Hawai'i, as the \"U.S. Representative Colleen Hanabusa Post Office Building\".",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 4283",
+      "title": "To designate the facility of the United States Postal Service located at 1157 West Mission Avenue in Escondido, California, as the \"Captain E. Royce Williams Post Office Building\".",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8419",
+      "title": "To designate the facility of the United States Postal Service located at 3255 Northwest 94th Avenue in Coral Springs, Florida, as the \"Nancy Metayer Post Office Building\".",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8326",
+      "title": "To designate the facility of the United States Postal Service located at 16 Rev Dr Martin Luther King Jr Drive in Willingboro, New Jersey, as the \"James A. Cotten Post Office\".",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8999",
+      "title": "To designate the facility of the United States Postal Service located at 324 Washington Avenue, Suite 1 in Grand Haven, Michigan, as the \"Ell Thomas Simantz Post Office Building\".",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 675",
+      "title": "Theodore Roosevelt Presidential Library Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 257",
+      "title": "Promoting Resilient Supply Chains Act of 2025",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 289",
+      "title": "Youth Poisoning Protection Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 2563",
+      "title": "Global Investment in American Jobs Act of 2025",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8730",
+      "title": "Connected Vehicle Security Act of 2026, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 4460",
+      "title": "Rural Community Hospital Demonstration Program Reauthorization",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8409",
+      "title": "Post-Disaster Protection Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 10443",
+      "title": "American Procurement Improvement Act of 2026",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 861",
+      "title": "Disaster Assistance Simplification Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 3286",
+      "title": "Mammoth Cave National Park Boundary Adjustment Act of 2025, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 432",
+      "title": "Fort Ontario Holocaust Refugee Shelter National Historical Park Establishment Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 2887",
+      "title": "Route 66 National Historic Trail Designation Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8674",
+      "title": "Geese House Site Conveyance Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 7031",
+      "title": "Making National Parks Safer Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 9416",
+      "title": "Ocmulgee Mounds National Park Redesignation Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 7882",
+      "title": "To provide for the leasing of certain deposits of minerals located within the City of Carlsbad, New Mexico, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 1112",
+      "title": "Big Bend National Park Boundary Adjustment Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 2754",
+      "title": "Crystal Reservoir Conveyance Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8546",
+      "title": "Pechanga Band of Indians Water Rights Settlement Technical Amendments Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 1377",
+      "title": "Theodore Roosevelt National Park Wild Horses Protection Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 1051",
+      "title": "Historic Greenwood District—Black Wall Street National Monument Establishment Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 9148",
+      "title": "Scipio Jones House Assessment Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 7495",
+      "title": "To authorize the establishment of memorials to the Wisconsin infantry officers and enlisted men who fought in the Battle of Antietam and the Second Battle of Bull Run, and for other purposes, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8276",
+      "title": "Quindaro Townsite National Historic Landmark Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8735",
+      "title": "American Sovereignty and Monterey Historic Military Site Study Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 2785",
+      "title": "New Mexico Land Grant-Mercedes Historical or Traditional Use Cooperation and Coordination Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 6869",
+      "title": "To amend the Aamodt Litigation Settlement Act to modify a provision relating to the extension of certain dates for the completion of the Regional Water System, and for other purposes.",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 546",
+      "title": "Technical Correction to the Shoshone-Paiute Tribes of the Duck Valley Reservation Water Rights Settlement Act of 2025, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 7254",
+      "title": "To amend the National Trails System Act to direct the Secretary of the Interior to conduct a study on the feasibility of designating the Bay Area Ridge National Scenic Trail, and for other purposes., as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 2245",
+      "title": "A bill to amend the Digital Coast Act to improve the acquisition, integration, and accessibility of data of the Digital Coast program and to extend the program.",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 6685",
+      "title": "To amend the Internal Revenue Code of 1986 to establish an exception for multiemployer plan participants to the requirements for automatic enrollment., as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 9489",
+      "title": "GRACE for Military Survivors Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "Senate Amendment to H.R. 1493",
+      "title": "To reauthorize and make improvements to Federal programs relating to the prevention, detection, and treatment of traumatic brain injuries, and for other purposes.",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "Senate Amendment to H.R. 2001",
+      "title": "Action for Dental Health Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 2339",
+      "title": "EARLY Act Reauthorization of 2025",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 4395",
+      "title": "Terrorism Risk Insurance Program Reauthorization Act of 2026",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 388",
+      "title": "Promoting Resilient Buildings Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 2934",
+      "title": "Protecting Americans from Russian Litigation Act of 2025",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "Senate Amendment to H.R. 8463",
+      "title": "Pre-Payment Fraud Prevention and Treasury Data Access Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 11236",
+      "title": "Banning Congressional, Presidential and Judicial Stock Trading Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 3897",
+      "title": "Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 5848",
+      "title": "A bill to make technical changes to the Bipartisan American Affordability and Jobs Act of 2026 and the amendments made by that Act, and for other purposes.",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 4668",
+      "title": "Protect College Sports Act of 2026",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    }
+  ],
+  "picked": [
+    "s-4668"
+  ],
+  "updated": "2026-12-08T12:48:32+00:00"
+}

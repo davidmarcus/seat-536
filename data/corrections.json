@@ -1,6 +1,16 @@
 [
   {
     "date": "2026-12-08",
+    "bill": "H.R. 7008 (week of 2026-07-20)",
+    "correction": "This analysis was held because an automated check said a quote was not in the bill. The check was wrong: the quote is in the bill, split by a printed line number. With the check fixed, the same analysis, unchanged and not re-scored, is now published."
+  },
+  {
+    "date": "2026-12-08",
+    "bill": "H.R. 4312 (week of 2026-05-18)",
+    "correction": "This analysis was held because an automated check said a quote was not in the bill. The check was wrong: the quote is in the bill, split by a printed line number. With the check fixed, the same analysis, unchanged and not re-scored, is now published."
+  },
+  {
+    "date": "2026-12-08",
     "bill": "All bills for the week of November 30, 2026",
     "correction": "Re-analyzed a third time, still under values v2026.3, after a method fix: the model now credits each real-world effect of a bill to a single value, so overlapping values (such as energy, prices and jobs) no longer count the same benefit or harm several times. This is the last pre-launch re-score; earlier records remain in the project's Git history."
   },

@@ -1,0 +1,678 @@
+{
+  "legis_num": "S. 4668",
+  "title": "Protect College Sports Act of 2026",
+  "category": "Items that may be considered pursuant to a rule",
+  "week_of": "2026-12-07",
+  "slug": "s-4668",
+  "identity": "popularist",
+  "values_version": "2026.3",
+  "prompt_sha256": "42b70cfe455c3ddd59f880617dab087800fb3ef43bd405fa261f457e3d50751b",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119s4668es/xml/BILLS-119s4668es.xml",
+  "text_sha256": "d9759b77b695525a82f35454849b38b3e9abe3d148c00503c17f8b04be151c6c",
+  "text_chars": 183134,
+  "analyzed_at": "2026-12-08T12:47:02+00:00",
+  "preliminary": true,
+  "status": "published",
+  "analysis": {
+    "summary": "The bill sets national rules for college sports. It protects athletes' right to earn money from their name, image and likeness (NIL), regulates their agents and contracts, and requires Division I schools to cover sports-injury medical costs and follow safety standards. It also writes the current court-settlement cap on school payments to athletes into law and shields it from antitrust suits. Separately, it lets schools pool and sell TV rights jointly without antitrust liability, blocks certain conference mergers, and authorizes $180 million a year for broadband and sports-media grants to historically Black colleges.",
+    "key_provisions": [
+      {
+        "description": "Bars schools, conferences and associations from restricting athletes' NIL earnings or eligibility because of NIL deals.",
+        "quote": "restrict the ability of a student athlete, group of student athletes, or prospective student athlete—"
+      },
+      {
+        "description": "Caps agent fees on endorsement deals and bans fraudulent agent statements.",
+        "quote": "charge a student athlete a fee in connection with an endorsement contract that exceeds 5 percent of the value of the endorsement contract"
+      },
+      {
+        "description": "Requires Division I programs to pay sports-injury medical costs during college and for five years afterward, plus catastrophic coverage.",
+        "quote": "all out-of-pocket medical expenses, such as copayments or deductibles, for the health care coverage of a student athlete for any injury or disease incurred through participation in an intercollegiate sport"
+      },
+      {
+        "description": "Gives medical staff final say over return-to-play decisions and requires concussion, heat-illness and other safety standards.",
+        "quote": "Medical personnel, including athletic trainers, physical therapists, and physicians, shall have the autonomous, unchallengeable authority to determine medical management and return to play decisions for student athletes under their care at an institution."
+      },
+      {
+        "description": "Bars cutting scholarships for athletic performance, injury or roster decisions, and lets former athletes return to finish degrees.",
+        "quote": "based on the athletic ability or performance of the student athlete or the contribution of the student athlete to the success of a varsity sports team"
+      },
+      {
+        "description": "Writes the settlement pay cap into law, adds a temporary retention fund above the cap, and limits payments by boosters and other associated entities.",
+        "quote": "arrange, provide, offer, or permit, directly or indirectly, compensation in an amount that would circumvent or result in the institution exceeding the revenue share cap to—"
+      },
+      {
+        "description": "Grants antitrust immunity for enforcing the pay cap, transfer rules, eligibility rules and recruiting rules.",
+        "quote": "It shall not be unlawful under the antitrust laws for an intercollegiate athletic association, a conference, or an institution to enforce or comply with, including through rules or bylaws—"
+      },
+      {
+        "description": "Preempts state laws on NIL pay, transfers and eligibility.",
+        "quote": "No State or political subdivision of a State may adopt, maintain, enforce, or continue in effect any law, regulation, rule, requirement, or standard that—"
+      },
+      {
+        "description": "Exempts a pooled college media-rights entity from antitrust law.",
+        "quote": "The antitrust laws, as defined in subsection (a), shall not apply to any joint agreement, by or among institutions engaging in or conducting organized intercollegiate sports"
+      },
+      {
+        "description": "Requires the pooled entity to offer a free local broadcast option for football and basketball games.",
+        "quote": "the covered entity shall make commercially available by purchase or license, on a non-exclusive basis, for each intercollegiate athletic competition in football or basketball, not less than 1 Local Outlet option"
+      },
+      {
+        "description": "Requires disclosure of foreign government money tied to college athletics.",
+        "quote": "all amounts that exceed $600 in value received by the covered person relating to intercollegiate athletics from a foreign government, a foreign adversary, a state-owned enterprise, or a sovereign wealth fund"
+      },
+      {
+        "description": "Authorizes broadband and sports-media grants to historically Black colleges.",
+        "quote": "There is authorized to be appropriated to carry out this title $180,000,000 for each of fiscal years 2027 through 2032."
+      }
+    ],
+    "criteria": [
+      {
+        "id": "integrity",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "The bill adds transparency to college sports money. It requires public NIL value data, program-level revenue and spending reports, and disclosure of foreign government funding. It also protects whistleblowers who report violations.",
+        "evidence": "Disclosure and whistleblower rules generally improve accountability, though the entities covered are mostly private associations and schools. The evidence that these specific reports reduce misconduct is limited.",
+        "quotes": [
+          "The amount of revenues and expenditures of each such sports program, including the amount of associated entity and third-party donations, Federal funds, and State funds",
+          "all amounts that exceed $600 in value received by the covered person relating to intercollegiate athletics from a foreign government, a foreign adversary, a state-owned enterprise, or a sovereign wealth fund"
+        ]
+      },
+      {
+        "id": "health_costs",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "Division I programs must cover athletes' out-of-pocket costs for sports injuries during college and for five years afterward. They must also provide catastrophic coverage and fund a post-eligibility medical program. This directly lowers health costs for a defined group of athletes.",
+        "evidence": "This is a direct shift of costs from athletes to programs. The effect is clear in direction, but the covered population is small relative to the country.",
+        "quotes": [
+          "all out-of-pocket medical expenses, such as copayments or deductibles, for the health care coverage of a student athlete for any injury or disease incurred through participation in an intercollegiate sport",
+          "catastrophic injury medical insurance for any injury or disease incurred through participation in an intercollegiate sport that exceeds $90,000 in medical costs"
+        ]
+      },
+      {
+        "id": "prices",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill does not materially affect prices of everyday goods or overall inflation.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "housing",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not affect housing supply or costs.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "fiscal",
+        "affected": true,
+        "score": -1,
+        "confidence": "low",
+        "reasoning": "The bill authorizes about $1.08 billion over six years for HBCU grants, plus open-ended funding for a congressional commission, with no offsets. Most other costs fall on private associations and schools.",
+        "evidence": "Spending is subject to future appropriations and is small relative to the federal budget. No offsets are included.",
+        "quotes": [
+          "There is authorized to be appropriated to carry out this title $180,000,000 for each of fiscal years 2027 through 2032."
+        ]
+      },
+      {
+        "id": "addiction",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Allowing eligibility limits for drug use or sports betting is too narrow to materially affect addiction rates.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "safety",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Hazing and abuse prevention duties are better credited to public health, and the bill does not materially affect violent crime rates.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "environment",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no meaningful environmental effect.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "immigration",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The non-binding preference for domestic athletes does not affect illegal immigration.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "security",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Foreign funding disclosure in college sports has at most a remote link to terrorism risk.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "jobs",
+        "affected": true,
+        "score": -1,
+        "confidence": "low",
+        "reasoning": "The bill locks in a cap on school payments to athletes and immunizes it, along with limits on booster-linked NIL deals, from antitrust challenge. Labor economics generally finds that enforced pay caps among employers who would otherwise compete hold earnings below competitive levels. A temporary retention fund lets schools exceed the cap, which partly offsets this. The bill also restricts mid-season moves by football coaches.",
+        "evidence": "Research on monopsony and on wage-fixing among buyers of labor supports the direction. The net size is uncertain because the retention fund raises allowed pay and the cap already exists under a court settlement.",
+        "quotes": [
+          "arrange, provide, offer, or permit, directly or indirectly, compensation in an amount that would circumvent or result in the institution exceeding the revenue share cap to—",
+          "It shall not be unlawful under the antitrust laws for an intercollegiate athletic association, a conference, or an institution to enforce or comply with, including through rules or bylaws—",
+          "Except as provided in subparagraph (B), an institution may exceed the revenue share cap by not more than $22,500,000 per academic year for the purpose of retaining a student athlete"
+        ]
+      },
+      {
+        "id": "growth",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "College sports rules and media pooling are too small a share of the economy to measurably affect overall growth.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "democracy",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Fast-track procedures for a congressional approval resolution do not materially affect elections or checks and balances.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "education",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "The bill protects athletes' choice of courses and majors. It bars cutting scholarships for performance, injury or roster decisions and guarantees former athletes aid to finish degrees. It also preserves scholarship slots in women's and Olympic sports and funds media and journalism training at HBCUs.",
+        "evidence": "Scholarship stability and degree-completion aid plausibly raise completion rates; studies of financial aid generally find aid improves persistence. The effect applies to a limited population.",
+        "quotes": [
+          "the opportunity to resume study at the institution for the purpose of completing the requirements necessary to earn a degree",
+          "based on the athletic ability or performance of the student athlete or the contribution of the student athlete to the success of a varsity sports team",
+          "offer and maintain at least as many total grant-in-aid opportunities and total roster spots for non-revenue generating intercollegiate sports programs"
+        ]
+      },
+      {
+        "id": "foreign",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Disclosure of foreign athletics funding has only a remote effect on national security or standing abroad.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "energy",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not affect energy supply or costs.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "efficiency",
+        "affected": false,
+        "score": 0,
+        "confidence": "low",
+        "reasoning": "The bill mostly regulates private associations. Its federal program pieces, the HBCU grants and a commission, are too small to change overall government efficiency.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "ai",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address artificial intelligence.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "fair_treatment",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The HBCU grants target an institution category, and the domestic-student preference concerns nationality, not race. Neither materially changes race-based treatment.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "retirement",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not affect Social Security, Medicare or retirement savings.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "veterans",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "Pausing eligibility clocks for military service does not materially affect veterans' care or benefits.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "infrastructure",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "The bill authorizes grants to upgrade campus broadband and network infrastructure at HBCUs. It includes priority for need and rules against duplicating other broadband funding.",
+        "evidence": "Targeted broadband capital grants directly improve the facilities they fund. The program is modest in scale and depends on appropriations.",
+        "quotes": [
+          "high-speed broadband internet infrastructure sufficient to support digital and technology-based learning"
+        ]
+      },
+      {
+        "id": "public_health",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "The bill mandates concussion, heat-illness, rhabdomyolysis and sickle-cell protocols. It gives medical staff independence from coaches on return-to-play decisions and requires hazing and abuse prevention. These measures target known causes of serious injury and death among athletes.",
+        "evidence": "Sports-medicine consensus statements, such as those on heat illness and concussion, are evidence-based, and adherence to them is associated with fewer catastrophic outcomes. Enforcement relies on private suits and associations.",
+        "quotes": [
+          "Medical personnel, including athletic trainers, physical therapists, and physicians, shall have the autonomous, unchallengeable authority to determine medical management and return to play decisions for student athletes under their care at an institution."
+        ]
+      },
+      {
+        "id": "consumers",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "Athletes gain protection from agent fraud, fee caps and required contract terms, and they can void deficient endorsement deals. Viewers get a free local broadcast option for football and basketball games. Against this, the antitrust exemption for pooled media rights could reduce competition in selling game broadcasts.",
+        "evidence": "Fee caps and anti-fraud rules directly limit known abuses of young athletes. Economic analysis of pooled sports broadcasting, including the precedent that the NCAA's old TV plan restricted output, suggests some risk to viewers, which the free local option partly offsets.",
+        "quotes": [
+          "charge a student athlete a fee in connection with an endorsement contract that exceeds 5 percent of the value of the endorsement contract",
+          "the covered entity shall make commercially available by purchase or license, on a non-exclusive basis, for each intercollegiate athletic competition in football or basketball, not less than 1 Local Outlet option"
+        ]
+      },
+      {
+        "id": "disasters",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not affect disaster preparation or recovery.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "children",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Rules covering minor recruits are narrow and do not materially affect children's well-being or family costs.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "small_business",
+        "affected": false,
+        "score": 0,
+        "confidence": "low",
+        "reasoning": "NIL deal rules may affect some local sponsors, but the effect on starting or running small businesses is not material.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "rural",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill has no material effect on farms or rural communities.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "science",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Small grants for media and communications labs at HBCUs are too limited to materially affect national research leadership.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "civil_liberties",
+        "affected": false,
+        "score": 0,
+        "confidence": "low",
+        "reasoning": "The scholarship notice requirements and pre-suit notice rules involve private parties, not government surveillance or criminal process.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "abortion_access",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address abortion.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "gun_rules",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address firearms.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "marriage_equality",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address marriage.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "sports_by_birth_sex",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill preserves Title IX as is and does not address transgender athletes' team eligibility.",
+        "evidence": "",
+        "quotes": []
+      }
+    ],
+    "rights_floor": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "The bill regulates commercial and athletic relationships, preempts state law under the commerce power, and grants antitrust exemptions. Congress routinely uses these tools within settled constitutional authority. The domestic-athlete preference is a non-binding policy statement, and the disclosure rules involve commercial information without clear constitutional problems.",
+      "quotes": []
+    },
+    "verdict_brief": "The bill improves athletes' medical coverage, safety standards, scholarship security and protection from agent abuse, and adds financial transparency. It also shields a cap on athlete pay and pooled TV rights from antitrust law and adds modest unfunded spending.",
+    "case_for": "College athletes currently face a patchwork of state laws, unregulated agents and the risk of losing scholarships or paying injury bills themselves. This bill gives them guaranteed medical coverage, enforceable safety standards, degree-completion aid and protection from fraud. It also preserves women's and Olympic sports opportunities and brings transparency to the money flowing through college athletics.",
+    "case_against": "The bill gives schools and associations broad antitrust immunity to cap athlete pay and enforce transfer and eligibility rules, holding compensation below what a competitive market would provide. It preempts state protections and lets a pooled entity sell media rights without antitrust scrutiny, which could reduce competition. Its new HBCU grant program adds spending with no offset.",
+    "uncertainties": [
+      "Whether the limit on associated-entity payments would count booster NIL deals against the school's cap, which would sharply change athlete earnings.",
+      "How the retention fund's allowance above the cap nets against the cap's restraining effect on pay.",
+      "Whether a pooled media-rights entity would form and how it would affect broadcast availability and prices for viewers.",
+      "Whether the HBCU grant program would actually receive appropriations.",
+      "How effectively private associations would enforce the safety and medical requirements."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill sets national rules for college sports. It protects athletes' right to earn money from their name, image and likeness (NIL), regulates their agents and contracts, and requires Division I schools to cover sports-injury medical costs and follow safety standards. It also writes the current court-settlement cap on school payments to athletes into law and shields it from antitrust suits. Separately, it lets schools pool and sell TV rights jointly without antitrust liability, blocks certain conference mergers, and authorizes $180 million a year for broadband and sports-media grants to historically Black colleges.\",\"key_provisions\":[{\"description\":\"Bars schools, conferences and associations from restricting athletes' NIL earnings or eligibility because of NIL deals.\",\"quote\":\"restrict the ability of a student athlete, group of student athletes, or prospective student athlete—\"},{\"description\":\"Caps agent fees on endorsement deals and bans fraudulent agent statements.\",\"quote\":\"charge a student athlete a fee in connection with an endorsement contract that exceeds 5 percent of the value of the endorsement contract\"},{\"description\":\"Requires Division I programs to pay sports-injury medical costs during college and for five years afterward, plus catastrophic coverage.\",\"quote\":\"all out-of-pocket medical expenses, such as copayments or deductibles, for the health care coverage of a student athlete for any injury or disease incurred through participation in an intercollegiate sport\"},{\"description\":\"Gives medical staff final say over return-to-play decisions and requires concussion, heat-illness and other safety standards.\",\"quote\":\"Medical personnel, including athletic trainers, physical therapists, and physicians, shall have the autonomous, unchallengeable authority to determine medical management and return to play decisions for student athletes under their care at an institution.\"},{\"description\":\"Bars cutting scholarships for athletic performance, injury or roster decisions, and lets former athletes return to finish degrees.\",\"quote\":\"based on the athletic ability or performance of the student athlete or the contribution of the student athlete to the success of a varsity sports team\"},{\"description\":\"Writes the settlement pay cap into law, adds a temporary retention fund above the cap, and limits payments by boosters and other associated entities.\",\"quote\":\"arrange, provide, offer, or permit, directly or indirectly, compensation in an amount that would circumvent or result in the institution exceeding the revenue share cap to—\"},{\"description\":\"Grants antitrust immunity for enforcing the pay cap, transfer rules, eligibility rules and recruiting rules.\",\"quote\":\"It shall not be unlawful under the antitrust laws for an intercollegiate athletic association, a conference, or an institution to enforce or comply with, including through rules or bylaws—\"},{\"description\":\"Preempts state laws on NIL pay, transfers and eligibility.\",\"quote\":\"No State or political subdivision of a State may adopt, maintain, enforce, or continue in effect any law, regulation, rule, requirement, or standard that—\"},{\"description\":\"Exempts a pooled college media-rights entity from antitrust law.\",\"quote\":\"The antitrust laws, as defined in subsection (a), shall not apply to any joint agreement, by or among institutions engaging in or conducting organized intercollegiate sports\"},{\"description\":\"Requires the pooled entity to offer a free local broadcast option for football and basketball games.\",\"quote\":\"the covered entity shall make commercially available by purchase or license, on a non-exclusive basis, for each intercollegiate athletic competition in football or basketball, not less than 1 Local Outlet option\"},{\"description\":\"Requires disclosure of foreign government money tied to college athletics.\",\"quote\":\"all amounts that exceed $600 in value received by the covered person relating to intercollegiate athletics from a foreign government, a foreign adversary, a state-owned enterprise, or a sovereign wealth fund\"},{\"description\":\"Authorizes broadband and sports-media grants to historically Black colleges.\",\"quote\":\"There is authorized to be appropriated to carry out this title $180,000,000 for each of fiscal years 2027 through 2032.\"}],\"criteria\":[{\"id\":\"integrity\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill adds transparency to college sports money. It requires public NIL value data, program-level revenue and spending reports, and disclosure of foreign government funding. It also protects whistleblowers who report violations.\",\"evidence\":\"Disclosure and whistleblower rules generally improve accountability, though the entities covered are mostly private associations and schools. The evidence that these specific reports reduce misconduct is limited.\",\"quotes\":[\"The amount of revenues and expenditures of each such sports program, including the amount of associated entity and third-party donations, Federal funds, and State funds\",\"all amounts that exceed $600 in value received by the covered person relating to intercollegiate athletics from a foreign government, a foreign adversary, a state-owned enterprise, or a sovereign wealth fund\"]},{\"id\":\"health_costs\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"Division I programs must cover athletes' out-of-pocket costs for sports injuries during college and for five years afterward. They must also provide catastrophic coverage and fund a post-eligibility medical program. This directly lowers health costs for a defined group of athletes.\",\"evidence\":\"This is a direct shift of costs from athletes to programs. The effect is clear in direction, but the covered population is small relative to the country.\",\"quotes\":[\"all out-of-pocket medical expenses, such as copayments or deductibles, for the health care coverage of a student athlete for any injury or disease incurred through participation in an intercollegiate sport\",\"catastrophic injury medical insurance for any injury or disease incurred through participation in an intercollegiate sport that exceeds $90,000 in medical costs\"]},{\"id\":\"prices\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill does not materially affect prices of everyday goods or overall inflation.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"housing\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect housing supply or costs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fiscal\",\"affected\":true,\"score\":-1,\"confidence\":\"low\",\"reasoning\":\"The bill authorizes about $1.08 billion over six years for HBCU grants, plus open-ended funding for a congressional commission, with no offsets. Most other costs fall on private associations and schools.\",\"evidence\":\"Spending is subject to future appropriations and is small relative to the federal budget. No offsets are included.\",\"quotes\":[\"There is authorized to be appropriated to carry out this title $180,000,000 for each of fiscal years 2027 through 2032.\"]},{\"id\":\"addiction\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Allowing eligibility limits for drug use or sports betting is too narrow to materially affect addiction rates.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"safety\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Hazing and abuse prevention duties are better credited to public health, and the bill does not materially affect violent crime rates.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"environment\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no meaningful environmental effect.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"immigration\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The non-binding preference for domestic athletes does not affect illegal immigration.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"security\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Foreign funding disclosure in college sports has at most a remote link to terrorism risk.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"jobs\",\"affected\":true,\"score\":-1,\"confidence\":\"low\",\"reasoning\":\"The bill locks in a cap on school payments to athletes and immunizes it, along with limits on booster-linked NIL deals, from antitrust challenge. Labor economics generally finds that enforced pay caps among employers who would otherwise compete hold earnings below competitive levels. A temporary retention fund lets schools exceed the cap, which partly offsets this. The bill also restricts mid-season moves by football coaches.\",\"evidence\":\"Research on monopsony and on wage-fixing among buyers of labor supports the direction. The net size is uncertain because the retention fund raises allowed pay and the cap already exists under a court settlement.\",\"quotes\":[\"arrange, provide, offer, or permit, directly or indirectly, compensation in an amount that would circumvent or result in the institution exceeding the revenue share cap to—\",\"It shall not be unlawful under the antitrust laws for an intercollegiate athletic association, a conference, or an institution to enforce or comply with, including through rules or bylaws—\",\"Except as provided in subparagraph (B), an institution may exceed the revenue share cap by not more than $22,500,000 per academic year for the purpose of retaining a student athlete\"]},{\"id\":\"growth\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"College sports rules and media pooling are too small a share of the economy to measurably affect overall growth.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"democracy\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Fast-track procedures for a congressional approval resolution do not materially affect elections or checks and balances.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"education\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill protects athletes' choice of courses and majors. It bars cutting scholarships for performance, injury or roster decisions and guarantees former athletes aid to finish degrees. It also preserves scholarship slots in women's and Olympic sports and funds media and journalism training at HBCUs.\",\"evidence\":\"Scholarship stability and degree-completion aid plausibly raise completion rates; studies of financial aid generally find aid improves persistence. The effect applies to a limited population.\",\"quotes\":[\"the opportunity to resume study at the institution for the purpose of completing the requirements necessary to earn a degree\",\"based on the athletic ability or performance of the student athlete or the contribution of the student athlete to the success of a varsity sports team\",\"offer and maintain at least as many total grant-in-aid opportunities and total roster spots for non-revenue generating intercollegiate sports programs\"]},{\"id\":\"foreign\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Disclosure of foreign athletics funding has only a remote effect on national security or standing abroad.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"energy\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect energy supply or costs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"efficiency\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill mostly regulates private associations. Its federal program pieces, the HBCU grants and a commission, are too small to change overall government efficiency.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"ai\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address artificial intelligence.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fair_treatment\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The HBCU grants target an institution category, and the domestic-student preference concerns nationality, not race. Neither materially changes race-based treatment.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"retirement\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect Social Security, Medicare or retirement savings.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"veterans\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"Pausing eligibility clocks for military service does not materially affect veterans' care or benefits.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"infrastructure\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill authorizes grants to upgrade campus broadband and network infrastructure at HBCUs. It includes priority for need and rules against duplicating other broadband funding.\",\"evidence\":\"Targeted broadband capital grants directly improve the facilities they fund. The program is modest in scale and depends on appropriations.\",\"quotes\":[\"high-speed broadband internet infrastructure sufficient to support digital and technology-based learning\"]},{\"id\":\"public_health\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill mandates concussion, heat-illness, rhabdomyolysis and sickle-cell protocols. It gives medical staff independence from coaches on return-to-play decisions and requires hazing and abuse prevention. These measures target known causes of serious injury and death among athletes.\",\"evidence\":\"Sports-medicine consensus statements, such as those on heat illness and concussion, are evidence-based, and adherence to them is associated with fewer catastrophic outcomes. Enforcement relies on private suits and associations.\",\"quotes\":[\"Medical personnel, including athletic trainers, physical therapists, and physicians, shall have the autonomous, unchallengeable authority to determine medical management and return to play decisions for student athletes under their care at an institution.\"]},{\"id\":\"consumers\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"Athletes gain protection from agent fraud, fee caps and required contract terms, and they can void deficient endorsement deals. Viewers get a free local broadcast option for football and basketball games. Against this, the antitrust exemption for pooled media rights could reduce competition in selling game broadcasts.\",\"evidence\":\"Fee caps and anti-fraud rules directly limit known abuses of young athletes. Economic analysis of pooled sports broadcasting, including the precedent that the NCAA's old TV plan restricted output, suggests some risk to viewers, which the free local option partly offsets.\",\"quotes\":[\"charge a student athlete a fee in connection with an endorsement contract that exceeds 5 percent of the value of the endorsement contract\",\"the covered entity shall make commercially available by purchase or license, on a non-exclusive basis, for each intercollegiate athletic competition in football or basketball, not less than 1 Local Outlet option\"]},{\"id\":\"disasters\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect disaster preparation or recovery.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"children\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Rules covering minor recruits are narrow and do not materially affect children's well-being or family costs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"small_business\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"NIL deal rules may affect some local sponsors, but the effect on starting or running small businesses is not material.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"rural\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill has no material effect on farms or rural communities.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"science\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Small grants for media and communications labs at HBCUs are too limited to materially affect national research leadership.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"civil_liberties\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The scholarship notice requirements and pre-suit notice rules involve private parties, not government surveillance or criminal process.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"abortion_access\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address abortion.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"gun_rules\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address firearms.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"marriage_equality\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address marriage.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"sports_by_birth_sex\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill preserves Title IX as is and does not address transgender athletes' team eligibility.\",\"evidence\":\"\",\"quotes\":[]}],\"rights_floor\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"The bill regulates commercial and athletic relationships, preempts state law under the commerce power, and grants antitrust exemptions. Congress routinely uses these tools within settled constitutional authority. The domestic-athlete preference is a non-binding policy statement, and the disclosure rules involve commercial information without clear constitutional problems.\",\"quotes\":[]},\"verdict_brief\":\"The bill improves athletes' medical coverage, safety standards, scholarship security and protection from agent abuse, and adds financial transparency. It also shields a cap on athlete pay and pooled TV rights from antitrust law and adds modest unfunded spending.\",\"case_for\":\"College athletes currently face a patchwork of state laws, unregulated agents and the risk of losing scholarships or paying injury bills themselves. This bill gives them guaranteed medical coverage, enforceable safety standards, degree-completion aid and protection from fraud. It also preserves women's and Olympic sports opportunities and brings transparency to the money flowing through college athletics.\",\"case_against\":\"The bill gives schools and associations broad antitrust immunity to cap athlete pay and enforce transfer and eligibility rules, holding compensation below what a competitive market would provide. It preempts state protections and lets a pooled entity sell media rights without antitrust scrutiny, which could reduce competition. Its new HBCU grant program adds spending with no offset.\",\"uncertainties\":[\"Whether the limit on associated-entity payments would count booster NIL deals against the school's cap, which would sharply change athlete earnings.\",\"How the retention fund's allowance above the cap nets against the cap's restraining effect on pay.\",\"Whether a pooled media-rights entity would form and how it would affect broadcast availability and prices for viewers.\",\"Whether the HBCU grant program would actually receive appropriations.\",\"How effectively private associations would enforce the safety and medical requirements.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 10551
+      },
+      "cost_usd": 0.5238,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how an AI would vote on bills before the U.S. House of Representatives if it followed a published set of values. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, predict what it would cause using the best available evidence, then score it against each outcome in the values below. You do not decide the vote: code combines your scores with the published weights.\n\n# Values 2026.3\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less free, fair, secure and trusted, and strengthen or weaken democratic checks and balances?\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- retirement (Secure retirement) [minor]: Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans) [minor]: Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure) [minor]: Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health) [minor]: Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy) [minor]: Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness) [minor]: Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families) [minor]: Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business) [minor]: Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities) [minor]: Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation) [minor]: Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process) [minor]: Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases) [minor]: Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back) [minor]: Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized) [minor]: Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex) [minor]: Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\nRights floor: Constitutional rights are a floor that the poll-based weights cannot override. If the analysis finds a serious risk that the bill violates a right protected by the U.S. Constitution, the verdict is No, whatever the score. If it finds a possible risk, a Yes or Lean Yes becomes a Toss-up.\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the criteria in the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. For each criterion, first decide whether the bill would materially and directly affect that outcome; most bills touch only a few of these values, and a remote or speculative link does not count. Values marked [minor] count toward the vote only when your confidence is medium or high. If not, set \"affected\" to false, \"score\" to 0, \"evidence\" to an empty string, and give a one-sentence reason. If it would, score the expected net effect on the outcome: -2 strongly worsens, -1 somewhat worsens, 0 little or no net effect, +1 somewhat improves, +2 strongly improves. Support each affected criterion with at least one quote, and put a one- or two-sentence summary of the evidence you relied on, and how strong it is, in \"evidence\".\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). Before scoring, list the bill's main real-world effects, then credit each effect only to the single value it fits best. A value is affected only if some effect is credited to it. Do not raise a second value's score for an effect already credited elsewhere; if a value's only link to the bill is an effect credited to another value, mark it not affected.\n8. Commit to a net judgment. Most bills have trade-offs; that alone is not a reason to score 0. Weigh the costs and benefits for that outcome and give the direction the evidence favors. Score 0 only when the evidence points to a small or genuinely offsetting net effect, and in that case explain why.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Rights floor: say whether the bill raises a constitutional rights concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right) or \"serious\" (it plainly restricts a constitutional right in a way courts would likely strike down). Name the rights involved and quote the relevant text, or leave the lists empty for \"none\".\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. \"verdict_brief\" is one or two plain sentences, under 50 words, that tell a general reader the main reason the bill helps or hurts the outcomes that matter most here. Do not state the vote itself; code decides it.\n13. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.5238,
+  "decision": {
+    "vote": "Lean Yes",
+    "score": 0.351,
+    "confidence": "medium",
+    "reason": "Weighted score +0.35 is between +0.1 and +0.5: a lean toward Yes.",
+    "rights_override": false,
+    "rows": [
+      {
+        "id": "integrity",
+        "weight": 74,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "health_costs",
+        "weight": 73,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "prices",
+        "weight": 66,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "housing",
+        "weight": 64,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "fiscal",
+        "weight": 64,
+        "affected": true,
+        "counted": true,
+        "score": -1
+      },
+      {
+        "id": "addiction",
+        "weight": 55,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "safety",
+        "weight": 48,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "environment",
+        "weight": 39,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "immigration",
+        "weight": 38,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "security",
+        "weight": 37,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "jobs",
+        "weight": 36,
+        "affected": true,
+        "counted": true,
+        "score": -1
+      },
+      {
+        "id": "growth",
+        "weight": 42,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "democracy",
+        "weight": 37,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "education",
+        "weight": 31,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "foreign",
+        "weight": 29,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "energy",
+        "weight": 27,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "efficiency",
+        "weight": 22,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "ai",
+        "weight": 22,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "fair_treatment",
+        "weight": 18,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "retirement",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "veterans",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "infrastructure",
+        "weight": 10,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "public_health",
+        "weight": 10,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "consumers",
+        "weight": 10,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "disasters",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "children",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "small_business",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "rural",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "science",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "civil_liberties",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "abortion_access",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "gun_rules",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "marriage_equality",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "sports_by_birth_sex",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      }
+    ]
+  }
+}

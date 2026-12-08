@@ -12,8 +12,393 @@
   "text_chars": 16675,
   "analyzed_at": "2026-12-08T12:04:43+00:00",
   "preliminary": true,
-  "status": "held",
-  "analysis": null,
+  "status": "published",
+  "analysis": {
+    "summary": "The bill combines two unrelated policies. First, it bars Members of Congress, their spouses and dependent children from buying individual stocks and similar securities, requires 7 to 14 days of public notice before selling them, and sets fees and forced sales for violations. Second, it requires voters in federal elections to show a specific photo ID to vote in person, and to include an ID copy, a notarization, or Social Security digits plus an affidavit with mail ballots. Military voters and some elderly or disabled voters are exempt from the mail rule.",
+    "key_provisions": [
+      {
+        "description": "Bans new purchases of individual stocks and similar securities by Members of Congress, spouses and dependent children. Diversified funds, small businesses and qualifying independent trusts are excluded, and existing holdings may be kept.",
+        "quote": "as described in subsection (c), no covered individual may"
+      },
+      {
+        "description": "Requires a public notice 7 to 14 days before any sale of a covered investment.",
+        "quote": "sell a covered investment, unless a notice of intent"
+      },
+      {
+        "description": "Allows a spouse or child to trade if the trading is part of their job and the securities are not owned by a covered individual.",
+        "quote": "is performed as a function of the primary occupation"
+      },
+      {
+        "description": "Sets a penalty fee of at least $2,000 or 10% of the transaction, plus any net gain, to be paid by the Member.",
+        "quote": "$2,000 or ten percent of the value of the"
+      },
+      {
+        "description": "Bars paying fees with office or campaign funds and allows referral of former Members to the Justice Department for unpaid fees.",
+        "quote": "the authority to refer a former Member of Congress to"
+      },
+      {
+        "description": "Requires a valid physical photo ID to receive a ballot in person in federal elections.",
+        "quote": "presents to the official a valid physical photo"
+      },
+      {
+        "description": "Voters without ID may cast a provisional ballot, but it counts only if they show ID within 3 days or sign a religious-objection affidavit.",
+        "quote": "not later than 3 days after casting the"
+      },
+      {
+        "description": "Mail ballots are rejected unless they include an ID copy, Social Security digits plus an affidavit, or a notarization.",
+        "quote": "local election official may not accept any ballot"
+      },
+      {
+        "description": "Limits acceptable ID to state driver's licenses or ID cards with an expiration date, U.S. passports, military or VA IDs, and Tribal IDs with an expiration date.",
+        "quote": "that includes a photo of the individual and an"
+      },
+      {
+        "description": "The ID requirement takes effect 90 days after enactment.",
+        "quote": "that is 90 days after the date of the enactment of this"
+      }
+    ],
+    "criteria": [
+      {
+        "id": "integrity",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "Banning new individual stock purchases by lawmakers and their families, with public advance notice of sales and fees that take back gains, reduces conflicts of interest between official duties and personal finances. Several limits weaken the effect: existing holdings can be kept, enforcement is left to congressional ethics offices, and there is a job-based exception for spouses.",
+        "evidence": "Studies of whether congressional trades beat the market are mixed. Still, ownership of individual stocks creates clear conflicts of interest, and ethics analysts widely regard purchase bans and disclosure as reducing them. The design is moderate rather than a full divestment requirement.",
+        "quotes": [
+          "as described in subsection (c), no covered individual may",
+          "sell a covered investment, unless a notice of intent",
+          "may not pay any of the fees under this section by"
+        ]
+      },
+      {
+        "id": "health_costs",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address health care costs or coverage.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "prices",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no meaningful effect on consumer prices.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "housing",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not affect housing supply or costs.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "fiscal",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Penalty fees go to the Treasury but would be trivial, and the bill authorizes no new federal spending.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "addiction",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address drug addiction.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "safety",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address violent crime.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "environment",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no environmental provisions.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "immigration",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The listed IDs do not verify citizenship, so there is no direct effect on illegal immigration.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "security",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address terrorism.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "jobs",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no material effect on employment or wages.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "growth",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "Restricting trading by a few hundred households has no meaningful effect on the economy.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "democracy",
+        "affected": true,
+        "score": -1,
+        "confidence": "medium",
+        "reasoning": "The bill imposes one of the strictest voter ID regimes in the country on all federal elections. For in-person voters, it offers no hardship or reasonable-impediment affidavit (only a religious one), gives a 3-day window to fix a missing ID, and accepts a narrow list of IDs. Mail ballots must include an ID copy, Social Security digits plus an affidavit, or a notarization, which would likely raise rejection rates. In-person impersonation, the fraud that photo ID prevents, is extremely rare, so the security gain is small. Supporters argue the rules could raise public confidence in elections.",
+        "evidence": "Most large studies find that typical voter ID laws have small or undetectable effects on overall turnout, and that documented impersonation fraud is very rare. When one state added ID-number requirements for mail ballots, rejection rates rose sharply in the next election. This bill's mail and cure rules are stricter than most state laws, which raises the risk that valid ballots go uncounted.",
+        "quotes": [
+          "presents to the official a valid physical photo",
+          "not later than 3 days after casting the",
+          "local election official may not accept any ballot"
+        ]
+      },
+      {
+        "id": "education",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address education.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "foreign",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address foreign affairs.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "energy",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not affect energy.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "efficiency",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The new administrative duties fall mainly on states and congressional offices rather than on federal programs.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "ai",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address artificial intelligence.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "fair_treatment",
+        "affected": true,
+        "score": 0,
+        "confidence": "low",
+        "reasoning": "Surveys show that Black and Hispanic citizens are somewhat less likely to hold the listed IDs, so the burden falls unevenly. However, the stronger turnout studies generally find no significant differential effect of ID laws by race, so the expected net effect on unequal treatment is small and uncertain.",
+        "evidence": "Research is genuinely divided: one prominent study finding racial turnout gaps from ID laws was later challenged on data grounds, and large panel studies find little differential effect. Confidence is low.",
+        "quotes": [
+          "does not possess the identification required under subparagraph (A)"
+        ]
+      },
+      {
+        "id": "retirement",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not affect retirement programs.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "veterans",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "Veterans' IDs are accepted and the bill does not change veterans' services.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "infrastructure",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not affect infrastructure.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "public_health",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not affect public health.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "consumers",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address consumer protection.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "disasters",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address disaster readiness.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "children",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not materially affect children's well-being.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "small_business",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Small business interests are excluded from the trading ban, so there is no material effect.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "rural",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Any added burden on rural voters is already counted under elections.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "science",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not affect research or innovation.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "civil_liberties",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Privacy concerns from mailing ID copies or Social Security digits are minor, and the voting effects are counted under elections.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "abortion_access",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address abortion.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "gun_rules",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address firearms.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "marriage_equality",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address marriage.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "sports_by_birth_sex",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address athletics.",
+        "evidence": "",
+        "quotes": []
+      }
+    ],
+    "rights_floor": {
+      "concern": "possible",
+      "rights_involved": [
+        "Right to vote (Fourteenth Amendment equal protection)",
+        "Twenty-Fourth Amendment bar on poll taxes",
+        "Elections Clause limits on federal power over voter qualifications"
+      ],
+      "reasoning": "The Supreme Court upheld a state photo ID law in 2008, but that law offered free IDs and an indigency affidavit. This bill does not require free IDs, and for in-person voters it allows only a religious-objection affidavit. Mail voters may need to pay for a notarization unless they can copy an ID or sign the inability affidavit. Litigants could reasonably argue these costs and the lack of a hardship exception unduly burden the right to vote or amount to a cost on voting. There are also federalism questions about Congress setting what effectively works as an eligibility condition. Courts have generally upheld ID laws, so the risk is possible rather than serious.",
+      "quotes": [
+        "presents to the official a valid physical photo",
+        "does not possess the identification required under subparagraph (A)",
+        "local election official may not accept any ballot"
+      ]
+    },
+    "verdict_brief": "The congressional stock-purchase ban meaningfully reduces conflicts of interest, but the bill pairs it with a strict national voter ID mandate whose mail-ballot and cure rules risk rejecting valid ballots while stopping very little fraud.",
+    "case_for": "Lawmakers who write laws and receive confidential briefings should not be buying individual stocks, and this bill bans such purchases for them and their families, with real fees and disgorgement of gains. A uniform photo ID rule for federal elections is popular, matches what many states already do, and includes provisional ballots, free copying access, and exemptions for military and disabled voters.",
+    "case_against": "The trading ban leaves existing stock portfolios in place and is policed by congressional ethics offices rather than an independent enforcer. The voter ID provisions are stricter than most state laws: no hardship affidavit for in-person voters, only 3 days to fix a missing ID, and notarization or ID copies for mail ballots. Together these would likely disqualify some eligible voters to prevent a type of fraud that rarely occurs, and pairing them with an ethics bill bundles unrelated policies.",
+    "uncertainties": [
+      "How strictly congressional ethics offices would enforce the fees and forced sales.",
+      "How many mail ballots would be rejected under the new ID requirements and how many voters would cure them.",
+      "Whether courts would uphold a federal ID mandate that lacks free IDs or a hardship affidavit.",
+      "Whether states could implement the requirements within 90 days."
+    ]
+  },
   "attempts": [
     {
       "model": "claude-opus-5-5",
@@ -37,12 +422,264 @@
         "output_tokens": 9312
       },
       "cost_usd": 0.1914,
-      "errors": [
-        "Quote not found in the bill text: 'does not possess the identification required under subparagraph (A)'",
-        "Quote not found in the bill text: 'does not possess the identification required under subparagraph (A)'"
-      ]
+      "errors": []
     }
   ],
   "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how an AI would vote on bills before the U.S. House of Representatives if it followed a published set of values. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, predict what it would cause using the best available evidence, then score it against each outcome in the values below. You do not decide the vote: code combines your scores with the published weights.\n\n# Values 2026.3\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less free, fair, secure and trusted, and strengthen or weaken democratic checks and balances?\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- retirement (Secure retirement) [minor]: Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans) [minor]: Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure) [minor]: Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health) [minor]: Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy) [minor]: Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness) [minor]: Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families) [minor]: Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business) [minor]: Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities) [minor]: Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation) [minor]: Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process) [minor]: Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases) [minor]: Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back) [minor]: Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized) [minor]: Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex) [minor]: Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\nRights floor: Constitutional rights are a floor that the poll-based weights cannot override. If the analysis finds a serious risk that the bill violates a right protected by the U.S. Constitution, the verdict is No, whatever the score. If it finds a possible risk, a Yes or Lean Yes becomes a Toss-up.\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the criteria in the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. For each criterion, first decide whether the bill would materially and directly affect that outcome; most bills touch only a few of these values, and a remote or speculative link does not count. Values marked [minor] count toward the vote only when your confidence is medium or high. If not, set \"affected\" to false, \"score\" to 0, \"evidence\" to an empty string, and give a one-sentence reason. If it would, score the expected net effect on the outcome: -2 strongly worsens, -1 somewhat worsens, 0 little or no net effect, +1 somewhat improves, +2 strongly improves. Support each affected criterion with at least one quote, and put a one- or two-sentence summary of the evidence you relied on, and how strong it is, in \"evidence\".\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). Before scoring, list the bill's main real-world effects, then credit each effect only to the single value it fits best. A value is affected only if some effect is credited to it. Do not raise a second value's score for an effect already credited elsewhere; if a value's only link to the bill is an effect credited to another value, mark it not affected.\n8. Commit to a net judgment. Most bills have trade-offs; that alone is not a reason to score 0. Weigh the costs and benefits for that outcome and give the direction the evidence favors. Score 0 only when the evidence points to a small or genuinely offsetting net effect, and in that case explain why.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Rights floor: say whether the bill raises a constitutional rights concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right) or \"serious\" (it plainly restricts a constitutional right in a way courts would likely strike down). Name the rights involved and quote the relevant text, or leave the lists empty for \"none\".\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. \"verdict_brief\" is one or two plain sentences, under 50 words, that tell a general reader the main reason the bill helps or hurts the outcomes that matter most here. Do not state the vote itself; code decides it.\n13. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
-  "cost_usd": 0.4222
+  "cost_usd": 0.4222,
+  "decision": {
+    "vote": "Toss-up",
+    "score": 0.287,
+    "confidence": "low",
+    "reason": "Weighted score +0.29 is between +0.1 and +0.5: a lean toward Yes. Lowered to Toss-up by the rights floor: possible constitutional rights concern.",
+    "rights_override": true,
+    "rows": [
+      {
+        "id": "integrity",
+        "weight": 74,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "health_costs",
+        "weight": 73,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "prices",
+        "weight": 66,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "housing",
+        "weight": 64,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "fiscal",
+        "weight": 64,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "addiction",
+        "weight": 55,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "safety",
+        "weight": 48,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "environment",
+        "weight": 39,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "immigration",
+        "weight": 38,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "security",
+        "weight": 37,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "jobs",
+        "weight": 36,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "growth",
+        "weight": 42,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "democracy",
+        "weight": 37,
+        "affected": true,
+        "counted": true,
+        "score": -1
+      },
+      {
+        "id": "education",
+        "weight": 31,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "foreign",
+        "weight": 29,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "energy",
+        "weight": 27,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "efficiency",
+        "weight": 22,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "ai",
+        "weight": 22,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "fair_treatment",
+        "weight": 18,
+        "affected": true,
+        "counted": true,
+        "score": 0
+      },
+      {
+        "id": "retirement",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "veterans",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "infrastructure",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "public_health",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "consumers",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "disasters",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "children",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "small_business",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "rural",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "science",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "civil_liberties",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "abortion_access",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "gun_rules",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "marriage_equality",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "sports_by_birth_sex",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      }
+    ]
+  },
+  "rechecked": {
+    "date": "2026-12-08",
+    "attempt": 2,
+    "old_errors": [
+      "Quote not found in the bill text: 'does not possess the identification required under subparagraph (A)'",
+      "Quote not found in the bill text: 'does not possess the identification required under subparagraph (A)'"
+    ]
+  }
 }
