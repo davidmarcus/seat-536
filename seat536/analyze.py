@@ -1,4 +1,4 @@
-"""Ask Claude to analyze one bill against the constitution, then check its work."""
+"""Ask Claude to analyze one bill against the published values, then check its work."""
 from __future__ import annotations
 
 import json
@@ -6,20 +6,20 @@ import json
 from . import checks, config
 
 
-def render_system_prompt(constitution: dict) -> str:
+def render_system_prompt(values: dict) -> str:
     template = config.PROMPT_PATH.read_text()
     lines = []
-    for c in constitution["criteria"]:
+    for c in values["criteria"]:
         lines.append(f'- {c["id"]} ({c["name"]}): {c["question"]}')
     return template.format(
-        version=constitution["version"],
+        version=values["version"],
         criteria="\n".join(lines),
-        rights_floor=constitution["rights_floor"]["rule"],
+        rights_floor=values["rights_floor"]["rule"],
     )
 
 
-def output_schema(constitution: dict) -> dict:
-    ids = [c["id"] for c in constitution["criteria"]]
+def output_schema(values: dict) -> dict:
+    ids = [c["id"] for c in values["criteria"]]
     str_list = {"type": "array", "items": {"type": "string"}}
     return {
         "type": "object",
@@ -44,9 +44,10 @@ def output_schema(constitution: dict) -> dict:
                         "score": {"type": "integer", "enum": [-2, -1, 0, 1, 2]},
                         "confidence": {"type": "string", "enum": ["low", "medium", "high"]},
                         "reasoning": {"type": "string"},
+                        "evidence": {"type": "string"},
                         "quotes": str_list,
                     },
-                    "required": ["id", "affected", "score", "confidence", "reasoning", "quotes"],
+                    "required": ["id", "affected", "score", "confidence", "reasoning", "evidence", "quotes"],
                     "additionalProperties": False,
                 },
             },
@@ -61,11 +62,12 @@ def output_schema(constitution: dict) -> dict:
                 "required": ["concern", "rights_involved", "reasoning", "quotes"],
                 "additionalProperties": False,
             },
+            "verdict_brief": {"type": "string"},
             "case_for": {"type": "string"},
             "case_against": {"type": "string"},
             "uncertainties": str_list,
         },
-        "required": ["summary", "key_provisions", "criteria", "rights_floor",
+        "required": ["summary", "key_provisions", "criteria", "rights_floor", "verdict_brief",
                      "case_for", "case_against", "uncertainties"],
         "additionalProperties": False,
     }
@@ -77,7 +79,7 @@ def user_content(legis_num: str, title: str, bill_text: str, feedback: list[str]
         "text": (
             f"Bill: {legis_num}\nOfficial title: {title}\n\n"
             f"<bill_text>\n{bill_text}\n</bill_text>\n\n"
-            "Analyze this bill following the rules. Score every criterion of the constitution, "
+            "Analyze this bill following the rules. Score every criterion in the values, "
             "each exactly once, in the order listed."
         ),
         # Cached so a retry after a failed check costs far less.
@@ -94,8 +96,8 @@ def user_content(legis_num: str, title: str, bill_text: str, feedback: list[str]
     return blocks
 
 
-def structural_errors(analysis: dict, constitution: dict) -> list[str]:
-    ids = [c["id"] for c in constitution["criteria"]]
+def structural_errors(analysis: dict, values: dict) -> list[str]:
+    ids = [c["id"] for c in values["criteria"]]
     got = [c["id"] for c in analysis.get("criteria", [])]
     errors = []
     if sorted(got) != sorted(ids):
@@ -103,6 +105,10 @@ def structural_errors(analysis: dict, constitution: dict) -> list[str]:
     for c in analysis.get("criteria", []):
         if c["affected"] and not c["quotes"]:
             errors.append(f'Criterion {c["id"]} is marked affected but has no supporting quote.')
+        if c["affected"] and not c.get("evidence", "").strip():
+            errors.append(f'Criterion {c["id"]} is marked affected but does not summarize the evidence.')
+    if len(analysis.get("verdict_brief", "").split()) > 60:
+        errors.append("verdict_brief must be under 50 words.")
     return errors
 
 
@@ -127,11 +133,11 @@ def call_model(client, system: str, schema: dict, content: list[dict]):
         return stream.get_final_message()
 
 
-def analyze_bill(client, constitution: dict, legis_num: str, title: str, bill_text: str,
+def analyze_bill(client, values: dict, legis_num: str, title: str, bill_text: str,
                  member_names: list[str], max_attempts: int = 2) -> dict:
     """Return a record with the analysis, the checks and the cost. Never raises on bad output."""
-    system = render_system_prompt(constitution)
-    schema = output_schema(constitution)
+    system = render_system_prompt(values)
+    schema = output_schema(values)
     attempts = []
     feedback = None
     total_cost = 0.0
@@ -156,7 +162,7 @@ def analyze_bill(client, constitution: dict, legis_num: str, title: str, bill_te
             attempt["errors"] = [f"Output was not valid JSON: {e}"]
             attempts.append(attempt)
             continue
-        errors = structural_errors(analysis, constitution)
+        errors = structural_errors(analysis, values)
         errors += checks.check_quotes(analysis, bill_text)
         errors += checks.check_people(analysis, member_names, title)
         attempt["errors"] = errors

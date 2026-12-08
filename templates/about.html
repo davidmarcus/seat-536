@@ -9,7 +9,7 @@
   <li>Every weekday, a scheduled job reads the House floor schedule from docs.house.gov.</li>
   <li>It picks bills by a fixed rule (below), so no person chooses which bills get covered.</li>
   <li>It downloads the official bill text, removing sponsor and cosponsor names so the analysis can't be swayed by who is behind a bill.</li>
-  <li>{{ model }} scores the bill against each criterion in the <a href="constitution.html">constitution</a>, quoting the bill text, and writes the strongest case for and against.</li>
+  <li>{{ model }} scores the bill against each criterion in the <a href="values.html">values</a>, quoting the bill text, and writes the strongest case for and against.</li>
   <li>Code checks that every quote appears in the bill text and that the analysis names no lawmaker, person or party. If any check fails twice, nothing is published.</li>
   <li>Code, not the model, combines the scores with the published weights into a vote.</li>
 </ol>
@@ -32,5 +32,5 @@
 <p>Found a mistake? <a href="{{ repo_url }}/issues/new?labels=error-report&title=Error+report">Report an error</a>.</p>
 
 <h2>License</h2>
-<p>The code is under the MIT License. The constitution and the published analyses are under Creative Commons Attribution 4.0 (CC BY 4.0). Bill text is a U.S. government work in the public domain.</p>
+<p>The code is under the MIT License. The values and the published analyses are under Creative Commons Attribution 4.0 (CC BY 4.0). Bill text is a U.S. government work in the public domain.</p>
 {% endblock %}

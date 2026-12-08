@@ -4,7 +4,9 @@ from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
-CONSTITUTION_PATH = ROOT / "constitution" / "v1.json"
+VALUES_DIR = ROOT / "values"
+VALUES_VERSION = "2026.2"
+VALUES_PATH = VALUES_DIR / f"{VALUES_VERSION}.json"
 PROMPT_PATH = ROOT / "prompts" / "analyze.md"
 TEMPLATE_DIR = ROOT / "templates"
 SITE_DIR = ROOT / "_site"
