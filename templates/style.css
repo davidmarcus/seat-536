@@ -423,3 +423,12 @@ body[data-voter="compare"] .bill-row > summary { grid-template-columns:minmax(0,
 }
 .ibar-label .vote { width:5.8em; justify-content:center; }
 .shared-line { margin:16px 2px 0; }
+
+/* Hero motif: original line drawing of the Capitol dome */
+.hero { position:relative; }
+.hero > :not(.hero-art) { position:relative; z-index:1; }
+.hero-art { position:absolute; z-index:0; right:-12px; top:34px; width:min(400px, 40%); color:var(--ink); opacity:.13; pointer-events:none; }
+.hero-art svg { display:block; width:100%; height:auto; }
+@media (prefers-color-scheme: dark) { .hero-art { opacity:.16; } }
+@media (max-width:900px) { .hero-art { width:300px; right:-40px; top:20px; opacity:.07; } }
+@media (min-width:901px) { .hero > p, .hero > h1 { max-width:640px; } .hero-art { width:340px; right:-20px; top:40px; } }
