@@ -9,9 +9,9 @@
   <li>Every weekday, a scheduled job reads the House floor schedule from docs.house.gov.</li>
   <li>It picks bills by a fixed rule (below), so no person chooses which bills get covered.</li>
   <li>It downloads the official bill text, removing sponsor and cosponsor names so the analysis can't be swayed by who is behind a bill.</li>
-  <li>{{ model }} scores the bill against each criterion in the <a href="values.html">values</a>, quoting the bill text, and writes the strongest case for and against.</li>
+  <li>Pass 1: {{ model }} reads the bill once and, for every value in the shared <a href="values.html">catalog of values</a>, says whether the bill touches it, which way it moves it, how big the effect is and on what evidence, quoting the bill text. It also writes the strongest case for and against.</li>
   <li>Code checks that every quote appears in the bill text and that the analysis names no lawmaker, person or party. If any check fails twice, nothing is published.</li>
-  <li>Code, not the model, combines the scores with the published weights into a vote.</li>
+  <li>Pass 2: code, not the model, applies each voter's published weights to those effects to get its vote and the bill's impact.</li>
 </ol>
 <p>Verdicts are preliminary: they're issued before the vote, based on the text posted at the time. If the text changes, the analysis is redone and the earlier verdict is noted.</p>
 

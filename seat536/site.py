@@ -7,7 +7,7 @@ import shutil
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import analyze, checks, config, house, identities, scoring
+from . import checks, config, effects, house, identities, scoring
 
 VOTE_CLASS = {"Yes": "yes", "Lean Yes": "lean-yes", "Toss-up": "tossup", "Lean No": "lean-no", "No": "no",
               "Abstain": "tossup"}  # Abstain: verdicts made before values 2026.3
@@ -20,17 +20,77 @@ def _names(rows: list[dict]) -> str:
     return ", ".join(names[:-1]) + " and " + names[-1]
 
 
-def gauge_position(score: float) -> float:
+def gauge_position(score: float, limit: float = 1.0) -> float:
     """Place a score on the gauge, 0-100. The five verdict bands get equal width so their
-    labels line up with them; within a band the position is linear in the score."""
-    edges = [-2.0, scoring.NO_THRESHOLD, -scoring.LEAN_THRESHOLD, scoring.LEAN_THRESHOLD,
-             scoring.YES_THRESHOLD, 2.0]
-    score = max(-2.0, min(2.0, score))
+    labels line up with them; within a band the position is linear in the score. Two-pass
+    verdicts run from -1 to +1; one-pass verdicts (before values 2026.5) from -2 to +2."""
+    edges = [-limit, scoring.NO_THRESHOLD, -scoring.LEAN_THRESHOLD, scoring.LEAN_THRESHOLD,
+             scoring.YES_THRESHOLD, limit]
+    score = max(-limit, min(limit, score))
     for i in range(5):
         lo, hi = edges[i], edges[i + 1]
         if score <= hi or i == 4:
             return round(20 * i + 20 * (score - lo) / (hi - lo), 2)
     return 100.0
+
+
+def impact_label(impact) -> str:
+    if not impact:
+        return "0"
+    txt = f"{impact:+.0f}" if abs(impact) >= 1 else f"{impact:+.1f}"
+    return txt.replace("-", "−")
+
+
+def _effects_text(rows: list[dict]) -> str:
+    helps = [r for r in rows if r["score"] > 0]
+    hurts = [r for r in rows if r["score"] < 0]
+    mixed = [r for r in rows if r["score"] == 0]
+    if not rows:
+        return "The bill doesn't materially affect any of these values."
+    parts = []
+    if helps:
+        parts.append(f"Helps {_names(helps)}.")
+    if hurts:
+        parts.append(f"Hurts {_names(hurts)}.")
+    if mixed:
+        parts.append(f"Mixed effect on {_names(mixed)}.")
+    return " ".join(parts)
+
+
+SIGN = {1: "+", -1: "−", 0: "±"}
+
+
+def brief_two_pass(bill: dict, criteria_by_id: dict) -> dict:
+    """The code-built summary of a two-pass verdict: every number comes from pass 2."""
+    decision = bill["decision"]
+    fx_by_id = {e["id"]: e for e in bill["analysis"].get("effects", [])}
+    counted = [r for r in decision["rows"] if r["counted"]]
+    total = sum(r["mass"] for r in counted)
+    rows = []
+    for r in counted:
+        e = fx_by_id.get(r["id"], {})
+        contribution = r["pull"] / total if total else 0.0
+        rows.append({**r, "name": criteria_by_id.get(r["id"], {"name": r["id"]})["name"],
+                     "label": f'{SIGN[r["score"]]} {r["size"]}',
+                     "contribution": contribution,
+                     "math": (f'{r["size"].capitalize()} effect ({r["points"]} pts) × weight {r["weight"]} = '
+                              f'{SIGN[r["score"]]}{r["mass"]:,} of {total:,} weighted points: '
+                              f'{contribution:+.2f} toward the net direction'),
+                     "evidence": e.get("headline", "")})
+    rows.sort(key=lambda r: (-abs(r["pull"]), -r["mass"]))
+    score = decision.get("score")
+    rights = decision.get("constitutional_concern", "none")
+    return {"effects": _effects_text(rows),
+            "why": scoring.explain(score) if score is not None else
+                   "With nothing to weigh, Seat 536 calls it a Toss-up.",
+            "short": f"Net direction {score:+.2f}." if score is not None else "Nothing to weigh.",
+            "helps": [r for r in rows if r["score"] > 0], "hurts": [r for r in rows if r["score"] < 0],
+            "mixed": [r for r in rows if r["score"] == 0],
+            "gauge": None if score is None else gauge_position(score, 1.0), "score": score,
+            "top": rows[:3], "impact": decision.get("impact", 0),
+            "impact_label": impact_label(decision.get("impact", 0)),
+            "value_ids": [r["id"] for r in rows], "bottom_line": decision.get("bottom_line"),
+            "concern": rights if rights != "none" else None, "two_pass": True}
 
 
 def brief(bill: dict, criteria_by_id: dict) -> dict:
@@ -48,6 +108,9 @@ def brief(bill: dict, criteria_by_id: dict) -> dict:
         a = analysis_by_id.get(r["id"], {})
         rows.append({**r, "name": crit["name"], "pull": r["weight"] * r["score"],
                      "total_weight": total_w,
+                     "label": f'{r["score"]:+d}' if r["score"] else "±0",
+                     "math": (f'Score {r["score"]:+d} × weight {r["weight"]} ÷ total weight {total_w} = '
+                              f'{r["weight"] * r["score"] / total_w if total_w else 0:+.2f} toward the verdict'),
                      "contribution": r["weight"] * r["score"] / total_w if total_w else 0.0,
                      "evidence": a.get("evidence") or a.get("reasoning", "")})
     # Strongest pull first, so the chips read in order of influence.
@@ -80,10 +143,11 @@ def brief(bill: dict, criteria_by_id: dict) -> dict:
                 if rights == "serious" else
                 " A possible constitutional rights concern lowers it to a Toss-up.")
         short += " Rights floor applied."
-    gauge = None if score is None else gauge_position(score)
-    return {"effects": " ".join(parts), "why": why, "short": short, "helps": helps, "hurts": hurts,
+    gauge = None if score is None else gauge_position(score, 2.0)
+    impact = sum(r["weight"] * r["score"] for r in rows)
+    return {"impact_label": impact_label(impact), "two_pass": False,"effects": " ".join(parts), "why": why, "short": short, "helps": helps, "hurts": hurts,
             "mixed": mixed, "gauge": gauge, "score": score, "top": rows[:3],
-            "impact": sum(r["weight"] * r["score"] for r in rows),
+            "impact": impact,
             "value_ids": [r["id"] for r in rows],
             "bottom_line": (bill.get("analysis") or {}).get("verdict_brief"),
             "concern": rights if rights != "none" and not decision.get("rights_override") else None}
@@ -203,11 +267,15 @@ def values_diff(old: dict, new: dict) -> dict:
     a = {c["id"]: c for c in old["criteria"]}
     b = {c["id"]: c for c in new["criteria"]}
     changed = []
+    # When a version moves weights onto a fixed budget, compare the poll weights it started
+    # from, so a pure rescaling doesn't read as every weight changing.
+    rescaled = "budget" in new and "budget" not in old
     for cid in a.keys() & b.keys():
         x, y = a[cid], b[cid]
-        if x["weight"] != y["weight"] or x["question"] != y["question"] or x["name"] != y["name"]:
+        weight_changed = x["weight"] != (y.get("poll_weight", y["weight"]) if rescaled else y["weight"])
+        if weight_changed or x["question"] != y["question"] or x["name"] != y["name"]:
             changed.append({"old": x, "new": y,
-                            "weight_changed": x["weight"] != y["weight"],
+                            "weight_changed": weight_changed,
                             "question_changed": x["question"] != y["question"]})
     order = [c["id"] for c in new["criteria"]]
     changed.sort(key=lambda d: order.index(d["new"]["id"]))
@@ -230,13 +298,31 @@ def build() -> None:
     diffs = [values_diff(all_values[a], all_values[b]) for a, b in zip(versions, versions[1:])][::-1]
     corrections = json.loads((config.DATA_DIR / "corrections.json").read_text())
     weeks = load_weeks(ident["id"])
+    any_two_pass = False
     for w in weeks:
         for b in w["bills"]:
             # Show each verdict against the values version it was actually scored with.
             ver = b.get("values_version") or LEGACY_VERSIONS.get(b.get("constitution_version"))
             b["_values"] = all_values.get(ver, values)
-            if b.get("status") == "published":
-                b["brief"] = brief(b, {c["id"]: c for c in b["_values"]["criteria"]})
+            by_id = {c["id"]: c for c in b["_values"]["criteria"]}
+            if b.get("effects_file"):
+                fx = json.loads((config.DATA_DIR / b["effects_file"]).read_text())
+                b["fx"] = fx
+                b["analysis"] = fx.get("analysis")
+                b["attempts"] = fx.get("attempts")
+                b["system_prompt"] = fx.get("system_prompt")
+                if b.get("status") == "published":
+                    b["brief"] = brief_two_pass(b, by_id)
+                    any_two_pass = True
+            elif b.get("status") == "published":
+                b["brief"] = brief(b, by_id)
+    if any_two_pass:
+        # Impact from the one-pass method used other units; while any verdict still has it
+        # (only during the move to two passes), leave it out of rankings.
+        for w in weeks:
+            for b in w["bills"]:
+                if b.get("brief") and not b["brief"]["two_pass"]:
+                    b["brief"].update(impact=0, impact_label="—")
 
     env = Environment(loader=FileSystemLoader(config.TEMPLATE_DIR),
                       autoescape=select_autoescape(["html"]))
@@ -266,14 +352,17 @@ def build() -> None:
     render("index.html", "index.html", bills=bills, value_options=value_options,
            chart=impact_chart(bills), chart_rows=CHART_ROWS, key_votes=KEY_VOTES,
            not_analyzed=not_analyzed, page_size=PAGE_SIZE)
-    render("values.html", "values.html", diffs=diffs, versions=versions[::-1],
-           system_prompt=analyze.render_system_prompt(values))
+    cat = identities.catalog()
+    render("values.html", "values.html", diffs=diffs, versions=versions[::-1], catalog=cat,
+           system_prompt=effects.render_system_prompt(cat, identities.scored_value_ids([ident])),
+           impact_divisor=scoring.IMPACT_DIVISOR, size_points=scoring.SIZE_POINTS)
     render("about.html", "about.html", corrections=corrections)
     for w in weeks:
         for b in w["bills"]:
             used = b["_values"]
             render("bill.html", f'weeks/{w["week_of"]}/{b["slug"]}.html', depth=2, bill=b, week=w,
-                   bill_values=used, criteria_by_id={c["id"]: c for c in used["criteria"]})
+                   bill_values=used, criteria_by_id={c["id"]: c for c in used["criteria"]},
+                   catalog_by_id=cat["by_id"])
 
     # Raw data, so anyone can check the work.
     shutil.copytree(config.DATA_DIR, out / "data")

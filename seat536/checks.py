@@ -32,7 +32,7 @@ def concerns(analysis: dict) -> dict:
 def iter_quotes(analysis: dict):
     for p in analysis.get("key_provisions", []):
         yield p.get("quote", "")
-    for c in analysis.get("criteria", []):
+    for c in analysis.get("criteria", []) + analysis.get("effects", []):
         yield from c.get("quotes", [])
     yield from concerns(analysis).get("quotes", [])
 
@@ -42,9 +42,10 @@ def iter_prose(analysis: dict):
     yield analysis.get("summary", "")
     for p in analysis.get("key_provisions", []):
         yield p.get("description", "")
-    for c in analysis.get("criteria", []):
+    for c in analysis.get("criteria", []) + analysis.get("effects", []):
         yield c.get("reasoning", "")
         yield c.get("evidence", "")
+        yield c.get("headline", "")
     rf = concerns(analysis)
     yield rf.get("reasoning", "")
     yield from rf.get("rights_involved", [])

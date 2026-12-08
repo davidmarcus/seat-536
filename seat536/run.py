@@ -1,4 +1,5 @@
-"""Run the pipeline: schedule -> curation -> bill text -> analysis -> checks -> data files.
+"""Run the pipeline: schedule -> curation -> bill text -> pass 1 (effects, model) -> checks
+-> pass 2 (each voter's verdict, code) -> data files.
 
 Usage:
   python -m seat536.run                  # this week (and next week from Friday on)
@@ -7,6 +8,8 @@ Usage:
   python -m seat536.run --weeks 2026-09-07..2026-11-23 --max-new 30 --run-budget 25
                                          # backfill: newest week first, stop after 30 new
                                          # analyses or $25 spent in this run
+  python -m seat536.run --migrate        # one-time: move verdicts from the one-pass method
+                                         # to the two-pass method (logged correction)
 """
 from __future__ import annotations
 
@@ -17,7 +20,7 @@ import re
 from dataclasses import dataclass
 from datetime import date, datetime, timedelta, timezone
 
-from . import config, house, identities, scoring
+from . import config, effects, house, identities, scoring
 
 
 def load_json(path, default):
@@ -112,8 +115,7 @@ def run_week(monday: date, client, identities: list[dict], member_names, usage, 
             got = None
         if got is not None:
             (config.DATA_DIR / "texts" / monday.isoformat()).mkdir(parents=True, exist_ok=True)
-        for ident in identities:
-            run_bill(monday, item, got, ident, client, member_names, usage, limits)
+        run_bill(monday, item, got, identities, client, member_names, usage, limits)
         if not dry_run:
             move_from_earlier_weeks(item.slug, monday)
 
@@ -148,12 +150,17 @@ def later_week_with(slug: str, monday: date) -> date | None:
     return None
 
 
+def is_two_pass(rec: dict | None) -> bool:
+    return bool(rec) and "effects_sha256" in rec
+
+
 def earlier_verdict(slug: str, identity: str, monday: date, sha: str) -> tuple[str, dict] | None:
     for wdir in reversed(_week_dirs()):
         if wdir.name >= monday.isoformat():
             continue
         rec = load_json(wdir / identity / f"{slug}.json", None)
-        if rec and rec.get("text_sha256") == sha and rec.get("status") in {"published", "held"}:
+        if (rec and is_two_pass(rec) and rec.get("text_sha256") == sha
+                and rec.get("status") in {"published", "held"}):
             return wdir.name, rec
     return None
 
@@ -172,171 +179,279 @@ def move_from_earlier_weeks(slug: str, monday: date) -> None:
             write_json(wdir / "week.json", meta)
 
 
-def run_bill(monday: date, item, got, ident: dict, client, member_names, usage,
-             limits: RunLimits | None = None) -> None:
-    limits = limits or RunLimits()
-    values = ident["values"]
-    path = config.DATA_DIR / "weeks" / monday.isoformat() / ident["id"] / f"{item.slug}.json"
-    old = load_json(path, None)
-    base = {
-        "legis_num": item.legis_num, "title": item.title, "category": item.category,
-        "week_of": monday.isoformat(), "slug": item.slug,
-        "identity": ident["id"],
-        "values_version": values["version"],
-        "prompt_sha256": hashlib.sha256(config.PROMPT_PATH.read_bytes()).hexdigest(),
-    }
-    if got is None:
-        if not old:
-            write_json(path, {**base, "status": "skipped",
-                              "reason": "No machine-readable bill text was available."})
-        return
-    text, source_url = got
-    sha = hashlib.sha256(text.encode()).hexdigest()
-    # A verdict is never re-scored under newer values or a newer prompt. Only a new
-    # version of the bill text gets a fresh analysis (under the current values).
-    if old and old.get("text_sha256") == sha and old.get("status") in {"published", "held"}:
-        print(f"    {ident['id']}: unchanged, skipping")
-        return
-    if not old:
-        prior = earlier_verdict(item.slug, ident["id"], monday, sha)
-        if prior:
-            # Same text, scheduled again in a later week: carry the verdict over as is.
-            write_json(path, {**prior[1], "week_of": monday.isoformat(),
-                              "carried_from_week": prior[0]})
-            print(f"    {ident['id']}: same text as week of {prior[0]}, carried over")
-            return
-    (config.DATA_DIR / "texts" / monday.isoformat() / f"{item.slug}.txt").write_text(text)
-    base.update({"source_url": source_url, "text_sha256": sha, "text_chars": len(text),
-                 "analyzed_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-                 "preliminary": True})
-    if old and old.get("status") == "published":
-        base["previous"] = {k: old.get(k) for k in ("analyzed_at", "text_sha256", "decision")}
+# --- pass 1: effects, shared by every voter, cached by bill text ---
 
-    if len(text) / 4 > config.MAX_BILL_TOKENS:
-        write_json(path, {**base, "status": "skipped",
-                          "reason": "The bill is too long for this proof of concept to analyze in one pass."})
-        return
+def effects_path(sha: str):
+    return config.DATA_DIR / "effects" / f"{sha[:16]}.json"
+
+
+def get_effects(meta: dict, text: str, sha: str, all_identities: list[dict], client, member_names,
+                usage: dict, limits: "RunLimits") -> dict | None:
+    """The pass-1 record for this text: from the cache, or a new model call. None if a budget
+    stops it. A cached record is never redone, so verdicts built on it stay stable."""
+    path = effects_path(sha)
+    cached = load_json(path, None)
+    if cached and cached.get("text_sha256") == sha and cached.get("status") in {"published", "held"}:
+        return cached
+    if limits.reached():
+        return None
     month = date.today().strftime("%Y-%m")
     if month_spend(usage, month) >= config.MONTHLY_BUDGET_USD:
         print("    monthly budget reached, stopping")
-        write_json(path, {**base, "status": "skipped",
-                          "reason": "The monthly analysis budget was reached."})
-        return
-
-    from .analyze import analyze_bill
-    record = analyze_bill(client, values, item.legis_num, item.title, text, member_names)
+        return None
+    cat = identities.catalog()
+    value_ids = identities.scored_value_ids(all_identities)
+    record = effects.score_bill(client, cat, value_ids, meta["legis_num"], meta["title"], text,
+                                member_names)
     limits.new += 1
     limits.spent += record["cost_usd"]
     usage[month] = round(month_spend(usage, month) + record["cost_usd"], 4)
     write_json(config.DATA_DIR / "usage.json", usage)
-    if record["status"] == "published":
-        record["decision"] = scoring.decide(record["analysis"], values)
-    write_json(path, {**base, **record})
-    print(f"    {ident['id']}: {record['status']}, ${record['cost_usd']:.2f}"
-          + (f", vote {record['decision']['vote']}" if record.get("decision") else ""))
+    full = {"legis_num": meta["legis_num"], "title": meta["title"], "text_sha256": sha,
+            "text_path": meta.get("text_path"), "source_url": meta.get("source_url"),
+            "catalog_version": cat["version"], "values_considered": value_ids,
+            "prompt_sha256": effects.prompt_sha256(),
+            "analyzed_at": datetime.now(timezone.utc).isoformat(timespec="seconds"), **record}
+    write_json(path, full)
+    print(f"    pass 1: {record['status']}, ${record['cost_usd']:.2f}")
+    return full
+
+
+# --- pass 2: one voter's verdict, code only ---
+
+def verdict(base: dict, fx: dict, ident: dict) -> dict:
+    values = ident["values"]
+    rec = {**base, "identity": ident["id"], "values_version": values["version"],
+           "effects_sha256": fx["text_sha256"],
+           "effects_file": f"effects/{fx['text_sha256'][:16]}.json",
+           "status": fx["status"], "cost_usd": fx.get("cost_usd", 0)}
+    if fx["status"] == "published":
+        rec["decision"] = scoring.decide(fx["analysis"], values, fx.get("values_considered"))
+    return rec
+
+
+def run_bill(monday: date, item, got, all_identities: list[dict], client, member_names, usage,
+             limits: RunLimits | None = None) -> None:
+    limits = limits or RunLimits()
+    week_dir = config.DATA_DIR / "weeks" / monday.isoformat()
+    base = {"legis_num": item.legis_num, "title": item.title, "category": item.category,
+            "week_of": monday.isoformat(), "slug": item.slug}
+    pending = []
+    for ident in all_identities:
+        path = week_dir / ident["id"] / f"{item.slug}.json"
+        old = load_json(path, None)
+        if got is None:
+            if not old:
+                write_json(path, {**base, "identity": ident["id"],
+                                  "values_version": ident["values"]["version"], "status": "skipped",
+                                  "reason": "No machine-readable bill text was available."})
+            continue
+        sha = hashlib.sha256(got[0].encode()).hexdigest()
+        # A verdict is never re-decided under newer values or a newer prompt. Only a new
+        # version of the bill text gets a fresh analysis (under the current values).
+        if old and old.get("text_sha256") == sha and old.get("status") in {"published", "held"}:
+            print(f"    {ident['id']}: unchanged, skipping")
+            continue
+        if not old:
+            prior = earlier_verdict(item.slug, ident["id"], monday, sha)
+            if prior:
+                # Same text, scheduled again in a later week: carry the verdict over as is.
+                write_json(path, {**prior[1], "week_of": monday.isoformat(),
+                                  "carried_from_week": prior[0]})
+                print(f"    {ident['id']}: same text as week of {prior[0]}, carried over")
+                continue
+        pending.append((ident, path, old))
+    if not pending:
+        return
+
+    text, source_url = got
+    sha = hashlib.sha256(text.encode()).hexdigest()
+    text_path = config.DATA_DIR / "texts" / monday.isoformat() / f"{item.slug}.txt"
+    text_path.parent.mkdir(parents=True, exist_ok=True)
+    text_path.write_text(text)
+    base.update({"source_url": source_url, "text_sha256": sha, "text_chars": len(text),
+                 "analyzed_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+                 "preliminary": True})
+
+    def skip(reason: str):
+        for ident, path, _ in pending:
+            write_json(path, {**base, "identity": ident["id"],
+                              "values_version": ident["values"]["version"],
+                              "status": "skipped", "reason": reason})
+
+    if len(text) / 4 > config.MAX_BILL_TOKENS:
+        skip("The bill is too long for this proof of concept to analyze in one pass.")
+        return
+    meta = {**base, "text_path": str(text_path.relative_to(config.DATA_DIR))}
+    fx = get_effects(meta, text, sha, all_identities, client, member_names, usage, limits)
+    if fx is None:
+        if month_spend(usage, date.today().strftime("%Y-%m")) >= config.MONTHLY_BUDGET_USD:
+            skip("The monthly analysis budget was reached.")
+        return
+    for ident, path, old in pending:
+        rec = verdict(base, fx, ident)
+        if old and old.get("status") == "published":
+            rec["previous"] = {k: old.get(k) for k in ("analyzed_at", "text_sha256", "decision")}
+        write_json(path, rec)
+        print(f"    {ident['id']}: {rec['status']}"
+              + (f", vote {rec['decision']['vote']}" if rec.get("decision") else ""))
+
+
+def log_correction(bill: str, text: str) -> None:
+    log = load_json(config.DATA_DIR / "corrections.json", [])
+    log.insert(0, {"date": date.today().isoformat(), "bill": bill, "correction": text})
+    write_json(config.DATA_DIR / "corrections.json", log)
 
 
 def recheck_held(identity_list: list[dict], member_names) -> None:
-    """Re-run today's checks on the stored output of held verdicts. When a check was
-    wrong (say, a quote that is in the bill but was missed), the same analysis is
-    published as it was written: no new model call, no re-scoring. Logged as a correction."""
-    from . import checks
-    from .analyze import structural_errors
-    by_id = {i["id"]: i for i in identity_list}
-    for path in sorted((config.DATA_DIR / "weeks").glob("*/*/*.json")):
-        rec = load_json(path, None)
-        if not rec or rec.get("status") != "held" or rec.get("identity") not in by_id:
+    """Re-run today's checks on the stored output of held pass-1 records. When a check was
+    wrong (say, a quote that is in the bill but was missed), the same analysis is published
+    as it was written: no new model call. Verdicts that were held on it are then decided by
+    pass 2, and the change is logged as a correction."""
+    root = config.DATA_DIR / "effects"
+    for path in sorted(root.glob("*.json")) if root.exists() else []:
+        fx = load_json(path, None)
+        if not fx or fx.get("status") != "held" or not fx.get("text_path"):
             continue
-        text_path = config.DATA_DIR / "texts" / rec["week_of"] / f"{rec['slug']}.txt"
+        text_path = config.DATA_DIR / fx["text_path"]
         if not text_path.exists():
             continue
         text = text_path.read_text()
-        if hashlib.sha256(text.encode()).hexdigest() != rec.get("text_sha256"):
+        if hashlib.sha256(text.encode()).hexdigest() != fx.get("text_sha256"):
             continue
-        values = by_id[rec["identity"]]["versions"].get(rec["values_version"])
-        if not values:
-            continue
-        for i in range(len(rec.get("attempts", [])) - 1, -1, -1):
-            att = rec["attempts"][i]
+        value_ids = fx.get("values_considered") or []
+        for i in range(len(fx.get("attempts", [])) - 1, -1, -1):
+            att = fx["attempts"][i]
             if att.get("stop_reason") != "end_turn":
                 continue
             try:
                 analysis = json.loads(att["raw_output"])
             except (json.JSONDecodeError, KeyError):
                 continue
-            errors = (structural_errors(analysis, values) + checks.check_quotes(analysis, text)
-                      + checks.check_people(analysis, member_names, rec["title"]))
-            if errors:
+            if effects.check(analysis, value_ids, text, member_names, fx["title"]):
                 continue
-            rec.update({"status": "published", "analysis": analysis,
-                        "decision": scoring.decide(analysis, values),
-                        "rechecked": {"date": date.today().isoformat(), "attempt": i + 1,
-                                      "old_errors": att.get("errors", [])}})
+            fx.update({"status": "published", "analysis": analysis,
+                       "rechecked": {"date": date.today().isoformat(), "attempt": i + 1,
+                                     "old_errors": att.get("errors", [])}})
             att["errors"] = []
-            write_json(path, rec)
-            log = load_json(config.DATA_DIR / "corrections.json", [])
-            log.insert(0, {"date": date.today().isoformat(),
-                           "bill": f"{rec['legis_num']} (week of {rec['week_of']})",
-                           "correction": "This analysis was held because an automated check said "
-                           "a quote was not in the bill. The check was wrong: the quote is in the "
-                           "bill, split by a printed line number. With the check fixed, the same "
-                           "analysis, unchanged and not re-scored, is now published."})
-            write_json(config.DATA_DIR / "corrections.json", log)
-            print(f"Re-checked {path.relative_to(config.DATA_DIR)}: now published "
-                  f"({rec['decision']['vote']})")
+            write_json(path, fx)
+            by_id = {x["id"]: x for x in identity_list}
+            for vpath in sorted((config.DATA_DIR / "weeks").glob("*/*/*.json")):
+                rec = load_json(vpath, None)
+                if (not rec or rec.get("status") != "held" or rec.get("effects_sha256") != fx["text_sha256"]
+                        or rec.get("identity") not in by_id):
+                    continue
+                values = by_id[rec["identity"]]["versions"].get(rec["values_version"])
+                if not values:
+                    continue
+                rec.update({"status": "published", "rechecked": fx["rechecked"],
+                            "decision": scoring.decide(analysis, values, value_ids)})
+                write_json(vpath, rec)
+                log_correction(f"{rec['legis_num']} (week of {rec['week_of']})",
+                               "This analysis was held because an automated check failed. The check "
+                               "was wrong, so the same analysis, unchanged and not re-scored, is now "
+                               "published.")
+                print(f"Re-checked {vpath.relative_to(config.DATA_DIR)}: now published "
+                      f"({rec['decision']['vote']})")
             break
 
 
-def rescore(spec: str, ident: dict, client, member_names, usage, note: str) -> None:
-    """Re-analyze one published bill (WEEK/SLUG) under the current values, from the stored
-    text. Only for a correction the project has decided on and logs; never routine. The
-    old verdict stays in place unless the new analysis passes every check."""
+def rescore(spec: str, ident: dict, note: str) -> None:
+    """Re-decide one published verdict (WEEK/SLUG) under the voter's current values, from its
+    stored effects. Pass 2 only: no model call, no cost. Only for a correction the project has
+    decided on and logs; never routine."""
     week, slug = spec.strip("/").split("/")
     path = config.DATA_DIR / "weeks" / week / ident["id"] / f"{slug}.json"
     old = load_json(path, None)
-    text_path = config.DATA_DIR / "texts" / week / f"{slug}.txt"
-    if not old or old.get("status") != "published" or not text_path.exists():
-        print(f"Re-score {spec}: no published verdict with stored text, skipping")
+    if not old or old.get("status") != "published" or not is_two_pass(old):
+        print(f"Re-score {spec}: no published two-pass verdict, skipping")
         return
-    text = text_path.read_text()
-    if hashlib.sha256(text.encode()).hexdigest() != old.get("text_sha256"):
-        print(f"Re-score {spec}: stored text doesn't match the verdict, skipping")
+    fx = load_json(effects_path(old["effects_sha256"]), None)
+    if not fx or fx.get("status") != "published":
+        print(f"Re-score {spec}: effects missing, skipping")
         return
     values = ident["values"]
-    if old.get("values_version") == values["version"]:
-        print(f"Re-score {spec}: already under values {values['version']}, skipping")
-        return
-    month = date.today().strftime("%Y-%m")
-    if month_spend(usage, month) >= config.MONTHLY_BUDGET_USD:
-        print(f"Re-score {spec}: monthly budget reached, skipping")
-        return
-    from .analyze import analyze_bill
-    record = analyze_bill(client, values, old["legis_num"], old["title"], text, member_names)
-    usage[month] = round(month_spend(usage, month) + record["cost_usd"], 4)
-    write_json(config.DATA_DIR / "usage.json", usage)
-    if record["status"] != "published":
-        print(f"Re-score {spec}: new analysis held by checks (${record['cost_usd']:.2f}); old verdict kept")
-        return
-    record["decision"] = scoring.decide(record["analysis"], values)
-    keep = {k: old[k] for k in ("legis_num", "title", "category", "week_of", "slug", "identity",
-                                "source_url", "text_sha256", "text_chars", "preliminary") if k in old}
-    new = {**keep, "values_version": values["version"],
-           "prompt_sha256": hashlib.sha256(config.PROMPT_PATH.read_bytes()).hexdigest(),
-           "analyzed_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-           "rescored": {"note": note, "previous": {k: old.get(k) for k in
-                        ("analyzed_at", "values_version", "decision")}},
-           **record}
+    decision = scoring.decide(fx["analysis"], values, fx.get("values_considered"))
+    new = {**old, "values_version": values["version"], "decision": decision,
+           "rescored": {"date": date.today().isoformat(), "note": note,
+                        "previous": {k: old.get(k) for k in ("values_version", "decision")}}}
     write_json(path, new)
-    log = load_json(config.DATA_DIR / "corrections.json", [])
-    log.insert(0, {"date": date.today().isoformat(),
-                   "bill": f"{old['legis_num']} (week of {week})",
-                   "correction": f"{note} Before: {old['decision']['vote']} under values "
-                                 f"v{old['values_version']}. After: {record['decision']['vote']} "
-                                 f"under v{values['version']}. The earlier record remains in the "
-                                 "project's Git history."})
-    write_json(config.DATA_DIR / "corrections.json", log)
-    print(f"Re-score {spec}: {old['decision']['vote']} -> {record['decision']['vote']}, "
-          f"${record['cost_usd']:.2f}")
+    log_correction(f"{old['legis_num']} (week of {week})",
+                   f"{note} Before: {old['decision']['vote']} under values v{old['values_version']}. "
+                   f"After: {decision['vote']} under v{values['version']}. The earlier record "
+                   "remains in the project's Git history.")
+    print(f"Re-score {spec}: {old['decision']['vote']} -> {decision['vote']}")
+
+
+MIGRATION_NOTE = (
+    "Seat 536 moved to a two-pass method. Before, the model scored each bill directly against "
+    "the Popularist's values. Now the model scores each bill once against a shared catalog of "
+    "values, including how big each effect is (pass 1), and code turns those effects into each "
+    "voter's verdict and impact (pass 2). Each bill was re-analyzed once, from the same stored "
+    "text, under values v{version}, which has the same values and relative weights as before. "
+    "Verdicts that changed: {changes}. The earlier records remain in the project's Git history.")
+
+
+def migrate(all_identities: list[dict], client, member_names, usage, limits: RunLimits) -> None:
+    """One-time move of every shown verdict from the one-pass method to two passes. A verdict
+    is replaced only when its new analysis passes every check; otherwise the old one stays.
+    Logged as one correction listing the verdicts that changed."""
+    changes, done = [], 0
+    for wdir in reversed(_week_dirs()):
+        picked = load_json(wdir / "week.json", {}).get("picked", [])
+        for slug in picked:
+            for ident in all_identities:
+                path = wdir / ident["id"] / f"{slug}.json"
+                old = load_json(path, None)
+                if not old or is_two_pass(old) or old.get("status") not in {"published", "held"}:
+                    continue
+                text_path = config.DATA_DIR / "texts" / wdir.name / f"{slug}.txt"
+                if not text_path.exists():
+                    print(f"Migrate {wdir.name}/{slug}: no stored text, kept as is")
+                    continue
+                text = text_path.read_text()
+                sha = hashlib.sha256(text.encode()).hexdigest()
+                if sha != old.get("text_sha256"):
+                    print(f"Migrate {wdir.name}/{slug}: stored text doesn't match, kept as is")
+                    continue
+                print(f"Migrate {wdir.name}/{slug}")
+                meta = {"legis_num": old["legis_num"], "title": old["title"],
+                        "source_url": old.get("source_url"),
+                        "text_path": str(text_path.relative_to(config.DATA_DIR))}
+                fx = get_effects(meta, text, sha, all_identities, client, member_names, usage, limits)
+                if fx is None:
+                    print(f"  stopping: {limits.reached() or 'monthly budget reached'}")
+                    _log_migration(changes, done, all_identities)
+                    return
+                if fx["status"] != "published" and old["status"] == "published":
+                    print("  new analysis held by checks; old verdict kept")
+                    continue
+                keep = {k: old[k] for k in ("legis_num", "title", "category", "week_of", "slug",
+                                            "source_url", "text_sha256", "text_chars", "preliminary",
+                                            "carried_from_week") if k in old}
+                rec = verdict({**keep, "analyzed_at": fx["analyzed_at"]}, fx, ident)
+                prev = old.get("decision") or {}
+                rec["migrated"] = {"date": date.today().isoformat(),
+                                   "previous": {"values_version": old.get("values_version"),
+                                                "analyzed_at": old.get("analyzed_at"),
+                                                "status": old.get("status"),
+                                                "vote": prev.get("vote"), "score": prev.get("score")}}
+                write_json(path, rec)
+                done += 1
+                new_vote = (rec.get("decision") or {}).get("vote", "held")
+                if new_vote != prev.get("vote"):
+                    changes.append(f"{old['legis_num']} {prev.get('vote') or 'held'} to {new_vote}")
+                print(f"  {prev.get('vote')} -> {new_vote}")
+    _log_migration(changes, done, all_identities)
+
+
+def _log_migration(changes: list[str], done: int, all_identities: list[dict]) -> None:
+    if not done:
+        return
+    version = all_identities[0]["values"]["version"]
+    log_correction(f"{done} verdicts (method change)",
+                   MIGRATION_NOTE.format(version=version,
+                                         changes="; ".join(changes) if changes else "none"))
 
 
 def main(argv=None):
@@ -347,8 +462,12 @@ def main(argv=None):
     ap.add_argument("--max-new", type=int, help="Stop after this many new analyses")
     ap.add_argument("--run-budget", type=float, help="Stop once this run has spent this many USD")
     ap.add_argument("--rescore", action="append", default=[],
-                    help="WEEK/SLUG of a published verdict to re-analyze under the current "
-                    "values (a logged correction; repeatable). Runs only these, no weeks.")
+                    help="WEEK/SLUG of a published verdict to re-decide under the current "
+                    "values from its stored effects (pass 2 only, no model call; a logged "
+                    "correction; repeatable). Runs only these, no weeks.")
+    ap.add_argument("--migrate", action="store_true",
+                    help="One-time: re-analyze one-pass verdicts with the two-pass method "
+                    "(logged correction). Runs only this, no weeks.")
     ap.add_argument("--rescore-note", default="", help="Why, for the corrections log")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args(argv)
@@ -374,7 +493,14 @@ def main(argv=None):
             raise SystemExit("--rescore needs --rescore-note and can't be a dry run")
         for spec in args.rescore:
             for ident in all_identities:
-                rescore(spec, ident, client, member_names, usage, args.rescore_note)
+                rescore(spec, ident, args.rescore_note)
+        return
+    if args.migrate:
+        if args.dry_run:
+            raise SystemExit("--migrate can't be a dry run")
+        migrate(all_identities, client, member_names, usage, limits)
+        if limits.new:
+            print(f"This run: {limits.new} new analyses, ${limits.spent:.2f}")
         return
     for monday in weeks:
         run_week(monday, client, all_identities, member_names, usage, args.dry_run, limits)

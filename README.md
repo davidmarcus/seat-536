@@ -10,27 +10,31 @@ Everything is automated and nothing is reviewed by a person before it's publishe
 - Sponsor names are removed from the bill text before analysis.
 - Every quote must appear in the bill text, or the analysis is thrown out.
 - The analysis may not name any member of Congress, refer to anyone by title, or mention a party.
-- The model scores each criterion; code combines the scores into a vote.
+- The model describes what a bill does to each value, once, for every voter; code turns that into each voter's vote.
 
 ## How it works
 
 ```
 docs.house.gov floor schedule ─► curation rule ─► official bill text (XML or PDF)
-      ─► Claude scores it against the values (structured JSON, with quotes)
+      ─► pass 1: Claude scores it once against the shared value catalog: for each value it
+         touches, direction, size of effect, confidence, evidence, quotes
+         ─► data/effects/<text hash>.json (cached: same text, no new call)
       ─► checks: quotes match the text, no people or parties (one retry, then held)
-      ─► code computes the vote ─► data/weeks/<week>/<bill>.json ─► static site
+      ─► pass 2 (code, no model): each voter's weights over the catalog give its verdict
+         (net direction) and impact (size) ─► data/weeks/<week>/<voter>/<bill>.json ─► static site
 ```
 
 A GitHub Action runs every weekday, commits new results to `data/`, and deploys the site to GitHub Pages. Bills whose text hasn't changed are skipped, so repeat runs cost nothing.
 
 | Path | What it is |
 |---|---|
-| `values/<identity>/` | One folder per AI identity: `identity.json` plus one file per values version (criteria, weights, poll data, changelog) |
-| `prompts/analyze.md` | The exact instructions given to the model |
+| `values/catalog.json` | The shared catalog of values (outcome goals) every voter can weight |
+| `values/<identity>/` | One folder per AI voter: `identity.json` plus one file per values version (weights on a 1,000-point budget, poll data, changelog) |
+| `prompts/effects.md` | The exact instructions given to the model (pass 1) |
 | `seat536/house.py` | Floor schedule, curation rule, bill text extraction |
-| `seat536/analyze.py` | The Claude call and the retry on failed checks |
+| `seat536/effects.py` | Pass 1: the Claude call and the retry on failed checks |
 | `seat536/checks.py` | Quote check and people/party check |
-| `seat536/scoring.py` | Scores to vote (code, not the model) |
+| `seat536/scoring.py` | Pass 2: effects to each voter's verdict and impact (code, not the model) |
 | `seat536/site.py`, `templates/` | Static site |
 | `data/` | Every analysis, the extracted bill text, monthly API spend |
 

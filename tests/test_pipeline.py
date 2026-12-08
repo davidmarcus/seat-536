@@ -2,11 +2,14 @@ import json
 from pathlib import Path
 from types import SimpleNamespace
 
-from seat536 import analyze, checks, config, house, scoring
+from seat536 import checks, config, effects, house, scoring
 
 FIX = Path(__file__).parent / "fixtures"
 from seat536 import identities
 VALUES = identities.current_values()
+IDENT = identities.load("popularist")
+VALUE_IDS = identities.scored_value_ids([IDENT])
+CATALOG = identities.catalog()
 BILL_TEXT = house.xml_to_text((FIX / "bill_hr2385ih.xml").read_bytes())
 QUOTE = "Access to the computational resources and datasets necessary for artificial intelligence research"
 
@@ -15,25 +18,26 @@ def make_analysis(**over):
     a = {
         "summary": "The bill creates a national research resource for artificial intelligence.",
         "key_provisions": [{"description": "Findings.", "quote": QUOTE}],
-        "criteria": [
-            {"id": c["id"], "affected": False, "score": 0, "confidence": "high",
-             "reasoning": "Not affected.", "evidence": "", "quotes": []}
-            for c in VALUES["criteria"]
-        ],
+        "untouched": list(VALUE_IDS),
+        "effects": [],
         "constitutional_concerns": {"concern": "none", "rights_involved": [], "reasoning": "None.", "quotes": []},
-        "verdict_brief": "It widens access to research tools at modest cost.",
         "case_for": "It widens access.", "case_against": "It costs money.", "uncertainties": [],
     }
     a.update(over)
     return a
 
 
-def set_crit(a, cid, score, confidence="high"):
-    for c in a["criteria"]:
-        if c["id"] == cid:
-            c.update(affected=True, score=score, confidence=confidence, quotes=[QUOTE],
-                     evidence="Studies of public research funding generally find positive spillovers.")
+def set_fx(a, cid, direction, size="moderate", confidence="high", headline=None):
+    a["untouched"] = [i for i in a["untouched"] if i != cid]
+    a["effects"] = [e for e in a["effects"] if e["id"] != cid] + [{
+        "id": cid, "direction": direction, "size": size, "confidence": confidence,
+        "headline": headline or f"Changes {cid}.", "reasoning": "Because.", "quotes": [QUOTE],
+        "evidence": "Studies of public research funding generally find positive spillovers."}]
     return a
+
+
+def weight(cid):
+    return next(c["weight"] for c in VALUES["criteria"] if c["id"] == cid)
 
 
 # --- schedule and curation ---
@@ -100,47 +104,52 @@ def test_name_in_official_title_is_allowed():
 
 # --- scoring ---
 
-def test_no_criteria_affected_is_tossup():
+def test_no_values_touched_is_tossup():
     d = scoring.decide(make_analysis(), VALUES)
-    assert d["vote"] == "Toss-up" and d["score"] is None
+    assert d["vote"] == "Toss-up" and d["score"] is None and d["impact"] == 0
 
 
-def test_weighted_vote():
-    a = set_crit(set_crit(make_analysis(), "fiscal", -1), "jobs", 2)
+def test_net_direction_weights_size():
+    # One large harm against a moderate help on a similar value: size decides.
+    a = set_fx(set_fx(make_analysis(), "fiscal", "worsens", "large"), "jobs", "improves", "moderate")
     d = scoring.decide(a, VALUES)
-    # (64*-1 + 36*2) / 100 = 0.08 -> Toss-up
-    assert d["vote"] == "Toss-up" and abs(d["score"] - 0.08) < 1e-9
-    a = set_crit(set_crit(make_analysis(), "fiscal", -1), "jobs", 1)
-    # (64*-1 + 36*1) / 100 = -0.28 -> Lean No
-    assert scoring.decide(a, VALUES)["vote"] == "Lean No"
-    a = set_crit(make_analysis(), "safety", 1)
+    pull = -weight("fiscal") * 10 + weight("jobs") * 3
+    mass = weight("fiscal") * 10 + weight("jobs") * 3
+    assert abs(d["score"] - round(pull / mass, 3)) < 1e-9 and d["vote"] == "No"
+    assert d["impact"] == round(pull / 10, 1)
+    a = set_fx(make_analysis(), "safety", "improves", "small")
     assert scoring.decide(a, VALUES)["vote"] == "Yes"
-    a = set_crit(make_analysis(), "safety", -2)
-    assert scoring.decide(a, VALUES)["vote"] == "No"
+    a = set_fx(make_analysis(), "safety", "mixed", "large")
+    assert scoring.decide(a, VALUES)["vote"] == "Toss-up"
 
 
-def test_rights_floor_overrides_only_under_old_values():
-    old_values = identities.load("popularist")["versions"]["2026.3"]
-    a = set_crit(make_analysis(), "safety", 2)
-    del a["constitutional_concerns"]
-    old_ids = {c["id"] for c in old_values["criteria"]}
-    a["criteria"] = [c for c in a["criteria"] if c["id"] in old_ids]
-    a["rights_floor"] = {"concern": "serious", "rights_involved": [], "reasoning": "", "quotes": []}
-    d = scoring.decide(a, old_values)
-    assert d["vote"] == "No" and d["rights_override"]
-    a["rights_floor"]["concern"] = "possible"
-    assert scoring.decide(a, old_values)["vote"] == "Toss-up"
+def test_impact_measures_size_not_breadth():
+    broad = make_analysis()
+    for cid in ["veterans", "infrastructure", "rural", "science", "children", "disasters",
+                "small_business", "consumers", "public_health", "retirement"]:
+        set_fx(broad, cid, "improves", "small")
+    deep = set_fx(make_analysis(), "health_costs", "improves", "major")
+    assert scoring.decide(deep, VALUES)["impact"] > 5 * scoring.decide(broad, VALUES)["impact"]
+
+
+def test_weights_sum_to_budget():
+    assert sum(c["weight"] for c in VALUES["criteria"]) == VALUES["budget"] == 1000
+    assert all(c["id"] in CATALOG["by_id"] for c in VALUES["criteria"])
 
 
 def test_constitutional_concern_is_a_flag_not_an_override():
-    assert "rights_floor" not in VALUES
-    a = set_crit(make_analysis(), "safety", 2)
+    a = set_fx(make_analysis(), "safety", "improves", "large")
     a["constitutional_concerns"]["concern"] = "serious"
     d = scoring.decide(a, VALUES)
-    assert d["vote"] == "Yes" and not d["rights_override"] and d["constitutional_concern"] == "serious"
-    assert "constitutional_concerns" in analyze.output_schema(VALUES)["properties"]
-    prompt = analyze.render_system_prompt(VALUES)
-    assert "Rights floor" not in prompt and "does not change the vote" in prompt
+    assert d["vote"] == "Yes" and d["constitutional_concern"] == "serious"
+    prompt = effects.render_system_prompt(CATALOG, VALUE_IDS)
+    assert "does not change any vote" in prompt
+
+
+def test_pass_one_prompt_is_voter_neutral():
+    prompt = effects.render_system_prompt(CATALOG, VALUE_IDS)
+    assert "weight" not in prompt.lower().split("# rules")[0]
+    assert "[minor]" not in prompt and "Popularist" not in prompt
 
 
 def test_vote_levels():
@@ -149,14 +158,27 @@ def test_vote_levels():
 
 
 def test_minor_value_needs_confidence():
-    a = set_crit(make_analysis(), "veterans", 2, confidence="low")
+    a = set_fx(make_analysis(), "veterans", "improves", confidence="low")
     d = scoring.decide(a, VALUES)
     assert d["score"] is None and d["vote"] == "Toss-up"
-    a = set_crit(make_analysis(), "veterans", 2, confidence="medium")
+    a = set_fx(make_analysis(), "veterans", "improves", confidence="medium")
     assert scoring.decide(a, VALUES)["vote"] == "Yes"
     # A low-confidence core value still counts.
-    a = set_crit(make_analysis(), "jobs", 1, confidence="low")
+    a = set_fx(make_analysis(), "jobs", "improves", confidence="low")
     assert scoring.decide(a, VALUES)["vote"] == "Yes"
+
+
+def test_bottom_line_uses_top_effect_and_strongest_counter():
+    a = set_fx(make_analysis(), "health_costs", "improves", "large", headline="Caps insulin copays.")
+    set_fx(a, "fiscal", "worsens", "small", headline="Adds to the deficit.")
+    set_fx(a, "science", "improves", "small", headline="Funds a study.")
+    assert scoring.decide(a, VALUES)["bottom_line"] == "Caps insulin copays. Weighing against it: Adds to the deficit."
+
+
+def test_unscored_value_is_marked():
+    a = make_analysis()
+    d = scoring.decide(a, VALUES, considered=[i for i in VALUE_IDS if i != "jobs"])
+    assert next(r for r in d["rows"] if r["id"] == "jobs")["unscored"]
 
 
 # --- analysis loop with a fake model ---
@@ -183,43 +205,41 @@ class FakeClient:
                                           content=[SimpleNamespace(type="text", text=text)]))
 
 
-def test_analyze_retries_then_publishes():
+def test_pass_one_retries_then_publishes():
     bad = make_analysis(key_provisions=[{"description": "x",
                         "quote": "This quote was invented by the model and is not in the bill"}])
-    good = set_crit(make_analysis(), "jobs", 1)
+    good = set_fx(make_analysis(), "jobs", "improves")
     client = FakeClient([json.dumps(bad), json.dumps(good)])
-    rec = analyze.analyze_bill(client, VALUES, "H.R. 2385", "CREATE AI Act", BILL_TEXT, [])
+    rec = effects.score_bill(client, CATALOG, VALUE_IDS, "H.R. 2385", "CREATE AI Act", BILL_TEXT, [])
     assert rec["status"] == "published"
     assert len(rec["attempts"]) == 2 and rec["attempts"][0]["errors"]
-    # Retry tells the model what went wrong.
     assert "failed the automated checks" in client.calls[1]["messages"][0]["content"][1]["text"]
     assert client.calls[0]["model"] == config.MODEL
 
 
-def test_analyze_holds_after_two_failures():
+def test_pass_one_holds_after_two_failures():
     bad = json.dumps(make_analysis(summary="Republicans wrote it."))
-    rec = analyze.analyze_bill(FakeClient([bad, bad]), VALUES, "H.R. 2385", "x", BILL_TEXT, [])
+    rec = effects.score_bill(FakeClient([bad, bad]), CATALOG, VALUE_IDS, "H.R. 2385", "x", BILL_TEXT, [])
     assert rec["status"] == "held" and rec["analysis"] is None
 
 
-def test_system_prompt_renders():
-    s = analyze.render_system_prompt(VALUES)
-    assert "{" not in s.split("# Rules")[0].replace("{version}", "")
-    assert all(c["id"] in s for c in VALUES["criteria"])
+def test_every_value_listed_once():
+    a = set_fx(make_analysis(), "jobs", "improves")
+    assert effects.structural_errors(a, VALUE_IDS) == []
+    a["untouched"].append("jobs")
+    assert effects.structural_errors(a, VALUE_IDS)
+    a = make_analysis(untouched=VALUE_IDS[1:])
+    assert effects.structural_errors(a, VALUE_IDS)
 
 
-# --- values versions ---
-
-def test_affected_criterion_needs_evidence():
-    a = set_crit(make_analysis(), "jobs", 1)
-    for c in a["criteria"]:
-        if c["id"] == "jobs":
-            c["evidence"] = " "
-    assert any("evidence" in e for e in analyze.structural_errors(a, VALUES))
+def test_effect_needs_evidence():
+    a = set_fx(make_analysis(), "jobs", "improves")
+    a["effects"][0]["evidence"] = " "
+    assert any("evidence" in e for e in effects.structural_errors(a, VALUE_IDS))
 
 
-def test_people_check_covers_evidence_and_brief():
-    a = make_analysis(verdict_brief="Speaker Johnson wants this.")
+def test_people_check_covers_headlines():
+    a = set_fx(make_analysis(), "jobs", "improves", headline="Speaker Johnson wants this.")
     assert checks.check_people(a, ["Mike Johnson"], "x")
 
 
@@ -282,8 +302,7 @@ def test_backfill_cap_stops_and_records_unanalyzed(tmp_path, monkeypatch):
     monkeypatch.setattr(run.house, "parse_schedule", lambda xml: items)
     monkeypatch.setattr(run.house, "curate", lambda its: its)
     monkeypatch.setattr(run.house, "get_bill_text", lambda it: (BILL_TEXT + it.slug, "https://example.test/b"))
-    import seat536.analyze as an
-    monkeypatch.setattr(an, "analyze_bill", lambda *a, **k: {"status": "held", "cost_usd": 1.0})
+    monkeypatch.setattr(effects, "score_bill", lambda *a, **k: {"status": "held", "cost_usd": 1.0, "attempts": []})
     limits = run.RunLimits(max_new=1)
     ident = identities.load("popularist")
     for monday in (date(2026, 9, 14), date(2026, 9, 7)):
@@ -305,8 +324,7 @@ def test_bill_shows_only_in_latest_week(tmp_path, monkeypatch):
     monkeypatch.setattr(run.house, "curate", lambda its: its)
     monkeypatch.setattr(run.house, "get_bill_text", lambda it: (BILL_TEXT, "https://example.test/b"))
     calls = []
-    import seat536.analyze as an
-    monkeypatch.setattr(an, "analyze_bill", lambda *a, **k: calls.append(1) or {"status": "held", "cost_usd": 1.0})
+    monkeypatch.setattr(effects, "score_bill", lambda *a, **k: calls.append(1) or {"status": "held", "cost_usd": 1.0, "attempts": []})
     ident = identities.load("popularist")
     early, late = date(2026, 9, 7), date(2026, 9, 14)
     # Live order: early week first, then the bill is scheduled again.
@@ -343,58 +361,79 @@ def test_quote_check_ignores_pdf_margin_line_numbers():
     assert checks.check_quotes(bad, text)
 
 
-def test_recheck_publishes_held_verdict_without_new_call(tmp_path, monkeypatch):
+def _held_setup(tmp_path, analysis):
     import hashlib
     from seat536 import run
-    monkeypatch.setattr(config, "DATA_DIR", tmp_path)
-    ident = identities.load("popularist")
-    values = ident["values"]
-    analysis = {"summary": "s", "key_provisions": [], "verdict_brief": "b",
-                "rights_floor": {"concern": "none", "quotes": []},
-                "criteria": [{"id": c["id"], "affected": False, "score": 0, "confidence": "low",
-                              "quotes": [], "evidence": "", "reasoning": ""} for c in values["criteria"]]}
-    text = BILL_TEXT
+    sha = hashlib.sha256(BILL_TEXT.encode()).hexdigest()
     (tmp_path / "texts" / "2026-09-14").mkdir(parents=True)
-    (tmp_path / "texts" / "2026-09-14" / "h-r-1.txt").write_text(text)
+    (tmp_path / "texts" / "2026-09-14" / "h-r-1.txt").write_text(BILL_TEXT)
+    fx = {"legis_num": "H.R. 1", "title": "T", "text_sha256": sha, "status": "held",
+          "text_path": "texts/2026-09-14/h-r-1.txt", "values_considered": VALUE_IDS,
+          "attempts": [{"stop_reason": "end_turn", "raw_output": json.dumps(analysis),
+                        "errors": ["Quote not found in the bill text: 'x'"]}]}
+    run.write_json(run.effects_path(sha), fx)
     rec = {"legis_num": "H.R. 1", "title": "T", "slug": "h-r-1", "week_of": "2026-09-14",
-           "identity": "popularist", "values_version": values["version"], "status": "held",
-           "text_sha256": hashlib.sha256(text.encode()).hexdigest(),
-           "attempts": [{"stop_reason": "end_turn", "raw_output": json.dumps(analysis),
-                         "errors": ["Quote not found in the bill text: 'x'"]}]}
+           "identity": "popularist", "values_version": VALUES["version"], "status": "held",
+           "text_sha256": sha, "effects_sha256": sha, "effects_file": f"effects/{sha[:16]}.json"}
     p = tmp_path / "weeks" / "2026-09-14" / "popularist" / "h-r-1.json"
-    p.parent.mkdir(parents=True)
-    p.write_text(json.dumps(rec))
-    run.recheck_held([ident], [])
+    run.write_json(p, rec)
+    return p, sha
+
+
+def test_recheck_publishes_held_verdict_without_new_call(tmp_path, monkeypatch):
+    from seat536 import run
+    monkeypatch.setattr(config, "DATA_DIR", tmp_path)
+    p, sha = _held_setup(tmp_path, set_fx(make_analysis(), "safety", "improves"))
+    run.recheck_held([IDENT], [])
     got = json.loads(p.read_text())
-    assert got["status"] == "published" and got["decision"]["vote"] == "Toss-up"
-    assert got["rechecked"]["old_errors"]
+    assert got["status"] == "published" and got["decision"]["vote"] == "Yes"
+    assert json.loads(run.effects_path(sha).read_text())["rechecked"]["old_errors"]
     assert json.loads((tmp_path / "corrections.json").read_text())[0]["bill"].startswith("H.R. 1")
 
 
-def test_rescore_replaces_only_on_success_and_logs(tmp_path, monkeypatch):
+def test_rescore_is_pass_two_only_and_logged(tmp_path, monkeypatch):
+    from seat536 import run
+    monkeypatch.setattr(config, "DATA_DIR", tmp_path)
+    p, sha = _held_setup(tmp_path, set_fx(make_analysis(), "safety", "improves"))
+    run.recheck_held([IDENT], [])
+    rec = json.loads(p.read_text())
+    rec["decision"]["vote"] = "No"
+    rec["values_version"] = "2026.4"
+    p.write_text(json.dumps(rec))
+    run.rescore("2026-09-14/h-r-1", IDENT, "Why.")
+    new = json.loads(p.read_text())
+    assert new["decision"]["vote"] == "Yes" and new["rescored"]["previous"]["decision"]["vote"] == "No"
+    assert "Before: No" in json.loads((tmp_path / "corrections.json").read_text())[0]["correction"]
+
+
+def test_migrate_replaces_legacy_only_on_success(tmp_path, monkeypatch):
     import hashlib
     from seat536 import run
-    import seat536.analyze as an
     monkeypatch.setattr(config, "DATA_DIR", tmp_path)
-    ident = identities.load("popularist")
+    sha = hashlib.sha256(BILL_TEXT.encode()).hexdigest()
     (tmp_path / "texts" / "2026-09-14").mkdir(parents=True)
     (tmp_path / "texts" / "2026-09-14" / "h-r-1.txt").write_text(BILL_TEXT)
+    run.write_json(tmp_path / "weeks" / "2026-09-14" / "week.json", {"picked": ["h-r-1"]})
     old = {"legis_num": "H.R. 1", "title": "T", "slug": "h-r-1", "week_of": "2026-09-14",
-           "identity": "popularist", "values_version": "2026.3", "status": "published",
-           "text_sha256": hashlib.sha256(BILL_TEXT.encode()).hexdigest(),
-           "decision": {"vote": "Toss-up"}}
+           "identity": "popularist", "values_version": "2026.4", "status": "published",
+           "text_sha256": sha, "decision": {"vote": "No", "score": -0.7}, "analysis": {}}
     p = tmp_path / "weeks" / "2026-09-14" / "popularist" / "h-r-1.json"
-    p.parent.mkdir(parents=True)
-    p.write_text(json.dumps(old))
-    monkeypatch.setattr(an, "analyze_bill", lambda *a, **k: {"status": "held", "cost_usd": 0.5})
-    run.rescore("2026-09-14/h-r-1", ident, None, [], {}, "Why.")
+    run.write_json(p, old)
+    monkeypatch.setattr(effects, "score_bill", lambda *a, **k: {"status": "held", "cost_usd": 0.4,
+                                                                 "attempts": []})
+    usage = {}
+    run.migrate([IDENT], None, [], usage, run.RunLimits())
     assert json.loads(p.read_text()) == old  # held: old verdict kept
-    analysis = set_crit(make_analysis(), "safety", 2)
-    monkeypatch.setattr(an, "analyze_bill", lambda *a, **k: {"status": "published", "analysis": analysis,
-                                                             "cost_usd": 0.5})
-    run.rescore("2026-09-14/h-r-1", ident, None, [], {}, "Why.")
+    run.effects_path(sha).unlink()
+    analysis = set_fx(make_analysis(), "safety", "improves")
+    monkeypatch.setattr(effects, "score_bill", lambda *a, **k: {"status": "published", "analysis": analysis,
+                                                                 "cost_usd": 0.4, "attempts": []})
+    run.migrate([IDENT], None, [], usage, run.RunLimits())
     new = json.loads(p.read_text())
-    assert new["values_version"] == ident["values"]["version"] and new["decision"]["vote"] == "Yes"
-    assert new["rescored"]["previous"]["decision"]["vote"] == "Toss-up"
+    assert new["decision"]["vote"] == "Yes" and new["migrated"]["previous"]["vote"] == "No"
+    assert new["values_version"] == VALUES["version"]
     log = json.loads((tmp_path / "corrections.json").read_text())
-    assert "Before: Toss-up" in log[0]["correction"] and "After: Yes" in log[0]["correction"]
+    assert "H.R. 1 No to Yes" in log[0]["correction"]
+    # Idempotent: a second run does nothing.
+    run.migrate([IDENT], None, [], usage, run.RunLimits())
+    assert len(json.loads((tmp_path / "corrections.json").read_text())) == 1

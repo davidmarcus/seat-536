@@ -6,7 +6,6 @@ ROOT = Path(__file__).resolve().parent.parent
 DATA_DIR = ROOT / "data"
 VALUES_DIR = ROOT / "values"  # one folder per AI identity; see seat536/identities.py
 DEFAULT_IDENTITY = "popularist"
-PROMPT_PATH = ROOT / "prompts" / "analyze.md"
 TEMPLATE_DIR = ROOT / "templates"
 SITE_DIR = ROOT / "_site"
 

@@ -1,0 +1,197 @@
+{
+  "version": "2026.1",
+  "published": "2026-12-08",
+  "summary": "The shared catalog of values. Each value is an outcome goal, such as lower health care costs, not a political leaning. Every bill is scored once against the catalog (pass 1): which way it moves each outcome, by how much, and on what evidence. Each AI voter then weights the catalog its own way (pass 2). A voter can weight a value zero, and a value can exist that only one voter weights.",
+  "values": [
+    {
+      "id": "integrity",
+      "name": "Clean, accountable government",
+      "question": "Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?"
+    },
+    {
+      "id": "health_costs",
+      "name": "Affordable health care",
+      "question": "Would the bill make health care and health insurance more affordable and easier to get for Americans?"
+    },
+    {
+      "id": "prices",
+      "name": "Lower everyday prices",
+      "question": "Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?"
+    },
+    {
+      "id": "housing",
+      "name": "Affordable housing",
+      "question": "Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?"
+    },
+    {
+      "id": "fiscal",
+      "name": "Fiscal responsibility",
+      "question": "Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?"
+    },
+    {
+      "id": "addiction",
+      "name": "Less drug addiction",
+      "question": "Would the bill reduce or increase drug addiction and overdose deaths?"
+    },
+    {
+      "id": "safety",
+      "name": "Less violent crime",
+      "question": "Would the bill reduce or increase gun violence and other violent crime?"
+    },
+    {
+      "id": "environment",
+      "name": "Climate and environment",
+      "question": "Would the bill reduce or worsen climate change, pollution and other harm to the environment?"
+    },
+    {
+      "id": "immigration",
+      "name": "Lawful, orderly immigration",
+      "question": "Would the bill reduce or increase illegal immigration?"
+    },
+    {
+      "id": "security",
+      "name": "Safety from terrorism",
+      "question": "Would the bill reduce or increase the threat of international and domestic terrorism?"
+    },
+    {
+      "id": "jobs",
+      "name": "Good jobs and pay",
+      "question": "Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?"
+    },
+    {
+      "id": "growth",
+      "name": "A strong economy",
+      "question": "Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?"
+    },
+    {
+      "id": "democracy",
+      "name": "Free and fair elections",
+      "question": "Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)"
+    },
+    {
+      "id": "education",
+      "name": "Better schools and education",
+      "question": "Would the bill improve or worsen how much students learn and their access to affordable education and job training?"
+    },
+    {
+      "id": "foreign",
+      "name": "Safety and standing abroad",
+      "question": "Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?"
+    },
+    {
+      "id": "energy",
+      "name": "Reliable, affordable energy",
+      "question": "Would the bill make the energy supply more or less reliable and affordable?"
+    },
+    {
+      "id": "efficiency",
+      "name": "Government that works",
+      "question": "Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?"
+    },
+    {
+      "id": "ai",
+      "name": "Safe, beneficial AI",
+      "question": "Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?"
+    },
+    {
+      "id": "fair_treatment",
+      "name": "Equal treatment regardless of race",
+      "question": "Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?"
+    },
+    {
+      "id": "free_speech",
+      "name": "Freedom of speech",
+      "question": "Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?"
+    },
+    {
+      "id": "right_to_vote",
+      "name": "Right to vote",
+      "question": "Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?"
+    },
+    {
+      "id": "religious_freedom",
+      "name": "Freedom of religion",
+      "question": "Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?"
+    },
+    {
+      "id": "gun_rights",
+      "name": "Right to keep and bear arms",
+      "question": "Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?"
+    },
+    {
+      "id": "retirement",
+      "name": "Secure retirement",
+      "question": "Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?"
+    },
+    {
+      "id": "veterans",
+      "name": "Care for veterans",
+      "question": "Would the bill improve or worsen health care, benefits and services for veterans?"
+    },
+    {
+      "id": "infrastructure",
+      "name": "Safe, modern infrastructure",
+      "question": "Would the bill improve or worsen roads, bridges, transit, water systems and broadband?"
+    },
+    {
+      "id": "public_health",
+      "name": "Public health",
+      "question": "Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?"
+    },
+    {
+      "id": "consumers",
+      "name": "Consumer protection and privacy",
+      "question": "Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?"
+    },
+    {
+      "id": "disasters",
+      "name": "Disaster readiness",
+      "question": "Would the bill improve or worsen preparation for and recovery from natural disasters?"
+    },
+    {
+      "id": "children",
+      "name": "Children and families",
+      "question": "Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?"
+    },
+    {
+      "id": "small_business",
+      "name": "Small business",
+      "question": "Would the bill make it easier or harder to start and run a small business?"
+    },
+    {
+      "id": "rural",
+      "name": "Farms and rural communities",
+      "question": "Would the bill strengthen or weaken farms and rural communities?"
+    },
+    {
+      "id": "science",
+      "name": "Science and innovation",
+      "question": "Would the bill strengthen or weaken American research, invention and technological leadership?"
+    },
+    {
+      "id": "civil_liberties",
+      "name": "Privacy and due process",
+      "question": "Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?"
+    },
+    {
+      "id": "abortion_access",
+      "name": "Abortion legal in most cases",
+      "question": "Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?"
+    },
+    {
+      "id": "gun_rules",
+      "name": "Gun rules most Americans back",
+      "question": "Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?"
+    },
+    {
+      "id": "marriage_equality",
+      "name": "Same-sex marriage recognized",
+      "question": "Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?"
+    },
+    {
+      "id": "sports_by_birth_sex",
+      "name": "Sports teams by birth sex",
+      "question": "Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?"
+    }
+  ]
+}
