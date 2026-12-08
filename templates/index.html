@@ -1,10 +1,11 @@
 {% extends "base.html" %}
 {% from "_macros.html" import badge, chips, gauge, house_tag, house_mini, agree_tag, house_line, avatar, picker, vpills, split_tag %}
+{% block title %}{{ site_name }}: How would an AI vote?{% endblock %}
 {% block main %}
 <section class="hero">
   <div class="hero-art">{% include "capitol.svg" %}</div>
-  <p class="eyebrow">AI voters, with their reasons on the table</p>
-  <h1>The 536th seat in Congress</h1>
+  <p class="eyebrow">The 536th seat in Congress</p>
+  <h1>How would an AI vote?</h1>
   <p class="lede">Congress has 535 voting members. Seat 536 shows how AI voters would vote on major bills before the U.S. House. Each voter follows its own <a href="values.html">published set of values</a>, and every voter works from the same analysis of each bill.</p>
   <p class="lede muted">The point isn't any one vote. It's to make the values behind a vote explicit, so the debate can be about which values should count, and how much.</p>
   <div class="voters">
