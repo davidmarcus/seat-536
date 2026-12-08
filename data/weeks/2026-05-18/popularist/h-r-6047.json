@@ -1,0 +1,637 @@
+{
+  "legis_num": "H.R. 6047",
+  "title": "Sharri Briley and Eric Edmundson Veterans Benefits Expansion Act of 2026",
+  "category": "Items that may be considered pursuant to a rule",
+  "week_of": "2026-05-18",
+  "slug": "h-r-6047",
+  "identity": "popularist",
+  "values_version": "2026.3",
+  "prompt_sha256": "42b70cfe455c3ddd59f880617dab087800fb3ef43bd405fa261f457e3d50751b",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr6047rh/xml/BILLS-119hr6047rh.xml",
+  "text_sha256": "e26f2b126912972eb1a09c94977404111228ac2f37f5a1d3b00920b489f69079",
+  "text_chars": 8063,
+  "analyzed_at": "2026-12-08T12:30:17+00:00",
+  "preliminary": true,
+  "status": "published",
+  "analysis": {
+    "summary": "The bill raises several veterans' benefits and pays for them partly with higher fees and extended cost-saving limits. It adds a $833.33 monthly supplement (about $10,000 a year) for the most severely disabled veterans who qualify for aid and attendance. It gives survivors receiving dependency and indemnity compensation two extra increases on top of the cost-of-living adjustment, and it opens VA home loans to more National Guard and Reserve members. To offset costs, it raises VA loan fees for interest-rate-reduction refinancing and loan assumptions, extends the current loan fee schedule to 2036, and extends a cap on pension payments to 2036.",
+    "key_provisions": [
+      {
+        "description": "Adds a supplemental monthly allowance for veterans eligible for aid and attendance under the special monthly compensation rules, starting December 1, 2026.",
+        "quote": "pay the veteran a supplemental monthly allowance at the rate of $833.33"
+      },
+      {
+        "description": "Raises dependency and indemnity compensation by the Social Security cost-of-living percentage plus 1 percent in the first year and plus 0.5 percent in the second year. The extra increase then ends.",
+        "quote": "the Secretary shall carry out paragraph (1)(B) by substituting one half of one percent for one percent"
+      },
+      {
+        "description": "Raises the VA home loan fee for one loan category from 0.50 to 1.40 percent and extends the fee schedule to 2036.",
+        "quote": "in subparagraph (E), by striking 0.50 both places it appears and inserting 1.40"
+      },
+      {
+        "description": "Extends an existing limit on VA pension payments by more than three years.",
+        "quote": "Section 5503(d)(7) of such title is amended by striking January 31, 2033 and inserting September 30, 2036."
+      },
+      {
+        "description": "Counts Guard and Reserve training and full-time Guard duty as active duty for VA home loan eligibility, applied retroactively to service since September 11, 2001.",
+        "quote": "The amendments made by this subsection shall apply with respect to any service performed on or after September 11, 2001."
+      },
+      {
+        "description": "Extends home loan eligibility to Guard and Reserve members with at least 14 days of qualifying service who finish entry-level training, with an extra 1 percent loan fee.",
+        "quote": "the loan fee table in paragraph (2) shall be applied to the veteran or other obligor (as applicable) by adding 1.00 to the percentage in the table"
+      }
+    ],
+    "criteria": [
+      {
+        "id": "integrity",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address money in politics, conflicts of interest, or government transparency.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "health_costs",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill changes cash benefits and home loans, not health care coverage or costs.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "prices",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The benefit changes are too small relative to the economy to affect consumer prices or inflation.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "housing",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The home loan eligibility expansion and fee changes mainly affect the cost of VA loans for service members and veterans, so they are credited to the veterans value. The bill does not change housing supply.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "fiscal",
+        "affected": true,
+        "score": 0,
+        "confidence": "low",
+        "reasoning": "The bill adds new mandatory spending: the $10,000-a-year supplement, permanently higher survivor benefit rates, and broader loan eligibility. It pairs these with offsets: higher refinancing and assumption fees, an extra fee for newly eligible Guard and Reserve borrowers, an extended loan fee schedule, and an extended pension payment cap. The structure suggests the offsets were designed to roughly balance the new spending, but no cost estimate appears in the text, so the net effect is uncertain.",
+        "evidence": "Veterans benefit bills that combine benefit increases with loan fee and pension cap extensions are commonly built to be roughly budget-neutral under pay-as-you-go rules. Without a cost estimate, the net is uncertain.",
+        "quotes": [
+          "pay the veteran a supplemental monthly allowance at the rate of $833.33",
+          "by striking June 9, 2034 each place it appears and inserting September 30, 2036",
+          "Section 5503(d)(7) of such title is amended by striking January 31, 2033 and inserting September 30, 2036."
+        ]
+      },
+      {
+        "id": "addiction",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no provisions on drug use or treatment.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "safety",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address crime or violence.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "environment",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no environmental provisions.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "immigration",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address immigration.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "security",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address terrorism.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "jobs",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Any recruiting or retention effect of the Guard and Reserve home loan benefit is speculative and indirect.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "growth",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The changes are too small to affect overall economic growth.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "democracy",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address elections or checks and balances.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "education",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not change education benefits or schools.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "foreign",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not affect foreign policy or national defense capability in any direct way.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "energy",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no energy provisions.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "efficiency",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill changes benefit levels and eligibility, not how efficiently programs are run.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "ai",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address artificial intelligence.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "fair_treatment",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not involve race or ethnicity.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "retirement",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The pension cap extension and survivor benefit increases are veterans' benefits and are credited to the veterans value. Social Security and Medicare are unaffected.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "veterans",
+        "affected": true,
+        "score": 2,
+        "confidence": "medium",
+        "reasoning": "The bill gives about $10,000 a year to the most severely disabled veterans who need aid and attendance. It permanently raises survivor benefit rates through two above-inflation increases. It opens VA-guaranteed home loans to many Guard and Reserve members whose service did not previously qualify, retroactive to 2001. These gains are partly offset by higher fees on VA refinancing and loan assumptions, an extra 1 percent fee for some newly eligible borrowers, and a longer pension cap for certain beneficiaries. On balance, benefits rise substantially for disabled veterans, survivors, and Guard and Reserve members.",
+        "evidence": "Direct cash increases reliably raise recipients' income. VA loans with no down payment are widely documented to improve homeownership access for eligible borrowers. The fee increases impose real but smaller per-loan costs.",
+        "quotes": [
+          "pay the veteran a supplemental monthly allowance at the rate of $833.33",
+          "The amendments made by this subsection shall apply with respect to any service performed on or after September 11, 2001.",
+          "in subparagraph (E), by striking 0.50 both places it appears and inserting 1.40"
+        ]
+      },
+      {
+        "id": "infrastructure",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address infrastructure.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "public_health",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address public health programs.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "consumers",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The loan fee changes are credited to veterans and do not involve fraud, product safety, or privacy.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "disasters",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address disaster readiness.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "children",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Survivor benefit increases may reach some families with children, but the effect is credited to veterans and is indirect.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "small_business",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not affect small businesses.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "rural",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no provisions specific to farms or rural areas.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "science",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address research or innovation.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "civil_liberties",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not involve surveillance or legal process.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "abortion_access",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address abortion.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "gun_rules",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address firearms.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "marriage_equality",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address marriage recognition.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "sports_by_birth_sex",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address athletics.",
+        "evidence": "",
+        "quotes": []
+      }
+    ],
+    "rights_floor": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "The bill adjusts benefit amounts, fees, and eligibility rules within federal veterans programs and does not restrict any constitutional right.",
+      "quotes": []
+    },
+    "verdict_brief": "The bill substantially raises benefits for severely disabled veterans and survivors and opens VA home loans to many Guard and Reserve members. It offsets much of the cost with higher loan fees and an extended pension cap, so the budget impact is uncertain.",
+    "case_for": "The most severely disabled veterans, who need daily help from others, face heavy costs, and a $10,000-a-year supplement directly eases that burden. Survivor benefits get a lasting boost above inflation. Guard and Reserve members, who have deployed heavily since 2001, gain fairer access to VA home loans, and the bill pays for much of this with targeted fees rather than new borrowing.",
+    "case_against": "The bill nearly triples the fee on VA interest-rate-reduction refinancing, raising costs for many ordinary veteran homeowners to fund benefits for others. It extends a cap on pension payments, and its offsets rely partly on fee extensions years in the future, which may not fully cover permanent spending increases. Extending a no-down-payment loan benefit on the basis of as little as 14 days of service also stretches the meaning of veterans' benefits.",
+    "uncertainties": [
+      "No cost estimate is included in the text, so whether the fee increases and pension cap extension fully offset the new spending is unclear.",
+      "The number of veterans eligible for aid and attendance under the relevant subsections, and thus the cost of the supplement, is not stated.",
+      "How many Guard and Reserve members will use the expanded home loan eligibility, and how the higher refinancing fee will affect refinancing behavior, are uncertain."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill raises several veterans' benefits and pays for them partly with higher fees and extended cost-saving limits. It adds a $833.33 monthly supplement (about $10,000 a year) for the most severely disabled veterans who qualify for aid and attendance. It gives survivors receiving dependency and indemnity compensation two extra increases on top of the cost-of-living adjustment, and it opens VA home loans to more National Guard and Reserve members. To offset costs, it raises VA loan fees for interest-rate-reduction refinancing and loan assumptions, extends the current loan fee schedule to 2036, and extends a cap on pension payments to 2036.\",\"key_provisions\":[{\"description\":\"Adds a supplemental monthly allowance for veterans eligible for aid and attendance under the special monthly compensation rules, starting December 1, 2026.\",\"quote\":\"pay the veteran a supplemental monthly allowance at the rate of $833.33\"},{\"description\":\"Raises dependency and indemnity compensation by the Social Security cost-of-living percentage plus 1 percent in the first year and plus 0.5 percent in the second year. The extra increase then ends.\",\"quote\":\"the Secretary shall carry out paragraph (1)(B) by substituting one half of one percent for one percent\"},{\"description\":\"Raises the VA home loan fee for one loan category from 0.50 to 1.40 percent and extends the fee schedule to 2036.\",\"quote\":\"in subparagraph (E), by striking 0.50 both places it appears and inserting 1.40\"},{\"description\":\"Extends an existing limit on VA pension payments by more than three years.\",\"quote\":\"Section 5503(d)(7) of such title is amended by striking January 31, 2033 and inserting September 30, 2036.\"},{\"description\":\"Counts Guard and Reserve training and full-time Guard duty as active duty for VA home loan eligibility, applied retroactively to service since September 11, 2001.\",\"quote\":\"The amendments made by this subsection shall apply with respect to any service performed on or after September 11, 2001.\"},{\"description\":\"Extends home loan eligibility to Guard and Reserve members with at least 14 days of qualifying service who finish entry-level training, with an extra 1 percent loan fee.\",\"quote\":\"the loan fee table in paragraph (2) shall be applied to the veteran or other obligor (as applicable) by adding 1.00 to the percentage in the table\"}],\"criteria\":[{\"id\":\"integrity\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address money in politics, conflicts of interest, or government transparency.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"health_costs\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill changes cash benefits and home loans, not health care coverage or costs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"prices\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The benefit changes are too small relative to the economy to affect consumer prices or inflation.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"housing\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The home loan eligibility expansion and fee changes mainly affect the cost of VA loans for service members and veterans, so they are credited to the veterans value. The bill does not change housing supply.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fiscal\",\"affected\":true,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill adds new mandatory spending: the $10,000-a-year supplement, permanently higher survivor benefit rates, and broader loan eligibility. It pairs these with offsets: higher refinancing and assumption fees, an extra fee for newly eligible Guard and Reserve borrowers, an extended loan fee schedule, and an extended pension payment cap. The structure suggests the offsets were designed to roughly balance the new spending, but no cost estimate appears in the text, so the net effect is uncertain.\",\"evidence\":\"Veterans benefit bills that combine benefit increases with loan fee and pension cap extensions are commonly built to be roughly budget-neutral under pay-as-you-go rules. Without a cost estimate, the net is uncertain.\",\"quotes\":[\"pay the veteran a supplemental monthly allowance at the rate of $833.33\",\"by striking June 9, 2034 each place it appears and inserting September 30, 2036\",\"Section 5503(d)(7) of such title is amended by striking January 31, 2033 and inserting September 30, 2036.\"]},{\"id\":\"addiction\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no provisions on drug use or treatment.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"safety\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address crime or violence.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"environment\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no environmental provisions.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"immigration\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address immigration.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"security\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address terrorism.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"jobs\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Any recruiting or retention effect of the Guard and Reserve home loan benefit is speculative and indirect.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"growth\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The changes are too small to affect overall economic growth.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"democracy\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address elections or checks and balances.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"education\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not change education benefits or schools.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"foreign\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect foreign policy or national defense capability in any direct way.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"energy\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no energy provisions.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"efficiency\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill changes benefit levels and eligibility, not how efficiently programs are run.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"ai\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address artificial intelligence.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fair_treatment\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not involve race or ethnicity.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"retirement\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The pension cap extension and survivor benefit increases are veterans' benefits and are credited to the veterans value. Social Security and Medicare are unaffected.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"veterans\",\"affected\":true,\"score\":2,\"confidence\":\"medium\",\"reasoning\":\"The bill gives about $10,000 a year to the most severely disabled veterans who need aid and attendance. It permanently raises survivor benefit rates through two above-inflation increases. It opens VA-guaranteed home loans to many Guard and Reserve members whose service did not previously qualify, retroactive to 2001. These gains are partly offset by higher fees on VA refinancing and loan assumptions, an extra 1 percent fee for some newly eligible borrowers, and a longer pension cap for certain beneficiaries. On balance, benefits rise substantially for disabled veterans, survivors, and Guard and Reserve members.\",\"evidence\":\"Direct cash increases reliably raise recipients' income. VA loans with no down payment are widely documented to improve homeownership access for eligible borrowers. The fee increases impose real but smaller per-loan costs.\",\"quotes\":[\"pay the veteran a supplemental monthly allowance at the rate of $833.33\",\"The amendments made by this subsection shall apply with respect to any service performed on or after September 11, 2001.\",\"in subparagraph (E), by striking 0.50 both places it appears and inserting 1.40\"]},{\"id\":\"infrastructure\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address infrastructure.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"public_health\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address public health programs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"consumers\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The loan fee changes are credited to veterans and do not involve fraud, product safety, or privacy.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"disasters\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address disaster readiness.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"children\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Survivor benefit increases may reach some families with children, but the effect is credited to veterans and is indirect.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"small_business\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect small businesses.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"rural\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no provisions specific to farms or rural areas.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"science\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address research or innovation.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"civil_liberties\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not involve surveillance or legal process.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"abortion_access\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address abortion.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"gun_rules\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address firearms.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"marriage_equality\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address marriage recognition.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"sports_by_birth_sex\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address athletics.\",\"evidence\":\"\",\"quotes\":[]}],\"rights_floor\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"The bill adjusts benefit amounts, fees, and eligibility rules within federal veterans programs and does not restrict any constitutional right.\",\"quotes\":[]},\"verdict_brief\":\"The bill substantially raises benefits for severely disabled veterans and survivors and opens VA home loans to many Guard and Reserve members. It offsets much of the cost with higher loan fees and an extended pension cap, so the budget impact is uncertain.\",\"case_for\":\"The most severely disabled veterans, who need daily help from others, face heavy costs, and a $10,000-a-year supplement directly eases that burden. Survivor benefits get a lasting boost above inflation. Guard and Reserve members, who have deployed heavily since 2001, gain fairer access to VA home loans, and the bill pays for much of this with targeted fees rather than new borrowing.\",\"case_against\":\"The bill nearly triples the fee on VA interest-rate-reduction refinancing, raising costs for many ordinary veteran homeowners to fund benefits for others. It extends a cap on pension payments, and its offsets rely partly on fee extensions years in the future, which may not fully cover permanent spending increases. Extending a no-down-payment loan benefit on the basis of as little as 14 days of service also stretches the meaning of veterans' benefits.\",\"uncertainties\":[\"No cost estimate is included in the text, so whether the fee increases and pension cap extension fully offset the new spending is unclear.\",\"The number of veterans eligible for aid and attendance under the relevant subsections, and thus the cost of the supplement, is not stated.\",\"How many Guard and Reserve members will use the expanded home loan eligibility, and how the higher refinancing fee will affect refinancing behavior, are uncertain.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 6423
+      },
+      "cost_usd": 0.166,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how an AI would vote on bills before the U.S. House of Representatives if it followed a published set of values. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, predict what it would cause using the best available evidence, then score it against each outcome in the values below. You do not decide the vote: code combines your scores with the published weights.\n\n# Values 2026.3\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less free, fair, secure and trusted, and strengthen or weaken democratic checks and balances?\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- retirement (Secure retirement) [minor]: Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans) [minor]: Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure) [minor]: Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health) [minor]: Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy) [minor]: Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness) [minor]: Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families) [minor]: Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business) [minor]: Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities) [minor]: Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation) [minor]: Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process) [minor]: Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases) [minor]: Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back) [minor]: Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized) [minor]: Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex) [minor]: Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\nRights floor: Constitutional rights are a floor that the poll-based weights cannot override. If the analysis finds a serious risk that the bill violates a right protected by the U.S. Constitution, the verdict is No, whatever the score. If it finds a possible risk, a Yes or Lean Yes becomes a Toss-up.\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the criteria in the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. For each criterion, first decide whether the bill would materially and directly affect that outcome; most bills touch only a few of these values, and a remote or speculative link does not count. Values marked [minor] count toward the vote only when your confidence is medium or high. If not, set \"affected\" to false, \"score\" to 0, \"evidence\" to an empty string, and give a one-sentence reason. If it would, score the expected net effect on the outcome: -2 strongly worsens, -1 somewhat worsens, 0 little or no net effect, +1 somewhat improves, +2 strongly improves. Support each affected criterion with at least one quote, and put a one- or two-sentence summary of the evidence you relied on, and how strong it is, in \"evidence\".\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). Before scoring, list the bill's main real-world effects, then credit each effect only to the single value it fits best. A value is affected only if some effect is credited to it. Do not raise a second value's score for an effect already credited elsewhere; if a value's only link to the bill is an effect credited to another value, mark it not affected.\n8. Commit to a net judgment. Most bills have trade-offs; that alone is not a reason to score 0. Weigh the costs and benefits for that outcome and give the direction the evidence favors. Score 0 only when the evidence points to a small or genuinely offsetting net effect, and in that case explain why.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Rights floor: say whether the bill raises a constitutional rights concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right) or \"serious\" (it plainly restricts a constitutional right in a way courts would likely strike down). Name the rights involved and quote the relevant text, or leave the lists empty for \"none\".\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. \"verdict_brief\" is one or two plain sentences, under 50 words, that tell a general reader the main reason the bill helps or hurts the outcomes that matter most here. Do not state the vote itself; code decides it.\n13. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.166,
+  "decision": {
+    "vote": "Lean Yes",
+    "score": 0.27,
+    "confidence": "low",
+    "reason": "Weighted score +0.27 is between +0.1 and +0.5: a lean toward Yes.",
+    "rights_override": false,
+    "rows": [
+      {
+        "id": "integrity",
+        "weight": 74,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "health_costs",
+        "weight": 73,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "prices",
+        "weight": 66,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "housing",
+        "weight": 64,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "fiscal",
+        "weight": 64,
+        "affected": true,
+        "counted": true,
+        "score": 0
+      },
+      {
+        "id": "addiction",
+        "weight": 55,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "safety",
+        "weight": 48,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "environment",
+        "weight": 39,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "immigration",
+        "weight": 38,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "security",
+        "weight": 37,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "jobs",
+        "weight": 36,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "growth",
+        "weight": 42,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "democracy",
+        "weight": 37,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "education",
+        "weight": 31,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "foreign",
+        "weight": 29,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "energy",
+        "weight": 27,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "efficiency",
+        "weight": 22,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "ai",
+        "weight": 22,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "fair_treatment",
+        "weight": 18,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "retirement",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "veterans",
+        "weight": 10,
+        "affected": true,
+        "counted": true,
+        "score": 2
+      },
+      {
+        "id": "infrastructure",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "public_health",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "consumers",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "disasters",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "children",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "small_business",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "rural",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "science",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "civil_liberties",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "abortion_access",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "gun_rules",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "marriage_equality",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "sports_by_birth_sex",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      }
+    ]
+  }
+}

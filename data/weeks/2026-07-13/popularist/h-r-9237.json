@@ -1,0 +1,681 @@
+{
+  "legis_num": "H.R. 9237",
+  "title": "Take Care of America’s Veterans Act",
+  "category": "Items that may be considered pursuant to a rule",
+  "week_of": "2026-07-13",
+  "slug": "h-r-9237",
+  "identity": "popularist",
+  "values_version": "2026.3",
+  "prompt_sha256": "42b70cfe455c3ddd59f880617dab087800fb3ef43bd405fa261f457e3d50751b",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9237ih/xml/BILLS-119hr9237ih.xml",
+  "text_sha256": "7e0fcb35f1f8316a705290bbd8b4d1b9cd94b99667c379f379d45bb6a3296364",
+  "text_chars": 552051,
+  "analyzed_at": "2026-12-08T12:14:45+00:00",
+  "preliminary": true,
+  "status": "published",
+  "analysis": {
+    "summary": "This large veterans package expands cash benefits for disabled military retirees, surviving spouses and severely disabled veterans. It partly offsets those costs by raising some VA home loan fees and narrowing disability ratings for sleep apnea and tinnitus on new claims. It also writes community care access standards into law, speeds access to residential mental health and addiction treatment, and funds suicide prevention, research and VA technology. Finally, it reorganizes VA financial and acquisition management, tightens fraud controls in community care, and strengthens congressional oversight of the department.",
+    "key_provisions": [
+      {
+        "description": "Lets combat-disabled military retirees with under 20 years of service receive both retired pay and VA disability compensation (concurrent receipt).",
+        "quote": "is entitled to be paid both without regard to sections 5304 and 5305 of title 38"
+      },
+      {
+        "description": "Lets surviving spouses keep dependency and indemnity compensation after remarriage.",
+        "quote": "the remarriage of a surviving spouse shall not bar the furnishing of benefits under section 1311 or 1562 of this title to the surviving spouse of a veteran"
+      },
+      {
+        "description": "Adds a monthly supplement for veterans receiving the highest aid-and-attendance compensation.",
+        "quote": "pay the veteran a supplemental monthly allowance at the rate of $833.33"
+      },
+      {
+        "description": "Narrows disability ratings for tinnitus and sleep apnea on new claims, while protecting existing ratings.",
+        "quote": "tinnitus may not be assigned a separate compensable disability rating"
+      },
+      {
+        "description": "Raises certain VA home loan funding fees.",
+        "quote": "by striking 0.50 both places it appears and inserting 1.42"
+      },
+      {
+        "description": "Codifies drive-time and wait-time standards that trigger community care, excluding telehealth from the calculation.",
+        "quote": "the Secretary shall not take into consideration the availability of telehealth appointments from the Department"
+      },
+      {
+        "description": "Requires admission to residential mental health or addiction treatment within 48 hours for priority cases, or an outside option.",
+        "quote": "admit the veteran to a covered treatment program not later than 48 hours after the date of such determination"
+      },
+      {
+        "description": "Creates a free opioid overdose rescue medication pilot for veterans.",
+        "quote": "the Secretary shall make covered medications available to any veteran at no charge"
+      },
+      {
+        "description": "Directly appropriates money for VA cybersecurity, logistics and records modernization.",
+        "quote": "there is appropriated, to the Secretary of Veterans Affairs $500,000,000 for fiscal year 2026"
+      },
+      {
+        "description": "Allows suspension of community care providers found to have submitted fraudulent claims.",
+        "quote": "has submitted or caused to be submitted a fraudulent claim for payment under this chapter"
+      }
+    ],
+    "criteria": [
+      {
+        "id": "integrity",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "The bill adds several concrete anti-fraud and accountability tools. These include monthly checks of community care providers against exclusion lists, a power to suspend providers over fraudulent claims, and Inspector General access to contractor records. It also requires independent cost estimates and independent verification of major acquisitions, and bars the VA from withholding construction information from Congress on deliberative grounds.",
+        "evidence": "GAO has long flagged VA acquisition and community care oversight as high-risk. Exclusion screening and independent cost estimation are standard practices that the agencies recommend, but the size of savings from waste and fraud is uncertain.",
+        "quotes": [
+          "perform automated monthly checks for all community care providers against the list of excluded individuals or entities",
+          "solely on the basis that the information is predecisional, deliberative, advisory, procurement-sensitive",
+          "To conduct independent cost estimates and analyses for major acquisition programs to support acquisition decisions"
+        ]
+      },
+      {
+        "id": "health_costs",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The health access changes apply almost entirely to veterans and military survivors, so they are credited to the veterans value instead.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "prices",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill would have no material effect on consumer prices or inflation.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "housing",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Home loan eligibility and fee changes are veteran-specific and too small to move overall housing affordability, so they are credited to veterans.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "fiscal",
+        "affected": true,
+        "score": -1,
+        "confidence": "low",
+        "reasoning": "The bill creates new or expanded mandatory benefits: concurrent receipt, survivor benefits after remarriage, the aid-and-attendance supplement, and DIC increases above inflation. It also directly appropriates $500 million and authorizes a $1.18 billion hospital and multiple grant programs. Codifying community care access standards is likely to push more care into costlier outside networks. Higher loan fees and narrower tinnitus and sleep apnea ratings on new claims offset part of the cost, but likely not all of it.",
+        "evidence": "Past nonpartisan estimates of concurrent-receipt and survivor-benefit expansions found costs in the billions over a decade. The rating changes could also yield large long-term savings. Without a score of this package, the net effect is uncertain.",
+        "quotes": [
+          "is entitled to be paid both without regard to sections 5304 and 5305 of title 38",
+          "there is appropriated, to the Secretary of Veterans Affairs $500,000,000 for fiscal year 2026",
+          "$1,180,000,000 for the project under paragraph (1), to remain available until expended",
+          "tinnitus may not be assigned a separate compensable disability rating"
+        ]
+      },
+      {
+        "id": "addiction",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "Several provisions should modestly reduce overdose deaths among veterans:\n- free naloxone distribution;\n- a 48-hour access standard for residential substance use treatment, with outside options;\n- care plans between detox and admission;\n- continued telehealth prescribing of controlled substances, which keeps opioid use disorder treatment available.\nThe telehealth authority bars starting most opioid treatment remotely except for opioid use disorder and similar cases, which limits diversion risk.",
+        "evidence": "Research generally finds naloxone distribution reduces overdose deaths. Studies of pandemic-era telehealth buprenorphine found better treatment retention without clear increases in overdose. Evidence on residential treatment access standards specifically is thinner.",
+        "quotes": [
+          "the Secretary shall make covered medications available to any veteran at no charge",
+          "admit the veteran to a covered treatment program not later than 48 hours after the date of such determination",
+          "prohibit a covered health care professional from initiating treatment with an opioid medication listed in schedule II or III"
+        ]
+      },
+      {
+        "id": "safety",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no material link to violent crime.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "environment",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no material environmental effects.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "immigration",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address immigration.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "security",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "VA cybersecurity funding protects agency systems but has only a remote link to terrorism threats.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "jobs",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Transition and training provisions are credited to education, and caregiver employment aid is too small to matter for overall employment.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "growth",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill would have no material effect on overall economic growth.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "democracy",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Congressional oversight provisions are credited to integrity, and the bill does not affect elections.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "education",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "The bill expands GI Bill support in several ways:\n- full first-year payment for apprenticeships;\n- broader payment for licensing tests;\n- a VetSuccess counselor in every state;\n- clearer VET-TEC employment outcome reporting.\nIt opens independent study at Title IV schools but requires regular instructor interaction and adds oversight, which limits quality risks.",
+        "evidence": "Apprenticeships and counseling generally improve completion and earnings outcomes. Expanding online program eligibility carries quality risk, which the bill's oversight requirements address.",
+        "quotes": [
+          "in clause (i)(II), by striking 80 percent and inserting 100 percent",
+          "the Secretary shall ensure that at least one counselor of the VetSuccess on Campus program is located in each State",
+          "by inserting that requires regular and substantive interaction between students and instructors after course of study"
+        ]
+      },
+      {
+        "id": "foreign",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Health services for veterans in the Freely Associated States are too small to meaningfully affect national security or partnerships.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "energy",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no material effect on energy supply.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "efficiency",
+        "affected": true,
+        "score": 1,
+        "confidence": "low",
+        "reasoning": "The bill targets well-documented VA management weaknesses. It consolidates acquisition, requires independent cost estimates, plans automation of claims processing and allows appeals with common issues to be aggregated. Against that, it adds many new reports, a 17-member commission and new offices. Requiring telehealth to be ignored when judging VA availability may shift care to costlier outside providers.",
+        "evidence": "GAO has repeatedly cited VA acquisition and claims processing as high-risk. The reforms follow common recommendations, but their payoff depends on implementation.",
+        "quotes": [
+          "organizationally consolidate under the Assistant Secretary of Veterans Affairs for Acquisition every activity",
+          "provides automated decision support relevant to such a determination",
+          "If the Chairman of the Board determines that more than one appeal involves common questions of law or fact"
+        ]
+      },
+      {
+        "id": "ai",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Mentions of AI training programs and AI-assisted data analysis are incidental.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "fair_treatment",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not materially affect treatment by race or ethnicity.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "retirement",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Retired-pay and survivor annuity changes are credited to veterans, and the bill does not affect Social Security or Medicare solvency.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "veterans",
+        "affected": true,
+        "score": 2,
+        "confidence": "high",
+        "reasoning": "This is a broad expansion of veterans' benefits and services. It adds concurrent receipt, survivor benefits after remarriage, a supplement for the most severely disabled, and home loans for Guard and Reserve members. It also improves claims processing, codifies community care access standards, faster residential treatment and caregiver support. The offsets cut against some veterans: future tinnitus and sleep apnea claimants get lower ratings, and some loan fees rise. Existing ratings are protected.",
+        "evidence": "The direct cash benefits and access standards clearly increase services for veterans. The rating changes reduce compensation for some future claimants, but the overall direction is strongly positive.",
+        "quotes": [
+          "pay the veteran a supplemental monthly allowance at the rate of $833.33",
+          "within 30 minutes average driving time from the residence of the veteran",
+          "the Secretary may not deny such claim on the sole basis that such veteran failed to appear for such medical examination",
+          "may not serve as the basis for reducing, discontinuing, or otherwise adversely affecting compensation"
+        ]
+      },
+      {
+        "id": "infrastructure",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "VA medical facility construction is not road, transit, water or broadband infrastructure.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "public_health",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "The bill reauthorizes and expands community suicide prevention grants with standardized screening. It also funds a nonprofit mental health grant pilot that can serve families and uninsured people the VA does not cover.",
+        "evidence": "Evidence on community suicide prevention grants is still developing, but standardized screening tools and expanded access to mental health care are generally associated with better outcomes.",
+        "quotes": [
+          "a total of $200,000,000 for fiscal years 2027 through 2029",
+          "$20,000,000 for each of fiscal years 2027 through 2029"
+        ]
+      },
+      {
+        "id": "consumers",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "VA caller-ID branding is too minor to affect consumer fraud protection meaningfully.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "disasters",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The emergency management reports and logistics funding have only a remote link to disaster readiness.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "children",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Lactation spaces and research on descendants of exposed veterans are too small to affect children's well-being broadly.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "small_business",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no material effect on small businesses.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "rural",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "The bill sends VA payments to rural critical access hospitals in frontier states. It also expands rural transportation grants to tribes and nearby rural areas, and creates rural facility partnerships. Together these bring patients and revenue to small rural providers.",
+        "evidence": "Rural hospitals operate on thin margins, and added patient volume and cost-based payment generally help them stay viable. The scale here is pilot-sized.",
+        "quotes": [
+          "reimburse critical access hospitals and affiliated clinics for outpatient health care and medical services provided to eligible veterans",
+          "a recipient of a grant under this section may use amounts provided under the grant to provide innovative transportation options to veterans in nearby rural areas"
+        ]
+      },
+      {
+        "id": "science",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "The bill funds randomized trials on chronic mild traumatic brain injury and biomarker research on blast exposure. It also directs research on menopause and on toxic exposure in descendants of veterans.",
+        "evidence": "These are modest new research appropriations directed toward under-studied conditions.",
+        "quotes": [
+          "There is authorized to be appropriated to the Secretary $10,000,000 for each of fiscal years 2026 through 2028 to carry out this section",
+          "to identify and validate biomarkers associated with repetitive low-level blast exposure and traumatic brain injury"
+        ]
+      },
+      {
+        "id": "civil_liberties",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Claims process protections are credited to veterans, and the social-determinants data collection includes consent and use limits.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "abortion_access",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address abortion.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "gun_rules",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address firearms.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "marriage_equality",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The remarriage provisions are sex-neutral and do not affect recognition of same-sex marriage.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "sports_by_birth_sex",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address athletics.",
+        "evidence": "",
+        "quotes": []
+      }
+    ],
+    "rights_floor": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "The benefit, administrative and oversight provisions do not restrict individual constitutional rights. The rating changes apply only to future claims and protect existing ratings.",
+      "quotes": []
+    },
+    "verdict_brief": "The bill substantially expands benefits, faster care and mental health and addiction treatment for veterans, and adds fraud and cost controls at the VA. Its new mandatory spending likely exceeds its loan-fee and disability-rating offsets, adding to the deficit.",
+    "case_for": "Combat-disabled retirees and surviving spouses get benefits many view as long overdue. Veterans gain enforceable access standards, faster residential mental health and addiction care, and free naloxone. The bill also tackles persistent VA weaknesses in acquisition, claims processing and community care fraud, and partly pays for itself.",
+    "case_against": "New mandatory benefits and a direct appropriation likely add to the deficit despite the offsets. Narrowing tinnitus and sleep apnea ratings shortchanges future claimants. Ignoring telehealth when judging VA availability may push care to costlier private providers of uneven quality, and the many new reports, offices and a commission add bureaucracy.",
+    "uncertainties": [
+      "No cost estimate is available, so it is unclear whether the loan-fee and rating offsets cover the new benefits.",
+      "How much codified community care standards will shift spending and affect quality of care.",
+      "Whether the acquisition reorganization and automation plans will be implemented effectively.",
+      "The long-term savings and fairness effects of the tinnitus and sleep apnea rating changes."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"This large veterans package expands cash benefits for disabled military retirees, surviving spouses and severely disabled veterans. It partly offsets those costs by raising some VA home loan fees and narrowing disability ratings for sleep apnea and tinnitus on new claims. It also writes community care access standards into law, speeds access to residential mental health and addiction treatment, and funds suicide prevention, research and VA technology. Finally, it reorganizes VA financial and acquisition management, tightens fraud controls in community care, and strengthens congressional oversight of the department.\",\"key_provisions\":[{\"description\":\"Lets combat-disabled military retirees with under 20 years of service receive both retired pay and VA disability compensation (concurrent receipt).\",\"quote\":\"is entitled to be paid both without regard to sections 5304 and 5305 of title 38\"},{\"description\":\"Lets surviving spouses keep dependency and indemnity compensation after remarriage.\",\"quote\":\"the remarriage of a surviving spouse shall not bar the furnishing of benefits under section 1311 or 1562 of this title to the surviving spouse of a veteran\"},{\"description\":\"Adds a monthly supplement for veterans receiving the highest aid-and-attendance compensation.\",\"quote\":\"pay the veteran a supplemental monthly allowance at the rate of $833.33\"},{\"description\":\"Narrows disability ratings for tinnitus and sleep apnea on new claims, while protecting existing ratings.\",\"quote\":\"tinnitus may not be assigned a separate compensable disability rating\"},{\"description\":\"Raises certain VA home loan funding fees.\",\"quote\":\"by striking 0.50 both places it appears and inserting 1.42\"},{\"description\":\"Codifies drive-time and wait-time standards that trigger community care, excluding telehealth from the calculation.\",\"quote\":\"the Secretary shall not take into consideration the availability of telehealth appointments from the Department\"},{\"description\":\"Requires admission to residential mental health or addiction treatment within 48 hours for priority cases, or an outside option.\",\"quote\":\"admit the veteran to a covered treatment program not later than 48 hours after the date of such determination\"},{\"description\":\"Creates a free opioid overdose rescue medication pilot for veterans.\",\"quote\":\"the Secretary shall make covered medications available to any veteran at no charge\"},{\"description\":\"Directly appropriates money for VA cybersecurity, logistics and records modernization.\",\"quote\":\"there is appropriated, to the Secretary of Veterans Affairs $500,000,000 for fiscal year 2026\"},{\"description\":\"Allows suspension of community care providers found to have submitted fraudulent claims.\",\"quote\":\"has submitted or caused to be submitted a fraudulent claim for payment under this chapter\"}],\"criteria\":[{\"id\":\"integrity\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill adds several concrete anti-fraud and accountability tools. These include monthly checks of community care providers against exclusion lists, a power to suspend providers over fraudulent claims, and Inspector General access to contractor records. It also requires independent cost estimates and independent verification of major acquisitions, and bars the VA from withholding construction information from Congress on deliberative grounds.\",\"evidence\":\"GAO has long flagged VA acquisition and community care oversight as high-risk. Exclusion screening and independent cost estimation are standard practices that the agencies recommend, but the size of savings from waste and fraud is uncertain.\",\"quotes\":[\"perform automated monthly checks for all community care providers against the list of excluded individuals or entities\",\"solely on the basis that the information is predecisional, deliberative, advisory, procurement-sensitive\",\"To conduct independent cost estimates and analyses for major acquisition programs to support acquisition decisions\"]},{\"id\":\"health_costs\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The health access changes apply almost entirely to veterans and military survivors, so they are credited to the veterans value instead.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"prices\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill would have no material effect on consumer prices or inflation.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"housing\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Home loan eligibility and fee changes are veteran-specific and too small to move overall housing affordability, so they are credited to veterans.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fiscal\",\"affected\":true,\"score\":-1,\"confidence\":\"low\",\"reasoning\":\"The bill creates new or expanded mandatory benefits: concurrent receipt, survivor benefits after remarriage, the aid-and-attendance supplement, and DIC increases above inflation. It also directly appropriates $500 million and authorizes a $1.18 billion hospital and multiple grant programs. Codifying community care access standards is likely to push more care into costlier outside networks. Higher loan fees and narrower tinnitus and sleep apnea ratings on new claims offset part of the cost, but likely not all of it.\",\"evidence\":\"Past nonpartisan estimates of concurrent-receipt and survivor-benefit expansions found costs in the billions over a decade. The rating changes could also yield large long-term savings. Without a score of this package, the net effect is uncertain.\",\"quotes\":[\"is entitled to be paid both without regard to sections 5304 and 5305 of title 38\",\"there is appropriated, to the Secretary of Veterans Affairs $500,000,000 for fiscal year 2026\",\"$1,180,000,000 for the project under paragraph (1), to remain available until expended\",\"tinnitus may not be assigned a separate compensable disability rating\"]},{\"id\":\"addiction\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"Several provisions should modestly reduce overdose deaths among veterans:\\n- free naloxone distribution;\\n- a 48-hour access standard for residential substance use treatment, with outside options;\\n- care plans between detox and admission;\\n- continued telehealth prescribing of controlled substances, which keeps opioid use disorder treatment available.\\nThe telehealth authority bars starting most opioid treatment remotely except for opioid use disorder and similar cases, which limits diversion risk.\",\"evidence\":\"Research generally finds naloxone distribution reduces overdose deaths. Studies of pandemic-era telehealth buprenorphine found better treatment retention without clear increases in overdose. Evidence on residential treatment access standards specifically is thinner.\",\"quotes\":[\"the Secretary shall make covered medications available to any veteran at no charge\",\"admit the veteran to a covered treatment program not later than 48 hours after the date of such determination\",\"prohibit a covered health care professional from initiating treatment with an opioid medication listed in schedule II or III\"]},{\"id\":\"safety\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no material link to violent crime.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"environment\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no material environmental effects.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"immigration\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address immigration.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"security\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"VA cybersecurity funding protects agency systems but has only a remote link to terrorism threats.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"jobs\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Transition and training provisions are credited to education, and caregiver employment aid is too small to matter for overall employment.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"growth\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill would have no material effect on overall economic growth.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"democracy\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Congressional oversight provisions are credited to integrity, and the bill does not affect elections.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"education\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill expands GI Bill support in several ways:\\n- full first-year payment for apprenticeships;\\n- broader payment for licensing tests;\\n- a VetSuccess counselor in every state;\\n- clearer VET-TEC employment outcome reporting.\\nIt opens independent study at Title IV schools but requires regular instructor interaction and adds oversight, which limits quality risks.\",\"evidence\":\"Apprenticeships and counseling generally improve completion and earnings outcomes. Expanding online program eligibility carries quality risk, which the bill's oversight requirements address.\",\"quotes\":[\"in clause (i)(II), by striking 80 percent and inserting 100 percent\",\"the Secretary shall ensure that at least one counselor of the VetSuccess on Campus program is located in each State\",\"by inserting that requires regular and substantive interaction between students and instructors after course of study\"]},{\"id\":\"foreign\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Health services for veterans in the Freely Associated States are too small to meaningfully affect national security or partnerships.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"energy\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no material effect on energy supply.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"efficiency\",\"affected\":true,\"score\":1,\"confidence\":\"low\",\"reasoning\":\"The bill targets well-documented VA management weaknesses. It consolidates acquisition, requires independent cost estimates, plans automation of claims processing and allows appeals with common issues to be aggregated. Against that, it adds many new reports, a 17-member commission and new offices. Requiring telehealth to be ignored when judging VA availability may shift care to costlier outside providers.\",\"evidence\":\"GAO has repeatedly cited VA acquisition and claims processing as high-risk. The reforms follow common recommendations, but their payoff depends on implementation.\",\"quotes\":[\"organizationally consolidate under the Assistant Secretary of Veterans Affairs for Acquisition every activity\",\"provides automated decision support relevant to such a determination\",\"If the Chairman of the Board determines that more than one appeal involves common questions of law or fact\"]},{\"id\":\"ai\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Mentions of AI training programs and AI-assisted data analysis are incidental.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fair_treatment\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not materially affect treatment by race or ethnicity.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"retirement\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Retired-pay and survivor annuity changes are credited to veterans, and the bill does not affect Social Security or Medicare solvency.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"veterans\",\"affected\":true,\"score\":2,\"confidence\":\"high\",\"reasoning\":\"This is a broad expansion of veterans' benefits and services. It adds concurrent receipt, survivor benefits after remarriage, a supplement for the most severely disabled, and home loans for Guard and Reserve members. It also improves claims processing, codifies community care access standards, faster residential treatment and caregiver support. The offsets cut against some veterans: future tinnitus and sleep apnea claimants get lower ratings, and some loan fees rise. Existing ratings are protected.\",\"evidence\":\"The direct cash benefits and access standards clearly increase services for veterans. The rating changes reduce compensation for some future claimants, but the overall direction is strongly positive.\",\"quotes\":[\"pay the veteran a supplemental monthly allowance at the rate of $833.33\",\"within 30 minutes average driving time from the residence of the veteran\",\"the Secretary may not deny such claim on the sole basis that such veteran failed to appear for such medical examination\",\"may not serve as the basis for reducing, discontinuing, or otherwise adversely affecting compensation\"]},{\"id\":\"infrastructure\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"VA medical facility construction is not road, transit, water or broadband infrastructure.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"public_health\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill reauthorizes and expands community suicide prevention grants with standardized screening. It also funds a nonprofit mental health grant pilot that can serve families and uninsured people the VA does not cover.\",\"evidence\":\"Evidence on community suicide prevention grants is still developing, but standardized screening tools and expanded access to mental health care are generally associated with better outcomes.\",\"quotes\":[\"a total of $200,000,000 for fiscal years 2027 through 2029\",\"$20,000,000 for each of fiscal years 2027 through 2029\"]},{\"id\":\"consumers\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"VA caller-ID branding is too minor to affect consumer fraud protection meaningfully.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"disasters\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The emergency management reports and logistics funding have only a remote link to disaster readiness.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"children\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Lactation spaces and research on descendants of exposed veterans are too small to affect children's well-being broadly.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"small_business\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no material effect on small businesses.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"rural\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill sends VA payments to rural critical access hospitals in frontier states. It also expands rural transportation grants to tribes and nearby rural areas, and creates rural facility partnerships. Together these bring patients and revenue to small rural providers.\",\"evidence\":\"Rural hospitals operate on thin margins, and added patient volume and cost-based payment generally help them stay viable. The scale here is pilot-sized.\",\"quotes\":[\"reimburse critical access hospitals and affiliated clinics for outpatient health care and medical services provided to eligible veterans\",\"a recipient of a grant under this section may use amounts provided under the grant to provide innovative transportation options to veterans in nearby rural areas\"]},{\"id\":\"science\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill funds randomized trials on chronic mild traumatic brain injury and biomarker research on blast exposure. It also directs research on menopause and on toxic exposure in descendants of veterans.\",\"evidence\":\"These are modest new research appropriations directed toward under-studied conditions.\",\"quotes\":[\"There is authorized to be appropriated to the Secretary $10,000,000 for each of fiscal years 2026 through 2028 to carry out this section\",\"to identify and validate biomarkers associated with repetitive low-level blast exposure and traumatic brain injury\"]},{\"id\":\"civil_liberties\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Claims process protections are credited to veterans, and the social-determinants data collection includes consent and use limits.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"abortion_access\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address abortion.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"gun_rules\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address firearms.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"marriage_equality\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The remarriage provisions are sex-neutral and do not affect recognition of same-sex marriage.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"sports_by_birth_sex\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address athletics.\",\"evidence\":\"\",\"quotes\":[]}],\"rights_floor\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"The benefit, administrative and oversight provisions do not restrict individual constitutional rights. The rating changes apply only to future claims and protect existing ratings.\",\"quotes\":[]},\"verdict_brief\":\"The bill substantially expands benefits, faster care and mental health and addiction treatment for veterans, and adds fraud and cost controls at the VA. Its new mandatory spending likely exceeds its loan-fee and disability-rating offsets, adding to the deficit.\",\"case_for\":\"Combat-disabled retirees and surviving spouses get benefits many view as long overdue. Veterans gain enforceable access standards, faster residential mental health and addiction care, and free naloxone. The bill also tackles persistent VA weaknesses in acquisition, claims processing and community care fraud, and partly pays for itself.\",\"case_against\":\"New mandatory benefits and a direct appropriation likely add to the deficit despite the offsets. Narrowing tinnitus and sleep apnea ratings shortchanges future claimants. Ignoring telehealth when judging VA availability may push care to costlier private providers of uneven quality, and the many new reports, offices and a commission add bureaucracy.\",\"uncertainties\":[\"No cost estimate is available, so it is unclear whether the loan-fee and rating offsets cover the new benefits.\",\"How much codified community care standards will shift spending and affect quality of care.\",\"Whether the acquisition reorganization and automation plans will be implemented effectively.\",\"The long-term savings and fairness effects of the tinnitus and sleep apnea rating changes.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 14012
+      },
+      "cost_usd": 1.1795,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how an AI would vote on bills before the U.S. House of Representatives if it followed a published set of values. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, predict what it would cause using the best available evidence, then score it against each outcome in the values below. You do not decide the vote: code combines your scores with the published weights.\n\n# Values 2026.3\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less free, fair, secure and trusted, and strengthen or weaken democratic checks and balances?\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- retirement (Secure retirement) [minor]: Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans) [minor]: Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure) [minor]: Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health) [minor]: Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy) [minor]: Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness) [minor]: Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families) [minor]: Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business) [minor]: Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities) [minor]: Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation) [minor]: Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process) [minor]: Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases) [minor]: Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back) [minor]: Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized) [minor]: Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex) [minor]: Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\nRights floor: Constitutional rights are a floor that the poll-based weights cannot override. If the analysis finds a serious risk that the bill violates a right protected by the U.S. Constitution, the verdict is No, whatever the score. If it finds a possible risk, a Yes or Lean Yes becomes a Toss-up.\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the criteria in the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. For each criterion, first decide whether the bill would materially and directly affect that outcome; most bills touch only a few of these values, and a remote or speculative link does not count. Values marked [minor] count toward the vote only when your confidence is medium or high. If not, set \"affected\" to false, \"score\" to 0, \"evidence\" to an empty string, and give a one-sentence reason. If it would, score the expected net effect on the outcome: -2 strongly worsens, -1 somewhat worsens, 0 little or no net effect, +1 somewhat improves, +2 strongly improves. Support each affected criterion with at least one quote, and put a one- or two-sentence summary of the evidence you relied on, and how strong it is, in \"evidence\".\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). Before scoring, list the bill's main real-world effects, then credit each effect only to the single value it fits best. A value is affected only if some effect is credited to it. Do not raise a second value's score for an effect already credited elsewhere; if a value's only link to the bill is an effect credited to another value, mark it not affected.\n8. Commit to a net judgment. Most bills have trade-offs; that alone is not a reason to score 0. Weigh the costs and benefits for that outcome and give the direction the evidence favors. Score 0 only when the evidence points to a small or genuinely offsetting net effect, and in that case explain why.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Rights floor: say whether the bill raises a constitutional rights concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right) or \"serious\" (it plainly restricts a constitutional right in a way courts would likely strike down). Name the rights involved and quote the relevant text, or leave the lists empty for \"none\".\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. \"verdict_brief\" is one or two plain sentences, under 50 words, that tell a general reader the main reason the bill helps or hurts the outcomes that matter most here. Do not state the vote itself; code decides it.\n13. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 1.1795,
+  "decision": {
+    "vote": "Yes",
+    "score": 0.587,
+    "confidence": "medium",
+    "reason": "Weighted score +0.59 is at or above +0.5.",
+    "rights_override": false,
+    "rows": [
+      {
+        "id": "integrity",
+        "weight": 74,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "health_costs",
+        "weight": 73,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "prices",
+        "weight": 66,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "housing",
+        "weight": 64,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "fiscal",
+        "weight": 64,
+        "affected": true,
+        "counted": true,
+        "score": -1
+      },
+      {
+        "id": "addiction",
+        "weight": 55,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "safety",
+        "weight": 48,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "environment",
+        "weight": 39,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "immigration",
+        "weight": 38,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "security",
+        "weight": 37,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "jobs",
+        "weight": 36,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "growth",
+        "weight": 42,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "democracy",
+        "weight": 37,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "education",
+        "weight": 31,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "foreign",
+        "weight": 29,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "energy",
+        "weight": 27,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "efficiency",
+        "weight": 22,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "ai",
+        "weight": 22,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "fair_treatment",
+        "weight": 18,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "retirement",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "veterans",
+        "weight": 10,
+        "affected": true,
+        "counted": true,
+        "score": 2
+      },
+      {
+        "id": "infrastructure",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "public_health",
+        "weight": 10,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "consumers",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "disasters",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "children",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "small_business",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "rural",
+        "weight": 10,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "science",
+        "weight": 10,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "civil_liberties",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "abortion_access",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "gun_rules",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "marriage_equality",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "sports_by_birth_sex",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      }
+    ]
+  }
+}

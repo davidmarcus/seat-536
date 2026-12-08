@@ -1,0 +1,338 @@
+RULES COMMITTEE PRINT 119–32 
+[Showing the texts of H.R. 7720, H.R. 7721, H.R. 7722, H.R. 
+7723, H.R. 7724, H.R. 7725, H.R. 7677, and H.R. 7726, as re-
+ported by the Committee on Education and Workforce] 
+SECTION 1. SHORT TITLE. 1
+This Act may be cited as the ‘‘Stop Child Care Scams 2
+Act of 2026’’. 3
+SEC. 2. STRENGTHENING THE AUTHORITY TO WITHHOLD 4
+FUNDS FOR FRAUD. 5
+Section 658I(b)(2)(B) of the Child Care and Develop-6
+ment Block Grant Act of 1990 (42 U.S.C. 9858g(b)(2)) 7
+is amended by striking ‘‘Secretary may’’ and inserting 8
+‘‘Secretary shall’’. 9
+SEC. 3. PROGRAM INTEGRITY AND ACCOUNTABILITY. 10
+Section 658E(c)(2) of the Child Care and Develop-11
+ment Block Grant Act of 1990 (42 U.S.C. 9858c(c)(2)) 12
+is amended by adding at the end the following: 13
+‘‘(W) PROGRAM INTEGRITY AND ACCOUNT -14
+ABILITY.—The plan shall include a description 15
+of— 16
+‘‘(i) the State’s internal controls to 17
+ensure program integrity and account-18
+ability; 19
+‘‘(ii) the processes in place— 20
+May 29, 2026 (2:30 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H7726_02.XML
+g:\VHLD\052926\D052926.091.xml           (1068548|1)
+‘‘(I) to investigate and recover 1
+fraudulent payments; and 2
+‘‘(II) to impose sanctions on cli-3
+ents or providers in response to fraud; 4
+and 5
+‘‘(iii) the procedures in place to docu-6
+ment and verify eligibility. 7
+Such description shall include how the State 8
+utilizes data within and across other State and 9
+local agencies that have oversight of child care 10
+providers that serve children who receive assist-11
+ance under this subchapter.’’. 12
+SEC. 4. PREVENTING FRAUD IN THE CHILD CARE AND DE-13
+VELOPMENT BLOCK GRANT PROGRAM. 14
+Section 658I(b) of the Child Care and Development 15
+Block Grant Act of 1990 (42 U.S.C. 9858g(b)) is amend-16
+ed— 17
+(1) by redesignating paragraph (3) as para-18
+graph (4); and 19
+(2) by inserting after paragraph (2) the fol-20
+lowing: 21
+‘‘(3) DETERMINATION OF FRAUD .— 22
+‘‘(A) INVESTIGATION.—The Secretary shall 23
+investigate fraud with respect to financial as-24
+sistance available under this subchapter. 25
+May 29, 2026 (2:30 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H7726_02.XML
+g:\VHLD\052926\D052926.091.xml           (1068548|1)
+‘‘(B) D EBARMENT.—In the case that the 1
+Secretary makes, or finds that there has been, 2
+a final determination of fraud against a child 3
+care provider that received financial assistance 4
+available under this subchapter, the Secretary 5
+shall permanently debar such child care pro-6
+vider from receiving such financial assistance. 7
+‘‘(C) P ROVIDERS DEBARRED FROM CHILD  8
+AND ADULT CARE FOOD PROGRAM .—In the case 9
+that a child care provider has been debarred 10
+from participating in the Child and Adult Care 11
+Food Program under section 17 of the Richard 12
+B. Russell National School Lunch Act (42 13
+U.S.C. 1766) in accordance with subsection 14
+(d)(5)(E)(i) of such section, the Secretary shall 15
+permanently debar such child care provider 16
+from receiving financial assistance under this 17
+subchapter. 18
+‘‘(D) F INAL DETERMINATION OF FRAUD  19
+DEFINITION.—In this paragraph, the term 20
+‘final determination of fraud’ means a deter-21
+mination reached in an administrative order or 22
+as part of a judicial decision, for which any 23
+rights to review or appeal have been exhausted 24
+or waived, that a child care provider— 25
+May 29, 2026 (2:30 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H7726_02.XML
+g:\VHLD\052926\D052926.091.xml           (1068548|1)
+‘‘(i) knowingly submitted a false state-1
+ment or documentation to obtain financial 2
+assistance available under this subchapter; 3
+‘‘(ii) misrepresented ownership of, en-4
+rollment at, attendance at, or services pro-5
+vided through a program of child care 6
+services, or the eligibility of the provider to 7
+provide such services, to obtain such finan-8
+cial assistance; 9
+‘‘(iii) to obtain such financial assist-10
+ance, operated without the State licensing 11
+described in section 658E(c)(2)(F) and 12
+without receiving an exception to such li-13
+censing; 14
+‘‘(iv) made a knowing and improper 15
+expenditure of such financial assistance; or 16
+‘‘(v) engaged in any other conduct re-17
+lated to such financial assistance that con-18
+stituted fraud under Federal or State 19
+law.’’. 20
+SEC. 5. IMPROPER PAYMENT RATE REQUIRING CORREC-21
+TIVE ACTION PLAN; CONDITIONAL INELIGI-22
+BILITY. 23
+Section 658J of the Child Care and Development 24
+Block Grant Act of 1990 (42 U.S.C. 9858h) is amended— 25
+May 29, 2026 (2:30 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H7726_02.XML
+g:\VHLD\052926\D052926.091.xml           (1068548|1)
+(1) by redesignating subsection (c) as sub-1
+section (e), and 2
+(2) by inserting after subsection (b) the fol-3
+lowing: 4
+‘‘(c) I MPROPER PAYMENT THRESHOLD REQUIRING 5
+CORRECTIVE ACTION PLAN.—If for a fiscal year the im-6
+proper payment rate of a State is more than 5 percent 7
+of the aggregate amount of payments made to carry out 8
+this subchapter by such State for such fiscal year, then 9
+such State shall submit to the Secretary— 10
+‘‘(1) for review and approval a corrective action 11
+plan to reduce such rate to not more than 5 percent 12
+for each subsequent fiscal year; and 13
+‘‘(2) such reports as the Secretary may require 14
+to show that such State is complying with the re-15
+quirements of such plan as approved by the Sec-16
+retary. 17
+‘‘(d) CONDITIONAL INELIGIBILITY.—If for each of 2 18
+consecutive fiscal years the improper payment rate of a 19
+State determined under this section is more 5 percent, 20
+then such State shall be ineligible to receive funds under 21
+this subchapter unless such State demonstrates to the sat-22
+isfaction of the Secretary that such State for the next fis-23
+cal year will— 24
+May 29, 2026 (2:30 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H7726_02.XML
+g:\VHLD\052926\D052926.091.xml           (1068548|1)
+‘‘(1) reduce such improper payment rate to not 1
+more than 5 percent for the next fiscal year; or 2
+‘‘(2) make significant progress to comply with 3
+the corrective action plan approved under subsection 4
+(c).’’. 5
+SEC. 6. CYCLICAL MONITORING OF STATE PERFORMANCE. 6
+Section 658K of the Child Care and Development 7
+Block Grant Act of 1990 (42 U.S.C. 9858i) is amended 8
+by adding at the end the following: 9
+‘‘(c) P ERIODIC MONITORING BY THE SECRETARY.— 10
+At 3-year intervals, the Secretary shall conduct a com-11
+prehensive review of the performance of each State that 12
+receives assistance under this subchapter. Based on the 13
+results of such review, the Secretary shall designate as 14
+high risk a State that has— 15
+‘‘(1) a high level of unresolved or repeated ad-16
+verse audit findings submitted under subsection (b); 17
+‘‘(2) a high level of unresolved issues under, or 18
+repeated performance failures to carry out, correc-19
+tive action plans submitted by such State under sec-20
+tion 659J(c); or 21
+‘‘(3) unresolved or repeat findings of non-22
+compliance with the State plan approved under sec-23
+tion 658E(c). 24
+May 29, 2026 (2:30 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H7726_02.XML
+g:\VHLD\052926\D052926.091.xml           (1068548|1)
+‘‘(d) R EQUIRED ADDITIONAL MONITORING.—If a 1
+State is designated as high risk under subsection (a), then 2
+the performance of such State shall be subject to addi-3
+tional monitoring, as determined by the Secretary.’’. 4
+SEC. 7. PREVENTING FRAUD IN THE CHILD AND ADULT 5
+CARE FOOD PROGRAM. 6
+Section 17(d)(5) of the Richard B. Russell National 7
+School Lunch Act (42 U.S.C. 1766(d)(5)) is amended— 8
+(1) by redesignating subparagraph (E) as sub-9
+paragraph (F); and 10
+(2) by inserting after subparagraph (D) the fol-11
+lowing: 12
+‘‘(E) TERMINATION DUE TO FRAUD .— 13
+‘‘(i) D EBARMENT.—In the case that 14
+the participation of an institution or family 15
+or group day care home under the program 16
+is terminated due to a final determination 17
+of fraud, the Secretary shall permanently 18
+debar such institution or family or group 19
+day care home from participating in the 20
+program. 21
+‘‘(ii) P ROVIDERS DEBARRED FROM  22
+CHILD CARE AND DEVELOPMENT BLOCK  23
+GRANT PROGRAM .—In the case that an in-24
+stitution or family or group day care home 25
+May 29, 2026 (2:30 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H7726_02.XML
+g:\VHLD\052926\D052926.091.xml           (1068548|1)
+has been debarred from receiving financial 1
+assistance under the Child Care and Devel-2
+opment Block Grant Act of 1990 (42 3
+U.S.C. 9857 et seq.) in accordance with 4
+section 658I(b)(3)(B) of such Act, the Sec-5
+retary shall permanently debar such insti-6
+tution or family or group day care home 7
+from participating in the program. 8
+‘‘(iii) F INAL DETERMINATION OF  9
+FRAUD DEFINITION .—In this subpara-10
+graph, the term ‘final determination of 11
+fraud’ means a determination reached in 12
+accordance with the procedures and re-13
+quirements of this section, for which any 14
+rights to review or appeal have been ex-15
+hausted or waived, that an institution or 16
+family or group day care home— 17
+‘‘(I) knowingly submitted a false 18
+statement or documentation to obtain 19
+funds disbursed under subsection 20
+(f)(1)(A); 21
+‘‘(II) misrepresented ownership, 22
+enrollment, attendance, or services in 23
+connection with the operation of the 24
+program by such institution or family 25
+May 29, 2026 (2:30 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H7726_02.XML
+g:\VHLD\052926\D052926.091.xml           (1068548|1)
+or group day care home, or the eligi-1
+bility of such institution or family or 2
+group day care home to operate the 3
+program, to obtain such funds; 4
+‘‘(III) made a knowing and im-5
+proper expenditure of such funds; or 6
+‘‘(IV) engaged in any other con-7
+duct related to such funds that con-8
+stituted fraud under Federal or State 9
+law.’’. 10
+SEC. 8. ELIMINATING AUTHORITY TO WAIVE SANCTIONS. 11
+Section 658I(c) of the Child Care and Development 12
+Block Grant Act of 1990 (42 U.S.C. 9858lg(c)) is amend-13
+ed— 14
+(1) in paragraph (1) by striking ‘‘or sanctions 15
+imposed upon a State in accordance with subsection 16
+(b)(2)’’, 17
+(2) in paragraph (2)— 18
+(A) in subparagraph (A) by striking ‘‘sanc-19
+tion or’’, and 20
+(B) in subparagraph (B) by striking 21
+‘‘sanction or’’, 22
+(3) in paragraph (3) striking ‘‘sanction or’’, 23
+and 24
+May 29, 2026 (2:30 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H7726_02.XML
+g:\VHLD\052926\D052926.091.xml           (1068548|1)
+(4) in paragraph (7) by striking ‘‘sanction(s) 1
+or’’. 2
+SEC. 9. GAO STUDY AND REPORT ON PROVIDER-RELATED 3
+FRAUD. 4
+(a) STUDY.—The Comptroller General of the United 5
+States shall conduct a study regarding fraud prevention 6
+measures in Federal early childhood education, child care, 7
+and child nutrition programs that shall include an analysis 8
+of— 9
+(1) the effectiveness of procedures and meas-10
+ures to prevent fraud carried out by providers of 11
+services under such programs; 12
+(2) whether the data the Federal Government 13
+receives in connection with such programs (including 14
+through audits and reporting requirements) is— 15
+(A) sufficient to successfully identify fraud 16
+carried out under such programs; and 17
+(B) used effectively by the Federal Govern-18
+ment to identify potential fraud carried out 19
+under such programs; and 20
+(3) with respect to the Child Care and Develop-21
+ment Block Grant program established under the 22
+Child Care and Development Block Grant Act of 23
+1990 (42 U.S.C. 9857 et seq.)— 24
+May 29, 2026 (2:30 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H7726_02.XML
+g:\VHLD\052926\D052926.091.xml           (1068548|1)
+(A) the program integrity results for 1
+States that have delegated responsibilities re-2
+lated to program management and administra-3
+tion to counties, local municipalities, or other 4
+entities; and 5
+(B) whether any corrective action plans 6
+have been implemented by States to improve 7
+program integrity results, including any meas-8
+urable outcomes from implementing such a cor-9
+rective action plan. 10
+(b) R EPORT.—Not later than 2 years after the date 11
+of enactment of this section, the Comptroller General of 12
+the United States shall submit to the Committee on Edu-13
+cation and Workforce of the House of Representatives and 14
+the Committee on Health, Education, Labor, and Pen-15
+sions of the Senate a report containing— 16
+(1) the results of the study conducted under 17
+subsection (a); and 18
+(2) any regulatory or legislative recommenda-19
+tions to improve fraud prevention measures in Fed-20
+eral early childhood education, child care, and child 21
+nutrition programs. 22
+(c) F EDERAL EARLY CHILDHOOD EDUCATION, 23
+CHILD CARE, AND CHILD NUTRITION PROGRAMS DE-24
+FINED.—For the purposes of this section, the term ‘‘Fed-25
+May 29, 2026 (2:30 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H7726_02.XML
+g:\VHLD\052926\D052926.091.xml           (1068548|1)
+eral early childhood education, child care, and child nutri-1
+tion programs’’ includes— 2
+(1) Head Start programs (including Early 3
+Head Start programs) carried out under the Head 4
+Start Act (42 U.S.C. 9831 et seq.); 5
+(2) the Child and Adult Care Food Program 6
+under section 17 of the Richard B. Russell National 7
+School Lunch Act (42 U.S.C. 1766); and 8
+(3) the Child Care and Development Block 9
+Grant program established under the Child Care and 10
+Development Block Grant Act of 1990 (42 U.S.C. 11
+9857 et seq.). 12
+SEC. 10. FRAUDULENT PAYMENTS. 13
+Section 658J(b) of the Child Care and Development 14
+Block Grant Act of 1990 (42 U.S.C. 9858h(b)) is amend-15
+ed— 16
+(1) in paragraph (1) by inserting ‘‘(including 17
+fraudulent payments)’’ after ‘‘overpayments’’, and 18
+(2) by adding at the end the following: 19
+‘‘(3) R EPORT.—The State shall submit to the 20
+Secretary an annual report that identifies the dollar 21
+and percentage amount of improper payments made 22
+by the State, disaggregated as specified by the Sec-23
+retary by standardized payment categories (includ-24
+ing suspected and verified fraudulent payments, non- 25
+May 29, 2026 (2:30 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H7726_02.XML
+g:\VHLD\052926\D052926.091.xml           (1068548|1)
+fraudulent overpayments, underpayments, and tech-1
+nically improper payments (e.g., system error pay-2
+ments)).’’. 3
+◊ 
+May 29, 2026 (2:30 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H7726_02.XML
+g:\VHLD\052926\D052926.091.xml           (1068548|1)

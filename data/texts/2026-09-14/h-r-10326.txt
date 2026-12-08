@@ -1,0 +1,169 @@
+..................................................................... 
+(Original Signature of Member) 
+119TH CONGRESS 
+2D SESSION H. R. ll 
+To enhance information-sharing capabilities between Federal law enforcement 
+and State agencies to detect, investigate, and prosecute fraud in certain 
+Federal programs, and to protect individual privacy. 
+IN THE HOUSE OF REPRESENTATIVES 
+Ml. llllll introduced the following bill; which was referred to the 
+Committee on llllllllllllll 
+A BILL 
+To enhance information-sharing capabilities between Federal 
+law enforcement and State agencies to detect, investigate, 
+and prosecute fraud in certain Federal programs, and 
+to protect individual privacy. 
+Be it enacted by the Senate and House of Representa-1
+tives of the United States of America in Congress assembled, 2
+SECTION 1. SHORT TITLE. 3
+This Act may be cited as the ‘‘Preventing Rip-offs 4
+and Obtaining Oversight of Funds Act’’ or the ‘‘PROOF 5
+Act’’. 6
+September 10, 2026 (12:46 p.m.)
+G:\CMTE\JD\19\DOJ\PROOF_ACT.XML
+g:\VHLC\091026\091026.052.xml           (1086918|10)
+SEC. 2. AUTHORIZATION FOR INFORMATION SHARING AND 1
+ACCESS. 2
+(a) IN GENERAL.—The head of a State administering 3
+a program described in subsection (b) shall, upon receipt 4
+of a written request from the Attorney General, provide 5
+such information as the Attorney General may require for 6
+purposes of investigating or prosecuting alleged fraud 7
+committed with regard to such program. 8
+(b) P ROGRAMS DESCRIBED.—The programs de-9
+scribed in this subsection are the following: 10
+(1) A State plan under title XIX of the Social 11
+Security Act (42 U.S.C. 1396 et seq.) (or waiver of 12
+such plan). 13
+(2) The supplemental nutrition assistance pro-14
+gram established under the Food and Nutrition Act 15
+of 2008 (7 U.S.C. 2011 et seq.). 16
+(3) The Temporary Assistance for Needy Fami-17
+lies program established under part A of title IV of 18
+the Social Security Act (42 U.S.C. 601 et seq.). 19
+(4) State unemployment compensation pro-20
+grams receiving funding under title III of the Social 21
+Security Act (42 U.S.C. 501 et seq.). 22
+(5) The Coronavirus Relief Fund established 23
+under section 601 of the Social Security Act (42 24
+U.S.C. 801). 25
+September 10, 2026 (12:46 p.m.)
+G:\CMTE\JD\19\DOJ\PROOF_ACT.XML
+g:\VHLC\091026\091026.052.xml           (1086918|10)
+(6) The Coronavirus State and Local Fiscal Re-1
+covery Funds established under sections 602 and 2
+603 of the Social Security Act (42 U.S.C. 802, 803). 3
+(7) The Emergency Rental Assistance programs 4
+established under section 501 of subtitle A of title 5
+V of division N of the Consolidated Appropriations 6
+Act, 2021 (15 U.S.C. 9058a) and section 3201 of 7
+the American Rescue Plan Act of 2021 (15 U.S.C. 8
+9058c). 9
+(8) Elementary and secondary school emergency 10
+relief grants under— 11
+(A) section 18003 of the CARES Act 12
+(Public Law 116–136; 20 U.S.C. 3401 note); 13
+(B) section 313 of the Coronavirus Re-14
+sponse and Relief Supplemental Appropriations 15
+Act, 2021 (Public Law 116–260; 20 U.S.C. 16
+3401 note); and 17
+(C) section 2001 of the American Rescue 18
+Plan Act of 2021 (Public Law 117–2; 20 19
+U.S.C. 3401 note). 20
+(9) The Broadband Equity, Access, and Deploy-21
+ment Program established under section 22
+60102(b)(1) of the Infrastructure Investment and 23
+Jobs Act (47 U.S.C. 1702(b)(1)). 24
+September 10, 2026 (12:46 p.m.)
+G:\CMTE\JD\19\DOJ\PROOF_ACT.XML
+g:\VHLC\091026\091026.052.xml           (1086918|10)
+(10) The Community Development Block Grant 1
+program administered by the Department of Hous-2
+ing and Urban Development under title I of the 3
+Housing and Community Development Act of 1974 4
+(42 U.S.C. 5301 et seq.). 5
+(11) Public Assistance and Hazard Mitigation 6
+grant programs administered by the Federal Emer-7
+gency Management Agency under the Robert T. 8
+Stafford Disaster Relief and Emergency Assistance 9
+Act (42 U.S.C. 5121 et seq.). 10
+(12) The State Small Business Credit Initiative 11
+program established under the Small Business Jobs 12
+Act of 2010 (12 U.S.C. 5701 et seq.). 13
+(13) Any other program pursuant to which 14
+funds are made available to States identified by the 15
+Attorney General as vulnerable to fraud. 16
+(c) S COPE OF INFORMATION.—The requirement 17
+under subsection (a) applies to the following: 18
+(1) Identity verification records. 19
+(2) Benefit disbursement logs. 20
+(3) Provider billing statements. 21
+(4) Demographic information directly related to 22
+an active fraud investigation. 23
+September 10, 2026 (12:46 p.m.)
+G:\CMTE\JD\19\DOJ\PROOF_ACT.XML
+g:\VHLC\091026\091026.052.xml           (1086918|10)
+(5) Any other information, as determined ap-1
+propriate by the Attorney General for purposes of 2
+the investigation or prosecution of alleged fraud. 3
+SEC. 3. INFORMATION PROTECTION AND PRIVACY SAFE-4
+GUARDS. 5
+(a) COMPLIANCE WITH PRIVACY LAWS.—The Attor-6
+ney General shall handle all information obtained under 7
+section 2 in accordance with section 552a of title 5, United 8
+States Code (commonly known as the ‘‘Privacy Act of 9
+1974’’), and, where applicable, the regulations promul-10
+gated under section 264(c) of the Health Insurance Port-11
+ability and Accountability Act of 1996 (42 U.S.C. 1320d– 12
+note). 13
+(b) S ECURITY PROTOCOL.—The Attorney General 14
+shall establish information security protocols to ensure 15
+that information transferred from a State agency— 16
+(1) is encrypted using industry-standard proto-17
+cols; 18
+(2) may only be accessed by authorized per-19
+sonnel; and 20
+(3) is destroyed and permanently removed from 21
+any database upon the conclusion of the relevant 22
+legal proceedings or investigation. 23
+(c) L IMITATION ON USE.—A Federal agency may 24
+only use information obtained under this Act for law en-25
+September 10, 2026 (12:46 p.m.)
+G:\CMTE\JD\19\DOJ\PROOF_ACT.XML
+g:\VHLC\091026\091026.052.xml           (1086918|10)
+forcement purposes related to fraud, and may not disclose 1
+such information for any unrelated administrative or com-2
+mercial purpose. 3
+SEC. 4. REPORTING REQUIREMENTS. 4
+Not later than 1 year after the date of enactment 5
+of this Act, and annually thereafter, the Attorney General 6
+shall submit a report to the Committee on the Judiciary 7
+of the Senate and the Committee on the Judiciary of the 8
+House of Representatives detailing— 9
+(1) the number of requests issued to State 10
+agencies pursuant to this Act; 11
+(2) the programs with respect to which such re-12
+quests were made; and 13
+(3) the number of fraud investigations initiated 14
+and convictions secured using the information ob-15
+tained. 16
+SEC. 5. EFFECTIVE DATE. 17
+This Act shall take effect on the date that is 60 days 18
+after the date of the enactment of this Act. 19
+SEC. 6. SEVERABILITY. 20
+If any provision of this Act, or the application of such 21
+provision to any person or circumstance, is held to be un-22
+constitutional, the remainder of this Act, and the applica-23
+tion of the provisions of such to any person or cir-24
+cumstance, shall not be affected thereby. 25
+September 10, 2026 (12:46 p.m.)
+G:\CMTE\JD\19\DOJ\PROOF_ACT.XML
+g:\VHLC\091026\091026.052.xml           (1086918|10)
+SEC. 7. DEFINITION. 1
+In this Act, the term ‘‘State’’ means each of the sev-2
+eral States, the District of Columbia, the Commonwealth 3
+of Puerto Rico, and any other territory or possession of 4
+the United States. 5
+September 10, 2026 (12:46 p.m.)
+G:\CMTE\JD\19\DOJ\PROOF_ACT.XML
+g:\VHLC\091026\091026.052.xml           (1086918|10)

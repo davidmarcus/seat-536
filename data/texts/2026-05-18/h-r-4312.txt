@@ -1,0 +1,1558 @@
+MAY 11, 2026 
+RULES COMMITTEE PRINT 119–29 
+TEXT OF H.R. 4312, THE SCORE ACT 
+[Showing the text of H.R. 4312, as reported by the Committee 
+on Education and Workforce and the Committee on Energy 
+and Commerce, with modifications] 
+SECTION 1. SHORT TITLE. 1
+This Act may be cited as the ‘‘Student Compensation 2
+and Opportunity through Rights and Endorsements Act’’ 3
+or the ‘‘SCORE Act’’. 4
+SEC. 2. SENSE OF CONGRESS. 5
+It is the sense of Congress that— 6
+(1) an interstate intercollegiate athletic associa-7
+tion under this Act shall represent the interests of 8
+student athletes, institutions, and conferences and 9
+allow for student input and consideration in decision 10
+making; 11
+(2) an interstate intercollegiate athletic associa-12
+tion under this Act may consider, thoroughly and in 13
+good faith, new proposals to modify governance 14
+mechanisms to ensure that the interests of student 15
+athletes, institutions, and conferences are fairly rep-16
+resented; 17
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(3) institutions and conferences involved in an 1
+interstate intercollegiate athletic association under 2
+this Act should consider, thoroughly and in good 3
+faith, means to create additional revenue sufficient 4
+to maintain the number of sports, roster spots, and 5
+athletic scholarships available at each institution, 6
+which may involve proposals to Congress on amend-7
+ing existing law (including with respect to media 8
+marketing) and should strive to avoid the use of stu-9
+dent fees; and 10
+(4) any rules, regulations, or policies governing 11
+student athlete transfers between institutions 12
+should— 13
+(A) prioritize the academic development, 14
+success, and well-being of student athletes 15
+above all other considerations, including by en-16
+suring that the transfer process does not inter-17
+fere with respect to the timing of a season of 18
+competition or an academic year; 19
+(B) ensure that student athletes are pro-20
+vided sufficient time and support to maintain 21
+academic eligibility and progress toward degree 22
+completion; and 23
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(C) minimize unnecessary disruptions to 1
+the educational experience of student athletes 2
+with respect to transfer decisions or timelines. 3
+SEC. 3. DEFINITIONS. 4
+In this Act: 5
+(1) AGENT.—The term ‘‘agent’’ means an indi-6
+vidual who receives compensation to represent a stu-7
+dent athlete with respect to— 8
+(A) a name, image, and likeness agree-9
+ment; or 10
+(B) another agreement for compensation 11
+related to the participation of such student ath-12
+lete on a varsity sports team. 13
+(2) A NTITRUST LAWS .—The term ‘‘antitrust 14
+laws’’ has the meaning given such term in the 1st 15
+section of the Clayton Act (15 U.S.C. 12) and in-16
+cludes section 5 of the Federal Trade Commission 17
+Act (15 U.S.C. 45) to the extent that such section 18
+applies to unfair methods of competition. 19
+(3) A PPROPRIATE CONGRESSIONAL COMMIT -20
+TEES.—The term ‘‘appropriate congressional com-21
+mittees’’ means each of the following: 22
+(A) In the House of Representatives— 23
+(i) the Committee on Education and 24
+Workforce; 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(ii) the Committee on Energy and 1
+Commerce; and 2
+(iii) the Committee on the Judiciary. 3
+(B) In the Senate— 4
+(i) the Committee on Commerce, 5
+Science, and Transportation; 6
+(ii) the Committee on Health, Edu-7
+cation, Labor, and Pensions; and 8
+(iii) the Committee on the Judiciary. 9
+(4) A SSOCIATED ENTITY OR INDIVIDUAL .—The 10
+term ‘‘associated entity or individual’’ means, with 11
+respect to an institution, each of the following: 12
+(A) An entity that is known or should be 13
+known to the employees of the athletic depart-14
+ment of such institution to exist, in significant 15
+part, for the purpose of— 16
+(i) promoting or supporting the var-17
+sity sports teams or student athletes of 18
+such institution; or 19
+(ii) creating or identifying opportuni-20
+ties relating to name, image, and likeness 21
+agreements solely for the student athletes 22
+of such institution. 23
+(B) An individual who is or has been a 24
+member, employee, director, officer, owner, or 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+other representative of an entity described in 1
+subparagraph (A). 2
+(C) An individual who directly or indirectly 3
+(including through contributions by an entity 4
+affiliated with such individual or an immediate 5
+family member of such individual) has contrib-6
+uted more than $50,000 (as adjusted on July 7
+each year by the percentage increase (if any), 8
+during the preceding 12-month period, in the 9
+Consumer Price Index for All Urban Con-10
+sumers published by the Bureau of Labor Sta-11
+tistics) over the lifetime of the individual to the 12
+athletic programs of such institution or to an 13
+entity described in subparagraph (A). 14
+(D) An individual or entity who— 15
+(i) is directed or requested by the em-16
+ployees of the athletic department of such 17
+institution to assist in the recruitment or 18
+retention of prospective student athletes or 19
+student athletes, respectively; or 20
+(ii) otherwise assists in such recruit-21
+ment or retention. 22
+(E) Any entity (other than a publicly trad-23
+ed corporation) owned, controlled, or operated 24
+by, or otherwise affiliated with, an individual or 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+entity described in subparagraph (A), (B), (C), 1
+or (D). 2
+(5) C OLLEGE SPORTS REVENUE .—The term 3
+‘‘college sports revenue’’ means the following rev-4
+enue (without regard to ownership or legal title to 5
+such revenue) received by an institution with respect 6
+to intercollegiate athletics: 7
+(A) Revenue from the sale of admission to 8
+intercollegiate athletic competitions or any 9
+other event involving a varsity sports team, in-10
+cluding actual monetary revenue received by or 11
+for the benefit of such institution for a suite li-12
+cense (unless such suite license is associated 13
+with philanthropy or any purpose not related to 14
+intercollegiate athletic competitions, including a 15
+concert). 16
+(B) Revenue from participation by the var-17
+sity sports teams of such institution in inter-18
+collegiate athletic competitions held at other in-19
+stitutions, including payments received due to 20
+cancellations of such intercollegiate athletic 21
+competitions. 22
+(C) Revenue for radio, television, internet, 23
+digital, and e-commerce rights, including rev-24
+enue relating to media rights distributed by a 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+conference to members of the conference, if ap-1
+plicable. 2
+(D) Revenue from an interstate intercolle-3
+giate athletic association, including any grant, 4
+distribution of revenue, reimbursement relating 5
+to travel with respect to a championship of such 6
+interstate intercollegiate athletic association, 7
+and payment for hosting such a championship. 8
+(E) Revenue generated by a post-season 9
+football bowl, including any distribution of rev-10
+enue by a conference to members of the con-11
+ference and any other payment related to the 12
+participation of such institution in such post- 13
+season football bowl, including for ticket sales 14
+and reimbursement of expenses. 15
+(F) Revenue from a conference, other than 16
+any revenue otherwise described in this para-17
+graph. 18
+(G) Revenue for sponsorships, licensing 19
+agreements, advertisements, royalties, and in- 20
+kind products and services as part of a sponsor-21
+ship agreement. 22
+(H) Any additional form of revenue an 23
+interstate intercollegiate athletic association 24
+chooses to include with respect to calculating 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+the pool limit of such interstate intercollegiate 1
+athletic association. 2
+(6) C OMPENSATION.—The term ‘‘compensa-3
+tion’’— 4
+(A) means, with respect to a student ath-5
+lete or a prospective student athlete, any form 6
+of payment or remuneration, whether provided 7
+through cash, benefits, awards, or any other 8
+means, including payments for— 9
+(i) licenses relating to, or the use of, 10
+name, image, and likeness rights; or 11
+(ii) licenses relating to, or the use of, 12
+any other Federal or State intellectual or 13
+intangible property right; and 14
+(B) does not include— 15
+(i) grants-in-aid; 16
+(ii) Federal Pell Grants and other 17
+Federal or State grants unrelated to and 18
+not awarded with regard to participation in 19
+intercollegiate athletics; 20
+(iii) health insurance and payments 21
+for the costs of health care, including 22
+health insurance and payments for the 23
+costs of health care wholly or partly self- 24
+funded by an institution, conference, or 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+interstate intercollegiate athletic associa-1
+tion; 2
+(iv) disability and loss-of-value insur-3
+ance, including disability and loss-of-value 4
+insurance that is wholly or partly self- 5
+funded by an institution, conference, or 6
+interstate intercollegiate athletic associa-7
+tion; 8
+(v) career counseling, job placement 9
+services, and other guidance available to all 10
+students at an institution; 11
+(vi) payment of hourly wages and ben-12
+efits for work actually performed (and not 13
+for participation in intercollegiate ath-14
+letics) at a rate commensurate with the 15
+going rate in the locality of an institution 16
+for similar work; 17
+(vii) education-related financial 18
+awards for academic performance paid to a 19
+student athlete by an institution for an 20
+academic year, the aggregate amount of 21
+which does not exceed the maximum aggre-22
+gate amount permitted for such awards for 23
+such academic year pursuant to the rules 24
+established by the interstate intercollegiate 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+athletic association of which the institution 1
+is a member; 2
+(viii) provision of financial literacy or 3
+tax education resources and guidance; or 4
+(ix) any program to connect student 5
+athletes with employers and facilitate em-6
+ployment opportunities, if— 7
+(I) the financial terms of such 8
+employment opportunities are con-9
+sistent with the terms offered to simi-10
+larly situated employees who are not 11
+student athletes; and 12
+(II) such program is not used to 13
+induce a student athlete to attend a 14
+particular institution. 15
+(7) C ONFERENCE.—The term ‘‘conference’’ 16
+means an entity that— 17
+(A) has as members 2 or more institutions; 18
+(B) arranges regular season intercollegiate 19
+athletic competitions and championships for 20
+such members; and 21
+(C) sets rules with respect to such inter-22
+collegiate athletic competitions and champion-23
+ships. 24
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(8) COST OF ATTENDANCE .—The term ‘‘cost of 1
+attendance’’ has the meaning given such term in sec-2
+tion 472 of the Higher Education Act of 1965 (20 3
+U.S.C. 1087ll). 4
+(9) G RANT-IN-AID.—The term ‘‘grant-in-aid’’ 5
+means a scholarship, grant, stipend, or other form of 6
+financial assistance, including the provision of tui-7
+tion, room, board, books, or funds for fees or per-8
+sonal expenses, that— 9
+(A) is paid or provided by an institution to 10
+a student for the undergraduate or graduate 11
+course of study of the student; and 12
+(B) is in an amount that does not exceed 13
+the cost of attendance at the institution for 14
+such student. 15
+(10) I MAGE.—The term ‘‘image’’ means, with 16
+respect to a student athlete, a picture or a video that 17
+identifies, is linked to, or is reasonably linkable to 18
+such student athlete. 19
+(11) INSTITUTION.—The term ‘‘institution’’ has 20
+the meaning given the term ‘‘institution of higher 21
+education’’ in section 102 of the Higher Education 22
+Act of 1965 (20 U.S.C. 1002). 23
+(12) I NTERCOLLEGIATE ATHLETIC COMPETI -24
+TION.—The term ‘‘intercollegiate athletic competi-25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+tion’’ means any contest, game, meet, match, tour-1
+nament, regatta, or other event in which varsity 2
+sports teams of more than 1 institution compete. 3
+(13) INTERCOLLEGIATE ATHLETICS .—The term 4
+‘‘intercollegiate athletics’’— 5
+(A) means the varsity sports teams for 6
+which the length of time a student athlete is eli-7
+gible to participate and the academic standards 8
+for participation are established by a conference 9
+or an interstate intercollegiate athletic associa-10
+tion; and 11
+(B) does not include any recreational, in-12
+tramural, or club team. 13
+(14) I NTERSTATE INTERCOLLEGIATE ATHLETIC  14
+ASSOCIATION.—The term ‘‘interstate intercollegiate 15
+athletic association’’ means— 16
+(A) any entity that— 17
+(i) sets common rules, standards, pro-18
+cedures, or guidelines for the administra-19
+tion and regulation of varsity sports teams 20
+and intercollegiate athletic competitions; 21
+(ii) is composed of 2 or more institu-22
+tions or conferences located in more than 23
+State; and 24
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(iii) has rules or bylaws prohibiting 1
+the provision of prohibited compensation to 2
+student athletes and prospective student 3
+athletes; and 4
+(B) does not include any entity affiliated 5
+with professional athletic competitions. 6
+(15) L IKENESS.—The term ‘‘likeness’’ means, 7
+with respect to a student athlete, a physical or dig-8
+ital depiction or representation that identifies, is 9
+linked to, or is reasonably linkable to such student 10
+athlete. 11
+(16) NAME.—The term ‘‘name’’ means, with re-12
+spect to a student athlete, the first, middle, or last 13
+name, or the nickname or former name, of such stu-14
+dent athlete if used in a context that identifies, is 15
+linked to, or is reasonably linkable to such student 16
+athlete. 17
+(17) N AME, IMAGE, AND LIKENESS AGREE -18
+MENT.—The term ‘‘name, image, and likeness agree-19
+ment’’ means a contract or similar agreement under 20
+which a student athlete licenses or authorizes, or a 21
+contract or similar agreement that otherwise is in 22
+relation to, the commercial use of the name, image, 23
+or likeness of the student athlete. 24
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(18) N AME, IMAGE, AND LIKENESS RIGHTS .— 1
+The term ‘‘name, image, and likeness rights’’ means 2
+rights recognized under Federal or State law that 3
+allow an individual to control and profit from the 4
+commercial use of the name, image, and likeness of 5
+such individual, including all rights commonly re-6
+ferred to as ‘‘publicity rights’’. 7
+(19) O LYMPIC SPORTS .—The term ‘‘Olympic 8
+Sports’’ means the sports contested during the Sum-9
+mer and Winter Olympic Games, as determined by 10
+the Comptroller General in consultation with the 11
+Chair and Ranking Member of each of the appro-12
+priate congressional committees. 13
+(20) P OOL LIMIT .—The term ‘‘pool limit’’ 14
+means a dollar amount based on college sports rev-15
+enue that— 16
+(A) is calculated and published by an 17
+interstate intercollegiate athletic association 18
+pursuant to the rules the interstate intercolle-19
+giate athletic association establishes under sec-20
+tion 7; and 21
+(B) serves as the annual maximum amount 22
+that an institution that is a member of such 23
+interstate intercollegiate athletic association 24
+may provide, in total, to student athletes of 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+such institution, including in the form of a 1
+name, image, and likeness agreement or direct 2
+payment. 3
+(21) P ROHIBITED COMPENSATION .—The term 4
+‘‘prohibited compensation’’ means any of the fol-5
+lowing: 6
+(A) Compensation (including an agreement 7
+for compensation) to a student athlete from an 8
+associated entity or individual of the institution 9
+at which the student athlete is enrolled (or to 10
+a prospective student athlete from an associated 11
+entity or individual of an institution for which 12
+the prospective student athlete is being re-13
+cruited), unless such compensation is provided 14
+for the license or use of the name, image, and 15
+likeness rights of such student athlete or pro-16
+spective student athlete (or any other license or 17
+use) for a valid business purpose related to the 18
+promotion or endorsement of goods or services 19
+provided to the general public for profit, with 20
+compensation at rates and terms commensurate 21
+with compensation paid to individuals with 22
+name, image, and likeness rights of comparable 23
+value who are not student athletes or prospec-24
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+tive student athletes with respect to such insti-1
+tution. 2
+(B) Compensation to a student athlete (or 3
+a prospective student athlete) if such compensa-4
+tion is paid by or on behalf of the institution 5
+at which the student athlete is enrolled (or for 6
+which the prospective student athlete is being 7
+recruited) and results in the exceeding of the 8
+pool limit established by the interstate inter-9
+collegiate athletic association of which such in-10
+stitution is a member. 11
+(22) P ROSPECTIVE STUDENT ATHLETE .—The 12
+term ‘‘prospective student athlete’’ means an indi-13
+vidual who is solicited to enroll at an institution by, 14
+or at the direction of, an employee or an associated 15
+entity or individual of the institution in order for 16
+such individual to participate in a varsity sports 17
+team of such institution. 18
+(23) S EASON OF COMPETITION .—The term 19
+‘‘season of competition’’, with respect to a varsity 20
+sports team, means the recurring period of time that 21
+begins on the date of the first scheduled intercolle-22
+giate athletic competition for the sport in which the 23
+varsity sports team competes and ends on the date 24
+of the last scheduled intercollegiate athletic competi-25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+tion or championship for such sport, regardless of 1
+whether the varsity sports team competes in such 2
+last scheduled intercollegiate athletic competition or 3
+championship. 4
+(24) S TATE.—The term ‘‘State’’ means each 5
+State of the United States, the District of Columbia, 6
+and each commonwealth, territory, or possession of 7
+the United States. 8
+(25) S TUDENT ATHLETE .—The term ‘‘student 9
+athlete’’ means an individual who— 10
+(A) is enrolled or has agreed to enroll at 11
+an institution; and 12
+(B) participates in a varsity sports team of 13
+such institution. 14
+(26) V ARSITY SPORTS TEAM .—The term ‘‘var-15
+sity sports team’’ means an entity composed of an 16
+individual or group of individuals enrolled at an in-17
+stitution that is organized by such institution for the 18
+purpose of participation in intercollegiate athletic 19
+competitions. 20
+SEC. 4. PROTECTION OF NAME, IMAGE, AND LIKENESS 21
+RIGHTS OF STUDENT ATHLETES. 22
+(a) R IGHT TO ENTER INTO NAME, I MAGE, AND 23
+LIKENESS AGREEMENTS.— 24
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(1) I N GENERAL .—No institution, conference, 1
+or interstate intercollegiate athletic association may 2
+restrict the ability of a student athlete to enter into 3
+a name, image, and likeness agreement. 4
+(2) EXCEPTIONS.— 5
+(A) P ROHIBITED COMPENSATION .—Para-6
+graph (1) does not apply with respect to a 7
+name, image, and likeness agreement to the ex-8
+tent such agreement provides prohibited com-9
+pensation. 10
+(B) C ODES OF CONDUCT AND CON -11
+FLICTING AGREEMENTS .—Notwithstanding 12
+paragraph (1), an institution may restrict the 13
+ability of a student athlete of such institution 14
+(including a prospective student athlete who has 15
+agreed to attend such institution) to enter into 16
+a name, image, and likeness agreement that— 17
+(i) violates the code of conduct of such 18
+institution; or 19
+(ii) conflicts with the terms of a con-20
+tract or similar agreement to which such 21
+institution is a party. 22
+(3) D ISPUTE RESOLUTION PROCESSES .—If a 23
+dispute resolution process relating to prohibited 24
+compensation is established by an interstate inter-25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+collegiate athletic association pursuant to section 1
+7(a)(3) and available to a student athlete, enforce-2
+ment by the interstate intercollegiate athletic asso-3
+ciation of rules related to prohibited compensation 4
+shall be treated as compliant with this Act with re-5
+spect to such student athlete without regard to 6
+whether— 7
+(A) such student athlete engages in such 8
+dispute resolution process; or 9
+(B) such dispute resolution process has 10
+concluded with respect to such student athlete 11
+(if action taken at the conclusion of such proc-12
+ess is consistent with and conforms to the final 13
+determination reached with respect to such 14
+process). 15
+(b) R IGHT TO REPRESENTATION.—Except as pro-16
+vided by this Act, no institution, conference, or interstate 17
+intercollegiate athletic association may restrict the ability 18
+of a student athlete to obtain an agent. 19
+(c) RIGHT TO PRIVACY.—Except as provided by this 20
+Act, no institution, conference, or interstate intercollegiate 21
+athletic association may release information with respect 22
+to a name, image, and likeness agreement without the ex-23
+press written consent of any student athlete who is a party 24
+to such agreement. 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(d) R IGHT TO TRANSPARENT AGREEMENTS.—A 1
+name, image, and likeness agreement under which a stu-2
+dent athlete is provided compensation in an amount great-3
+er than $600, in the aggregate, shall be considered void 4
+from the inception of such agreement if such agreement 5
+does not satisfy the following: 6
+(1) The agreement is in writing. 7
+(2) The agreement contains the following: 8
+(A) A description of any services to be ren-9
+dered under the agreement. 10
+(B) The names of the parties to the agree-11
+ment. 12
+(C) The term of the agreement. 13
+(D) The amount of compensation to be 14
+provided to the student athlete under the agree-15
+ment. 16
+(E) A provision specifying the cir-17
+cumstances or events under which the agree-18
+ment may be terminated due to non-perform-19
+ance of obligations by the student athlete. 20
+(F) A provision specifying that the student 21
+athlete may terminate the agreement, notwith-22
+standing any other term described in the agree-23
+ment, beginning on the date on which the stu-24
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+dent athlete is no longer eligible to participate 1
+in intercollegiate athletics. 2
+(G) The signature of the student athlete 3
+or, if the student athlete is under the age of 18 4
+years, the signature of the parent or guardian 5
+of the student athlete. 6
+(e) A CTIONS BY STATES.—In any case in which the 7
+attorney general of a State, or an official or agency of 8
+a State, has reason to believe that an interest of the resi-9
+dents of such State has been or is threatened or adversely 10
+affected by an act or practice in violation of this section, 11
+the State, as parens patriae, may bring a civil action on 12
+behalf of the residents of the State in an appropriate State 13
+court or an appropriate district court of the United States 14
+to— 15
+(1) enjoin such act or practice; 16
+(2) enforce compliance with this section; 17
+(3) obtain damages, restitution, or other com-18
+pensation on behalf of residents of the State; or 19
+(4) obtain such other legal and equitable relief 20
+as the court may consider to be appropriate. 21
+(f) LIMITATION ON ACTIONS BY STATES.—No attor-22
+ney general of a State, or other official or agency of a 23
+State, may bring a civil action under subsection (e) on 24
+behalf of student athletes or prospective student athletes, 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+if such student athletes or prospective student athletes 1
+have not pursued and exhausted any relevant dispute reso-2
+lution process available under the rules of an interstate 3
+intercollegiate athletic association. 4
+(g) R ULE OF CONSTRUCTION.—Nothing in sub-5
+section (e) may be construed to authorize an individual 6
+or entity that is not an attorney general, official, or agency 7
+of a State to bring a civil action on behalf of the State 8
+pursuant to such subsection. 9
+SEC. 5. SPORTS AGENT RESPONSIBILITY AND TRUST ACT. 10
+The Sports Agent Responsibility and Trust Act (15 11
+U.S.C. 7801 et seq.) is amended— 12
+(1) in section 3(a)— 13
+(A) by redesignating paragraphs (2) and 14
+(3) as paragraphs (4) and (5), respectively; and 15
+(B) by inserting after paragraph (1) the 16
+following: 17
+‘‘(2) charge a student athlete a fee with respect 18
+to an endorsement contract that is in an amount 19
+that is greater than 5 percent of the amount of the 20
+compensation provided to such student athlete under 21
+such contract; 22
+‘‘(3) enter into an agency contract with a stu-23
+dent athlete that does not include a provision speci-24
+fying that the student athlete may terminate the 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+agency contract, notwithstanding any other term de-1
+scribed in the agency contract, beginning on the date 2
+on which the student athlete is no longer eligible to 3
+compete in intercollegiate sports;’’; 4
+(2) in section 3(b)(3), by striking ‘‘Warning to 5
+Student Athlete: If you agree orally or in writing to 6
+be represented by an agent now or in the future you 7
+may lose your eligibility to compete as a student ath-8
+lete in your sport.’’ and inserting ‘‘Notice to Student 9
+Athlete:’’; and 10
+(3) by adding at the end the following: 11
+‘‘SEC. 9. DISCLOSURE AND CONSENT RELATING TO NAME, 12
+IMAGE, AND LIKENESS AGREEMENTS. 13
+‘‘(a) I N GENERAL.—An athlete agent who assists a 14
+student athlete with an endorsement contract shall dis-15
+close in writing to the student athlete— 16
+‘‘(1) whether the athlete agent is acting as a fi-17
+duciary with respect to such student athlete; 18
+‘‘(2) whether the athlete agent is registered 19
+with an interstate intercollegiate athletic association 20
+(as defined in section 3 of the SCORE Act); and 21
+‘‘(3) if the athlete agent is registered with an 22
+interstate intercollegiate athletic association, whether 23
+the athlete agent is registered with the interstate 24
+intercollegiate athletic association that has as a 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+member the institution (as defined in section 3 of 1
+the SCORE Act) at which the student athlete is en-2
+rolled. 3
+‘‘(b) CONSENT.—In the case of an athlete agent who 4
+is not registered with an interstate intercollegiate athletic 5
+association, the athlete agent may only assist a student 6
+athlete with an endorsement contract if the student athlete 7
+(or, in the case of a student athlete who is under 18 years 8
+of age, the parent or guardian of the student athlete) pro-9
+vides to the athlete agent written consent for such assist-10
+ance after receiving the disclosure under subsection (a). 11
+‘‘(c) E NFORCEMENT.—If an attorney general of a 12
+State has reason to believe that an interest of the residents 13
+of that State has been or is threatened or adversely af-14
+fected by the engagement of any athlete agent in a prac-15
+tice that violates this section, the attorney general may 16
+bring a civil action pursuant to section 5 in the same man-17
+ner as the attorney general may bring a civil action with 18
+respect to a violation of section 3.’’. 19
+SEC. 6. REQUIREMENTS APPLICABLE TO CERTAIN INSTITU-20
+TIONS. 21
+(a) R EQUIREMENTS.—An institution described in 22
+subsection (c) shall— 23
+(1) provide comprehensive academic support 24
+and career counseling services to student athletes 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+that include life skills development programs with 1
+respect to— 2
+(A) mental health, including alcohol and 3
+substance abuse; 4
+(B) strength and conditioning; 5
+(C) nutrition; 6
+(D) name, image, and likeness rights; 7
+(E) financial, tax, and legal literacy; 8
+(F) career readiness and counseling; 9
+(G) the process for transferring between 10
+institutions; and 11
+(H) sexual violence prevention and con-12
+sequences; 13
+(2) provide to student athletes— 14
+(A) medical care, including payment of 15
+out-of-pocket expenses, for an injury of a stu-16
+dent athlete incurred during the involvement of 17
+such student athlete in intercollegiate athletics 18
+for such institution that is available to such 19
+student athlete during the period of enrollment 20
+of such student athlete with such institution 21
+and a period of at least 3 years following grad-22
+uation or separation from such institution (un-23
+less such separation is due to violation of a code 24
+of conduct); 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(B) mental health services and support, in-1
+cluding mental health educational materials and 2
+resources; 3
+(C) an administrative structure that pro-4
+vides independent medical care, including with 5
+respect to decisions regarding return to play; 6
+and 7
+(D) a certification of insurance coverage 8
+for medical expenses resulting from injuries of 9
+student athletes incurred during the involve-10
+ment of such student athletes in intercollegiate 11
+athletics for such institution; 12
+(3) maintain a grant-in-aid provided to a stu-13
+dent athlete for participating in intercollegiate ath-14
+letics during the period of that grant-in-aid for such 15
+institution without regard to— 16
+(A) athletic performance; 17
+(B) contribution to team success; 18
+(C) injury, illness, or physical or mental 19
+condition; or 20
+(D) receipt of compensation pursuant to a 21
+name, image, and likeness agreement; 22
+(4) provide degree completion assistance— 23
+(A) for each former student athlete of such 24
+institution— 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(i) who received a grant-in-aid from 1
+such institution for participating in inter-2
+collegiate athletics; 3
+(ii) who was a student athlete at such 4
+institution on or after the date of enact-5
+ment of this Act and who ceased partici-6
+pating as a student athlete for a reason 7
+other than a reason described in clause (i) 8
+or (ii) of subparagraph (D); 9
+(iii) who has not received a bachelor’s 10
+degree (or an equivalent degree) from any 11
+institution; and 12
+(iv) for whom such institution is the 13
+last institution such former student athlete 14
+attended; 15
+(B) that makes available to such former 16
+student athlete, for the period described in sub-17
+paragraph (C) and subject to subparagraph 18
+(D), financial aid in an annual amount that is 19
+at least equal to the average annual grant-in- 20
+aid provided to such former student athlete 21
+during the period that such former student ath-22
+lete was a student athlete at such institution; 23
+(C) for the period beginning on the last 24
+date of the final period of enrollment during 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+which such former student athlete was a stu-1
+dent athlete at such institution and ending on 2
+the date that such former student athlete com-3
+pletes a bachelor’s degree (or an equivalent de-4
+gree), not to exceed 7 years; and 5
+(D) that prohibits a former student athlete 6
+from receiving the financial aid described in 7
+subparagraph (B) if such former student ath-8
+lete— 9
+(i) fails to meet the institution’s aca-10
+demic progress requirements for the degree 11
+program; or 12
+(ii) violates the institution’s code of 13
+conduct; and 14
+(5)(A) establish, not later than July 1, 2027, 15
+and thereafter maintain, at least 16 varsity sports 16
+teams in a manner that complies with section 17
+106.41(c) of title 34, Code of Federal Regulations 18
+(or successor regulations) (in this paragraph re-19
+ferred to as ‘‘section 106.41(c)’’); or 20
+(B) in the case of an institution that, on the 21
+day before the date of enactment of this Act, main-22
+tains at least 14 varsity sports teams, maintain at 23
+least the number of varsity sports teams such insti-24
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+tution maintained on such date in a manner that 1
+complies with section 106.41(c); 2
+(6) not compensate or otherwise provide or 3
+promise any type of payment or benefit to any 4
+coach, assistant coach, general manager, or other 5
+person who coaches or manages a varsity sports 6
+team by using, diverting, budgeting, or otherwise ob-7
+taining funds from any source other than college 8
+sports revenue or a donation or contribution to the 9
+athletic department of the relevant institution; 10
+(7) not, in any instance in which any coach, as-11
+sistant coach, general manager, or other person who 12
+coaches or manages a varsity sports team is com-13
+pensated or otherwise provided or promised any type 14
+of payment or benefit upon termination of employ-15
+ment or other responsibility, use, divert, budget, or 16
+otherwise obtain funds from any source other than 17
+a donation or contribution from an individual that is 18
+specifically designated for and restricted to being 19
+used for such payment or benefit; and 20
+(8) on an annual basis (but not later than 21
+March 31 of each such year) and in a uniform for-22
+mat established by an interstate intercollegiate ath-23
+letic association, submit to the appropriate congres-24
+sional committees a report on athletic and taxpayer- 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+related revenues and expenditures, that shall in-1
+clude, with respect to the preceding year, a descrip-2
+tion of— 3
+(A) athletic revenues and expenditures, in-4
+cluding— 5
+(i) the sources of funds used for ath-6
+letic expenditures, aggregated and 7
+anonymized by type; 8
+(ii) the percentage of athletic funding 9
+collected from Federal, State, and local tax 10
+revenue and from other sources, aggre-11
+gated by type; 12
+(iii) athletic revenue and expenditures 13
+by sport; and 14
+(iv) how athletic revenue is expended 15
+within the athletic department of the insti-16
+tution and within the institution generally; 17
+(B) aggregate funding to institutions from 18
+Federal, State, and Tribal governments, includ-19
+ing by type; and 20
+(C) tuition revenue, including aggregate 21
+amounts provided by private payment and Fed-22
+eral or other loan types. 23
+(b) C OLLABORATION.—An institution may carry out 24
+paragraphs (1) through (4) of subsection (a) in conjunc-25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+tion with a conference or interstate intercollegiate athletic 1
+association. 2
+(c) A PPLICABILITY.—An institution is described in 3
+this subsection if such institution reports (as required 4
+under section 485(g) of the Higher Education Act of 1965 5
+(20 U.S.C. 1092(g))) having generated not less than 6
+$25,000,000 (as adjusted on July 1 each year by the per-7
+centage increase (if any), during the preceding 12-month 8
+period, in the Consumer Price Index for All Urban Con-9
+sumers published by the Bureau of Labor Statistics) in 10
+total revenue derived by the institution from the institu-11
+tion’s intercollegiate athletics activities during the pre-12
+ceding academic year, as determined in accordance with 13
+paragraph (1)(I) of section 485(g) of the Higher Edu-14
+cation Act of 1965 (20 U.S.C. 1092(g)), as amended by 15
+this Act. 16
+(d) P ROGRAM PARTICIPATION AGREEMENTS.—Sec-17
+tion 487(a) of the Higher Education Act of 1965 (20 18
+U.S.C. 1094(a)) is amended by adding at the end the fol-19
+lowing: 20
+‘‘(30) In the case of an institution described in 21
+subsection (c) of section 6 of the SCORE Act, the 22
+institution will comply with subsection (a) of such 23
+section.’’. 24
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+SEC. 7. ROLES OF INTERSTATE INTERCOLLEGIATE ATH-1
+LETIC ASSOCIATIONS. 2
+(a) A UTHORITY TO ESTABLISH RULES.—An inter-3
+state intercollegiate athletic association is authorized to 4
+establish and enforce rules with respect to— 5
+(1) requiring a student athlete or a prospective 6
+student athlete to disclose, in a timely manner, the 7
+terms of a name, image, and likeness agreement en-8
+tered into by such student athlete; 9
+(2) establishing and implementing a process to 10
+collect and publicly share aggregated and 11
+anonymized data related to the name, image, and 12
+likeness agreements of student athletes (without re-13
+gard to whether any such agreement includes an in-14
+stitution as a party to the agreement); 15
+(3) prohibited compensation, including proc-16
+esses for dispute resolution and penalties, if— 17
+(A) such rules provide that a student ath-18
+lete does not lose eligibility to participate in 19
+intercollegiate athletic competitions while a 20
+process for dispute resolution is ongoing; and 21
+(B) any such process provides to a student 22
+athlete written notice, an opportunity to be 23
+heard before an impartial decision maker, and 24
+a right to representation by counsel; 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(4) setting parameters for the manner in which 1
+and the time period during which student athletes 2
+and prospective student athletes may be recruited 3
+for intercollegiate athletics; 4
+(5) establishing a pool limit, if such rules pro-5
+vide that such pool limit is at least 22 percent of the 6
+average annual college sports revenue of the 70 7
+highest earning (with respect to such revenue) mem-8
+ber institutions of such interstate intercollegiate ath-9
+letic association (or, if such interstate intercollegiate 10
+athletic association has fewer than 70 members, the 11
+average annual college sports revenue of all mem-12
+bers), and monitoring payments of compensation re-13
+lated to such pool limit, including by ensuring that 14
+such payments are provided to a student athlete only 15
+if such student athlete met the academic standards 16
+described in paragraph (7) during the preceding aca-17
+demic year; 18
+(6) setting parameters for the manner in which 19
+a student athlete may transfer between institutions, 20
+if such rules provide that— 21
+(A) a student athlete, absent extenuating 22
+circumstances, spend at least 1 full academic 23
+year at an institution before transferring to an-24
+other institution; 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(B) on 1 occasion during the 5-year period 1
+described in paragraph (8)(B) and on 1 addi-2
+tional occasion during such period following the 3
+completion of a bachelor’s degree (or an equiva-4
+lent degree), a student athlete, absent extenu-5
+ating circumstances, may transfer between in-6
+stitutions and be immediately eligible to partici-7
+pate on a varsity sports team of the institution 8
+to which the student athlete transfers (if the 9
+student athlete satisfies any academic or other 10
+eligibility requirements of the institution); and 11
+(C) an institution to which a student ath-12
+lete is transferring or is considering transfer-13
+ring shall provide to such student athlete, at 14
+the request of such student athlete, in writing 15
+and at a reasonable time prior to completion of 16
+the transfer, a notice of the previously earned 17
+academic credits of such student athlete that 18
+such institution will accept, including with re-19
+spect to the program of study of such student 20
+athlete; 21
+(7) the academic standards to participate in 22
+intercollegiate athletics; 23
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(8) the length of time a student athlete may 1
+participate in intercollegiate athletics, if such 2
+rules— 3
+(A) do not permit a student athlete to par-4
+ticipate in intercollegiate athletics if the student 5
+athlete is younger than a certain age or older 6
+than a certain age; 7
+(B) do not permit a student athlete to par-8
+ticipate in intercollegiate athletics for longer 9
+than a period of 5 years; and 10
+(C) include limited exceptions for military 11
+service, missionary service, and other periods of 12
+absence from participation that are in the pub-13
+lic interest; 14
+(9) establishing and implementing a process, in-15
+cluding a database, with respect to agent registra-16
+tion, including— 17
+(A) setting parameters for the ability of 18
+member institutions to negotiate with agents 19
+who are not registered under such process; and 20
+(B) limiting the amount of the compensa-21
+tion under an agreement between a student ath-22
+lete and an institution that may be provided to 23
+the agent of such student athlete to not more 24
+than 5 percent of such compensation; 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(10) the membership of, and participation in, 1
+such interstate intercollegiate athletic association 2
+(including any championships administered by such 3
+interstate intercollegiate athletic association), under 4
+which such interstate intercollegiate athletic associa-5
+tion may establish membership qualifications, re-6
+move members, and otherwise regulate participation; 7
+(11) intercollegiate athletic playing seasons re-8
+garding rules with respect to season length, max-9
+imum number of contests, and student athlete time 10
+demands (whether during a playing season or out-11
+side of such season); 12
+(12) establishing a maximum aggregate amount 13
+permitted for education-related financial awards 14
+paid to a student athlete by an institution for an 15
+academic year, except that such maximum aggregate 16
+amount may not be less than $5,980; 17
+(13) setting parameters for the manner in 18
+which an institution (or any person on behalf of an 19
+institution) may engage in public or private commu-20
+nication with respect to the employment of, or so-21
+licit, recruit, or enter into an employment contract 22
+or other arrangement with, any coach employed by 23
+another institution with respect to a varsity sports 24
+team, if such rules prohibit an institution (or any 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+person on behalf of an institution) from engaging in 1
+any such communication, solicitation, recruitment, 2
+contract, or other arrangement with any such coach 3
+during a season of competition of the varsity sports 4
+team of such coach; and 5
+(14) setting parameters for the manner in 6
+which a student athlete or a prospective student ath-7
+lete may participate in intercollegiate athletics, if 8
+such rules— 9
+(A) set a limit with respect to the amount 10
+of any form of payment or remuneration that 11
+has been provided to the student athlete or pro-12
+spective student athlete for participating in an 13
+athletic competition (other than an intercolle-14
+giate athletic competition or an elementary or 15
+secondary school athletic competition), exclud-16
+ing— 17
+(i) the amount of such remuneration 18
+that is equal to or less than the actual and 19
+necessary expenses of the student athlete 20
+or prospective student athlete (such as the 21
+cost of living (including in-kind gifts pro-22
+viding housing)); and 23
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(ii) remuneration that is based on 1
+placement or achievement in the athletic 2
+competition (including prize money); 3
+(B) set a limit with respect to the extent 4
+of athletic experience that the student athlete 5
+or prospective student athlete may have, deter-6
+mined based on any athletic competition— 7
+(i) in which the student athlete or 8
+prospective student athlete has partici-9
+pated; and 10
+(ii) for which such student athlete or 11
+prospective student athlete has received 12
+payment or remuneration that is included 13
+in determining whether such student ath-14
+lete or prospective student athlete has 15
+reached the limit set under subparagraph 16
+(A); and 17
+(C) include a process for the student ath-18
+lete or prospective student athlete to appeal a 19
+determination by the interstate intercollegiate 20
+athletic association made under subparagraph 21
+(A) or (B) that the student athlete or prospec-22
+tive student athlete is ineligible to participate in 23
+intercollegiate athletics. 24
+(b) REQUIREMENTS.— 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(1) A UTHORITY CONDITIONED ON COMPLI -1
+ANCE.—An interstate intercollegiate athletic associa-2
+tion is only authorized to establish and enforce rules 3
+under subsection (a) if such interstate intercollegiate 4
+athletic association is in compliance with this sub-5
+section. 6
+(2) G OVERNANCE STRUCTURE .—An interstate 7
+intercollegiate athletic association (except for an 8
+interstate intercollegiate athletic association that is 9
+also a conference) shall ensure that, with respect to 10
+the membership of any board, committee, or other 11
+similar body of such interstate intercollegiate ath-12
+letic association tasked with a decision-making role 13
+(including a decision-making role with respect to es-14
+tablishing or enforcing a rule under subsection 15
+(a))— 16
+(A) not less than 20 percent of the mem-17
+bers of the board, committee, or body are indi-18
+viduals who are student athletes or were stu-19
+dent athletes at any point during the preceding 20
+10-year period, with— 21
+(i) men and women equally rep-22
+resented with respect to such individuals; 23
+and 24
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(ii) each such individual participating 1
+in or having participated in a different 2
+sport; and 3
+(B) at least 1 member of the board, com-4
+mittee, or body is an individual with expertise 5
+in college sports marketing, contracting, public 6
+relations, or other disciplines. 7
+SEC. 8. TITLE IX. 8
+Nothing in this Act, or the amendments made by this 9
+Act, may be construed to limit or otherwise affect title 10
+IX of the Education Amendments of 1972 (20 U.S.C. 11
+1681 et seq.). 12
+SEC. 9. LIABILITY LIMITATION. 13
+(a) I N GENERAL.—Adoption of, agreement to, com-14
+pliance with, or enforcement of any rule, regulation, re-15
+quirement, standard, or other provision established pursu-16
+ant to, or in compliance with, section 7 of this Act shall 17
+be treated as lawful under the antitrust laws and any simi-18
+lar State provision having the force and effect of law. 19
+(b) R ULE OF CONSTRUCTION.—Nothing in sub-20
+section (a) may be construed to limit or otherwise affect 21
+any provision of law, including any provision of Federal 22
+or State law or the common law, other than the antitrust 23
+laws and any similar State provision having the force and 24
+effect of law. 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+SEC. 10. EMPLOYMENT STANDING. 1
+Notwithstanding any other provision of Federal or 2
+State law, no individual may be considered an employee 3
+of an institution, a conference, or an interstate intercolle-4
+giate athletic association based on the receipt of com-5
+pensation pursuant to, or the exercise of the rights guar-6
+anteed by, this Act (or the amendments made by this Act), 7
+the participation of such individual on a varsity sports 8
+team or in an intercollegiate athletic competition as a stu-9
+dent athlete, or the existence of rules or requirements for 10
+being a member of such team or for participating in such 11
+competition. 12
+SEC. 11. STUDENT ATHLETIC FEES. 13
+(a) TRANSPARENCY REQUIREMENTS.— 14
+(1) I NFORMATION DISSEMINATION ACTIVI -15
+TIES.—Section 485(a)(1)(E) of the Higher Edu-16
+cation Act of 1965 (20 U.S.C. 1092(a)(1)(E)) is 17
+amended by inserting ‘‘(including the amount of 18
+such fees used to support intercollegiate athletic pro-19
+grams)’’ after ‘‘and fees’’. 20
+(2) DATA REQUIRED .— 21
+(A) I N GENERAL .—Section 485(g) of the 22
+Higher Education Act of 1965 (20 U.S.C. 23
+1092(g)) is amended— 24
+(i) in paragraph (1), by adding at the 25
+end the following: 26
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+‘‘(K) With respect to fees charged to stu-1
+dents to support intercollegiate athletic pro-2
+grams— 3
+‘‘(i) the total amount of such fees 4
+charged to students; 5
+‘‘(ii) the uses of such fees with respect 6
+to facilities, operating expenses, scholar-7
+ships, payments to athletes, salaries of 8
+coaches and support staff, and any other 9
+expenses reported under this paragraph; 10
+and 11
+‘‘(iii) the percentage of the total cost 12
+of such programs covered by such fees.’’; 13
+and 14
+(ii) in paragraph (3)— 15
+(I) by striking the period at the 16
+end and inserting ‘‘; and’’; 17
+(II) by striking ‘‘that all stu-18
+dents’’ and inserting the following: 19
+‘‘that— 20
+‘‘(A) all students’’; and 21
+(III) by adding at the end the 22
+following: 23
+‘‘(B) with respect to the information de-24
+scribed in paragraph (1)(K), the institution 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+shall annually publish such information on a 1
+publicly available website of the institution not 2
+later than October 15 following the end of each 3
+fiscal year of the institution.’’. 4
+(B) E FFECTIVE DATE .—The amendments 5
+made by subparagraph (A) shall take effect on 6
+July 1, 2026, and shall apply with respect to 7
+academic year 2026–2027 and each succeeding 8
+academic year. 9
+(b) RESTRICTING STUDENT FEES FOR HIGH-MEDIA- 10
+RIGHTS-REVENUE INSTITUTIONS.— 11
+(1) M EDIA RIGHTS REVENUES .—Section 12
+485(g)(1)(I)(ii) of the Higher Education Act of 13
+1965 (20 U.S.C. 1092(g)(1)(I)(ii)) is amended by 14
+striking ‘‘broadcast revenues’’ and inserting ‘‘media 15
+rights revenues (including revenues from broad-16
+casting, streaming, or digital distribution of inter-17
+collegiate athletic events)’’. 18
+(2) P ROGRAM PARTICIPATION AGREEMENTS .— 19
+Section 487(a) of the Higher Education Act of 1965 20
+(20 U.S.C. 1094(a)), as amended by this Act, is fur-21
+ther amended by adding at the end the following: 22
+‘‘(31)(A) Beginning in academic year 2028– 23
+2029, and each succeeding academic year, the insti-24
+tution will determine the average annual media 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+rights revenue of such institution by averaging the 1
+media rights revenues reported under section 2
+485(g)(1)(I) for the second and third preceding aca-3
+demic years. 4
+‘‘(B) In the case of an institution with an aver-5
+age annual media rights revenue of $50,000,000 or 6
+more, as determined under subparagraph (A) for an 7
+academic year, the institution will not, for the first 8
+academic year that begins after such academic year, 9
+use student fees to support intercollegiate athletic 10
+programs (including with respect to facilities, oper-11
+ating expenses (as defined in section 485(g)(5)), 12
+scholarships, payments to athletes, salaries of coach-13
+es and support staff, and any other expenses re-14
+ported under section 485(g)(1)).’’. 15
+SEC. 12. PREEMPTION. 16
+(a) IN GENERAL.—No State, or political subdivision 17
+of a State, may maintain, enforce, prescribe, or continue 18
+in effect any law, rule, regulation, requirement, standard, 19
+or other provision having the force and effect of law that— 20
+(1) governs or regulates the compensation, pay-21
+ment, benefits, or employment status of a student 22
+athlete (including a prospective student athlete) with 23
+respect to participation in intercollegiate athletics, 24
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+including any law, rule, regulation, requirement, 1
+standard, or other provision that relates to— 2
+(A) the right of a student athlete to receive 3
+compensation or other payments or benefits di-4
+rectly or indirectly from any institution, associ-5
+ated entity or individual, conference, or inter-6
+state intercollegiate athletic association; 7
+(B) the length of time a student athlete 8
+may participate in intercollegiate athletics or 9
+the academic standards to participate in inter-10
+collegiate athletics; 11
+(C) recruitment with respect to intercolle-12
+giate athletics; 13
+(D) student athlete transfers between insti-14
+tutions with respect to intercollegiate athletics; 15
+or 16
+(E) intercollegiate athletic playing seasons 17
+regarding rules with respect to season length, 18
+maximum number of contests, and student ath-19
+lete time demands (whether during a playing 20
+season or outside of such season); 21
+(2) limits or restricts a right provided to an in-22
+stitution, a conference, or an interstate intercolle-23
+giate athletic association under this Act; or 24
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(3) requires a release of or license to use the 1
+name, image, and likeness rights of any individual 2
+participant, or group of participants, in an inter-3
+collegiate athletic competition (or an individual spec-4
+tator or group of spectators at an intercollegiate 5
+athletic competition) for purposes of audio-visual, 6
+audio, or visual broadcasts or other distributions of 7
+such intercollegiate athletic competition. 8
+(b) R ULE OF CONSTRUCTION.—Nothing in sub-9
+section (a) may be construed to relieve any person of liabil-10
+ity under a State law of general applicability that does 11
+not conflict with this Act, including subsection (a) and the 12
+amendments made by this Act. 13
+SEC. 13. REPORTS. 14
+(a) C OMPLIANCE REPORTING.—Not later than 180 15
+days after the date of the enactment of this Act, and every 16
+years thereafter, each interstate intercollegiate athletic 17
+association shall submit to the appropriate congressional 18
+committees a report that includes— 19
+(1) a summary of the issues faced by such 20
+interstate intercollegiate athletic association relating 21
+to compliance with this Act, including the amend-22
+ments made by this Act; 23
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(2) a summary of the trends among institu-1
+tions, conferences, and interstate intercollegiate ath-2
+letic associations relating to such compliance; and 3
+(3) recommendations to improve the health, 4
+safety, and educational opportunities of student ath-5
+letes. 6
+(b) STUDY ON OLYMPIC SPORTS.— 7
+(1) I N GENERAL .—The Comptroller General of 8
+the United States shall conduct a study— 9
+(A) to assess the impact of this Act, in-10
+cluding the amendments made by this Act, on 11
+Olympic Sports, including the funding of Olym-12
+pic Sports; and 13
+(B) to develop recommendations for sup-14
+port of Olympic Sports, given the unique nature 15
+of Olympic Sports and intercollegiate athletics 16
+in the United States. 17
+(2) C ONTENTS.—The study conducted under 18
+paragraph (1) shall include— 19
+(A) a survey of international models of 20
+support for Olympic Sports, including models 21
+that could be adapted to the unique nature of 22
+Olympic Sports and intercollegiate athletics in 23
+the United States; 24
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(B) an analysis of how participation in 1
+youth sports programs affects the pipeline to 2
+participation in Olympic Sports at institutions, 3
+including trends with respect to specialization 4
+and youth sports access and the effect of such 5
+trends on the long-term development of Olympic 6
+Sports; 7
+(C) an examination of the role of the 8
+United States Olympic & Paralympic Com-9
+mittee in promoting Olympic Sports at the 10
+youth and institutional levels and the feasibility 11
+of the Committee to provide support to institu-12
+tions for the purpose of enhancing Olympic 13
+Sports; 14
+(D) an analysis of the coordination re-15
+quired to develop and cultivate Olympic Sports 16
+at institutions; 17
+(E) an analysis of the trends with respect 18
+to roster sizes for Olympic Sports at institu-19
+tions, with a focus on institutions that invest 20
+the largest amounts in intercollegiate athletics; 21
+and 22
+(F) an evaluation of the participation of 23
+international student athletes in Olympic 24
+Sports. 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(3) R EPORT.—Not later than 2 years after the 1
+date of the enactment of this Act, the Comptroller 2
+General of the United States shall submit to the ap-3
+propriate congressional committees a report on the 4
+results of the study conducted under paragraph (1). 5
+SEC. 14. COMMISSION ON THE STATE OF U.S. INTERCOLLE-6
+GIATE ATHLETICS. 7
+(a) E STABLISHMENT.—There is established within 8
+the legislative branch a commission to be known as the 9
+‘‘Commission on the State of U.S. Intercollegiate Ath-10
+letics’’ (referred to in this section as the ‘‘Commission’’). 11
+(b) COMPOSITION.— 12
+(1) M EMBERS.—The Commission shall be com-13
+posed of 10 members, of whom— 14
+(A) 2 members shall be appointed by the 15
+Speaker of the House of Representatives; 16
+(B) 2 members shall be appointed by the 17
+Majority Leader of the House of Representa-18
+tives; 19
+(C) 2 members shall be appointed by the 20
+Minority Leader of the House of Representa-21
+tives; 22
+(D) 2 members shall be appointed by the 23
+Majority Leader of the Senate; and 24
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(E) 2 members shall be appointed by the 1
+Minority Leader of the Senate. 2
+(2) C O-CHAIRS.—Of the members appointed 3
+under paragraph (1)— 4
+(A) 1 co-chair shall be designated by the 5
+Majority Leader of the Senate; and 6
+(B) 1 co-chair shall be designated by the 7
+Majority Leader of the House of Representa-8
+tives. 9
+(3) T IMING OF APPOINTMENTS .—The first ap-10
+pointments under paragraph (1) shall be made not 11
+later than 30 days after the date of the enactment 12
+of this Act. 13
+(4) QUALIFICATIONS.— 14
+(A) I N GENERAL .—Each member ap-15
+pointed under paragraph (1) shall have experi-16
+ence with respect to 1 or more of the following: 17
+(i) Participation as a coach, student 18
+athlete, or administrator with respect to 19
+intercollegiate athletics. 20
+(ii) Administration of Olympic Sports. 21
+(iii) Administration of an institution. 22
+(iv) Expertise in sports marketing, 23
+contracting, or public relations. 24
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(B) STUDENT ATHLETES .—Not fewer than 1
+members appointed under paragraph (1) shall 2
+be current or former student athletes. 3
+(C) D IVERSITY IN EXPERIENCE .—At least 4
+member appointed under paragraph (1) shall 5
+have experience with respect to each qualifica-6
+tion described in clauses (i) through (iv) of sub-7
+paragraph (A). 8
+(c) INITIAL MEETING.—Not later than 30 days after 9
+the date on which the last member is appointed under 10
+paragraph (1), the Commission shall hold an initial meet-11
+ing. 12
+(d) Q UORUM.—6 members of the Commission shall 13
+constitute a quorum. 14
+(e) N O PROXY VOTING.—Proxy voting by members 15
+of the Commission shall be prohibited. 16
+(f) R ECOMMENDATIONS.—The recommendations in-17
+cluded in the report required by subsection (j)(2)(a) shall 18
+be unanimously agreed upon by the members of the Com-19
+mission. 20
+(g) S TAFF.—The co-chairs of the Commission shall 21
+appoint an executive director of the Commission, and any 22
+other staff as the co-chairs determine appropriate, with 23
+compensation. 24
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(h) PUBLIC HEARINGS.—The Commission shall hold 1
+at least 1 public hearing. 2
+(i) T RAVEL EXPENSES.—Members of the Commis-3
+sion shall serve without pay but shall receive travel ex-4
+penses in accordance with applicable provisions under sub-5
+chapter I of chapter 57 of title 5, United States Code. 6
+(j) DUTIES OF COMMISSION.— 7
+(1) STUDY.— 8
+(A) I N GENERAL .—The Commission shall 9
+conduct a study on matters relating to the gov-10
+ernance and operations of the governing body of 11
+intercollegiate athletics. 12
+(B) MATTERS STUDIED .—The study under 13
+subparagraph (A) shall include an assessment 14
+of the following: 15
+(i) The governance structure of the 16
+governing body of interstate intercollegiate 17
+athletics, including how such governing 18
+body would benefit from reform and mod-19
+ernization to address challenges facing 20
+intercollegiate athletics. 21
+(ii) Whether intercollegiate athletics 22
+would benefit from establishing separate 23
+commissioner positions for certain sports, 24
+through which individuals appointed to 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+such positions would serve as chief execu-1
+tive officers for such sports. 2
+(iii) The extent to which such govern-3
+ance structure serves the interests of stu-4
+dent athletes, institutions, and conferences, 5
+including through appropriate representa-6
+tion of institutions and conferences of 7
+varying sizes and resources, and allows for 8
+meaningful input by and consideration 9
+from student athletes in decision making. 10
+(iv) The ability of institutions to 11
+maintain or expand the number of sports, 12
+roster spots, and athletic scholarships 13
+available at each institution with existing 14
+sources of revenue and any additional kind 15
+of revenue that may be available to institu-16
+tions to ensure that sports other than foot-17
+ball and men’s basketball are adequately 18
+protected and funded. 19
+(v) The extent to which transfers of 20
+student athletes between institutions 21
+prioritize the academic development, suc-22
+cess, and well-being of student athletes and 23
+student athletes are provided sufficient 24
+time and support to maintain academic eli-25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+gibility and progress toward degree com-1
+pletion, including through the minimization 2
+of unnecessary disruptions to the edu-3
+cational experience of student athletes with 4
+respect to transfer decisions or timelines. 5
+(vi) The satisfaction of student ath-6
+letes with such governing body. 7
+(vii) The health, safety, and well-being 8
+of student athletes. 9
+(viii) The extent to which such gov-10
+erning body protects and promotes the 11
+health, safety, well-being, and academic de-12
+velopment of student athletes through 13
+binding, enforceable national standards. 14
+(ix) Whether cross-country travel for 15
+intercollegiate athletic competitions im-16
+pacts the well-being or academic develop-17
+ment of student athletes and whether ap-18
+propriate action is taken or recommended 19
+to mitigate any negative impact. 20
+(x) Whether Federal funds are di-21
+verted or repurposed to fund the budgets 22
+of the athletic departments of institutions, 23
+including compensation paid to coaches or 24
+student athletes at the Division I level of 25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+intercollegiate athletics, and how such 1
+repurposing of Federal funds may be pre-2
+vented. 3
+(xi) The impact on student athletes 4
+and intercollegiate athletics of the length-5
+ening of the period of eligibility of student 6
+athletes to participate in intercollegiate 7
+athletic competitions. 8
+(xii) The impact of litigation on the 9
+stability of intercollegiate athletics. 10
+(xiii) The extent and any potential im-11
+plication of funding or other involvement 12
+by a foreign nation (including any indi-13
+vidual or private entity that may be affili-14
+ated with a foreign nation) with respect to 15
+an associated entity or individual, the ath-16
+letic department of an institution, or spon-17
+sorship or hosting of an intercollegiate ath-18
+letic competition. 19
+(xiv) Whether disclosure and trans-20
+parency requirements are warranted with 21
+respect the matters described in clause 22
+(xiii) and, if so, how such requirements can 23
+be incorporated into existing Federal re-24
+porting requirements, including under sec-25
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+tion 117 of the Higher Education Act of 1
+1965 (20 U.S.C. 1011f). 2
+(xv) The extent to which such gov-3
+erning body has established and enforced 4
+rules with respect to the conduct of agents, 5
+such as disclosure obligations and solicita-6
+tion practices (including regarding contact 7
+with student athletes under contract). 8
+(xvi) Whether any additional such 9
+rules are necessary with respect to agents 10
+engaging with prospective student athletes 11
+or student athletes, including through the 12
+establishment of a Federal registration re-13
+quirement or other rules that govern the 14
+conduct of agents with respect to name, 15
+image, and likeness agreements. 16
+(2) REPORT.— 17
+(A) S UBMISSION.—Not later than 270 18
+days after the date of the enactment of this 19
+Act, the Commission shall submit to Congress 20
+a report on the results of the study conducted 21
+under paragraph (1)(A) that includes a detailed 22
+statement of findings, conclusions, and rec-23
+ommendations. 24
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)
+(B) P UBLIC AVAILABILITY .—The report 1
+required by subparagraph (A) shall be pub-2
+lished on a website of the Federal Government 3
+that is available to the public. 4
+(k) T ERMINATION OF COMMISSION.—The Commis-5
+sion shall terminate 90 days after the date on which the 6
+Commission submits the report under subsection 7
+(j)(2)(A). 8
+(l) A UTHORIZATION OF APPROPRIATIONS.—There is 9
+authorized to be appropriated to carry out this section 10
+$2,000,000 for each of fiscal years 2026 and 2027. 11
+◊ 
+May 8, 2026 (3:37 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H4312_02.XML
+g:\VHLC\050826\050826.070.xml           (1049658|16)

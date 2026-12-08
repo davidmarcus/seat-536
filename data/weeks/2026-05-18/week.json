@@ -1,0 +1,146 @@
+{
+  "week_of": "2026-05-18",
+  "schedule_url": "https://docs.house.gov/billsthisweek/20260518/20260518.xml",
+  "curation_rule": "Each week Seat 536 takes the House floor schedule published at docs.house.gov and keeps every bill or joint resolution that is not listed under suspension of the rules. Bills under suspension are usually uncontroversial and often pass by voice vote; the rest are the ones that get debated and get recorded votes. Simple House resolutions (H. Res.) are left out, because they are mostly procedural rules or concern individual members, and so are concurrent resolutions (H. Con. Res., S. Con. Res.), which don't become law. Items are taken in schedule order, up to 5 a week. Items later removed from the schedule are dropped.",
+  "considered": [
+    {
+      "legis_num": "H.R. 3482",
+      "title": "Veterans Community Care Scheduling Improvement Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 3726",
+      "title": "Fisher House Availability Act of 2025, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 2393",
+      "title": "Fiscal Year 2025 Veterans Affairs Major Medical Facility Authorization Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 2954",
+      "title": "Veterans’ Transition to Trucking Act of 2025, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 7432",
+      "title": "Foster Youth Housing Opportunity Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 6506",
+      "title": "Taxpayer Due Process Enhancement Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 2252",
+      "title": "North Dakota Trust Lands Completion Act of 2025, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 4684",
+      "title": "Star-Spangled Summit Act of 2025, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 1352",
+      "title": "To designate the General George C. Marshall House, in the Commonwealth of Virginia, as an affiliated area of the National Park System, and for other purposes., as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.Res. 1299",
+      "title": "21st Century ROAD to Housing Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 5317",
+      "title": "Community Bank Deposit Access Act of 2025, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 3234",
+      "title": "Keeping Deposits Local Act of 2025, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 4544",
+      "title": "American Access to Banking Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 1993",
+      "title": "25th Anniversary of 9/11 Commemorative Coin Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 4530",
+      "title": "To amend chapters 83 and 84 of title 5, United States Code, to authorize an increase of the retirement age for members of the Capitol Police.",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 1003",
+      "title": "Lulu’s Law",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 1041",
+      "title": "Veterans 2nd Amendment Protection Act",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
+      "legis_num": "H.R. 6047",
+      "title": "Sharri Briley and Eric Edmundson Veterans Benefits Expansion Act of 2026",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
+      "legis_num": "H.R. 1329",
+      "title": "Smithsonian American Women’s History Museum Act",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
+      "legis_num": "H.R. 4312",
+      "title": "SCORE Act",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
+      "legis_num": "H. Con. Res. 86",
+      "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove the United States Armed Forces from hostilities against the Islamic Republic of Iran.",
+      "category": "Items that may be considered",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Res. 1300",
+      "title": "Providing for consideration of the bill (H.R. 1041) to amend title 38, United States Code, to prohibit the Secretary of Veterans Affairs from transmitting certain information to the Department of Justice for use by the national instant criminal background check system; providing for consideration of the bill (H.R. 6047) to amend title 38, United States Code, to direct the Secretary of Veterans Affairs to increase the dollar amounts for the payment of certain disability compensation and dependency and indemnity compensation under the laws administered by the Secretary; providing for consideration of the bill (H.R. 1329) to permit the Smithsonian American Women’s History Museum to be located within the Reserve of the National Mall, and for other purposes; and waiving a requirement of clause 6(a) of rule XIII with respect to consideration of certain resolutions reported from the Committee on Rules.",
+      "category": "Items that may be considered",
+      "picked": false
+    }
+  ],
+  "picked": [
+    "h-r-1041",
+    "h-r-6047",
+    "h-r-1329",
+    "h-r-4312"
+  ],
+  "updated": "2026-12-08T12:35:49+00:00"
+}

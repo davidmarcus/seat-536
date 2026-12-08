@@ -1,0 +1,113 @@
+{
+  "week_of": "2026-11-09",
+  "schedule_url": "https://docs.house.gov/billsthisweek/20261109/20261109.xml",
+  "curation_rule": "Each week Seat 536 takes the House floor schedule published at docs.house.gov and keeps every bill or joint resolution that is not listed under suspension of the rules. Bills under suspension are usually uncontroversial and often pass by voice vote; the rest are the ones that get debated and get recorded votes. Simple House resolutions (H. Res.) are left out, because they are mostly procedural rules or concern individual members, and so are concurrent resolutions (H. Con. Res., S. Con. Res.), which don't become law. Items are taken in schedule order, up to 5 a week. Items later removed from the schedule are dropped.",
+  "considered": [
+    {
+      "legis_num": "H.R. 3978",
+      "title": "Nuclear REFUEL (Recycling Efficient Fuels Utilizing Expedited Licensing) Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 5549",
+      "title": "Efficient Nuclear Licensing Hearings Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 9084",
+      "title": "Department of Energy Nuclear Transparency Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 9612",
+      "title": "American Enrichment Deployment Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 9613",
+      "title": "Nuclear Advisory Committee Reform Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 9614",
+      "title": "NRC Staff Pay Alignment Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 10329",
+      "title": "Combating Foreign Threats to Main Street Act of 2026",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 10355",
+      "title": "Disaster Loan Outreach Consistency Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 10371",
+      "title": "Ensuring SBA Implementation of GAO Recommendations Act of 2026",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 10353",
+      "title": "SBIC Reporting Modernization Act of 2026",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 10238",
+      "title": "Cybersecurity for Small Businesses Act of 2026, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 9718",
+      "title": "Reshoring American Manufacturing Act of 2026, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 10375",
+      "title": "504 Modernization and Small Manufacturer Enhancement Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8552",
+      "title": "Veterans’ Compensation Cost-of-Living Adjustment Act of 2026",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 1013",
+      "title": "Retirement Fairness for Charities and Educational Institutions Act of 2025",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
+      "legis_num": "H. Res. 1650",
+      "title": "Providing for consideration of the bill (H.R. 1013) to amend the Federal securities laws to enhance 403(b) plans, and for other purposes.",
+      "category": "Items that may be considered",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Res. ___",
+      "title": "Impeaching Peter Brian Hegseth, Secretary of Defense, for high crimes and misdemeanors.",
+      "category": "Items that may be considered",
+      "picked": false
+    }
+  ],
+  "picked": [
+    "h-r-1013"
+  ],
+  "updated": "2026-12-08T11:52:15+00:00"
+}

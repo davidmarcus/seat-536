@@ -1,0 +1,157 @@
+{
+  "week_of": "2026-08-31",
+  "schedule_url": "https://docs.house.gov/billsthisweek/20260831/20260831.xml",
+  "curation_rule": "Each week Seat 536 takes the House floor schedule published at docs.house.gov and keeps every bill or joint resolution that is not listed under suspension of the rules. Bills under suspension are usually uncontroversial and often pass by voice vote; the rest are the ones that get debated and get recorded votes. Simple House resolutions (H. Res.) are left out, because they are mostly procedural rules or concern individual members, and so are concurrent resolutions (H. Con. Res., S. Con. Res.), which don't become law. Items are taken in schedule order, up to 5 a week. Items later removed from the schedule are dropped.",
+  "considered": [
+    {
+      "legis_num": "H.R. 8481",
+      "title": "Kayleigh’s Law Act of 2026, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R.1869",
+      "title": "Protecting American Industry and Labor from International Trade Crimes Act of 2025, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 6048",
+      "title": "NDO Fairness Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 4584",
+      "title": "To make technical amendments to update statutory references to certain provisions which were formerly classified to chapters 14 and 19 of title 25, United States Code, and to correct related technical errors.",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 4499",
+      "title": "To make technical amendments to update statutory references to provisions reclassified to title 34, United States Code, and to correct related technical errors.",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 4523",
+      "title": "To make technical amendments to title 49, United States Code, as necessary to improve the Code.",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 4465",
+      "title": "To amend chapters 4, 10, and 131 of title 5, United States Code, as necessary to keep those chapters current and to correct related technical errors.",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 5210",
+      "title": "To make technical amendments to update statutory references to certain provisions classified to title 2, United States Code, title 50, United States Code, and title 52, United States Code, and to correct related technical errors.",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 5185",
+      "title": "To make improvements in the enactment of title 41, United States Code, into a positive law title and to improve the Code.",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 5174",
+      "title": "To make revisions in title 51, United States Code, as necessary to keep the title current, and to make technical amendments to improve the United States Code.",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 5182",
+      "title": "To make improvements in the enactment of title 54, United States Code, into a positive law title and to correct related technical errors., as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 307",
+      "title": "Prison Staff Safety Enhancement Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 32",
+      "title": "LACA",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 858",
+      "title": "Hershel ‘Woody' Williams National Medal of Honor Monument Location Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 6500",
+      "title": "Continuing Appropriations and Extensions Act, 2027",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.J.Res. 1",
+      "title": "Proposing an amendment to the Constitution of the United States to require that the Supreme Court of the United States be composed of nine justices.",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Res. ___ (H. Rept. 119-693)",
+      "title": "Report to accompany the Resolution Recommending that the House of Representatives find Michael Joseph in Contempt of Congress for refusal to comply with a subpoena duly issued by the Committee on Ethics",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Res. ___ (H. Rept. 119-694)",
+      "title": "Report to accompany the Resolution Recommending that the House of Representatives find Hector Roos in Contempt of Congress for refusal to comply with a subpoena duly issued by the Committee on Ethics",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 9436",
+      "title": "To amend the Consolidated Appropriations Act, 2023 to extend the time period for which certain regulation concerning the North Atlantic right whale are effective. [Northeast Lobsterman Protection Act of 2026]",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
+      "legis_num": "H.R. 4795",
+      "title": "Protect Economic and Academic Freedom Act of 2026",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
+      "legis_num": "H.R. 1501",
+      "title": "Protecting Domestic Mining Act of 2025",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
+      "legis_num": "H. Res. 1490",
+      "title": "Providing for the condemnation and denouncement of socialism in all its forms, and for other purposes.",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Res. 1498",
+      "title": "Censuring Representative Chuck Edwards",
+      "category": "Items that may be considered",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Res. 1499",
+      "title": "Providing for consideration of the bill (H.R. 1501) to amend the FAST Act to include certain mineral production activities as a covered project, and for other purposes; providing for consideration of the bill (H.R. 9436) to amend the Consolidated Appropriations Act, 2023 to extend the time period for which certain regulations concerning the North Atlantic right whale are effective; providing for consideration of the resolution (H. Res. 1490) providing for the condemnation and denouncement of socialism in all its forms, and for other purposes; providing for consideration of the bill (H.R. 4795) to amend the Higher Education Act of 1965 to prohibit an institution that participates in a nonexpressive commercial boycott of Israel from being eligible for certain funds under that Act, to require an institution that participates in certain programs under that Act to certify that students are not unreasonably obstructed from participating in academic programs in Israel, and for other purposes; and relating to consideration of motions to suspend the rules.",
+      "category": "Items that may be considered",
+      "picked": false
+    }
+  ],
+  "picked": [
+    "h-r-9436",
+    "h-r-4795",
+    "h-r-1501"
+  ],
+  "updated": "2026-12-08T12:01:02+00:00"
+}

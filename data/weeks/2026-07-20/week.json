@@ -1,0 +1,201 @@
+{
+  "week_of": "2026-07-20",
+  "schedule_url": "https://docs.house.gov/billsthisweek/20260720/20260720.xml",
+  "curation_rule": "Each week Seat 536 takes the House floor schedule published at docs.house.gov and keeps every bill or joint resolution that is not listed under suspension of the rules. Bills under suspension are usually uncontroversial and often pass by voice vote; the rest are the ones that get debated and get recorded votes. Simple House resolutions (H. Res.) are left out, because they are mostly procedural rules or concern individual members, and so are concurrent resolutions (H. Con. Res., S. Con. Res.), which don't become law. Items are taken in schedule order, up to 5 a week. Items later removed from the schedule are dropped.",
+  "considered": [
+    {
+      "legis_num": "H.R. 2715",
+      "title": "Destruction of Hazardous Imports Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 2821",
+      "title": "FDA Modernization Act 3.0",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 4348",
+      "title": "To reauthorize the Kay Hagan Tick Act, and for other purposes",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 5160",
+      "title": "Stem Cell Therapeutic and Research Reauthorization Act of 2025, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 3747",
+      "title": "Accelerating Access to Dementia and Alzheimer’s Provider Training (AADAPT) Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8209",
+      "title": "School-Based Health Centers Reauthorization Act of 2026",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 2001",
+      "title": "To amend the Public Health Service Act to reauthorize a grant program for addressing dental workforce needs, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 1493",
+      "title": "To reauthorize and make improvements to Federal programs relating to the prevention, detection, and treatment of traumatic brain injuries, and for other purposes, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 3491",
+      "title": "DeOndra Dixon INCLUDE Project Act of 2025",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 4541",
+      "title": "EARLY Act Reauthorization of 2025, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 6238",
+      "title": "NIH IMPROVE Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8205",
+      "title": "Accelerating Access to Critical Therapies for ALS Reauthorization Act of 2026, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 1703",
+      "title": "Choices for Increased Mobility Act of 2025",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8823",
+      "title": "Putting Patients First by Strengthening Provider Accountability in FECA Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 1118",
+      "title": "Value Over Cost Act of 2025, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 7283",
+      "title": "Ensuring Federal Purchasing Efficiency Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 2069",
+      "title": "Stop Secret Spending Act of 2025",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 4123",
+      "title": "FIT Procurement Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 6330",
+      "title": "Federal Relocation Payment Improvement Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 1722",
+      "title": "Billion Dollar Boondoggle Act of 2025, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 5578",
+      "title": "Expanding Whistleblower Protections for Contractors Act of 2025, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 3029",
+      "title": "Nucleic Acid Standards for Biosecurity Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8790",
+      "title": "Next-Generation Geothermal Research and Development Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Con. Res. 113",
+      "title": "Establishing the congressional budget for the United States Government for fiscal year 2027 and setting forth the appropriate budgetary levels for fiscal years 2028 through 2036.",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 9770",
+      "title": "Continuing Appropriations Act, 2027",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
+      "legis_num": "H.R. 7008",
+      "title": "Stop Insider Trading Act",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
+      "legis_num": "H.R. 6955",
+      "title": "Main Street Capital Access Act",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
+      "legis_num": "H.R. 8800",
+      "title": "National Defense Authorization Act for Fiscal Year 2027",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
+      "legis_num": "H.R. 8884",
+      "title": "Removing Barriers to Work for Disabled Americans Act",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
+      "legis_num": "H. Res. 1438",
+      "title": "Providing for consideration of the bill (H.R. 8800) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 8884) to amend title II of the Social Security Act to reauthorize demonstration authority for the disability insurance program; providing for consideration of the concurrent resolution (H. Con. Res. 113) establishing the congressional budget for the United States Government for fiscal year 2027 and setting forth the appropriate budgetary levels for fiscal years 2028 through 2036; providing for consideration of the bill (H.R. 7008) to amend chapter 131 of title 5 to require certain restrictions on stocks for Members of Congress and their spouses and dependents, and for other purposes; providing for consideration of the bill (H.R. 6955) to make improvements to the Federal banking laws, and for other purposes; providing for consideration of the bill (H.R. 9770) making continuing appropriations for fiscal year 2027, and for other purposes; and for other purposes.",
+      "category": "Items that may be considered",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Con. Res. 89",
+      "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
+      "category": "Items that may be considered",
+      "picked": false
+    }
+  ],
+  "picked": [
+    "h-r-9770",
+    "h-r-7008",
+    "h-r-6955",
+    "h-r-8800",
+    "h-r-8884"
+  ],
+  "updated": "2026-12-08T12:11:42+00:00"
+}

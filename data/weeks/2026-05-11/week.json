@@ -1,0 +1,118 @@
+{
+  "week_of": "2026-05-11",
+  "schedule_url": "https://docs.house.gov/billsthisweek/20260511/20260511.xml",
+  "curation_rule": "Each week Seat 536 takes the House floor schedule published at docs.house.gov and keeps every bill or joint resolution that is not listed under suspension of the rules. Bills under suspension are usually uncontroversial and often pass by voice vote; the rest are the ones that get debated and get recorded votes. Simple House resolutions (H. Res.) are left out, because they are mostly procedural rules or concern individual members, and so are concurrent resolutions (H. Con. Res., S. Con. Res.), which don't become law. Items are taken in schedule order, up to 5 a week. Items later removed from the schedule are dropped.",
+  "considered": [
+    {
+      "legis_num": "H.R. 4437",
+      "title": "SMART Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 4478",
+      "title": "TRUST Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 3709",
+      "title": "Advancing the Mentor-Protégé Program for Small Financial Institutions Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 2071",
+      "title": "Save Our Shrimpers Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 2853",
+      "title": "Combating Organized Retail Crime Act of 2025, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 2267",
+      "title": "NICS Data Reporting Act of 2025, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8352",
+      "title": "Criminal History Access Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Res. 1252",
+      "title": "Resolution memorializing law enforcement officers killed in the line of duty",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Res. 1251",
+      "title": "Calling on elected officials and civil society leaders to counter antisemitism and educate the public on contributions of the Jewish-American community",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Res. 1259",
+      "title": "Expressing the sense of the House of Representatives that the President should prioritize securing the release of Pastor Jin Mingri, Pastor Gao Quanfu and his wife Pang Yu, Dr. Gulshan Abbas, and Jimmy Lai detained by the People’s Republic of China during future engagements with Chinese President Xi Jinping.",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 5625",
+      "title": "Cashless Bail Reporting Act",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
+      "legis_num": "H.R. 6260",
+      "title": "Keeping Violent Offenders Off Our Streets Act of 2025",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8365",
+      "title": "Monitor Accountability Act",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Con. Res. 96",
+      "title": "Expressing support for law enforcement officers.",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8469",
+      "title": "Military Construction, Veterans Affairs, and Related Agencies Appropriations Act, 2027",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Res. 1275",
+      "title": "Providing for consideration of the bill (H.R. 5625) to direct the Attorney General to make publicly available a list of each State and unit of local government that permits cashless bail, and for other purposes; providing for consideration of the bill (H.R. 6260) to amend title 18, United States Code, to prohibit fraud in connection with posting bail; providing for consideration of the bill (H.R. 8365) to provide for conditions on the appointment of monitors by courts, and for other purposes; providing for consideration of the concurrent resolution (H. Con. Res. 96) expressing support for law enforcement officers; and providing for consideration of the bill (H.R. 8469) making appropriations for military construction, the Department of Veterans Affairs, and related agencies for the fiscal year ending September 30, 2027, and for other purposes.",
+      "category": "Items that may be considered",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Res. 1274",
+      "title": "Providing that section 11 of House Resolution 1224 shall have no force or effect.",
+      "category": "Items that may be considered",
+      "picked": false
+    }
+  ],
+  "picked": [
+    "h-r-5625"
+  ],
+  "updated": "2026-12-08T12:36:28+00:00",
+  "not_analyzed": [
+    "h-r-6260",
+    "h-r-8365",
+    "h-r-8469"
+  ]
+}

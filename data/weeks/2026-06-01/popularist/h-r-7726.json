@@ -1,0 +1,648 @@
+{
+  "legis_num": "H.R. 7726",
+  "title": "Stop Child Care Scams Act of 2026",
+  "category": "Items that may be considered pursuant to a rule",
+  "week_of": "2026-06-01",
+  "slug": "h-r-7726",
+  "identity": "popularist",
+  "values_version": "2026.3",
+  "prompt_sha256": "42b70cfe455c3ddd59f880617dab087800fb3ef43bd405fa261f457e3d50751b",
+  "source_url": "https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/rcp_h7726_02_xml.pdf",
+  "text_sha256": "2ef7622a6af0982930130101e3f716ca6453cc96a38da8b860bcb39903e43ed5",
+  "text_chars": 14121,
+  "analyzed_at": "2026-12-08T12:27:04+00:00",
+  "preliminary": true,
+  "status": "published",
+  "analysis": {
+    "summary": "The bill tightens anti-fraud rules in the federal Child Care and Development Block Grant (CCDBG) program and the Child and Adult Care Food Program. It requires permanent debarment of child care providers after a final fraud determination, with cross-debarment between the two programs. It makes certain penalties on states mandatory and removes the authority to waive them. It also requires corrective action plans for states with improper payment rates above 5 percent, can cut off funds after two such years, adds federal monitoring and state reporting, and orders a GAO study.",
+    "key_provisions": [
+      {
+        "description": "Requires the Secretary of Health and Human Services to investigate fraud and to permanently debar any child care provider found to have committed fraud in a final determination.",
+        "quote": "a final determination of fraud against a child"
+      },
+      {
+        "description": "Defines a final fraud determination as one from an administrative or court process in which all review or appeal rights have been used up or waived.",
+        "quote": "as part of a judicial decision, for which any"
+      },
+      {
+        "description": "States whose improper payment rate exceeds 5 percent must submit a corrective action plan.",
+        "quote": "plan to reduce such rate to not more than 5 percent"
+      },
+      {
+        "description": "States above the 5 percent rate for two consecutive years lose program funds unless they show the Secretary they will cut the rate or make significant progress on their plan.",
+        "quote": "this subchapter unless such State demonstrates to the"
+      },
+      {
+        "description": "Requires a comprehensive federal review of each state every three years and a high-risk designation for states with repeated audit or compliance problems.",
+        "quote": "At 3-year intervals, the Secretary shall conduct a"
+      },
+      {
+        "description": "State plans must describe internal controls, fraud recovery and sanctions, and eligibility verification, including how the state uses data across agencies.",
+        "quote": "utilizes data within and across other State and"
+      },
+      {
+        "description": "States must file annual reports breaking improper payments into categories, including suspected and verified fraud.",
+        "quote": "Secretary an annual report that identifies the dollar"
+      },
+      {
+        "description": "Orders a GAO study of fraud prevention in Head Start, the Child and Adult Care Food Program and CCDBG, with recommendations.",
+        "quote": "States shall conduct a study regarding fraud prevention"
+      }
+    ],
+    "criteria": [
+      {
+        "id": "integrity",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "The bill adds several layers of accountability against fraud and waste in child care subsidies: mandatory federal investigation, permanent debarment of providers found to have committed fraud, cross-program debarment, improper payment thresholds with consequences, periodic federal reviews and more detailed public reporting of improper payments. These should deter and expose fraud and make states more accountable. The size of the effect depends on enforcement capacity and on whether HHS actually invokes the penalties.",
+        "evidence": "GAO and inspector general work has repeatedly flagged weak internal controls and improper payments in CCDBG and the food program. Research on debarment and payment-integrity rules suggests they help at the margin, but the magnitude is uncertain.",
+        "quotes": [
+          "a final determination of fraud against a child",
+          "plan to reduce such rate to not more than 5 percent",
+          "Secretary an annual report that identifies the dollar",
+          "At 3-year intervals, the Secretary shall conduct a"
+        ]
+      },
+      {
+        "id": "health_costs",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address health care or insurance costs.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "prices",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The changes to fraud enforcement in subsidy programs would not materially affect consumer prices or inflation.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "housing",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not touch housing supply or costs.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "fiscal",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "CCDBG and the food program are funded through appropriations, so recovering or withholding funds is unlikely to measurably change the federal deficit.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "addiction",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no connection to drug addiction or overdoses.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "safety",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not affect violent crime.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "environment",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no environmental effects.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "immigration",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address immigration.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "security",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address terrorism.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "jobs",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Any effect on employment through child care availability is too indirect and small to count.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "growth",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill would not materially affect overall economic growth.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "democracy",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not concern elections or checks and balances.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "education",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill's study touches Head Start, but it changes no policy affecting learning or access to education.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "foreign",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no foreign policy effects.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "energy",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not affect energy.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "efficiency",
+        "affected": false,
+        "score": 0,
+        "confidence": "low",
+        "reasoning": "The bill's main effect, reducing fraud and improper payments, is credited to integrity, and its added reporting and monitoring burdens are modest, so no separate effect is credited here.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "ai",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not involve artificial intelligence.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "fair_treatment",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill contains no race-related provisions and is not likely to change racial disparities in treatment.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "retirement",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not affect retirement programs.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "veterans",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address veterans.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "infrastructure",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address infrastructure.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "public_health",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill changes fraud rules in the food program but not its nutrition standards or benefits.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "consumers",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The fraud at issue is against government programs, not consumers, so consumer protection is not materially affected.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "disasters",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address disasters.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "children",
+        "affected": true,
+        "score": 0,
+        "confidence": "low",
+        "reasoning": "Keeping subsidy dollars away from fraudulent providers preserves funds for eligible families. On the other side, the bill could cut off a state's funds after two years above 5 percent, makes sanctions mandatory and unwaivable, and adds verification steps that can deter eligible families. The escape clause for states showing significant progress makes funding cutoffs unlikely, so these effects roughly offset.",
+        "evidence": "Research on safety-net programs finds that heavier verification burdens can lower take-up among eligible families. Evidence on how fraud enforcement affects child care availability is thin.",
+        "quotes": [
+          "consecutive fiscal years the improper payment rate of a",
+          "this subchapter unless such State demonstrates to the"
+        ]
+      },
+      {
+        "id": "small_business",
+        "affected": true,
+        "score": -1,
+        "confidence": "low",
+        "reasoning": "Most child care subsidy providers are small businesses. Permanent, lifetime debarment, triggered automatically across both programs, raises the stakes of participating in subsidy programs. Some triggers, such as misrepresentation or operating without a license, do not require knowing intent, which could deter marginal providers from accepting subsidies.",
+        "evidence": "There is little direct evidence; the judgment rests on general findings that compliance risk and burden discourage small providers from taking part in subsidy programs.",
+        "quotes": [
+          "a final determination of fraud against a child"
+        ]
+      },
+      {
+        "id": "rural",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill has no distinct effect on farms or rural communities.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "science",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not affect research or innovation.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "civil_liberties",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Debarment requires a final determination after appeal rights are exhausted or waived, so legal process is preserved, and the data-sharing language concerns state agency oversight of providers rather than surveillance of individuals.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "abortion_access",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address abortion.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "gun_rules",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address firearms.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "marriage_equality",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address marriage.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "sports_by_birth_sex",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address athletics.",
+        "evidence": "",
+        "quotes": []
+      }
+    ],
+    "rights_floor": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "Permanent debarment applies only after a final administrative or judicial determination in which review and appeal rights have been exhausted or waived. That preserves procedural due process, and participation in a subsidy program is not a constitutional entitlement.",
+      "quotes": []
+    },
+    "verdict_brief": "The bill strengthens fraud prevention and accountability in federal child care subsidy programs through permanent debarment, payment-error thresholds and more oversight. Its risks to families and small providers appear modest.",
+    "case_for": "Child care subsidy programs have long had weak internal controls, and money lost to fraud is money not spent caring for eligible children. Permanent debarment, cross-program enforcement, mandatory sanctions and clear improper-payment thresholds give states real incentives to police their programs. Better reporting and a GAO study will show where fraud occurs.",
+    "case_against": "Removing the waiver authority and threatening to cut off a state's funds could ultimately punish families and children for state administrative failures. Lifetime debarment with no path to reinstatement, including for some conduct that does not require intent, may scare small home-based providers away from serving subsidized families. New reporting and monitoring duties add burden without new funding.",
+    "uncertainties": [
+      "How often HHS would actually find states ineligible, given the escape clause for 'significant progress'.",
+      "Whether new verification and sanction rules would reduce participation by eligible families or legitimate providers.",
+      "Drafting errors, such as a reference to section 659J(c) and to 'subsection (a)' for the high-risk designation, could complicate implementation.",
+      "How large current fraud is relative to other kinds of improper payments, such as paperwork errors."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill tightens anti-fraud rules in the federal Child Care and Development Block Grant (CCDBG) program and the Child and Adult Care Food Program. It requires permanent debarment of child care providers after a final fraud determination, with cross-debarment between the two programs. It makes certain penalties on states mandatory and removes the authority to waive them. It also requires corrective action plans for states with improper payment rates above 5 percent, can cut off funds after two such years, adds federal monitoring and state reporting, and orders a GAO study.\",\"key_provisions\":[{\"description\":\"Requires the Secretary of Health and Human Services to investigate fraud and to permanently debar any child care provider found to have committed fraud in a final determination.\",\"quote\":\"a final determination of fraud against a child\"},{\"description\":\"Defines a final fraud determination as one from an administrative or court process in which all review or appeal rights have been used up or waived.\",\"quote\":\"as part of a judicial decision, for which any\"},{\"description\":\"States whose improper payment rate exceeds 5 percent must submit a corrective action plan.\",\"quote\":\"plan to reduce such rate to not more than 5 percent\"},{\"description\":\"States above the 5 percent rate for two consecutive years lose program funds unless they show the Secretary they will cut the rate or make significant progress on their plan.\",\"quote\":\"this subchapter unless such State demonstrates to the\"},{\"description\":\"Requires a comprehensive federal review of each state every three years and a high-risk designation for states with repeated audit or compliance problems.\",\"quote\":\"At 3-year intervals, the Secretary shall conduct a\"},{\"description\":\"State plans must describe internal controls, fraud recovery and sanctions, and eligibility verification, including how the state uses data across agencies.\",\"quote\":\"utilizes data within and across other State and\"},{\"description\":\"States must file annual reports breaking improper payments into categories, including suspected and verified fraud.\",\"quote\":\"Secretary an annual report that identifies the dollar\"},{\"description\":\"Orders a GAO study of fraud prevention in Head Start, the Child and Adult Care Food Program and CCDBG, with recommendations.\",\"quote\":\"States shall conduct a study regarding fraud prevention\"}],\"criteria\":[{\"id\":\"integrity\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill adds several layers of accountability against fraud and waste in child care subsidies: mandatory federal investigation, permanent debarment of providers found to have committed fraud, cross-program debarment, improper payment thresholds with consequences, periodic federal reviews and more detailed public reporting of improper payments. These should deter and expose fraud and make states more accountable. The size of the effect depends on enforcement capacity and on whether HHS actually invokes the penalties.\",\"evidence\":\"GAO and inspector general work has repeatedly flagged weak internal controls and improper payments in CCDBG and the food program. Research on debarment and payment-integrity rules suggests they help at the margin, but the magnitude is uncertain.\",\"quotes\":[\"a final determination of fraud against a child\",\"plan to reduce such rate to not more than 5 percent\",\"Secretary an annual report that identifies the dollar\",\"At 3-year intervals, the Secretary shall conduct a\"]},{\"id\":\"health_costs\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address health care or insurance costs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"prices\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The changes to fraud enforcement in subsidy programs would not materially affect consumer prices or inflation.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"housing\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not touch housing supply or costs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fiscal\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"CCDBG and the food program are funded through appropriations, so recovering or withholding funds is unlikely to measurably change the federal deficit.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"addiction\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no connection to drug addiction or overdoses.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"safety\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect violent crime.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"environment\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no environmental effects.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"immigration\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address immigration.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"security\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address terrorism.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"jobs\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Any effect on employment through child care availability is too indirect and small to count.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"growth\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill would not materially affect overall economic growth.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"democracy\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not concern elections or checks and balances.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"education\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill's study touches Head Start, but it changes no policy affecting learning or access to education.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"foreign\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no foreign policy effects.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"energy\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect energy.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"efficiency\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill's main effect, reducing fraud and improper payments, is credited to integrity, and its added reporting and monitoring burdens are modest, so no separate effect is credited here.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"ai\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not involve artificial intelligence.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fair_treatment\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill contains no race-related provisions and is not likely to change racial disparities in treatment.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"retirement\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect retirement programs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"veterans\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address veterans.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"infrastructure\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address infrastructure.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"public_health\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill changes fraud rules in the food program but not its nutrition standards or benefits.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"consumers\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The fraud at issue is against government programs, not consumers, so consumer protection is not materially affected.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"disasters\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address disasters.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"children\",\"affected\":true,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Keeping subsidy dollars away from fraudulent providers preserves funds for eligible families. On the other side, the bill could cut off a state's funds after two years above 5 percent, makes sanctions mandatory and unwaivable, and adds verification steps that can deter eligible families. The escape clause for states showing significant progress makes funding cutoffs unlikely, so these effects roughly offset.\",\"evidence\":\"Research on safety-net programs finds that heavier verification burdens can lower take-up among eligible families. Evidence on how fraud enforcement affects child care availability is thin.\",\"quotes\":[\"consecutive fiscal years the improper payment rate of a\",\"this subchapter unless such State demonstrates to the\"]},{\"id\":\"small_business\",\"affected\":true,\"score\":-1,\"confidence\":\"low\",\"reasoning\":\"Most child care subsidy providers are small businesses. Permanent, lifetime debarment, triggered automatically across both programs, raises the stakes of participating in subsidy programs. Some triggers, such as misrepresentation or operating without a license, do not require knowing intent, which could deter marginal providers from accepting subsidies.\",\"evidence\":\"There is little direct evidence; the judgment rests on general findings that compliance risk and burden discourage small providers from taking part in subsidy programs.\",\"quotes\":[\"a final determination of fraud against a child\"]},{\"id\":\"rural\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill has no distinct effect on farms or rural communities.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"science\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect research or innovation.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"civil_liberties\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Debarment requires a final determination after appeal rights are exhausted or waived, so legal process is preserved, and the data-sharing language concerns state agency oversight of providers rather than surveillance of individuals.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"abortion_access\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address abortion.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"gun_rules\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address firearms.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"marriage_equality\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address marriage.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"sports_by_birth_sex\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address athletics.\",\"evidence\":\"\",\"quotes\":[]}],\"rights_floor\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"Permanent debarment applies only after a final administrative or judicial determination in which review and appeal rights have been exhausted or waived. That preserves procedural due process, and participation in a subsidy program is not a constitutional entitlement.\",\"quotes\":[]},\"verdict_brief\":\"The bill strengthens fraud prevention and accountability in federal child care subsidy programs through permanent debarment, payment-error thresholds and more oversight. Its risks to families and small providers appear modest.\",\"case_for\":\"Child care subsidy programs have long had weak internal controls, and money lost to fraud is money not spent caring for eligible children. Permanent debarment, cross-program enforcement, mandatory sanctions and clear improper-payment thresholds give states real incentives to police their programs. Better reporting and a GAO study will show where fraud occurs.\",\"case_against\":\"Removing the waiver authority and threatening to cut off a state's funds could ultimately punish families and children for state administrative failures. Lifetime debarment with no path to reinstatement, including for some conduct that does not require intent, may scare small home-based providers away from serving subsidized families. New reporting and monitoring duties add burden without new funding.\",\"uncertainties\":[\"How often HHS would actually find states ineligible, given the escape clause for 'significant progress'.\",\"Whether new verification and sanction rules would reduce participation by eligible families or legitimate providers.\",\"Drafting errors, such as a reference to section 659J(c) and to 'subsection (a)' for the high-risk designation, could complicate implementation.\",\"How large current fraud is relative to other kinds of improper payments, such as paperwork errors.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 8583
+      },
+      "cost_usd": 0.2275,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how an AI would vote on bills before the U.S. House of Representatives if it followed a published set of values. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, predict what it would cause using the best available evidence, then score it against each outcome in the values below. You do not decide the vote: code combines your scores with the published weights.\n\n# Values 2026.3\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less free, fair, secure and trusted, and strengthen or weaken democratic checks and balances?\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- retirement (Secure retirement) [minor]: Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans) [minor]: Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure) [minor]: Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health) [minor]: Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy) [minor]: Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness) [minor]: Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families) [minor]: Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business) [minor]: Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities) [minor]: Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation) [minor]: Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process) [minor]: Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases) [minor]: Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back) [minor]: Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized) [minor]: Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex) [minor]: Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\nRights floor: Constitutional rights are a floor that the poll-based weights cannot override. If the analysis finds a serious risk that the bill violates a right protected by the U.S. Constitution, the verdict is No, whatever the score. If it finds a possible risk, a Yes or Lean Yes becomes a Toss-up.\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the criteria in the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. For each criterion, first decide whether the bill would materially and directly affect that outcome; most bills touch only a few of these values, and a remote or speculative link does not count. Values marked [minor] count toward the vote only when your confidence is medium or high. If not, set \"affected\" to false, \"score\" to 0, \"evidence\" to an empty string, and give a one-sentence reason. If it would, score the expected net effect on the outcome: -2 strongly worsens, -1 somewhat worsens, 0 little or no net effect, +1 somewhat improves, +2 strongly improves. Support each affected criterion with at least one quote, and put a one- or two-sentence summary of the evidence you relied on, and how strong it is, in \"evidence\".\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). Before scoring, list the bill's main real-world effects, then credit each effect only to the single value it fits best. A value is affected only if some effect is credited to it. Do not raise a second value's score for an effect already credited elsewhere; if a value's only link to the bill is an effect credited to another value, mark it not affected.\n8. Commit to a net judgment. Most bills have trade-offs; that alone is not a reason to score 0. Weigh the costs and benefits for that outcome and give the direction the evidence favors. Score 0 only when the evidence points to a small or genuinely offsetting net effect, and in that case explain why.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Rights floor: say whether the bill raises a constitutional rights concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right) or \"serious\" (it plainly restricts a constitutional right in a way courts would likely strike down). Name the rights involved and quote the relevant text, or leave the lists empty for \"none\".\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. \"verdict_brief\" is one or two plain sentences, under 50 words, that tell a general reader the main reason the bill helps or hurts the outcomes that matter most here. Do not state the vote itself; code decides it.\n13. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.2275,
+  "decision": {
+    "vote": "Yes",
+    "score": 1.0,
+    "confidence": "medium",
+    "reason": "Weighted score +1.00 is at or above +0.5.",
+    "rights_override": false,
+    "rows": [
+      {
+        "id": "integrity",
+        "weight": 74,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "health_costs",
+        "weight": 73,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "prices",
+        "weight": 66,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "housing",
+        "weight": 64,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "fiscal",
+        "weight": 64,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "addiction",
+        "weight": 55,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "safety",
+        "weight": 48,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "environment",
+        "weight": 39,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "immigration",
+        "weight": 38,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "security",
+        "weight": 37,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "jobs",
+        "weight": 36,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "growth",
+        "weight": 42,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "democracy",
+        "weight": 37,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "education",
+        "weight": 31,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "foreign",
+        "weight": 29,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "energy",
+        "weight": 27,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "efficiency",
+        "weight": 22,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "ai",
+        "weight": 22,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "fair_treatment",
+        "weight": 18,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "retirement",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "veterans",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "infrastructure",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "public_health",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "consumers",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "disasters",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "children",
+        "weight": 10,
+        "affected": true,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "small_business",
+        "weight": 10,
+        "affected": true,
+        "counted": false,
+        "score": -1
+      },
+      {
+        "id": "rural",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "science",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "civil_liberties",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "abortion_access",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "gun_rules",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "marriage_equality",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "sports_by_birth_sex",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      }
+    ]
+  }
+}

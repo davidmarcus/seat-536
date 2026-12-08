@@ -1,0 +1,118 @@
+{
+  "week_of": "2026-06-22",
+  "schedule_url": "https://docs.house.gov/billsthisweek/20260622/20260622.xml",
+  "curation_rule": "Each week Seat 536 takes the House floor schedule published at docs.house.gov and keeps every bill or joint resolution that is not listed under suspension of the rules. Bills under suspension are usually uncontroversial and often pass by voice vote; the rest are the ones that get debated and get recorded votes. Simple House resolutions (H. Res.) are left out, because they are mostly procedural rules or concern individual members, and so are concurrent resolutions (H. Con. Res., S. Con. Res.), which don't become law. Items are taken in schedule order, up to 5 a week. Items later removed from the schedule are dropped.",
+  "considered": [
+    {
+      "legis_num": "H.R. 7396",
+      "title": "Native American Entrepreneurial Opportunity Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 7401",
+      "title": "Small Business Lending Fraud Prevention Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 826",
+      "title": "COVID Fraud Transparency Act of 2025, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 915",
+      "title": "Small Business Technological Act of 2025, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 4238",
+      "title": "DLARA, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8879",
+      "title": "Oversight and Transparency for Small Business Certifications Act of 2026",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8880",
+      "title": "Small Business Cybersecurity Assistance Evaluation Act of 2026, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8881",
+      "title": "SBA Artificial Intelligence Utilization Act of 2026",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8882",
+      "title": "Main Street Competes Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 629",
+      "title": "Emergency Conservation Program Improvement Act of 2025",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 2478",
+      "title": "Financial Exploitation Prevention Act of 2025, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 6644",
+      "title": "21st Century ROAD to Housing Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8595",
+      "title": "National Security, Department of State, and Related Programs Appropriations Act, 2027",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 9022",
+      "title": "Energy and Water Development and Related Agencies Appropriations Act, 2027",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
+      "legis_num": "H.R. 9237",
+      "title": "Take Care of America’s Veterans Act",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 1181",
+      "title": "Protecting Privacy in Purchases Act",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Res. 1377",
+      "title": "Providing for consideration of the bill (H.R. 1181) to prohibit payment card networks and covered entities from requiring the use of or assigning merchant category codes that distinguish a firearms retailer from general-merchandise retailer or sporting-goods retailer, and for other purposes; providing for consideration of the bill (H.R. 9022) making appropriations for energy and water development and related agencies for the fiscal year ending September 30, 2027, and for other purposes; providing for consideration of the bill (H.R. 8595) making appropriations for national security, Department of State, and related programs for the fiscal year ending September 30, 2027, and for other purposes; and providing for consideration of the bill (H.R. 9237) to amend titles 10 and 38, United States Code, and other Federal laws, to improve benefits for veterans and the administration of the Department of Veterans Affairs.",
+      "category": "Items that may be considered",
+      "picked": false
+    }
+  ],
+  "picked": [
+    "h-r-9022"
+  ],
+  "updated": "2026-12-08T12:19:07+00:00",
+  "moved_to_later_week": {
+    "h-r-8595": "2026-07-13",
+    "h-r-9237": "2026-07-13",
+    "h-r-1181": "2026-07-13"
+  }
+}

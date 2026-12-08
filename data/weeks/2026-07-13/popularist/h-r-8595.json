@@ -1,0 +1,698 @@
+{
+  "legis_num": "H.R. 8595",
+  "title": "National Security, Department of State, and Related Programs Appropriations Act, 2027",
+  "category": "Items that may be considered pursuant to a rule",
+  "week_of": "2026-07-13",
+  "slug": "h-r-8595",
+  "identity": "popularist",
+  "values_version": "2026.3",
+  "prompt_sha256": "42b70cfe455c3ddd59f880617dab087800fb3ef43bd405fa261f457e3d50751b",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8595rh/xml/BILLS-119hr8595rh.xml",
+  "text_sha256": "e896a54642f025607e1126ea50083bb848c327ea640a94cddc6369527b10a944",
+  "text_chars": 297737,
+  "analyzed_at": "2026-12-08T12:12:29+00:00",
+  "preliminary": true,
+  "status": "published",
+  "analysis": {
+    "summary": "This is the annual spending bill for the State Department, foreign aid, international security assistance, and export finance for fiscal year 2027. It funds diplomacy and embassy security, global health including HIV/AIDS programs, humanitarian aid, and military aid to partners such as Israel, Taiwan, Jordan and Egypt. It rescinds about $1.8 billion in unspent prior funds. It also writes many policy limits into law, including bans on funding climate funds, the World Health Organization, the UN Population Fund, UNRWA, DEI programs and foreign online content-moderation efforts, plus abortion-related limits on foreign aid.",
+    "key_provisions": [
+      {
+        "description": "Funds core State Department operations and the Foreign Service, including Worldwide Security Protection.",
+        "quote": "For necessary expenses of the Department of State and the Foreign Service not otherwise provided for, $9,761,523,000"
+      },
+      {
+        "description": "Provides $5.5 billion for global HIV/AIDS programs, on top of $3.35 billion for other global health programs.",
+        "quote": "for the prevention, treatment, and control of, and research on, HIV/AIDS, $5,533,800,000"
+      },
+      {
+        "description": "Sets military financing minimums for key partners, including Israel and Taiwan, and a fund to counter Chinese influence.",
+        "quote": "Of the funds appropriated by this Act under the heading Foreign Military Financing Program, not less than $3,300,000,000 shall be available for grants only for Israel"
+      },
+      {
+        "description": "Directs at least $175 million to programs abroad meant to cut the flow of fentanyl and other synthetic drugs into the U.S.",
+        "quote": "not less than $175,000,000 shall be made available for programs to counter the flow of fentanyl, fentanyl precursors, and other synthetic drugs into the United States"
+      },
+      {
+        "description": "Bars funding that conflicts with the executive order withdrawing from international environmental agreements, including the Green Climate Fund and Paris Agreement implementation.",
+        "quote": "None of the funds appropriated by this Act may made available in contravention of Executive Order 14162"
+      },
+      {
+        "description": "Rescinds $1 billion of unspent international disaster aid. It also rescinds unspent consular and Millennium Challenge Corporation funds.",
+        "quote": "Of the unobligated balances from amounts made available under the heading International Disaster Assistance from prior Acts making appropriations for national security, Department of State, and related programs, $1,000,000,000 are permanently rescinded."
+      },
+      {
+        "description": "Bars funding for the UN Population Fund and requires compliance with the World Health Organization withdrawal order.",
+        "quote": "None of the funds appropriated or otherwise made available by this Act may be made available for the United Nations Population Fund."
+      },
+      {
+        "description": "Bars funding for efforts that would suppress what would be lawful online speech in the U.S.",
+        "quote": "deplatform, deboost, demonetize, suppress, or otherwise penalize what in the United States would constitute lawful online speech, a lawful news outlet, or lawful social media account activity"
+      },
+      {
+        "description": "Requires consultation with Congress before reorganizations, and requires that special envoys be authorized by statute or confirmed by the Senate.",
+        "quote": "may not be used to implement a reorganization, redesign, or other plan described in subsection (b) by the Department of State"
+      },
+      {
+        "description": "Bars funds for federal action against people based on their belief that marriage is between one man and one woman, notwithstanding the federal marriage definition.",
+        "quote": "a sincerely held religious belief, or moral conviction, that marriage is, or should be recognized as, a union of one man and one woman"
+      }
+    ],
+    "criteria": [
+      {
+        "id": "integrity",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "The bill funds inspectors general and requires audits, public posting of reports, records management and faster FOIA responses. It also funds anti-kleptocracy visa bans and pushes for beneficial-ownership transparency at international lenders. Together these strengthen accountability over foreign-aid spending.",
+        "evidence": "GAO and inspector general work consistently finds that audit access, reporting and oversight reduce waste and fraud in foreign assistance; the effect is moderate rather than large.",
+        "quotes": [
+          "For necessary expenses of the Office of Inspector General of the Department of State, as established by section 402(a)(1) of title 5, United States Code, $123,550,000",
+          "any report required by this Act to be submitted to Congress shall be posted on the public website of such agency not later than 45 days following the receipt of such report by Congress.",
+          "to encourage such institution to collect, verify, and publish, to the maximum extent practicable, beneficial ownership information"
+        ]
+      },
+      {
+        "id": "health_costs",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The health funding goes to programs abroad and does not affect what Americans pay for care or insurance.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "prices",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no material effect on U.S. consumer prices or inflation.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "housing",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address housing.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "fiscal",
+        "affected": true,
+        "score": -1,
+        "confidence": "low",
+        "reasoning": "The bill appropriates tens of billions of dollars in discretionary spending. Its only offsets are about $1.84 billion in rescissions of unspent funds. The text refers to funding reductions, which suggests levels below prior years, but the net effect relative to baseline cannot be confirmed from the text alone.",
+        "evidence": "Under standard CBO scoring, new budget authority adds to outlays unless offset; the rescissions here offset only a small share. Comparison to prior-year levels is uncertain.",
+        "quotes": [
+          "For necessary expenses of the Department of State and the Foreign Service not otherwise provided for, $9,761,523,000",
+          "Of the unobligated balances from amounts made available under the heading Millennium Challenge Corporation from prior Acts making appropriations for national security, Department of State, and related programs, $385,000,000 are permanently rescinded."
+        ]
+      },
+      {
+        "id": "addiction",
+        "affected": true,
+        "score": 1,
+        "confidence": "low",
+        "reasoning": "The bill dedicates at least $175 million to disrupting fentanyl and precursor flows. It also conditions aid to Mexico on counternarcotics progress. Any effect on U.S. overdoses is likely small.",
+        "evidence": "Research on source-country and interdiction efforts generally finds small or temporary effects on U.S. drug supply and prices, so the expected benefit is modest and uncertain.",
+        "quotes": [
+          "not less than $175,000,000 shall be made available for programs to counter the flow of fentanyl, fentanyl precursors, and other synthetic drugs into the United States",
+          "reduce the amount of fentanyl, nitazenes, and other synthetic opiods arriving at the United States-Mexico border"
+        ]
+      },
+      {
+        "id": "safety",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Foreign law-enforcement aid has no direct, material effect on U.S. violent crime, and the drug-related effects are credited under addiction.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "environment",
+        "affected": true,
+        "score": -1,
+        "confidence": "medium",
+        "reasoning": "The bill funds the Global Environment Facility and biodiversity programs. However, it bars contributions to the Green Climate Fund and Clean Technology Fund, bars Paris Agreement implementation, and pushes the Inter-American Development Bank to drop climate finance targets. On balance this reduces international climate mitigation finance.",
+        "evidence": "Multilateral climate finance supports emissions-reduction projects in developing countries. Cutting it modestly reduces global mitigation, partly offset by the conservation funding that remains.",
+        "quotes": [
+          "None of the funds appropriated by this Act may made available in contravention of Executive Order 14162",
+          "For payment to the International Bank for Reconstruction and Development as trustee for the Global Environment Facility by the Secretary of the Treasury, $139,575,000",
+          "not less than $274,313,000 shall be made available for biodiversity conservation programs"
+        ]
+      },
+      {
+        "id": "immigration",
+        "affected": true,
+        "score": 1,
+        "confidence": "low",
+        "reasoning": "The bill prioritizes Western Hemisphere aid for countries that curb large-scale migration and bars funds that facilitate migrant caravans. This may modestly improve transit-country cooperation on irregular migration.",
+        "evidence": "Evidence on whether foreign aid and its conditions reduce irregular migration is mixed. Enforcement cooperation by transit countries has shown some short-term effects.",
+        "quotes": [
+          "demonstrating commitment and progress in offsetting large-scale migration and human trafficking from or through the Western Hemisphere",
+          "including to encourage, mobilize, publicize, or manage mass-migration caravans towards the United States southwest border"
+        ]
+      },
+      {
+        "id": "security",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "The bill funds embassy security upgrades, Worldwide Security Protection, anti-terrorism assistance and nonproliferation programs. It also restricts aid to governments that support terrorism.",
+        "evidence": "Post-Benghazi reviews and GAO work support the value of embassy security investment. Anti-terrorism and nonproliferation assistance is generally judged to reduce threats, though its effects are hard to measure.",
+        "quotes": [
+          "In addition, for the costs of worldwide security upgrades, acquisition, and construction as authorized, $1,123,640,000, to remain available until expended.",
+          "For necessary expenses for nonproliferation, anti-terrorism, demining and related programs and activities, $870,000,000"
+        ]
+      },
+      {
+        "id": "jobs",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Export finance and commercial-diplomacy provisions are too small to materially change U.S. employment or pay.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "growth",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill has no material effect on overall U.S. economic growth.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "democracy",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "The bill strengthens congressional checks on the executive. It requires consultation before reorganizations, statutory authorization or Senate confirmation for special envoys, and notice when the President declines to follow a provision on constitutional grounds.",
+        "evidence": "Congressional power of the purse and confirmation requirements are core checks and balances; these provisions modestly reinforce them.",
+        "quotes": [
+          "may not be used to implement a reorganization, redesign, or other plan described in subsection (b) by the Department of State",
+          "has affirmatively received the advice and consent of the Senate",
+          "If the President makes a determination not to comply with any provision of this Act on constitutional grounds"
+        ]
+      },
+      {
+        "id": "education",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Exchange and basic-education funding mostly serves people abroad, with little direct effect on U.S. students' learning or costs.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "foreign",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "The bill funds diplomacy, peacekeeping, security aid to allies and partners, a Countering PRC Influence Fund and humanitarian aid, all of which support U.S. standing and alliances. This is partly offset by cuts to international organizations, a 15% withholding of UN contributions, ICC/ICJ funding bans, climate-fund exits and a $1 billion disaster-aid rescission.",
+        "evidence": "Foreign policy research generally finds that diplomatic presence, alliance support and aid build influence; exits from multilateral bodies can cede ground to rivals. On net the funding effect dominates.",
+        "quotes": [
+          "not less than $400,000,000 shall be made available for a Countering PRC Influence Fund",
+          "not less than $500,000,000 shall be made available for assistance for Taiwan",
+          "15 percent may not be obligated for such organization, department, or agency until the Secretary of State determines"
+        ]
+      },
+      {
+        "id": "energy",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The Canada pipeline and development bank energy provisions are unlikely to materially change U.S. energy supply or prices.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "efficiency",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "The bill funds impact evaluations and beneficiary feedback and requires using cost-effectiveness evidence in aid design. Extensive notification requirements add some red tape.",
+        "evidence": "Rigorous impact evaluation is widely seen, including in GAO reviews, as improving aid value for money; the effect is positive but modest.",
+        "quotes": [
+          "not less than $15,000,000, to remain available until expended, shall be made available for impact evaluations, including ex-post evaluations, of the effectiveness and sustainability of United States Government foreign assistance programs"
+        ]
+      },
+      {
+        "id": "ai",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address artificial intelligence.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "fair_treatment",
+        "affected": true,
+        "score": 0,
+        "confidence": "low",
+        "reasoning": "The bill bars race-based hiring and preferences and certain race-related training, which may reduce some differential treatment. It also ends DEI programs meant to address discrimination. The net effect on unfair racial treatment is unclear.",
+        "evidence": "Research on diversity training shows limited lasting effects, and evidence on how ending DEI programs affects discrimination is thin, so the net effect appears small or offsetting.",
+        "quotes": [
+          "None of the funds appropriated or otherwise made available by this Act may be made available in contravention of Executive Order 14151, relating to Ending Radical and Wasteful Government DEI Programs and Preferencing."
+        ]
+      },
+      {
+        "id": "retirement",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The routine Foreign Service retirement fund payment does not materially change retirement security.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "veterans",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address veterans' services.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "infrastructure",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "The bill funds International Boundary and Water Commission construction of border flood-control and water projects. It also ties aid to Mexico's treaty water deliveries, which benefits U.S. border water systems.",
+        "evidence": "IBWC construction directly maintains U.S. levees and wastewater infrastructure; the effect is concrete but regional.",
+        "quotes": [
+          "For detailed plan preparation and construction of authorized projects, $301,300,000, to remain available until expended, as authorized",
+          "the Government of Mexico is delivering water owed to the United States by Mexico"
+        ]
+      },
+      {
+        "id": "public_health",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "The bill funds global health security, outbreak response and large HIV, tuberculosis and malaria programs, which reduce pandemic risk. It also bars gain-of-function research funding. Bars on WHO participation and the pandemic accord reduce international coordination.",
+        "evidence": "Global health security and disease-control programs have strong evidence of reducing infectious disease spread. Limiting WHO cooperation is a partial offset.",
+        "quotes": [
+          "shall be made available for global health security programs to accelerate the capacity of countries to prevent, detect, and respond to infectious disease outbreaks",
+          "made available in contravention of Executive Order 14155, relating to Withdrawing the United States from the World Health Organization"
+        ]
+      },
+      {
+        "id": "consumers",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no material effect on consumer protection or data privacy.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "disasters",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The disaster-related funding and rescissions concern relief abroad and are credited under foreign standing, not domestic disaster readiness.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "children",
+        "affected": true,
+        "score": 0,
+        "confidence": "low",
+        "reasoning": "The bill restricts funds under this or any other Act for organizations that promote gender transition treatments for minors. The evidence on how such care affects children's well-being is contested.",
+        "evidence": "Systematic reviews rate the evidence on pediatric gender medicine as low-certainty, so the net effect on children's well-being is uncertain.",
+        "quotes": [
+          "None of the funds made available by this Act or any other Act may be made available in contravention of Executive Order 14187"
+        ]
+      },
+      {
+        "id": "small_business",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill has no material effect on starting or running U.S. small businesses.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "rural",
+        "affected": false,
+        "score": 0,
+        "confidence": "low",
+        "reasoning": "Limits on foreign aid that competes with U.S. farm commodities and the Mexico water condition are too indirect to materially affect rural communities.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "science",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The research-related limits and agricultural research funding mainly affect work abroad and are not material to U.S. research leadership.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "civil_liberties",
+        "affected": true,
+        "score": 1,
+        "confidence": "low",
+        "reasoning": "The bill bars use of foreign-affairs funds to pressure platforms or foreign regulators to suppress speech that is lawful in the U.S., which protects Americans' speech from indirect government suppression. Separately, the bill restricts funding for groups that promote certain views, which raises its own speech concerns.",
+        "evidence": "Concerns about government-linked content moderation have been raised in courts and congressional oversight. Evidence of the scale of such activity in foreign-aid programs is limited.",
+        "quotes": [
+          "deplatform, deboost, demonetize, suppress, or otherwise penalize what in the United States would constitute lawful online speech, a lawful news outlet, or lawful social media account activity",
+          "advocate to, or act to, censor, filter, or remove content from a United States entity on social media platforms"
+        ]
+      },
+      {
+        "id": "abortion_access",
+        "affected": true,
+        "score": -1,
+        "confidence": "medium",
+        "reasoning": "The bill codifies the foreign-assistance rule restricting abortion-related activity by aid recipients, bars UN Population Fund funding and caps family planning spending, moving federal policy away from abortion access.",
+        "evidence": "This is a direct policy change. Studies of past expansions of similar foreign-aid restrictions found reduced family planning access in some recipient countries.",
+        "quotes": [
+          "None of the funds appropriated or otherwise made available by this Act may be made available for the United Nations Population Fund.",
+          "not more than $461,000,000 may be made available for family planning/reproductive health"
+        ]
+      },
+      {
+        "id": "gun_rules",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "Arms-transfer provisions do not change domestic gun rules.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "marriage_equality",
+        "affected": true,
+        "score": -1,
+        "confidence": "medium",
+        "reasoning": "The bill overrides the federal marriage definition and the full-faith-and-credit marriage statute to bar federal action against people who act on the view that marriage is only between a man and a woman. This somewhat weakens enforcement of same-sex marriage recognition in federally funded activities.",
+        "evidence": "This is a direct legal effect. Its practical reach is limited to funds in this Act.",
+        "quotes": [
+          "a sincerely held religious belief, or moral conviction, that marriage is, or should be recognized as, a union of one man and one woman"
+        ]
+      },
+      {
+        "id": "sports_by_birth_sex",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address athletic team eligibility.",
+        "evidence": "",
+        "quotes": []
+      }
+    ],
+    "rights_floor": {
+      "concern": "possible",
+      "rights_involved": [
+        "First Amendment freedom of speech (unconstitutional conditions)"
+      ],
+      "reasoning": "The bill bars funds under this or any other Act for domestic and international organizations that promote certain viewpoints on gender transition. This may condition federal grants on recipients' speech outside the funded program, which the Supreme Court has found can violate the First Amendment for U.S. organizations. Foreign organizations abroad generally lack such protections, and the government may set the content of its own programs, so the risk is possible rather than serious.",
+      "quotes": [
+        "promotes the use of medications or other substances to halt the onset of puberty or sexual development of minors, or otherwise promotes transgenderism"
+      ]
+    },
+    "verdict_brief": "The bill funds diplomacy, embassy security, global health and aid to allies while adding strong oversight. It also cuts climate finance and multilateral engagement, adds spending with only small offsets, and restricts abortion-related aid.",
+    "case_for": "The bill keeps U.S. diplomacy, embassy security, HIV and disease programs, and allied military support funded while targeting money at countering China, fentanyl and terrorism. It adds substantial oversight, impact evaluations and transparency rules, and reasserts Congress's control over reorganizations and spending. It also rescinds unspent balances and blocks the use of foreign-affairs funds to suppress Americans' lawful speech.",
+    "case_against": "The bill cuts the U.S. out of climate funds, the WHO, the UN Population Fund and other multilateral bodies, which could cede influence to rivals and weaken global health and climate cooperation. It rescinds $1 billion in disaster aid and writes contested social-policy restrictions into law. Some of those restrictions reach beyond this Act and may raise free-speech problems for domestic grantees.",
+    "uncertainties": [
+      "How the bill's funding levels compare to the prior year cannot be fully determined from the text, which affects the fiscal score.",
+      "Many allocations depend on the accompanying committee report, which is not part of the text provided.",
+      "How the restriction on funding organizations that promote certain gender-related views would be applied to domestic grantees, and whether courts would uphold it, is unclear.",
+      "Evidence on whether supply-side drug programs abroad reduce U.S. overdoses is weak."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"This is the annual spending bill for the State Department, foreign aid, international security assistance, and export finance for fiscal year 2027. It funds diplomacy and embassy security, global health including HIV/AIDS programs, humanitarian aid, and military aid to partners such as Israel, Taiwan, Jordan and Egypt. It rescinds about $1.8 billion in unspent prior funds. It also writes many policy limits into law, including bans on funding climate funds, the World Health Organization, the UN Population Fund, UNRWA, DEI programs and foreign online content-moderation efforts, plus abortion-related limits on foreign aid.\",\"key_provisions\":[{\"description\":\"Funds core State Department operations and the Foreign Service, including Worldwide Security Protection.\",\"quote\":\"For necessary expenses of the Department of State and the Foreign Service not otherwise provided for, $9,761,523,000\"},{\"description\":\"Provides $5.5 billion for global HIV/AIDS programs, on top of $3.35 billion for other global health programs.\",\"quote\":\"for the prevention, treatment, and control of, and research on, HIV/AIDS, $5,533,800,000\"},{\"description\":\"Sets military financing minimums for key partners, including Israel and Taiwan, and a fund to counter Chinese influence.\",\"quote\":\"Of the funds appropriated by this Act under the heading Foreign Military Financing Program, not less than $3,300,000,000 shall be available for grants only for Israel\"},{\"description\":\"Directs at least $175 million to programs abroad meant to cut the flow of fentanyl and other synthetic drugs into the U.S.\",\"quote\":\"not less than $175,000,000 shall be made available for programs to counter the flow of fentanyl, fentanyl precursors, and other synthetic drugs into the United States\"},{\"description\":\"Bars funding that conflicts with the executive order withdrawing from international environmental agreements, including the Green Climate Fund and Paris Agreement implementation.\",\"quote\":\"None of the funds appropriated by this Act may made available in contravention of Executive Order 14162\"},{\"description\":\"Rescinds $1 billion of unspent international disaster aid. It also rescinds unspent consular and Millennium Challenge Corporation funds.\",\"quote\":\"Of the unobligated balances from amounts made available under the heading International Disaster Assistance from prior Acts making appropriations for national security, Department of State, and related programs, $1,000,000,000 are permanently rescinded.\"},{\"description\":\"Bars funding for the UN Population Fund and requires compliance with the World Health Organization withdrawal order.\",\"quote\":\"None of the funds appropriated or otherwise made available by this Act may be made available for the United Nations Population Fund.\"},{\"description\":\"Bars funding for efforts that would suppress what would be lawful online speech in the U.S.\",\"quote\":\"deplatform, deboost, demonetize, suppress, or otherwise penalize what in the United States would constitute lawful online speech, a lawful news outlet, or lawful social media account activity\"},{\"description\":\"Requires consultation with Congress before reorganizations, and requires that special envoys be authorized by statute or confirmed by the Senate.\",\"quote\":\"may not be used to implement a reorganization, redesign, or other plan described in subsection (b) by the Department of State\"},{\"description\":\"Bars funds for federal action against people based on their belief that marriage is between one man and one woman, notwithstanding the federal marriage definition.\",\"quote\":\"a sincerely held religious belief, or moral conviction, that marriage is, or should be recognized as, a union of one man and one woman\"}],\"criteria\":[{\"id\":\"integrity\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill funds inspectors general and requires audits, public posting of reports, records management and faster FOIA responses. It also funds anti-kleptocracy visa bans and pushes for beneficial-ownership transparency at international lenders. Together these strengthen accountability over foreign-aid spending.\",\"evidence\":\"GAO and inspector general work consistently finds that audit access, reporting and oversight reduce waste and fraud in foreign assistance; the effect is moderate rather than large.\",\"quotes\":[\"For necessary expenses of the Office of Inspector General of the Department of State, as established by section 402(a)(1) of title 5, United States Code, $123,550,000\",\"any report required by this Act to be submitted to Congress shall be posted on the public website of such agency not later than 45 days following the receipt of such report by Congress.\",\"to encourage such institution to collect, verify, and publish, to the maximum extent practicable, beneficial ownership information\"]},{\"id\":\"health_costs\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The health funding goes to programs abroad and does not affect what Americans pay for care or insurance.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"prices\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no material effect on U.S. consumer prices or inflation.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"housing\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address housing.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fiscal\",\"affected\":true,\"score\":-1,\"confidence\":\"low\",\"reasoning\":\"The bill appropriates tens of billions of dollars in discretionary spending. Its only offsets are about $1.84 billion in rescissions of unspent funds. The text refers to funding reductions, which suggests levels below prior years, but the net effect relative to baseline cannot be confirmed from the text alone.\",\"evidence\":\"Under standard CBO scoring, new budget authority adds to outlays unless offset; the rescissions here offset only a small share. Comparison to prior-year levels is uncertain.\",\"quotes\":[\"For necessary expenses of the Department of State and the Foreign Service not otherwise provided for, $9,761,523,000\",\"Of the unobligated balances from amounts made available under the heading Millennium Challenge Corporation from prior Acts making appropriations for national security, Department of State, and related programs, $385,000,000 are permanently rescinded.\"]},{\"id\":\"addiction\",\"affected\":true,\"score\":1,\"confidence\":\"low\",\"reasoning\":\"The bill dedicates at least $175 million to disrupting fentanyl and precursor flows. It also conditions aid to Mexico on counternarcotics progress. Any effect on U.S. overdoses is likely small.\",\"evidence\":\"Research on source-country and interdiction efforts generally finds small or temporary effects on U.S. drug supply and prices, so the expected benefit is modest and uncertain.\",\"quotes\":[\"not less than $175,000,000 shall be made available for programs to counter the flow of fentanyl, fentanyl precursors, and other synthetic drugs into the United States\",\"reduce the amount of fentanyl, nitazenes, and other synthetic opiods arriving at the United States-Mexico border\"]},{\"id\":\"safety\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Foreign law-enforcement aid has no direct, material effect on U.S. violent crime, and the drug-related effects are credited under addiction.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"environment\",\"affected\":true,\"score\":-1,\"confidence\":\"medium\",\"reasoning\":\"The bill funds the Global Environment Facility and biodiversity programs. However, it bars contributions to the Green Climate Fund and Clean Technology Fund, bars Paris Agreement implementation, and pushes the Inter-American Development Bank to drop climate finance targets. On balance this reduces international climate mitigation finance.\",\"evidence\":\"Multilateral climate finance supports emissions-reduction projects in developing countries. Cutting it modestly reduces global mitigation, partly offset by the conservation funding that remains.\",\"quotes\":[\"None of the funds appropriated by this Act may made available in contravention of Executive Order 14162\",\"For payment to the International Bank for Reconstruction and Development as trustee for the Global Environment Facility by the Secretary of the Treasury, $139,575,000\",\"not less than $274,313,000 shall be made available for biodiversity conservation programs\"]},{\"id\":\"immigration\",\"affected\":true,\"score\":1,\"confidence\":\"low\",\"reasoning\":\"The bill prioritizes Western Hemisphere aid for countries that curb large-scale migration and bars funds that facilitate migrant caravans. This may modestly improve transit-country cooperation on irregular migration.\",\"evidence\":\"Evidence on whether foreign aid and its conditions reduce irregular migration is mixed. Enforcement cooperation by transit countries has shown some short-term effects.\",\"quotes\":[\"demonstrating commitment and progress in offsetting large-scale migration and human trafficking from or through the Western Hemisphere\",\"including to encourage, mobilize, publicize, or manage mass-migration caravans towards the United States southwest border\"]},{\"id\":\"security\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill funds embassy security upgrades, Worldwide Security Protection, anti-terrorism assistance and nonproliferation programs. It also restricts aid to governments that support terrorism.\",\"evidence\":\"Post-Benghazi reviews and GAO work support the value of embassy security investment. Anti-terrorism and nonproliferation assistance is generally judged to reduce threats, though its effects are hard to measure.\",\"quotes\":[\"In addition, for the costs of worldwide security upgrades, acquisition, and construction as authorized, $1,123,640,000, to remain available until expended.\",\"For necessary expenses for nonproliferation, anti-terrorism, demining and related programs and activities, $870,000,000\"]},{\"id\":\"jobs\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Export finance and commercial-diplomacy provisions are too small to materially change U.S. employment or pay.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"growth\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill has no material effect on overall U.S. economic growth.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"democracy\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill strengthens congressional checks on the executive. It requires consultation before reorganizations, statutory authorization or Senate confirmation for special envoys, and notice when the President declines to follow a provision on constitutional grounds.\",\"evidence\":\"Congressional power of the purse and confirmation requirements are core checks and balances; these provisions modestly reinforce them.\",\"quotes\":[\"may not be used to implement a reorganization, redesign, or other plan described in subsection (b) by the Department of State\",\"has affirmatively received the advice and consent of the Senate\",\"If the President makes a determination not to comply with any provision of this Act on constitutional grounds\"]},{\"id\":\"education\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Exchange and basic-education funding mostly serves people abroad, with little direct effect on U.S. students' learning or costs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"foreign\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill funds diplomacy, peacekeeping, security aid to allies and partners, a Countering PRC Influence Fund and humanitarian aid, all of which support U.S. standing and alliances. This is partly offset by cuts to international organizations, a 15% withholding of UN contributions, ICC/ICJ funding bans, climate-fund exits and a $1 billion disaster-aid rescission.\",\"evidence\":\"Foreign policy research generally finds that diplomatic presence, alliance support and aid build influence; exits from multilateral bodies can cede ground to rivals. On net the funding effect dominates.\",\"quotes\":[\"not less than $400,000,000 shall be made available for a Countering PRC Influence Fund\",\"not less than $500,000,000 shall be made available for assistance for Taiwan\",\"15 percent may not be obligated for such organization, department, or agency until the Secretary of State determines\"]},{\"id\":\"energy\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The Canada pipeline and development bank energy provisions are unlikely to materially change U.S. energy supply or prices.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"efficiency\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill funds impact evaluations and beneficiary feedback and requires using cost-effectiveness evidence in aid design. Extensive notification requirements add some red tape.\",\"evidence\":\"Rigorous impact evaluation is widely seen, including in GAO reviews, as improving aid value for money; the effect is positive but modest.\",\"quotes\":[\"not less than $15,000,000, to remain available until expended, shall be made available for impact evaluations, including ex-post evaluations, of the effectiveness and sustainability of United States Government foreign assistance programs\"]},{\"id\":\"ai\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address artificial intelligence.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fair_treatment\",\"affected\":true,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill bars race-based hiring and preferences and certain race-related training, which may reduce some differential treatment. It also ends DEI programs meant to address discrimination. The net effect on unfair racial treatment is unclear.\",\"evidence\":\"Research on diversity training shows limited lasting effects, and evidence on how ending DEI programs affects discrimination is thin, so the net effect appears small or offsetting.\",\"quotes\":[\"None of the funds appropriated or otherwise made available by this Act may be made available in contravention of Executive Order 14151, relating to Ending Radical and Wasteful Government DEI Programs and Preferencing.\"]},{\"id\":\"retirement\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The routine Foreign Service retirement fund payment does not materially change retirement security.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"veterans\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address veterans' services.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"infrastructure\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill funds International Boundary and Water Commission construction of border flood-control and water projects. It also ties aid to Mexico's treaty water deliveries, which benefits U.S. border water systems.\",\"evidence\":\"IBWC construction directly maintains U.S. levees and wastewater infrastructure; the effect is concrete but regional.\",\"quotes\":[\"For detailed plan preparation and construction of authorized projects, $301,300,000, to remain available until expended, as authorized\",\"the Government of Mexico is delivering water owed to the United States by Mexico\"]},{\"id\":\"public_health\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill funds global health security, outbreak response and large HIV, tuberculosis and malaria programs, which reduce pandemic risk. It also bars gain-of-function research funding. Bars on WHO participation and the pandemic accord reduce international coordination.\",\"evidence\":\"Global health security and disease-control programs have strong evidence of reducing infectious disease spread. Limiting WHO cooperation is a partial offset.\",\"quotes\":[\"shall be made available for global health security programs to accelerate the capacity of countries to prevent, detect, and respond to infectious disease outbreaks\",\"made available in contravention of Executive Order 14155, relating to Withdrawing the United States from the World Health Organization\"]},{\"id\":\"consumers\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no material effect on consumer protection or data privacy.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"disasters\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The disaster-related funding and rescissions concern relief abroad and are credited under foreign standing, not domestic disaster readiness.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"children\",\"affected\":true,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill restricts funds under this or any other Act for organizations that promote gender transition treatments for minors. The evidence on how such care affects children's well-being is contested.\",\"evidence\":\"Systematic reviews rate the evidence on pediatric gender medicine as low-certainty, so the net effect on children's well-being is uncertain.\",\"quotes\":[\"None of the funds made available by this Act or any other Act may be made available in contravention of Executive Order 14187\"]},{\"id\":\"small_business\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill has no material effect on starting or running U.S. small businesses.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"rural\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Limits on foreign aid that competes with U.S. farm commodities and the Mexico water condition are too indirect to materially affect rural communities.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"science\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The research-related limits and agricultural research funding mainly affect work abroad and are not material to U.S. research leadership.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"civil_liberties\",\"affected\":true,\"score\":1,\"confidence\":\"low\",\"reasoning\":\"The bill bars use of foreign-affairs funds to pressure platforms or foreign regulators to suppress speech that is lawful in the U.S., which protects Americans' speech from indirect government suppression. Separately, the bill restricts funding for groups that promote certain views, which raises its own speech concerns.\",\"evidence\":\"Concerns about government-linked content moderation have been raised in courts and congressional oversight. Evidence of the scale of such activity in foreign-aid programs is limited.\",\"quotes\":[\"deplatform, deboost, demonetize, suppress, or otherwise penalize what in the United States would constitute lawful online speech, a lawful news outlet, or lawful social media account activity\",\"advocate to, or act to, censor, filter, or remove content from a United States entity on social media platforms\"]},{\"id\":\"abortion_access\",\"affected\":true,\"score\":-1,\"confidence\":\"medium\",\"reasoning\":\"The bill codifies the foreign-assistance rule restricting abortion-related activity by aid recipients, bars UN Population Fund funding and caps family planning spending, moving federal policy away from abortion access.\",\"evidence\":\"This is a direct policy change. Studies of past expansions of similar foreign-aid restrictions found reduced family planning access in some recipient countries.\",\"quotes\":[\"None of the funds appropriated or otherwise made available by this Act may be made available for the United Nations Population Fund.\",\"not more than $461,000,000 may be made available for family planning/reproductive health\"]},{\"id\":\"gun_rules\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"Arms-transfer provisions do not change domestic gun rules.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"marriage_equality\",\"affected\":true,\"score\":-1,\"confidence\":\"medium\",\"reasoning\":\"The bill overrides the federal marriage definition and the full-faith-and-credit marriage statute to bar federal action against people who act on the view that marriage is only between a man and a woman. This somewhat weakens enforcement of same-sex marriage recognition in federally funded activities.\",\"evidence\":\"This is a direct legal effect. Its practical reach is limited to funds in this Act.\",\"quotes\":[\"a sincerely held religious belief, or moral conviction, that marriage is, or should be recognized as, a union of one man and one woman\"]},{\"id\":\"sports_by_birth_sex\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address athletic team eligibility.\",\"evidence\":\"\",\"quotes\":[]}],\"rights_floor\":{\"concern\":\"possible\",\"rights_involved\":[\"First Amendment freedom of speech (unconstitutional conditions)\"],\"reasoning\":\"The bill bars funds under this or any other Act for domestic and international organizations that promote certain viewpoints on gender transition. This may condition federal grants on recipients' speech outside the funded program, which the Supreme Court has found can violate the First Amendment for U.S. organizations. Foreign organizations abroad generally lack such protections, and the government may set the content of its own programs, so the risk is possible rather than serious.\",\"quotes\":[\"promotes the use of medications or other substances to halt the onset of puberty or sexual development of minors, or otherwise promotes transgenderism\"]},\"verdict_brief\":\"The bill funds diplomacy, embassy security, global health and aid to allies while adding strong oversight. It also cuts climate finance and multilateral engagement, adds spending with only small offsets, and restricts abortion-related aid.\",\"case_for\":\"The bill keeps U.S. diplomacy, embassy security, HIV and disease programs, and allied military support funded while targeting money at countering China, fentanyl and terrorism. It adds substantial oversight, impact evaluations and transparency rules, and reasserts Congress's control over reorganizations and spending. It also rescinds unspent balances and blocks the use of foreign-affairs funds to suppress Americans' lawful speech.\",\"case_against\":\"The bill cuts the U.S. out of climate funds, the WHO, the UN Population Fund and other multilateral bodies, which could cede influence to rivals and weaken global health and climate cooperation. It rescinds $1 billion in disaster aid and writes contested social-policy restrictions into law. Some of those restrictions reach beyond this Act and may raise free-speech problems for domestic grantees.\",\"uncertainties\":[\"How the bill's funding levels compare to the prior year cannot be fully determined from the text, which affects the fiscal score.\",\"Many allocations depend on the accompanying committee report, which is not part of the text provided.\",\"How the restriction on funding organizations that promote certain gender-related views would be applied to domestic grantees, and whether courts would uphold it, is unclear.\",\"Evidence on whether supply-side drug programs abroad reduce U.S. overdoses is weak.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 15589
+      },
+      "cost_usd": 0.8,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how an AI would vote on bills before the U.S. House of Representatives if it followed a published set of values. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, predict what it would cause using the best available evidence, then score it against each outcome in the values below. You do not decide the vote: code combines your scores with the published weights.\n\n# Values 2026.3\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less free, fair, secure and trusted, and strengthen or weaken democratic checks and balances?\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- retirement (Secure retirement) [minor]: Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans) [minor]: Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure) [minor]: Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health) [minor]: Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy) [minor]: Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness) [minor]: Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families) [minor]: Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business) [minor]: Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities) [minor]: Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation) [minor]: Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process) [minor]: Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases) [minor]: Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back) [minor]: Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized) [minor]: Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex) [minor]: Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\nRights floor: Constitutional rights are a floor that the poll-based weights cannot override. If the analysis finds a serious risk that the bill violates a right protected by the U.S. Constitution, the verdict is No, whatever the score. If it finds a possible risk, a Yes or Lean Yes becomes a Toss-up.\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the criteria in the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. For each criterion, first decide whether the bill would materially and directly affect that outcome; most bills touch only a few of these values, and a remote or speculative link does not count. Values marked [minor] count toward the vote only when your confidence is medium or high. If not, set \"affected\" to false, \"score\" to 0, \"evidence\" to an empty string, and give a one-sentence reason. If it would, score the expected net effect on the outcome: -2 strongly worsens, -1 somewhat worsens, 0 little or no net effect, +1 somewhat improves, +2 strongly improves. Support each affected criterion with at least one quote, and put a one- or two-sentence summary of the evidence you relied on, and how strong it is, in \"evidence\".\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). Before scoring, list the bill's main real-world effects, then credit each effect only to the single value it fits best. A value is affected only if some effect is credited to it. Do not raise a second value's score for an effect already credited elsewhere; if a value's only link to the bill is an effect credited to another value, mark it not affected.\n8. Commit to a net judgment. Most bills have trade-offs; that alone is not a reason to score 0. Weigh the costs and benefits for that outcome and give the direction the evidence favors. Score 0 only when the evidence points to a small or genuinely offsetting net effect, and in that case explain why.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Rights floor: say whether the bill raises a constitutional rights concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right) or \"serious\" (it plainly restricts a constitutional right in a way courts would likely strike down). Name the rights involved and quote the relevant text, or leave the lists empty for \"none\".\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. \"verdict_brief\" is one or two plain sentences, under 50 words, that tell a general reader the main reason the bill helps or hurts the outcomes that matter most here. Do not state the vote itself; code decides it.\n13. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.8,
+  "decision": {
+    "vote": "Toss-up",
+    "score": 0.417,
+    "confidence": "low",
+    "reason": "Weighted score +0.42 is between +0.1 and +0.5: a lean toward Yes. Lowered to Toss-up by the rights floor: possible constitutional rights concern.",
+    "rights_override": true,
+    "rows": [
+      {
+        "id": "integrity",
+        "weight": 74,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "health_costs",
+        "weight": 73,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "prices",
+        "weight": 66,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "housing",
+        "weight": 64,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "fiscal",
+        "weight": 64,
+        "affected": true,
+        "counted": true,
+        "score": -1
+      },
+      {
+        "id": "addiction",
+        "weight": 55,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "safety",
+        "weight": 48,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "environment",
+        "weight": 39,
+        "affected": true,
+        "counted": true,
+        "score": -1
+      },
+      {
+        "id": "immigration",
+        "weight": 38,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "security",
+        "weight": 37,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "jobs",
+        "weight": 36,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "growth",
+        "weight": 42,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "democracy",
+        "weight": 37,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "education",
+        "weight": 31,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "foreign",
+        "weight": 29,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "energy",
+        "weight": 27,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "efficiency",
+        "weight": 22,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "ai",
+        "weight": 22,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "fair_treatment",
+        "weight": 18,
+        "affected": true,
+        "counted": true,
+        "score": 0
+      },
+      {
+        "id": "retirement",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "veterans",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "infrastructure",
+        "weight": 10,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "public_health",
+        "weight": 10,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "consumers",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "disasters",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "children",
+        "weight": 10,
+        "affected": true,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "small_business",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "rural",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "science",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "civil_liberties",
+        "weight": 10,
+        "affected": true,
+        "counted": false,
+        "score": 1
+      },
+      {
+        "id": "abortion_access",
+        "weight": 10,
+        "affected": true,
+        "counted": true,
+        "score": -1
+      },
+      {
+        "id": "gun_rules",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "marriage_equality",
+        "weight": 10,
+        "affected": true,
+        "counted": true,
+        "score": -1
+      },
+      {
+        "id": "sports_by_birth_sex",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      }
+    ]
+  }
+}

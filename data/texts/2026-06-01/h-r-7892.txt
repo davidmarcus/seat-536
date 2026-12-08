@@ -1,0 +1,181 @@
+MAY 29, 2026 
+RULES COMMITTEE PRINT 119–31 
+TEXT OF H.R. 7892, THE NO AID FOR GHOST 
+STUDENTS ACT OF 2026 
+[Showing the text of H.R. 7891 and H.R. 7892, as reported by 
+the Committee on Education and Workforce, with modifica-
+tions] 
+SECTION 1. SHORT TITLE. 1
+This Act may be cited as the ‘‘No Aid for Ghost Stu-2
+dents Act of 2026’’. 3
+SEC. 2. IDENTITY FRAUD DETECTION SYSTEM. 4
+(a) IDENTITY FRAUD DETECTION SYSTEM.—Section 5
+483 of the Higher Education Act of 1965 (20 U.S.C. 6
+1090) is amended by adding at the end the following: 7
+‘‘(e) IDENTITY FRAUD DETECTION SYSTEM.— 8
+‘‘(1) I N GENERAL .—In addition to, or in con-9
+junction with, other verification processes carried 10
+out under this title, the Secretary shall— 11
+‘‘(A) use an identity fraud detection sys-12
+tem to screen and assess each application sub-13
+mitted under this section on or after October 1, 14
+2026, to determine whether the application pre-15
+sents a reasonable suspicion of identity fraud 16
+based on one or more indicators associated with 17
+suspected fraud risk; and 18
+May 28, 2026 (12:57 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H7892_H7891.XML
+g:\VHLC\052826\052826.077.xml           (1067671|3)
+‘‘(B) carry out notifications in accordance 1
+with paragraph (2). 2
+‘‘(2) NOTIFICATION OF REASONABLE SUSPICION  3
+OF IDENTITY FRAUD .—If the Secretary determines 4
+that an application submitted under this section pre-5
+sents a reasonable suspicion of identity fraud, the 6
+Secretary shall— 7
+‘‘(A) provide the applicant with notice— 8
+‘‘(i) of such determination; 9
+‘‘(ii) that the information described in 10
+subparagraph (B) will be transmitted to 11
+each institution of higher education des-12
+ignated by the applicant in the application; 13
+and 14
+‘‘(iii) that the applicant is subject to 15
+additional identity verification require-16
+ments in accordance with section 17
+487(a)(15)(B); and 18
+‘‘(B) transmit to each institution des-19
+ignated by the applicant in the application, a 20
+notice— 21
+‘‘(i) that such application presents a 22
+reasonable suspicion of identity fraud; and 23
+‘‘(ii) that the applicant is subject to 24
+additional identity verification require-25
+May 28, 2026 (12:57 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H7892_H7891.XML
+g:\VHLC\052826\052826.077.xml           (1067671|3)
+ments to be carried out by the institution 1
+in accordance with section 487(a)(15)(B), 2
+before the institution may disburse Federal 3
+financial aid under this title to such appli-4
+cant. 5
+‘‘(3) C ONGRESSIONAL NOTICES AND REPORT .— 6
+‘‘(A) N OTICES.—The Secretary shall sub-7
+mit to the authorizing committees— 8
+‘‘(i) not later than November 1, 2026, 9
+a written description of the identity fraud 10
+detection system required under this sub-11
+section; and 12
+‘‘(ii) not later than 30 days after im-13
+plementing any substantial change to such 14
+system, a written description and rationale 15
+for such change. 16
+‘‘(B) A NNUAL EVALUATION AND RE -17
+PORT.—Not later than October 1, 2027, and 18
+annually thereafter, the Secretary shall conduct 19
+an evaluation of the effectiveness of the identity 20
+fraud detection system carried out under this 21
+subsection, and submit to the authorizing com-22
+mittees a report on the use and effectiveness of 23
+such system. 24
+May 28, 2026 (12:57 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H7892_H7891.XML
+g:\VHLC\052826\052826.077.xml           (1067671|3)
+‘‘(4) R ULE OF CONSTRUCTION .—Nothing in 1
+this subsection shall be construed to prohibit the 2
+Secretary from meeting the requirements of para-3
+graph (1), in whole or in part, through a capability 4
+or system used by the Secretary on or before the 5
+date of enactment of the No Aid for Ghost Students 6
+Act of 2026.’’. 7
+(b) ADDITIONAL VERIFICATION REQUIREMENTS.— 8
+(1) A MENDMENTS.—Section 487(a)(15) of the 9
+Higher Education Act of 1965 (20 U.S.C. 10
+1094(a)(15)) is amended— 11
+(A) by striking ‘‘(15) The institution ac-12
+knowledges’’ and inserting ‘‘(15)(A) The insti-13
+tution acknowledges’’; and 14
+(B) by adding at the end the following new 15
+subparagraph: 16
+‘‘(B) Beginning on October 1, 2026, the insti-17
+tution will not disburse Federal financial aid under 18
+this title to an applicant with an application under 19
+section 483 that presents a reasonable suspicion of 20
+identity fraud under section 483(e), unless the insti-21
+tution, directly or through a contracted third-party 22
+service provider and in accordance with procedures 23
+established by the Secretary— 24
+May 28, 2026 (12:57 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H7892_H7891.XML
+g:\VHLC\052826\052826.077.xml           (1067671|3)
+‘‘(i) before the disbursement of such 1
+aid— 2
+‘‘(I) determines that a reasonable 3
+suspicion of identity fraud is not 4
+present by confirming the identity of 5
+such applicant using— 6
+‘‘(aa) in-person identity 7
+verification; 8
+‘‘(bb) live, synchronous 9
+audiovisual identity verification; 10
+‘‘(cc) identity verification 11
+compliant with National Institute 12
+of Standards and Technology 13
+Identity Assurance Level 2 14
+(NIST IAL2), or an equivalent 15
+successor; 16
+‘‘(dd) any additional identity 17
+verification method approved by 18
+the Secretary that provides a 19
+level of identity assurance that is 20
+equal to or greater than the level 21
+of assurance provided by an iden-22
+tify verification method described 23
+in items (aa) through (cc); or 24
+May 28, 2026 (12:57 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H7892_H7891.XML
+g:\VHLC\052826\052826.077.xml           (1067671|3)
+‘‘(ee) a combination of two 1
+or more of the verification meth-2
+ods described in items (aa) 3
+through (dd); and 4
+‘‘(II) notifies the Secretary that 5
+the identity of the applicant has been 6
+verified; and 7
+‘‘(ii) maintains a record of such iden-8
+tity verification.’’. 9
+(2) G UIDELINES ON INSTITUTIONAL  10
+VERIFICATION PROCEDURES .—Not later than Octo-11
+ber 1, 2026, the Secretary of Education shall estab-12
+lish guidelines with respect to identity verification 13
+procedures to be carried out by institutions of higher 14
+education under subparagraph (B) of section 15
+487(a)(15) of the Higher Education Act of 1965 (20 16
+U.S.C. 1094(a)(15)), as amended by paragraph (1). 17
+SEC. 3. PROGRAM REVIEW PRIORITY CATEGORY. 18
+Section 498A(a)(2) of the Higher Education Act of 19
+1965 (20 U.S.C. 1099c–1(a)(2)) is amended— 20
+(1) in subparagraph (E), by striking ‘‘and’’ at 21
+the end; 22
+(2) by redesignating subparagraph (F) as sub-23
+paragraph (G); and 24
+May 28, 2026 (12:57 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H7892_H7891.XML
+g:\VHLC\052826\052826.077.xml           (1067671|3)
+(3) by inserting after subparagraph (E) the fol-1
+lowing: 2
+‘‘(F) institutions that have demonstrated a 3
+pattern of disbursing, on or after October 1, 4
+2026, Federal financial aid under this title for 5
+an award year to students with an application 6
+under section 483 for such award year that pre-7
+sented a reasonable suspicion of identity fraud 8
+under section 483(e), except that the Secretary 9
+shall exclude any institution that demonstrates 10
+to the Secretary that the institution is in com-11
+pliance with the requirements of section 12
+487(a)(15)(B); and’’. 13
+◊ 
+May 28, 2026 (12:57 p.m.)
+G:\CMTE\RU\19\RCP\RCP_H7892_H7891.XML
+g:\VHLC\052826\052826.077.xml           (1067671|3)

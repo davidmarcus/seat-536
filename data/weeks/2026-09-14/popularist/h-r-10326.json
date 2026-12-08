@@ -1,0 +1,644 @@
+{
+  "legis_num": "H.R. 10326",
+  "title": "PROOF Act",
+  "category": "Items that may be considered pursuant to a rule",
+  "week_of": "2026-09-14",
+  "slug": "h-r-10326",
+  "identity": "popularist",
+  "values_version": "2026.3",
+  "prompt_sha256": "42b70cfe455c3ddd59f880617dab087800fb3ef43bd405fa261f457e3d50751b",
+  "source_url": "http://docs.house.gov/billsthisweek/20260914/PROOF_ACT_xml.pdf",
+  "text_sha256": "9496159fcfbf698a91b5ba1c4352aa839b472ab8a448b1e814f7e06202fda389",
+  "text_chars": 7472,
+  "analyzed_at": "2026-12-08T11:54:32+00:00",
+  "preliminary": true,
+  "status": "published",
+  "analysis": {
+    "summary": "The bill requires state agencies that run certain federally funded programs, including Medicaid, SNAP, TANF, unemployment insurance, COVID-era relief funds, broadband grants, block grants and FEMA grants, to hand over information when the Attorney General asks in writing for a fraud investigation or prosecution. The Attorney General may add any other program it considers vulnerable to fraud and may request any information it deems appropriate. The data must be handled under the Privacy Act and HIPAA rules, encrypted, used only for fraud enforcement, and destroyed when the case ends. The Attorney General must report to Congress each year on requests made and results achieved.",
+    "key_provisions": [
+      {
+        "description": "State program heads must provide information on written request from the Attorney General for fraud investigations or prosecutions.",
+        "quote": "of a written request from the Attorney General, provide"
+      },
+      {
+        "description": "Covered programs include Medicaid and many other federal-state programs, plus any other program the Attorney General flags as vulnerable to fraud.",
+        "quote": "funds are made available to States identified by the"
+      },
+      {
+        "description": "Information must be handled under the Privacy Act of 1974 and, where applicable, HIPAA privacy regulations.",
+        "quote": "section 2 in accordance with section 552a of title 5, United"
+      },
+      {
+        "description": "Shared data must be destroyed when the investigation or legal proceeding ends.",
+        "quote": "any database upon the conclusion of the relevant"
+      },
+      {
+        "description": "Use of the data is limited to fraud-related law enforcement, with no disclosure for unrelated purposes.",
+        "quote": "forcement purposes related to fraud, and may not disclose"
+      },
+      {
+        "description": "The Attorney General must report each year to the Judiciary Committees on requests, programs and resulting investigations and convictions.",
+        "quote": "shall submit a report to the Committee on the Judiciary"
+      }
+    ],
+    "criteria": [
+      {
+        "id": "integrity",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "Mandatory, prompt access to state program records should make it easier for federal prosecutors to find and pursue fraud in large benefit and grant programs. Annual reports to Congress add some accountability. The gain is moderate, because federal investigators can already get much of this data through subpoenas and existing agreements.",
+        "evidence": "GAO has repeatedly found that weak data sharing and data matching hinder detection of improper payments and fraud in programs like unemployment insurance and pandemic relief. How much this specific mandate adds beyond existing tools is uncertain.",
+        "quotes": [
+          "of a written request from the Attorney General, provide",
+          "shall submit a report to the Committee on the Judiciary"
+        ]
+      },
+      {
+        "id": "health_costs",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill covers Medicaid records for fraud cases but does not change coverage, eligibility or costs.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "prices",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no meaningful effect on consumer prices or inflation.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "housing",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "Covering rental assistance and block grant records for fraud cases does not change housing supply or costs.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "fiscal",
+        "affected": false,
+        "score": 0,
+        "confidence": "low",
+        "reasoning": "Any savings from recovered or deterred fraud are part of the anti-fraud effect credited to integrity, and the bill contains no spending or revenue provisions.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "addiction",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address drug addiction or overdoses.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "safety",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill targets financial fraud, not violent crime.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "environment",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no environmental effect.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "immigration",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address immigration, and its data use is limited to fraud enforcement.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "security",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address terrorism.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "jobs",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "Including unemployment insurance records for fraud cases does not materially change employment or pay.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "growth",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no material effect on overall economic growth.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "democracy",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill does not affect elections, and its federalism questions are addressed under the rights floor.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "education",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "Covering school emergency relief grant records for fraud cases does not change student learning or access.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "foreign",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no foreign policy effect.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "energy",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not affect energy supply or prices.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "efficiency",
+        "affected": false,
+        "score": 0,
+        "confidence": "low",
+        "reasoning": "Faster information access mainly serves fraud enforcement, credited to integrity, and the added state compliance burden appears modest.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "ai",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address artificial intelligence.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "fair_treatment",
+        "affected": false,
+        "score": 0,
+        "confidence": "low",
+        "reasoning": "Demographic data may be requested only when tied to an active fraud investigation, and the bill creates no race-based treatment.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "retirement",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not affect Social Security or Medicare.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "veterans",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not affect veterans' programs.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "infrastructure",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "Covering broadband grant records for fraud cases does not change infrastructure investment or quality.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "public_health",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Any effect on health care use, such as beneficiaries avoiding Medicaid over privacy worries, is speculative.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "consumers",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Data security and privacy effects concern government handling of records and are credited to civil liberties.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "disasters",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Covering FEMA grant records for fraud cases does not materially change disaster preparation or recovery.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "children",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Covering TANF and school relief records for fraud cases does not directly change family well-being.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "small_business",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "Covering State Small Business Credit Initiative records for fraud cases does not change the ease of running a small business.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "rural",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no specific effect on farms or rural communities.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "science",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not affect research or innovation.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "civil_liberties",
+        "affected": true,
+        "score": -1,
+        "confidence": "medium",
+        "reasoning": "The bill lets the Attorney General obtain sensitive personal records of millions of beneficiaries with only a written request. There is no court order, particularity requirement or individualized suspicion standard, and both the information covered and the programs covered are open-ended at the Attorney General's discretion. The Privacy Act and HIPAA handling rules, encryption, use limits and destruction requirements meaningfully reduce the risk but do not add any judicial check on access.",
+        "evidence": "Privacy scholarship and oversight reviews generally find that broad administrative data access without independent approval raises the risk of over-collection and mission creep, which use limits only partly offset. This is a qualitative judgment, not a measured effect.",
+        "quotes": [
+          "of a written request from the Attorney General, provide",
+          "forcement purposes related to fraud, and may not disclose",
+          "any database upon the conclusion of the relevant"
+        ]
+      },
+      {
+        "id": "abortion_access",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address abortion.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "gun_rules",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address firearms.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "marriage_equality",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address marriage.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "sports_by_birth_sex",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address athletics.",
+        "evidence": "",
+        "quotes": []
+      }
+    ],
+    "rights_floor": {
+      "concern": "possible",
+      "rights_involved": [
+        "Tenth Amendment anti-commandeering principle",
+        "Fourth Amendment protection against unreasonable searches",
+        "Spending Clause clear-notice limits on conditions for federal funds"
+      ],
+      "reasoning": "The bill directly orders state officials to produce records for federal investigations without making this a condition of future funding. Under Supreme Court anti-commandeering precedent, that could be challenged, although courts have sometimes treated simple information-reporting duties more leniently. Applying the duty to pandemic funds already spent raises clear-notice concerns. Compelled bulk transfer of sensitive personal data on an executive request alone also invites Fourth Amendment arguments, though the third-party doctrine and the administrative nature of the records make such claims uncertain.",
+      "quotes": [
+        "a program described in subsection (b) shall, upon receipt",
+        "of a written request from the Attorney General, provide"
+      ]
+    },
+    "verdict_brief": "The bill should help federal prosecutors find fraud in large benefit and grant programs. However, it gives the Attorney General open-ended, court-free access to sensitive personal records and raises federalism questions, offset only partly by its privacy safeguards.",
+    "case_for": "Fraud in pandemic relief, unemployment insurance and Medicaid cost taxpayers enormous sums, partly because federal investigators struggled to get timely state data. A clear duty to share records speeds investigations and deters theft from programs meant for people in need. The bill adds Privacy Act and HIPAA compliance, encryption, strict use limits, data destruction and annual reports to Congress.",
+    "case_against": "The bill lets the Attorney General demand any information about any covered program, and add new programs at will, with no warrant, subpoena or judicial review. That invites bulk collection of data on law-abiding beneficiaries. Directly ordering state officials to serve federal investigations may be unconstitutional commandeering. Existing subpoena powers and data-sharing agreements already give prosecutors substantial access.",
+    "uncertainties": [
+      "How much the mandate adds beyond existing subpoena authority and voluntary data-sharing agreements is unclear.",
+      "Courts may or may not treat the state reporting duty as permissible ministerial reporting rather than unconstitutional commandeering.",
+      "How broadly the Attorney General would use the catch-all authority over programs and information types is unknown.",
+      "Fear of data sharing could deter some eligible people from applying for benefits, but this is not well measured."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill requires state agencies that run certain federally funded programs, including Medicaid, SNAP, TANF, unemployment insurance, COVID-era relief funds, broadband grants, block grants and FEMA grants, to hand over information when the Attorney General asks in writing for a fraud investigation or prosecution. The Attorney General may add any other program it considers vulnerable to fraud and may request any information it deems appropriate. The data must be handled under the Privacy Act and HIPAA rules, encrypted, used only for fraud enforcement, and destroyed when the case ends. The Attorney General must report to Congress each year on requests made and results achieved.\",\"key_provisions\":[{\"description\":\"State program heads must provide information on written request from the Attorney General for fraud investigations or prosecutions.\",\"quote\":\"of a written request from the Attorney General, provide\"},{\"description\":\"Covered programs include Medicaid and many other federal-state programs, plus any other program the Attorney General flags as vulnerable to fraud.\",\"quote\":\"funds are made available to States identified by the\"},{\"description\":\"Information must be handled under the Privacy Act of 1974 and, where applicable, HIPAA privacy regulations.\",\"quote\":\"section 2 in accordance with section 552a of title 5, United\"},{\"description\":\"Shared data must be destroyed when the investigation or legal proceeding ends.\",\"quote\":\"any database upon the conclusion of the relevant\"},{\"description\":\"Use of the data is limited to fraud-related law enforcement, with no disclosure for unrelated purposes.\",\"quote\":\"forcement purposes related to fraud, and may not disclose\"},{\"description\":\"The Attorney General must report each year to the Judiciary Committees on requests, programs and resulting investigations and convictions.\",\"quote\":\"shall submit a report to the Committee on the Judiciary\"}],\"criteria\":[{\"id\":\"integrity\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"Mandatory, prompt access to state program records should make it easier for federal prosecutors to find and pursue fraud in large benefit and grant programs. Annual reports to Congress add some accountability. The gain is moderate, because federal investigators can already get much of this data through subpoenas and existing agreements.\",\"evidence\":\"GAO has repeatedly found that weak data sharing and data matching hinder detection of improper payments and fraud in programs like unemployment insurance and pandemic relief. How much this specific mandate adds beyond existing tools is uncertain.\",\"quotes\":[\"of a written request from the Attorney General, provide\",\"shall submit a report to the Committee on the Judiciary\"]},{\"id\":\"health_costs\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill covers Medicaid records for fraud cases but does not change coverage, eligibility or costs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"prices\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no meaningful effect on consumer prices or inflation.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"housing\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"Covering rental assistance and block grant records for fraud cases does not change housing supply or costs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fiscal\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Any savings from recovered or deterred fraud are part of the anti-fraud effect credited to integrity, and the bill contains no spending or revenue provisions.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"addiction\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address drug addiction or overdoses.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"safety\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill targets financial fraud, not violent crime.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"environment\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no environmental effect.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"immigration\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address immigration, and its data use is limited to fraud enforcement.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"security\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address terrorism.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"jobs\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"Including unemployment insurance records for fraud cases does not materially change employment or pay.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"growth\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no material effect on overall economic growth.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"democracy\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill does not affect elections, and its federalism questions are addressed under the rights floor.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"education\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"Covering school emergency relief grant records for fraud cases does not change student learning or access.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"foreign\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no foreign policy effect.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"energy\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect energy supply or prices.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"efficiency\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Faster information access mainly serves fraud enforcement, credited to integrity, and the added state compliance burden appears modest.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"ai\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address artificial intelligence.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fair_treatment\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Demographic data may be requested only when tied to an active fraud investigation, and the bill creates no race-based treatment.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"retirement\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect Social Security or Medicare.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"veterans\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect veterans' programs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"infrastructure\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"Covering broadband grant records for fraud cases does not change infrastructure investment or quality.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"public_health\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Any effect on health care use, such as beneficiaries avoiding Medicaid over privacy worries, is speculative.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"consumers\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Data security and privacy effects concern government handling of records and are credited to civil liberties.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"disasters\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Covering FEMA grant records for fraud cases does not materially change disaster preparation or recovery.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"children\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Covering TANF and school relief records for fraud cases does not directly change family well-being.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"small_business\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"Covering State Small Business Credit Initiative records for fraud cases does not change the ease of running a small business.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"rural\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no specific effect on farms or rural communities.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"science\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect research or innovation.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"civil_liberties\",\"affected\":true,\"score\":-1,\"confidence\":\"medium\",\"reasoning\":\"The bill lets the Attorney General obtain sensitive personal records of millions of beneficiaries with only a written request. There is no court order, particularity requirement or individualized suspicion standard, and both the information covered and the programs covered are open-ended at the Attorney General's discretion. The Privacy Act and HIPAA handling rules, encryption, use limits and destruction requirements meaningfully reduce the risk but do not add any judicial check on access.\",\"evidence\":\"Privacy scholarship and oversight reviews generally find that broad administrative data access without independent approval raises the risk of over-collection and mission creep, which use limits only partly offset. This is a qualitative judgment, not a measured effect.\",\"quotes\":[\"of a written request from the Attorney General, provide\",\"forcement purposes related to fraud, and may not disclose\",\"any database upon the conclusion of the relevant\"]},{\"id\":\"abortion_access\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address abortion.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"gun_rules\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address firearms.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"marriage_equality\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address marriage.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"sports_by_birth_sex\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address athletics.\",\"evidence\":\"\",\"quotes\":[]}],\"rights_floor\":{\"concern\":\"possible\",\"rights_involved\":[\"Tenth Amendment anti-commandeering principle\",\"Fourth Amendment protection against unreasonable searches\",\"Spending Clause clear-notice limits on conditions for federal funds\"],\"reasoning\":\"The bill directly orders state officials to produce records for federal investigations without making this a condition of future funding. Under Supreme Court anti-commandeering precedent, that could be challenged, although courts have sometimes treated simple information-reporting duties more leniently. Applying the duty to pandemic funds already spent raises clear-notice concerns. Compelled bulk transfer of sensitive personal data on an executive request alone also invites Fourth Amendment arguments, though the third-party doctrine and the administrative nature of the records make such claims uncertain.\",\"quotes\":[\"a program described in subsection (b) shall, upon receipt\",\"of a written request from the Attorney General, provide\"]},\"verdict_brief\":\"The bill should help federal prosecutors find fraud in large benefit and grant programs. However, it gives the Attorney General open-ended, court-free access to sensitive personal records and raises federalism questions, offset only partly by its privacy safeguards.\",\"case_for\":\"Fraud in pandemic relief, unemployment insurance and Medicaid cost taxpayers enormous sums, partly because federal investigators struggled to get timely state data. A clear duty to share records speeds investigations and deters theft from programs meant for people in need. The bill adds Privacy Act and HIPAA compliance, encryption, strict use limits, data destruction and annual reports to Congress.\",\"case_against\":\"The bill lets the Attorney General demand any information about any covered program, and add new programs at will, with no warrant, subpoena or judicial review. That invites bulk collection of data on law-abiding beneficiaries. Directly ordering state officials to serve federal investigations may be unconstitutional commandeering. Existing subpoena powers and data-sharing agreements already give prosecutors substantial access.\",\"uncertainties\":[\"How much the mandate adds beyond existing subpoena authority and voluntary data-sharing agreements is unclear.\",\"Courts may or may not treat the state reporting duty as permissible ministerial reporting rather than unconstitutional commandeering.\",\"How broadly the Attorney General would use the catch-all authority over programs and information types is unknown.\",\"Fear of data sharing could deter some eligible people from applying for benefits, but this is not well measured.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 7224
+      },
+      "cost_usd": 0.1845,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how an AI would vote on bills before the U.S. House of Representatives if it followed a published set of values. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, predict what it would cause using the best available evidence, then score it against each outcome in the values below. You do not decide the vote: code combines your scores with the published weights.\n\n# Values 2026.3\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less free, fair, secure and trusted, and strengthen or weaken democratic checks and balances?\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- retirement (Secure retirement) [minor]: Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans) [minor]: Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure) [minor]: Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health) [minor]: Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy) [minor]: Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness) [minor]: Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families) [minor]: Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business) [minor]: Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities) [minor]: Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation) [minor]: Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process) [minor]: Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases) [minor]: Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back) [minor]: Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized) [minor]: Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex) [minor]: Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\nRights floor: Constitutional rights are a floor that the poll-based weights cannot override. If the analysis finds a serious risk that the bill violates a right protected by the U.S. Constitution, the verdict is No, whatever the score. If it finds a possible risk, a Yes or Lean Yes becomes a Toss-up.\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the criteria in the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. For each criterion, first decide whether the bill would materially and directly affect that outcome; most bills touch only a few of these values, and a remote or speculative link does not count. Values marked [minor] count toward the vote only when your confidence is medium or high. If not, set \"affected\" to false, \"score\" to 0, \"evidence\" to an empty string, and give a one-sentence reason. If it would, score the expected net effect on the outcome: -2 strongly worsens, -1 somewhat worsens, 0 little or no net effect, +1 somewhat improves, +2 strongly improves. Support each affected criterion with at least one quote, and put a one- or two-sentence summary of the evidence you relied on, and how strong it is, in \"evidence\".\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). Before scoring, list the bill's main real-world effects, then credit each effect only to the single value it fits best. A value is affected only if some effect is credited to it. Do not raise a second value's score for an effect already credited elsewhere; if a value's only link to the bill is an effect credited to another value, mark it not affected.\n8. Commit to a net judgment. Most bills have trade-offs; that alone is not a reason to score 0. Weigh the costs and benefits for that outcome and give the direction the evidence favors. Score 0 only when the evidence points to a small or genuinely offsetting net effect, and in that case explain why.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Rights floor: say whether the bill raises a constitutional rights concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right) or \"serious\" (it plainly restricts a constitutional right in a way courts would likely strike down). Name the rights involved and quote the relevant text, or leave the lists empty for \"none\".\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. \"verdict_brief\" is one or two plain sentences, under 50 words, that tell a general reader the main reason the bill helps or hurts the outcomes that matter most here. Do not state the vote itself; code decides it.\n13. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.1845,
+  "decision": {
+    "vote": "Toss-up",
+    "score": 0.762,
+    "confidence": "low",
+    "reason": "Weighted score +0.76 is at or above +0.5. Lowered to Toss-up by the rights floor: possible constitutional rights concern.",
+    "rights_override": true,
+    "rows": [
+      {
+        "id": "integrity",
+        "weight": 74,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "health_costs",
+        "weight": 73,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "prices",
+        "weight": 66,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "housing",
+        "weight": 64,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "fiscal",
+        "weight": 64,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "addiction",
+        "weight": 55,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "safety",
+        "weight": 48,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "environment",
+        "weight": 39,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "immigration",
+        "weight": 38,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "security",
+        "weight": 37,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "jobs",
+        "weight": 36,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "growth",
+        "weight": 42,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "democracy",
+        "weight": 37,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "education",
+        "weight": 31,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "foreign",
+        "weight": 29,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "energy",
+        "weight": 27,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "efficiency",
+        "weight": 22,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "ai",
+        "weight": 22,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "fair_treatment",
+        "weight": 18,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "retirement",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "veterans",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "infrastructure",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "public_health",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "consumers",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "disasters",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "children",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "small_business",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "rural",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "science",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "civil_liberties",
+        "weight": 10,
+        "affected": true,
+        "counted": true,
+        "score": -1
+      },
+      {
+        "id": "abortion_access",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "gun_rules",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "marriage_equality",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "sports_by_birth_sex",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      }
+    ]
+  }
+}

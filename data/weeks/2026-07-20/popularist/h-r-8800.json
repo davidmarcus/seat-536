@@ -1,0 +1,17 @@
+{
+  "legis_num": "H.R. 8800",
+  "title": "National Defense Authorization Act for Fiscal Year 2027",
+  "category": "Items that may be considered pursuant to a rule",
+  "week_of": "2026-07-20",
+  "slug": "h-r-8800",
+  "identity": "popularist",
+  "values_version": "2026.3",
+  "prompt_sha256": "42b70cfe455c3ddd59f880617dab087800fb3ef43bd405fa261f457e3d50751b",
+  "source_url": "https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/rcp_h8800_xml.pdf",
+  "text_sha256": "dbb21f712fbfc620731f4c8e790fc47ebd3da2497b993809094fe906e59d502b",
+  "text_chars": 2376988,
+  "analyzed_at": "2026-12-08T12:10:48+00:00",
+  "preliminary": true,
+  "status": "skipped",
+  "reason": "The bill is too long for this proof of concept to analyze in one pass."
+}

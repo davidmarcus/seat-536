@@ -1,0 +1,689 @@
+{
+  "legis_num": "H.R. 9770",
+  "title": "Continuing Appropriations Act, 2027",
+  "category": "Items that may be considered pursuant to a rule",
+  "week_of": "2026-07-20",
+  "slug": "h-r-9770",
+  "identity": "popularist",
+  "values_version": "2026.3",
+  "prompt_sha256": "42b70cfe455c3ddd59f880617dab087800fb3ef43bd405fa261f457e3d50751b",
+  "source_url": "http://docs.house.gov/billsthisweek/20260720/FY 2027_xml.pdf",
+  "text_sha256": "7ba3785a7f4c5188424484059f5362a4fda62aa95df4d2e000f177b8c40fe448",
+  "text_chars": 22406,
+  "analyzed_at": "2026-12-08T12:01:05+00:00",
+  "preliminary": true,
+  "status": "published",
+  "analysis": {
+    "summary": "This bill is a stopgap spending measure. It keeps federal agencies funded at fiscal year 2026 levels from the start of fiscal year 2027 until December 4, 2026, or until regular spending bills pass, whichever comes first. It bars most new programs and new defense production during that period. It also adds targeted provisions: it extends the National Flood Insurance Program and welfare (TANF) authority, keeps WIC, disaster relief, wildfire suppression and Small Business Administration loans funded as demand requires, adds a small amount for new Indian Health Service facilities, and blocks a cost-of-living pay raise for members of Congress during the period.",
+    "key_provisions": [
+      {
+        "description": "Continues funding for all twelve regular appropriations bills at the fiscal year 2026 rate and under the same conditions.",
+        "quote": "rate for operations as provided in the applicable"
+      },
+      {
+        "description": "Funding lasts until regular appropriations are enacted or December 4, 2026, and mandatory programs continue through that date.",
+        "quote": "to be continued through the date specified in section"
+      },
+      {
+        "description": "Bars the Department of Defense from starting new production, raising production rates, starting new programs, or beginning new multi-year procurements.",
+        "quote": "the new production of items not funded for"
+      },
+      {
+        "description": "Bars agencies generally from starting or resuming activities that were not funded in fiscal year 2026.",
+        "quote": "granted pursuant to section 101 shall be used to"
+      },
+      {
+        "description": "Limits front-loaded spending and grant awards so the stopgap does not lock in final funding decisions.",
+        "quote": "and no grants shall be awarded for such"
+      },
+      {
+        "description": "Lets agencies spend faster on civilian pay to avoid furloughs, but only after they cut non-personnel administrative costs.",
+        "quote": "for operations necessary to avoid furloughs within such"
+      },
+      {
+        "description": "Keeps SNAP and other mandatory programs running at levels needed under current law, and lets WIC spend at the rate needed to maintain participation.",
+        "quote": "the Food and Nutrition Act of 2008, activities shall be"
+      },
+      {
+        "description": "Lets SBA loan guarantee programs spend faster to meet increased demand.",
+        "quote": "paragraphs (1) through (35) of section 7(a) of the Small"
+      },
+      {
+        "description": "Extends National Flood Insurance Program authority to the new end date.",
+        "quote": "Flood Insurance Act of 1968 (42 U.S.C. 4016(a)"
+      },
+      {
+        "description": "Lets the Disaster Relief Fund spend at the rate needed for disaster response and recovery.",
+        "quote": "under the Robert T. Stafford Disaster Relief and"
+      },
+      {
+        "description": "Adds funding to staff and operate newly opened or expanded Indian Health Service facilities.",
+        "quote": "of $75,774,000, for an additional amount for costs of"
+      },
+      {
+        "description": "Blocks the automatic cost-of-living pay adjustment for members of Congress during the period.",
+        "quote": "law, no adjustment shall be made under section 601(a)"
+      }
+    ],
+    "criteria": [
+      {
+        "id": "integrity",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Blocking a congressional cost-of-living raise and extending a pay provision for senior officials are small and do not materially affect money in politics, conflicts of interest or transparency.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "health_costs",
+        "affected": true,
+        "score": 1,
+        "confidence": "low",
+        "reasoning": "The added Indian Health Service money lets newly opened or expanded facilities hire staff and operate. That modestly widens access to care for the patients those facilities serve.",
+        "evidence": "This is a direct funding effect on service capacity. The amount is small relative to national health spending, and much Indian Health Service funding is already provided in advance.",
+        "quotes": [
+          "of $75,774,000, for an additional amount for costs of"
+        ]
+      },
+      {
+        "id": "prices",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "A short continuation of existing spending levels has no material effect on consumer prices or inflation.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "housing",
+        "affected": false,
+        "score": 0,
+        "confidence": "low",
+        "reasoning": "Housing programs simply continue at prior-year levels for a few months, with no change to housing supply or costs.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "fiscal",
+        "affected": true,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill continues spending at last year's rates rather than raising it, and it adds only small new amounts, such as the Indian Health Service money and two survivor payments. Avoiding a shutdown also avoids its costs, such as back pay for work not performed. The net effect on the deficit relative to a normal budget baseline is small.",
+        "evidence": "Nonpartisan budget analysts generally treat flat-rate continuing resolutions as roughly neutral relative to prior-year spending. The small add-ons and the blocked congressional raise are minor offsets in either direction.",
+        "quotes": [
+          "rate for operations as provided in the applicable",
+          "law, no adjustment shall be made under section 601(a)"
+        ]
+      },
+      {
+        "id": "addiction",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill makes no change to drug policy or treatment programs beyond continuing existing funding.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "safety",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Law enforcement funding simply continues, with no policy change affecting violent crime.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "environment",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill contains no environmental policy changes.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "immigration",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Homeland security funding continues at existing levels with no change to immigration enforcement policy, and core enforcement continues during shutdowns anyway.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "security",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Counterterrorism activities continue at current levels and would largely continue as essential functions even during a lapse.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "jobs",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The main employment effect is keeping federal workers and contractors paid by avoiding a shutdown, which is credited under growth to avoid double counting.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "growth",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "Keeping the government funded avoids a shutdown. Shutdowns delay pay to federal workers and contractors, interrupt permits and loans, and reduce economic output, and some of that loss is never recovered.",
+        "evidence": "Nonpartisan budget analysis of past shutdowns found they reduced GDP and that a portion of the lost output was permanent. The effect of avoiding a shutdown is real but modest at the scale of the national economy.",
+        "quotes": [
+          "Acts for fiscal year 2026 and under the authority"
+        ]
+      },
+      {
+        "id": "democracy",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill does not change elections or the balance of power among branches.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "education",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Education programs continue at prior levels, and much K-12 aid is forward-funded, so there is no material effect on learning or access.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "foreign",
+        "affected": false,
+        "score": 0,
+        "confidence": "low",
+        "reasoning": "Military and diplomatic operations would largely continue as essential functions either way. The temporary limits on new defense starts are short-lived and do not materially change national security.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "energy",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill contains no energy policy changes.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "efficiency",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "Avoiding a lapse prevents the waste and disruption of a shutdown, including back pay for work not done, shutdown and restart costs, and halted services. This is partly offset by the known inefficiencies of continuing resolutions, such as delayed contracts and blocked new starts. The bill also limits spending to the minimum needed and requires agencies to cut administrative costs before speeding up payroll spending.",
+        "evidence": "Government Accountability Office reviews have documented both the costs of shutdowns and the planning problems caused by continuing resolutions. Relative to a lapse in funding, the evidence favors a stopgap.",
+        "quotes": [
+          "for operations necessary to avoid furloughs within such",
+          "the most limited funding action of that permitted in the"
+        ]
+      },
+      {
+        "id": "ai",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill contains nothing about artificial intelligence.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "fair_treatment",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill does not change how people are treated based on race or ethnicity.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "retirement",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "Social Security and Medicare benefits are mandatory and unaffected by this bill.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "veterans",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Most veterans' medical care is funded in advance, so the bill does not materially change veterans' services.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "infrastructure",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Transportation programs continue at existing levels with no new infrastructure policy.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "public_health",
+        "affected": false,
+        "score": 0,
+        "confidence": "low",
+        "reasoning": "Continued operation of health agencies is part of the general shutdown-avoidance effect already credited under efficiency and growth.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "consumers",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill contains no consumer protection or privacy changes.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "disasters",
+        "affected": true,
+        "score": 1,
+        "confidence": "high",
+        "reasoning": "The bill lets the Disaster Relief Fund and wildfire suppression accounts spend as needed during the stopgap period. It also extends the National Flood Insurance Program, whose lapse would halt new flood policies and renewals in risk areas.",
+        "evidence": "Past program lapses have shown that letting flood insurance authority expire disrupts new policies and real estate closings, and that disaster accounts constrained to prior-year rates can run short during active seasons.",
+        "quotes": [
+          "under the Robert T. Stafford Disaster Relief and",
+          "Flood Insurance Act of 1968 (42 U.S.C. 4016(a)"
+        ]
+      },
+      {
+        "id": "children",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "The bill keeps SNAP benefits at current-law levels, lets WIC spend enough to maintain participation, and extends TANF cash assistance. This protects food and income support for low-income families with children during the stopgap period.",
+        "evidence": "There is strong evidence that WIC and SNAP improve child nutrition and health outcomes. The effect here is to prevent interruption of these programs rather than to expand them.",
+        "quotes": [
+          "the Food and Nutrition Act of 2008, activities shall be",
+          "Activities authorized by part A of title IV"
+        ]
+      },
+      {
+        "id": "small_business",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "The bill lets SBA loan guarantee programs, including 7(a) and 504 loans, spend faster to meet increased demand. Without such authority, these programs can stall or stop approving new loans.",
+        "evidence": "Past shutdowns halted new SBA loan approvals. Allowing faster spending to meet demand keeps credit flowing to small firms.",
+        "quotes": [
+          "paragraphs (1) through (35) of section 7(a) of the Small",
+          "to guarantee loans under section 503 of the Small"
+        ]
+      },
+      {
+        "id": "rural",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "The bill extends livestock mandatory price reporting and related market authorities and continues Agriculture Department and rural development programs. That keeps price information and farm services available to producers.",
+        "evidence": "Mandatory price reporting supports market transparency for livestock producers, and lapses in USDA reporting have disrupted markets in the past. The effect is continuity rather than expansion.",
+        "quotes": [
+          "Act of 1946 (7 U.S.C. 1636i) and section 942 of the"
+        ]
+      },
+      {
+        "id": "science",
+        "affected": false,
+        "score": 0,
+        "confidence": "low",
+        "reasoning": "Research funding continues at prior levels for a short period, with temporary grant-timing limits too brief to materially change research output.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "civil_liberties",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill does not change surveillance or legal process.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "abortion_access",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill continues existing funding conditions without changing abortion policy.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "gun_rules",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill contains no firearm provisions.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "marriage_equality",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address marriage recognition.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "sports_by_birth_sex",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address athletics.",
+        "evidence": "",
+        "quotes": []
+      }
+    ],
+    "rights_floor": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "The bill continues existing appropriations and extends program authorities without restricting any constitutional right.",
+      "quotes": []
+    },
+    "verdict_brief": "The bill avoids a government shutdown by keeping agencies funded at last year's levels until early December. That protects disaster response, flood insurance, nutrition aid, small business lending and the economy, at little added cost.",
+    "case_for": "A short stopgap at existing spending levels prevents a shutdown, which would disrupt paychecks, disaster response, food aid, small business loans and flood insurance coverage. It gives Congress time to finish full-year bills without locking in new spending, and it blocks new programs and front-loaded grants. It also holds congressional pay flat.",
+    "case_against": "Continuing resolutions are a costly way to fund government: they freeze outdated priorities, delay contracts and hiring, and block needed new defense and civilian programs. Flat funding is a real cut for some agencies as costs rise, while it locks in last year's spending for others. Repeated stopgaps reward Congress for missing its budget deadlines rather than fixing the process.",
+    "uncertainties": [
+      "The effects depend on whether the realistic alternative is a shutdown or timely full-year appropriations.",
+      "It is unclear how long the stopgap will last and whether more stopgaps will follow, which affects how much the limits on new programs matter.",
+      "The exact purpose of the extended Public Law 117-43 section 1701 provision and of the section 747 pay provision cannot be fully determined from this text alone."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"This bill is a short-term stopgap spending measure. It keeps federal agencies funded at their fiscal year 2026 rates and under the same terms from the start of fiscal year 2027 through December 4, 2026, or until regular spending bills are enacted, whichever comes first. It bars new programs and new defense production starts, and it extends several expiring authorities, including flood insurance and livestock price reporting. It also allows faster spending where needed for disaster relief, wildfire suppression, WIC, small business loans and avoiding furloughs, and adds about $84 million a year for staffing new Indian Health Service facilities.\",\"key_provisions\":[{\"description\":\"Continues funding for all twelve regular appropriations areas at fiscal year 2026 rates and conditions.\",\"quote\":\"rate for operations as provided in the applicable\"},{\"description\":\"Funding lasts only until regular bills are enacted or December 4, 2026, and agencies must take the most limited funding action needed.\",\"quote\":\"This Act shall be implemented so that only\"},{\"description\":\"Bars new defense production, faster production rates and new projects not funded in fiscal year 2026.\",\"quote\":\"the new production of items not funded for\"},{\"description\":\"Bars starting or resuming any project or activity that lacked fiscal year 2026 funding.\",\"quote\":\"or resume any project or activity for which\"},{\"description\":\"Lets agencies spend faster on civilian pay to avoid furloughs, but only after cutting other administrative costs.\",\"quote\":\"rate for operations necessary to avoid furloughs within such\"},{\"description\":\"Continues SNAP and other mandatory programs at current-law levels.\",\"quote\":\"the Food and Nutrition Act of 2008, activities shall be\"},{\"description\":\"Continues the TANF cash assistance program through the end date of the Act.\",\"quote\":\"Activities authorized by part A of title IV\"},{\"description\":\"Extends National Flood Insurance Program authorities to the end date of the Act.\",\"quote\":\"Flood Insurance Act of 1968 (42 U.S.C. 4016(a)\"},{\"description\":\"Extends livestock mandatory price reporting and related agricultural marketing authority.\",\"quote\":\"Mandatory Reporting Act of 1999 (7 U.S.C. 1635\"},{\"description\":\"Adds funding to staff and operate newly opened or expanded Indian Health Service facilities.\",\"quote\":\"of $75,774,000, for an additional amount for costs of\"},{\"description\":\"Allows SBA loan guarantee programs to be funded at the rate needed to meet higher demand.\",\"quote\":\"to guarantee loans under section 503 of the Small\"},{\"description\":\"Blocks the automatic cost-of-living pay raise for Members of Congress during the period of the Act.\",\"quote\":\"4501) (relating to cost of living adjustments for Members\"}],\"criteria\":[{\"id\":\"integrity\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The congressional pay freeze and a routine reporting requirement on rescissions do not materially change conflicts of interest, money in politics or accountability.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"health_costs\",\"affected\":true,\"score\":1,\"confidence\":\"low\",\"reasoning\":\"The bill adds funding to staff and run new or expanded Indian Health Service facilities. Under a standard stopgap these facilities might otherwise sit underused, so the funding modestly expands access to care for patients served by the Service. The amount is small relative to national health spending.\",\"evidence\":\"Staffing is the main constraint on opening new clinical facilities. The effect is real but narrow and modest, so confidence is low.\",\"quotes\":[\"of $75,774,000, for an additional amount for costs of\",\"and operating facilities that were opened, renovated, or\"]},{\"id\":\"prices\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Continuing spending at prior-year rates for about two months has no meaningful effect on consumer prices or inflation.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"housing\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Housing programs continue at existing rates. The flood insurance extension's main effect is credited to disaster readiness.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fiscal\",\"affected\":true,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill holds discretionary spending flat in nominal terms at fiscal year 2026 rates, which is roughly baseline spending, and it continues prior rescissions. The new money is tiny: Indian Health Service staffing, two death gratuities, and an offsetting pay-raise freeze. Net deficit effect relative to current policy is negligible.\",\"evidence\":\"Budget scorekeeping generally treats a clean stopgap at prior-year rates as close to baseline. A government shutdown would not save money either, since furloughed workers typically receive back pay.\",\"quotes\":[\"rate for operations as provided in the applicable\",\"law, no adjustment shall be made under section 601(a)\"]},{\"id\":\"addiction\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Addiction and treatment programs simply continue at existing rates.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"safety\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Law enforcement funding continues unchanged, with no policy change affecting violent crime.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"environment\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Environmental programs continue at existing rates with no policy change.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"immigration\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Homeland Security funding continues at existing rates with no change in immigration policy.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"security\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Defense, intelligence and homeland security operations continue at status quo levels. Continuity of operations is credited under government efficiency.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"foreign\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"State Department and defense activities continue at prior-year levels, and the limits on new defense starts are standard for stopgaps and temporary.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"jobs\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"By preventing a lapse in appropriations and allowing pay to be apportioned to avoid furloughs, the bill protects the paychecks and economic security of federal workers. It also protects federal contractors, who typically do not receive back pay after shutdowns.\",\"evidence\":\"Nonpartisan analyses of past shutdowns found substantial furloughs, delayed pay and unrecovered losses for contractors. The evidence is solid, though the effect is temporary.\",\"quotes\":[\"for civilian personnel compensation and benefits in each\",\"rate for operations necessary to avoid furloughs within such\"]},{\"id\":\"growth\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Avoiding a shutdown has a small, temporary macroeconomic benefit. That effect is credited under jobs and government efficiency.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"democracy\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill keeps Congress's funding decisions open but does not change elections or checks and balances.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"education\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Education programs continue at existing rates, and most school funding is forward-funded in any case.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"energy\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Energy programs continue unchanged with no effect on supply or affordability.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"efficiency\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The main effect is to keep federal services running instead of risking a shutdown. Shutdowns waste money through back pay for idle workers, shutdown and restart costs, and service backlogs. Stopgaps themselves cause inefficiencies, such as delayed contracts and bans on new starts, but a short, clean stopgap is far less costly than a lapse.\",\"evidence\":\"GAO and other nonpartisan reviews have documented both kinds of cost. Stopgaps create planning and contracting delays, while shutdowns impose larger direct costs and service disruptions.\",\"quotes\":[\"This Act shall be implemented so that only\",\"programs funded by this Act that would impinge on final\"]},{\"id\":\"ai\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill contains nothing specific to artificial intelligence.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fair_treatment\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill contains no provisions affecting treatment based on race or ethnicity.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"retirement\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Social Security and Medicare benefits are mandatory and continue regardless.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"veterans\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Veterans programs continue at existing rates, and VA medical care is largely advance-funded.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"infrastructure\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Transportation and water programs continue at prior rates, and there are no new investments.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"public_health\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Public health agencies continue at existing rates, and the Indian Health Service increase is credited under health care access.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"consumers\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill makes no change to consumer protection or privacy policy.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"disasters\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill prevents a lapse in National Flood Insurance Program authority, which would block new and renewed policies. It also lets FEMA's Disaster Relief Fund and wildfire suppression accounts spend at the rate response needs require, which protects disaster response during the stopgap.\",\"evidence\":\"Past lapses in flood insurance authority disrupted policy sales and real estate closings. Flexible disaster relief spending during stopgaps is standard practice that supports response capacity.\",\"quotes\":[\"Flood Insurance Act of 1968 (42 U.S.C. 4016(a)\",\"the Department of Homeland Security under the heading\"]},{\"id\":\"children\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill keeps SNAP, TANF and WIC running at levels that maintain participation. This protects food and cash assistance for low-income families with children that could otherwise be disrupted by a funding lapse.\",\"evidence\":\"Research generally finds that SNAP and WIC improve food security and child health outcomes, and past funding lapses threatened benefit delivery.\",\"quotes\":[\"the Food and Nutrition Act of 2008, activities shall be\",\"Activities authorized by part A of title IV\"]},{\"id\":\"small_business\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill lets SBA 7(a), 504 and SBIC loan guarantee programs be funded at the rate needed to meet demand. This avoids interruptions in small business lending during the stopgap.\",\"evidence\":\"SBA loan processing has historically halted or slowed during funding lapses. Continued guarantee authority supports access to credit, and the evidence is moderate.\",\"quotes\":[\"to guarantee loans under section 503 of the Small\"]},{\"id\":\"rural\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill extends livestock mandatory price reporting and related agricultural marketing authority, preserving price transparency for livestock producers. It also continues USDA rural programs.\",\"evidence\":\"Mandatory price reporting is widely relied on by producers and buyers for price discovery, and past lapses created market information gaps.\",\"quotes\":[\"Mandatory Reporting Act of 1999 (7 U.S.C. 1635\",\"Act of 1946 (7 U.S.C. 1636i) and section 942 of the\"]},{\"id\":\"science\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Research agencies continue at prior-year rates with no meaningful change.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"civil_liberties\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill makes no change to surveillance authority or legal process.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"abortion_access\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill continues existing terms without changing abortion policy.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"gun_rules\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill makes no change to firearms policy.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"marriage_equality\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill makes no change to marriage recognition.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"sports_by_birth_sex\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill makes no change to athletics policy.\",\"evidence\":\"\",\"quotes\":[]}],\"rights_floor\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"The bill continues existing appropriations and extends program authorities. It imposes no restrictions on individuals that implicate constitutional rights.\",\"quotes\":[]},\"verdict_brief\":\"The bill keeps the government open at current funding levels for about two months. It avoids shutdown costs and protects federal pay, food aid, disaster response, flood insurance and small business lending, with little effect on the deficit.\",\"case_for\":\"A clean, short stopgap at current rates avoids the waste and disruption of a shutdown, including furloughs, unpaid contractors, halted loans and interrupted aid. It preserves Congress's ability to finish full-year bills, holds spending flat, and makes targeted fixes for disasters, nutrition aid and new health facilities.\",\"case_against\":\"Stopgaps lock agencies into last year's priorities, block new programs and defense production, and cause contracting delays and inefficiency, according to repeated GAO findings. Relying on short-term extensions rather than finishing regular appropriations on time weakens budget discipline and planning, and this bill only postpones the decisions to December.\",\"uncertainties\":[\"The size of the benefit depends on whether the realistic alternative is a shutdown or timely full-year appropriations.\",\"The practical effect of the provisions extending section 747 of the fiscal 2026 financial services law and section 1701 of Public Law 117-43 cannot be fully determined from the text alone.\",\"How the re-designation of prior emergency amounts will be scored for budget enforcement is not clear from the text.\",\"It is unclear whether further stopgaps will follow after December 4, 2026, compounding stopgap-related inefficiencies.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 11279
+      },
+      "cost_usd": 0.2992,
+      "errors": [
+        "Quote not found in the bill text: 'rate for operations necessary to avoid furloughs within such'",
+        "Quote not found in the bill text: 'rate for operations necessary to avoid furloughs within such'",
+        "Quote not found in the bill text: 'programs funded by this Act that would impinge on final'"
+      ]
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"This bill is a stopgap spending measure. It keeps federal agencies funded at fiscal year 2026 levels from the start of fiscal year 2027 until December 4, 2026, or until regular spending bills pass, whichever comes first. It bars most new programs and new defense production during that period. It also adds targeted provisions: it extends the National Flood Insurance Program and welfare (TANF) authority, keeps WIC, disaster relief, wildfire suppression and Small Business Administration loans funded as demand requires, adds a small amount for new Indian Health Service facilities, and blocks a cost-of-living pay raise for members of Congress during the period.\",\"key_provisions\":[{\"description\":\"Continues funding for all twelve regular appropriations bills at the fiscal year 2026 rate and under the same conditions.\",\"quote\":\"rate for operations as provided in the applicable\"},{\"description\":\"Funding lasts until regular appropriations are enacted or December 4, 2026, and mandatory programs continue through that date.\",\"quote\":\"to be continued through the date specified in section\"},{\"description\":\"Bars the Department of Defense from starting new production, raising production rates, starting new programs, or beginning new multi-year procurements.\",\"quote\":\"the new production of items not funded for\"},{\"description\":\"Bars agencies generally from starting or resuming activities that were not funded in fiscal year 2026.\",\"quote\":\"granted pursuant to section 101 shall be used to\"},{\"description\":\"Limits front-loaded spending and grant awards so the stopgap does not lock in final funding decisions.\",\"quote\":\"and no grants shall be awarded for such\"},{\"description\":\"Lets agencies spend faster on civilian pay to avoid furloughs, but only after they cut non-personnel administrative costs.\",\"quote\":\"for operations necessary to avoid furloughs within such\"},{\"description\":\"Keeps SNAP and other mandatory programs running at levels needed under current law, and lets WIC spend at the rate needed to maintain participation.\",\"quote\":\"the Food and Nutrition Act of 2008, activities shall be\"},{\"description\":\"Lets SBA loan guarantee programs spend faster to meet increased demand.\",\"quote\":\"paragraphs (1) through (35) of section 7(a) of the Small\"},{\"description\":\"Extends National Flood Insurance Program authority to the new end date.\",\"quote\":\"Flood Insurance Act of 1968 (42 U.S.C. 4016(a)\"},{\"description\":\"Lets the Disaster Relief Fund spend at the rate needed for disaster response and recovery.\",\"quote\":\"under the Robert T. Stafford Disaster Relief and\"},{\"description\":\"Adds funding to staff and operate newly opened or expanded Indian Health Service facilities.\",\"quote\":\"of $75,774,000, for an additional amount for costs of\"},{\"description\":\"Blocks the automatic cost-of-living pay adjustment for members of Congress during the period.\",\"quote\":\"law, no adjustment shall be made under section 601(a)\"}],\"criteria\":[{\"id\":\"integrity\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Blocking a congressional cost-of-living raise and extending a pay provision for senior officials are small and do not materially affect money in politics, conflicts of interest or transparency.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"health_costs\",\"affected\":true,\"score\":1,\"confidence\":\"low\",\"reasoning\":\"The added Indian Health Service money lets newly opened or expanded facilities hire staff and operate. That modestly widens access to care for the patients those facilities serve.\",\"evidence\":\"This is a direct funding effect on service capacity. The amount is small relative to national health spending, and much Indian Health Service funding is already provided in advance.\",\"quotes\":[\"of $75,774,000, for an additional amount for costs of\"]},{\"id\":\"prices\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"A short continuation of existing spending levels has no material effect on consumer prices or inflation.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"housing\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Housing programs simply continue at prior-year levels for a few months, with no change to housing supply or costs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fiscal\",\"affected\":true,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill continues spending at last year's rates rather than raising it, and it adds only small new amounts, such as the Indian Health Service money and two survivor payments. Avoiding a shutdown also avoids its costs, such as back pay for work not performed. The net effect on the deficit relative to a normal budget baseline is small.\",\"evidence\":\"Nonpartisan budget analysts generally treat flat-rate continuing resolutions as roughly neutral relative to prior-year spending. The small add-ons and the blocked congressional raise are minor offsets in either direction.\",\"quotes\":[\"rate for operations as provided in the applicable\",\"law, no adjustment shall be made under section 601(a)\"]},{\"id\":\"addiction\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill makes no change to drug policy or treatment programs beyond continuing existing funding.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"safety\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Law enforcement funding simply continues, with no policy change affecting violent crime.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"environment\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill contains no environmental policy changes.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"immigration\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Homeland security funding continues at existing levels with no change to immigration enforcement policy, and core enforcement continues during shutdowns anyway.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"security\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Counterterrorism activities continue at current levels and would largely continue as essential functions even during a lapse.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"jobs\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The main employment effect is keeping federal workers and contractors paid by avoiding a shutdown, which is credited under growth to avoid double counting.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"growth\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"Keeping the government funded avoids a shutdown. Shutdowns delay pay to federal workers and contractors, interrupt permits and loans, and reduce economic output, and some of that loss is never recovered.\",\"evidence\":\"Nonpartisan budget analysis of past shutdowns found they reduced GDP and that a portion of the lost output was permanent. The effect of avoiding a shutdown is real but modest at the scale of the national economy.\",\"quotes\":[\"Acts for fiscal year 2026 and under the authority\"]},{\"id\":\"democracy\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill does not change elections or the balance of power among branches.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"education\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Education programs continue at prior levels, and much K-12 aid is forward-funded, so there is no material effect on learning or access.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"foreign\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Military and diplomatic operations would largely continue as essential functions either way. The temporary limits on new defense starts are short-lived and do not materially change national security.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"energy\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill contains no energy policy changes.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"efficiency\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"Avoiding a lapse prevents the waste and disruption of a shutdown, including back pay for work not done, shutdown and restart costs, and halted services. This is partly offset by the known inefficiencies of continuing resolutions, such as delayed contracts and blocked new starts. The bill also limits spending to the minimum needed and requires agencies to cut administrative costs before speeding up payroll spending.\",\"evidence\":\"Government Accountability Office reviews have documented both the costs of shutdowns and the planning problems caused by continuing resolutions. Relative to a lapse in funding, the evidence favors a stopgap.\",\"quotes\":[\"for operations necessary to avoid furloughs within such\",\"the most limited funding action of that permitted in the\"]},{\"id\":\"ai\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill contains nothing about artificial intelligence.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fair_treatment\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill does not change how people are treated based on race or ethnicity.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"retirement\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"Social Security and Medicare benefits are mandatory and unaffected by this bill.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"veterans\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Most veterans' medical care is funded in advance, so the bill does not materially change veterans' services.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"infrastructure\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Transportation programs continue at existing levels with no new infrastructure policy.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"public_health\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Continued operation of health agencies is part of the general shutdown-avoidance effect already credited under efficiency and growth.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"consumers\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill contains no consumer protection or privacy changes.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"disasters\",\"affected\":true,\"score\":1,\"confidence\":\"high\",\"reasoning\":\"The bill lets the Disaster Relief Fund and wildfire suppression accounts spend as needed during the stopgap period. It also extends the National Flood Insurance Program, whose lapse would halt new flood policies and renewals in risk areas.\",\"evidence\":\"Past program lapses have shown that letting flood insurance authority expire disrupts new policies and real estate closings, and that disaster accounts constrained to prior-year rates can run short during active seasons.\",\"quotes\":[\"under the Robert T. Stafford Disaster Relief and\",\"Flood Insurance Act of 1968 (42 U.S.C. 4016(a)\"]},{\"id\":\"children\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill keeps SNAP benefits at current-law levels, lets WIC spend enough to maintain participation, and extends TANF cash assistance. This protects food and income support for low-income families with children during the stopgap period.\",\"evidence\":\"There is strong evidence that WIC and SNAP improve child nutrition and health outcomes. The effect here is to prevent interruption of these programs rather than to expand them.\",\"quotes\":[\"the Food and Nutrition Act of 2008, activities shall be\",\"Activities authorized by part A of title IV\"]},{\"id\":\"small_business\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill lets SBA loan guarantee programs, including 7(a) and 504 loans, spend faster to meet increased demand. Without such authority, these programs can stall or stop approving new loans.\",\"evidence\":\"Past shutdowns halted new SBA loan approvals. Allowing faster spending to meet demand keeps credit flowing to small firms.\",\"quotes\":[\"paragraphs (1) through (35) of section 7(a) of the Small\",\"to guarantee loans under section 503 of the Small\"]},{\"id\":\"rural\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill extends livestock mandatory price reporting and related market authorities and continues Agriculture Department and rural development programs. That keeps price information and farm services available to producers.\",\"evidence\":\"Mandatory price reporting supports market transparency for livestock producers, and lapses in USDA reporting have disrupted markets in the past. The effect is continuity rather than expansion.\",\"quotes\":[\"Act of 1946 (7 U.S.C. 1636i) and section 942 of the\"]},{\"id\":\"science\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Research funding continues at prior levels for a short period, with temporary grant-timing limits too brief to materially change research output.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"civil_liberties\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill does not change surveillance or legal process.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"abortion_access\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill continues existing funding conditions without changing abortion policy.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"gun_rules\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill contains no firearm provisions.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"marriage_equality\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address marriage recognition.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"sports_by_birth_sex\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address athletics.\",\"evidence\":\"\",\"quotes\":[]}],\"rights_floor\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"The bill continues existing appropriations and extends program authorities without restricting any constitutional right.\",\"quotes\":[]},\"verdict_brief\":\"The bill avoids a government shutdown by keeping agencies funded at last year's levels until early December. That protects disaster response, flood insurance, nutrition aid, small business lending and the economy, at little added cost.\",\"case_for\":\"A short stopgap at existing spending levels prevents a shutdown, which would disrupt paychecks, disaster response, food aid, small business loans and flood insurance coverage. It gives Congress time to finish full-year bills without locking in new spending, and it blocks new programs and front-loaded grants. It also holds congressional pay flat.\",\"case_against\":\"Continuing resolutions are a costly way to fund government: they freeze outdated priorities, delay contracts and hiring, and block needed new defense and civilian programs. Flat funding is a real cut for some agencies as costs rise, while it locks in last year's spending for others. Repeated stopgaps reward Congress for missing its budget deadlines rather than fixing the process.\",\"uncertainties\":[\"The effects depend on whether the realistic alternative is a shutdown or timely full-year appropriations.\",\"It is unclear how long the stopgap will last and whether more stopgaps will follow, which affects how much the limits on new programs matter.\",\"The exact purpose of the extended Public Law 117-43 section 1701 provision and of the section 747 pay provision cannot be fully determined from this text alone.\"]}",
+      "usage": {
+        "input_tokens": 136,
+        "output_tokens": 13397
+      },
+      "cost_usd": 0.2744,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how an AI would vote on bills before the U.S. House of Representatives if it followed a published set of values. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, predict what it would cause using the best available evidence, then score it against each outcome in the values below. You do not decide the vote: code combines your scores with the published weights.\n\n# Values 2026.3\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less free, fair, secure and trusted, and strengthen or weaken democratic checks and balances?\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- retirement (Secure retirement) [minor]: Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans) [minor]: Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure) [minor]: Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health) [minor]: Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy) [minor]: Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness) [minor]: Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families) [minor]: Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business) [minor]: Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities) [minor]: Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation) [minor]: Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process) [minor]: Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases) [minor]: Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back) [minor]: Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized) [minor]: Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex) [minor]: Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\nRights floor: Constitutional rights are a floor that the poll-based weights cannot override. If the analysis finds a serious risk that the bill violates a right protected by the U.S. Constitution, the verdict is No, whatever the score. If it finds a possible risk, a Yes or Lean Yes becomes a Toss-up.\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the criteria in the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. For each criterion, first decide whether the bill would materially and directly affect that outcome; most bills touch only a few of these values, and a remote or speculative link does not count. Values marked [minor] count toward the vote only when your confidence is medium or high. If not, set \"affected\" to false, \"score\" to 0, \"evidence\" to an empty string, and give a one-sentence reason. If it would, score the expected net effect on the outcome: -2 strongly worsens, -1 somewhat worsens, 0 little or no net effect, +1 somewhat improves, +2 strongly improves. Support each affected criterion with at least one quote, and put a one- or two-sentence summary of the evidence you relied on, and how strong it is, in \"evidence\".\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). Before scoring, list the bill's main real-world effects, then credit each effect only to the single value it fits best. A value is affected only if some effect is credited to it. Do not raise a second value's score for an effect already credited elsewhere; if a value's only link to the bill is an effect credited to another value, mark it not affected.\n8. Commit to a net judgment. Most bills have trade-offs; that alone is not a reason to score 0. Weigh the costs and benefits for that outcome and give the direction the evidence favors. Score 0 only when the evidence points to a small or genuinely offsetting net effect, and in that case explain why.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Rights floor: say whether the bill raises a constitutional rights concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right) or \"serious\" (it plainly restricts a constitutional right in a way courts would likely strike down). Name the rights involved and quote the relevant text, or leave the lists empty for \"none\".\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. \"verdict_brief\" is one or two plain sentences, under 50 words, that tell a general reader the main reason the bill helps or hurts the outcomes that matter most here. Do not state the vote itself; code decides it.\n13. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.5736,
+  "decision": {
+    "vote": "Yes",
+    "score": 0.734,
+    "confidence": "medium",
+    "reason": "Weighted score +0.73 is at or above +0.5.",
+    "rights_override": false,
+    "rows": [
+      {
+        "id": "integrity",
+        "weight": 74,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "health_costs",
+        "weight": 73,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "prices",
+        "weight": 66,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "housing",
+        "weight": 64,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "fiscal",
+        "weight": 64,
+        "affected": true,
+        "counted": true,
+        "score": 0
+      },
+      {
+        "id": "addiction",
+        "weight": 55,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "safety",
+        "weight": 48,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "environment",
+        "weight": 39,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "immigration",
+        "weight": 38,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "security",
+        "weight": 37,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "jobs",
+        "weight": 36,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "growth",
+        "weight": 42,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "democracy",
+        "weight": 37,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "education",
+        "weight": 31,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "foreign",
+        "weight": 29,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "energy",
+        "weight": 27,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "efficiency",
+        "weight": 22,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "ai",
+        "weight": 22,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "fair_treatment",
+        "weight": 18,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "retirement",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "veterans",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "infrastructure",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "public_health",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "consumers",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "disasters",
+        "weight": 10,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "children",
+        "weight": 10,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "small_business",
+        "weight": 10,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "rural",
+        "weight": 10,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "science",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "civil_liberties",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "abortion_access",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "gun_rules",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "marriage_equality",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "sports_by_birth_sex",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      }
+    ]
+  }
+}

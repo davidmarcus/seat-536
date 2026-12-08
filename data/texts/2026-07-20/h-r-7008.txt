@@ -1,0 +1,379 @@
+JULY 17, 2026 
+RULES COMMITTEE PRINT 119–38 
+TEXT OF H.R. 7008, THE STOP INSIDER TRADING 
+ACT 
+[Showing the text of H.R. 7008, as reported by the Committee 
+on House Administration with modifications, and H.R. 9368, 
+as reported by the Committee on House Administration 
+with modifications] 
+SECTION 1. SHORT TITLE. 1
+This Act may be cited as the ‘‘Stop Insider Trading 2
+Act’’. 3
+SEC. 2. RESTRICTIONS ON COVERED INVESTMENTS. 4
+(a) TABLE OF CONTENTS.—The table of contents for 5
+chapter 131 of title 5, United States Code, is amended 6
+by adding at the end the following: 7
+‘‘SUBCHAPTER IV —RESTRICTIONS ON COVERED INVESTMENTS  
+‘‘13151. Definitions. 
+‘‘13152. Restrictions on covered investments. 
+‘‘13153. Enforcement.’’. 
+(b) R ESTRICTIONS.—Chapter 131 of title 5, United 8
+States Code, is amended by adding at the end a new sub-9
+chapter: 10
+‘‘SUBCHAPTER IV—RESTRICTIONS ON 11
+COVERED INVESTMENTS 12
+‘‘§ 13151. Definitions 13
+‘‘In this subchapter: 14
+July 17, 2026 (12:58 p.m.)
+G:\CMTE\HA\19\R\RCP2_STOPINSIDERTRADING.XML
+g:\VHLD\071726\D071726.041.xml           (1083043|2)
+‘‘(1) C OVERED INDIVIDUAL .—The term ‘cov-1
+ered individual’ means any of the following: 2
+‘‘(A) A Member of Congress, as defined in 3
+section 13101. 4
+‘‘(B) A dependent child (as defined in sec-5
+tion 13101) or a spouse of a Member of Con-6
+gress. 7
+‘‘(2) COVERED INVESTMENT .— 8
+‘‘(A) I N GENERAL .—The term ‘covered in-9
+vestment’ means a security issued by a publicly 10
+traded company or any comparable economic 11
+interest acquired through synthetic means, such 12
+as the use of a derivative, including an option, 13
+warrant, or other similar means. 14
+‘‘(B) E XCLUSION.—The term ‘covered in-15
+vestment’ does not include— 16
+‘‘(i) an excepted investment fund (as 17
+described in section 13104(f)(8)); 18
+‘‘(ii) any other fund that would be an 19
+excepted investment fund but for the fact 20
+that the fund does not meet the diversifica-21
+tion requirement solely because the fund is 22
+concentrated in— 23
+‘‘(I) the United States; or 24
+July 17, 2026 (12:58 p.m.)
+G:\CMTE\HA\19\R\RCP2_STOPINSIDERTRADING.XML
+g:\VHLD\071726\D071726.041.xml           (1083043|2)
+‘‘(II) the State, territory, or Dis-1
+trict of residence of the covered indi-2
+vidual who owns the fund; 3
+‘‘(iii) an interest in a small business 4
+concern as defined under section 3 of the 5
+Small Business Act (15 U.S.C. 632); or 6
+‘‘(iv) investments held in a trust if no 7
+covered individual has any authority over a 8
+trustee of the trust, including the authority 9
+to appoint, replace, or direct the actions of 10
+such a trustee, and the trustee is not the 11
+spouse, child, parent, or sibling of a Mem-12
+ber of Congress. 13
+‘‘(3) P UBLICLY TRADED COMPANY .—The term 14
+‘publicly traded company’ means an issuer that has 15
+a class of securities registered under section 12 of 16
+the Securities Exchange Act of 1934 (15 U.S.C. 17
+78l). 18
+‘‘(4) S ECURITY.—The term ‘security’ has the 19
+meaning given the term in section 3(a) of the Secu-20
+rities Exchange Act of 1934 (15 U.S.C. 78c(a)). 21
+‘‘(5) S UPERVISING ETHICS OFFICE .—The term 22
+‘supervising ethics office’ has the meaning given the 23
+term in section 13101. 24
+July 17, 2026 (12:58 p.m.)
+G:\CMTE\HA\19\R\RCP2_STOPINSIDERTRADING.XML
+g:\VHLD\071726\D071726.041.xml           (1083043|2)
+‘‘§ 13152. Restrictions on covered investments 1
+‘‘(a) CONDUCT DURING FEDERAL SERVICE.—Except 2
+as described in subsection (c), no covered individual may 3
+purchase a covered investment. 4
+‘‘(b) ADVANCED NOTICE REQUIREMENT.— 5
+‘‘(1) I N GENERAL .—No covered individual shall 6
+sell a covered investment, unless a notice of intent 7
+to sell the covered investment is made by the Mem-8
+ber of Congress and publicly disclosed at least 7 cal-9
+endar days, and no more than 14 calendar days, 10
+prior to the sale in accordance with the requirements 11
+of this subsection. 12
+‘‘(2) C ONTENTS OF NOTICE .—The notice under 13
+paragraph (1) shall include the following: 14
+‘‘(A) The projected date of sale of a cov-15
+ered investment. 16
+‘‘(B) A description of such sale. 17
+‘‘(C) The number of shares in such sale. 18
+‘‘(3) W ITHDRAWAL.—The notice under para-19
+graph (1) shall be withdrawn by the Member of Con-20
+gress who filed it, prior to the close of the expiration 21
+of the notice, if the covered individual determines 22
+not to sell the covered investment. 23
+‘‘(4) F ILING.—A Member of Congress shall file 24
+the notice under paragraph (1) for each intended 25
+July 17, 2026 (12:58 p.m.)
+G:\CMTE\HA\19\R\RCP2_STOPINSIDERTRADING.XML
+g:\VHLD\071726\D071726.041.xml           (1083043|2)
+sale by the Member, or the spouse or dependent 1
+child of the Member, with— 2
+‘‘(A) the Clerk of the House of Represent-3
+atives, in the case of a Representative in Con-4
+gress, a Delegate to Congress, or the Resident 5
+Commissioner from Puerto Rico; or 6
+‘‘(B) the Secretary of the Senate, in the 7
+case of a Senator. 8
+‘‘(5) P UBLICATION.—The notice under para-9
+graph (1) and the withdrawal under paragraph (3) 10
+shall, upon receipt, be made publicly available on a 11
+website controlled by the Clerk of the House of Rep-12
+resentatives or the Secretary of the Senate, as appli-13
+cable. 14
+‘‘(c) EXCEPTIONS.— 15
+‘‘(1) O CCUPATIONAL EXCEPTION .—Notwith-16
+standing subsections (a) and (b), a spouse or de-17
+pendent child of a Member of Congress may trade 18
+any covered investment if such covered investment is 19
+not owned by a covered individual and if such trade 20
+is performed as a function of the primary occupation 21
+of the spouse or dependent child. 22
+‘‘(2) DIVIDEND REINVESTMENTS EXCEPTION .— 23
+The requirements of subsection (a) shall not apply 24
+to a covered individual with respect to a transaction 25
+July 17, 2026 (12:58 p.m.)
+G:\CMTE\HA\19\R\RCP2_STOPINSIDERTRADING.XML
+g:\VHLD\071726\D071726.041.xml           (1083043|2)
+for the purpose of reinvesting dividends received 1
+from a covered investment into the same covered in-2
+vestment automatically or without delay. 3
+‘‘§ 13153. Enforcement 4
+‘‘(a) IN GENERAL.—Any covered individual who vio-5
+lates the restrictions in section 13152 with respect to a 6
+covered investment, shall, at the direction of the super-7
+vising ethics office— 8
+‘‘(1) incur a fee, as calculated in subsection (b), 9
+to be paid by the Member of Congress who— 10
+‘‘(A) caused the violation; or 11
+‘‘(B) is the spouse or parent of a covered 12
+individual who caused the violation; and 13
+‘‘(2) in the case of a purchase of a covered in-14
+vestment, be required to sell a covered investment 15
+purchased in violation of section 13152(a). 16
+‘‘(b) C ALCULATION OF FEES.—The fee required 17
+under subsection (a) shall be equal to the sum of— 18
+‘‘(1) $2,000 or ten percent of the value of the 19
+transaction in the covered investment which violates 20
+section 13152, whichever is greater; and 21
+‘‘(2) the net gain realized, if any, from the cov-22
+ered investment during the period beginning on the 23
+most recent date on which the individual became a 24
+covered individual and ending on the date of disposi-25
+July 17, 2026 (12:58 p.m.)
+G:\CMTE\HA\19\R\RCP2_STOPINSIDERTRADING.XML
+g:\VHLD\071726\D071726.041.xml           (1083043|2)
+tion of the covered investment, as determined by the 1
+supervising ethics office. 2
+‘‘(c) P AYMENT RESTRICTIONS.—A Member of Con-3
+gress may not pay any of the fees under this section by 4
+using amounts from the following sources: 5
+‘‘(1) The Members’ Representational Allowance. 6
+‘‘(2) The Senators’ Official Personnel and Of-7
+fice Expense Account. 8
+‘‘(3) Any contribution (as defined in section 9
+301(8) of the Federal Election Campaign Act of 10
+1971 (52 U.S.C. 30101(8))) accepted as a can-11
+didate, and any other donation received as support 12
+for activities of the individual as a holder of Federal 13
+office. 14
+‘‘(d) MISCELLANEOUS RECEIPTS.—Any amounts col-15
+lected in fees authorized by this section shall be deposited 16
+in the general fund of the Treasury as miscellaneous re-17
+ceipts in accordance with section 3302(b) of title 31. 18
+‘‘(e) R EFERRAL.—The supervising ethics office has 19
+the authority to refer a former Member of Congress to 20
+the Department of Justice and section 13106 shall be ap-21
+plied in the same manner and to the same extent as a 22
+violation under such section if such former Member re-23
+signs or retires before paying the fee under this section. 24
+July 17, 2026 (12:58 p.m.)
+G:\CMTE\HA\19\R\RCP2_STOPINSIDERTRADING.XML
+g:\VHLD\071726\D071726.041.xml           (1083043|2)
+‘‘(f) INTERPRETATIVE GUIDANCE.—Each supervising 1
+ethics office may issue interpretative guidance on this sub-2
+chapter and in issuing such guidance, may consider miti-3
+gating or aggravating circumstances.’’. 4
+(c) EFFECTIVE DATE.—This section and the amend-5
+ments made by this section shall take effect on the date 6
+that is 180 days after the date of enactment of this Act. 7
+SEC. 3. REQUIRING VOTERS TO PROVIDE PHOTO IDENTI-8
+FICATION. 9
+(a) REQUIREMENT TO PROVIDE PHOTO IDENTIFICA-10
+TION AS CONDITION OF CASTING BALLOT.— 11
+(1) I N GENERAL .—Title III of the Help Amer-12
+ica Vote Act of 2002 (52 U.S.C. 21081 et seq.) is 13
+amended by inserting after section 303 the following 14
+new section: 15
+‘‘SEC. 303A. PHOTO IDENTIFICATION REQUIREMENTS. 16
+‘‘(a) P ROVISION OF IDENTIFICATION REQUIRED AS  17
+CONDITION OF CASTING BALLOT.— 18
+‘‘(1) INDIVIDUALS VOTING IN PERSON .— 19
+‘‘(A) R EQUIREMENT TO PROVIDE IDENTI -20
+FICATION.—Notwithstanding any other provi-21
+sion of law and except as provided in subpara-22
+graph (B), the appropriate State or local elec-23
+tion official may not provide a ballot for an 24
+election for Federal office to an individual who 25
+July 17, 2026 (12:58 p.m.)
+G:\CMTE\HA\19\R\RCP2_STOPINSIDERTRADING.XML
+g:\VHLD\071726\D071726.041.xml           (1083043|2)
+desires to vote in person unless the individual 1
+presents to the official a valid physical photo 2
+identification. 3
+‘‘(B) A VAILABILITY OF PROVISIONAL BAL -4
+LOT.— 5
+‘‘(i) I N GENERAL .—If an individual 6
+does not present the identification required 7
+under subparagraph (A), the individual 8
+shall be permitted to cast a provisional bal-9
+lot with respect to the election under sec-10
+tion 302(a), except that the appropriate 11
+State or local election official may not 12
+make a determination under section 13
+302(a)(4) that the individual is eligible 14
+under State law to vote in the election un-15
+less, not later than 3 days after casting the 16
+provisional ballot, the individual presents 17
+to the official— 18
+‘‘(I) the identification required 19
+under subparagraph (A); or 20
+‘‘(II) an affidavit developed and 21
+made available to the individual by 22
+the State attesting that the individual 23
+does not possess the identification re-24
+quired under subparagraph (A) be-25
+July 17, 2026 (12:58 p.m.)
+G:\CMTE\HA\19\R\RCP2_STOPINSIDERTRADING.XML
+g:\VHLD\071726\D071726.041.xml           (1083043|2)
+cause the individual has a religious 1
+objection to being photographed. 2
+‘‘(ii) N O EFFECT ON OTHER PROVI -3
+SIONAL BALLOTING RULES .—Nothing in 4
+clause (i) may be construed to apply to the 5
+casting of a provisional ballot pursuant to 6
+section 302(a) or any State law for reasons 7
+other than the failure to present the identi-8
+fication required under subparagraph (A). 9
+‘‘(2) I NDIVIDUALS VOTING OTHER THAN IN  10
+PERSON.— 11
+‘‘(A) I N GENERAL .—Notwithstanding any 12
+other provision of law and except as provided in 13
+subparagraph (B), the appropriate State or 14
+local election official may not accept any ballot 15
+for an election for Federal office provided by an 16
+individual who votes other than in person unless 17
+the individual— 18
+‘‘(i) submits with the ballot a copy of 19
+a valid photo identification; 20
+‘‘(ii) submits with the ballot the last 21
+four digits of the individual’s Social Secu-22
+rity number and an affidavit developed and 23
+made available to the individual by the 24
+State attesting that the individual is un-25
+July 17, 2026 (12:58 p.m.)
+G:\CMTE\HA\19\R\RCP2_STOPINSIDERTRADING.XML
+g:\VHLD\071726\D071726.041.xml           (1083043|2)
+able to obtain a copy of a valid photo iden-1
+tification after making reasonable efforts 2
+to obtain such a copy; or 3
+‘‘(iii) includes a notarization by a no-4
+tary public attesting that the individual 5
+has personally marked the ballot. 6
+‘‘(B) E XCEPTIONS.—Subparagraph (A) 7
+does not apply with respect to a ballot provided 8
+by— 9
+‘‘(i) an absent uniformed services 10
+voter, as defined in section 107(1) of the 11
+Uniformed and Overseas Citizens Absentee 12
+Voting Act (52 U.S.C. 20310(1)); or 13
+‘‘(ii) an individual provided the right 14
+to vote otherwise than in person under sec-15
+tion 3(b)(2)(B)(ii) of the Voting Accessi-16
+bility for the Elderly and Handicapped Act 17
+(52 U.S.C. 20102(b)(2)(B)(ii)). 18
+‘‘(b) PROVIDING PUBLIC ACCESS TO DIGITAL IMAG-19
+ING DEVICES.—With respect to each State, the appro-20
+priate State or local government official of the State shall 21
+ensure, to the extent practicable, public access to a digital 22
+imaging device, which shall include a printer, copier, 23
+image scanner, or multifunction machine, at State and 24
+local government buildings in the State, including courts, 25
+July 17, 2026 (12:58 p.m.)
+G:\CMTE\HA\19\R\RCP2_STOPINSIDERTRADING.XML
+g:\VHLD\071726\D071726.041.xml           (1083043|2)
+libraries, and police stations, for the purpose of allowing 1
+individuals to use such a device at no cost to the individual 2
+to make a copy of a valid photo identification. 3
+‘‘(c) N OTIFICATION OF IDENTIFICATION REQUIRE-4
+MENT TO APPLICANTS FOR VOTER REGISTRATION.— 5
+‘‘(1) I N GENERAL .—Each State shall ensure 6
+that, at the time an individual applies to register to 7
+vote in elections for Federal office in the State, the 8
+appropriate State or local election official notifies 9
+the individual of the photo identification require-10
+ments of this section. 11
+‘‘(2) S PECIAL RULE FOR INDIVIDUALS APPLY -12
+ING TO REGISTER TO VOTE ONLINE .—Each State 13
+shall ensure that, in the case of an individual who 14
+applies to register to vote in elections for Federal of-15
+fice in the State online, the online voter registration 16
+system notifies the individual of the photo identifica-17
+tion requirements of this section before the indi-18
+vidual completes the online registration process. 19
+‘‘(d) VALID PHOTO IDENTIFICATION DEFINED.—For 20
+purposes of this section, a ‘valid photo identification’ 21
+means, with respect to an individual who seeks to vote in 22
+an election for Federal office, any of the following: 23
+July 17, 2026 (12:58 p.m.)
+G:\CMTE\HA\19\R\RCP2_STOPINSIDERTRADING.XML
+g:\VHLD\071726\D071726.041.xml           (1083043|2)
+‘‘(1) A valid State-issued motor vehicle driver’s 1
+license that includes a photo of the individual and an 2
+expiration date. 3
+‘‘(2) A valid State-issued identification card 4
+that includes a photo of the individual and an expi-5
+ration date issued by a State motor vehicle author-6
+ity. 7
+‘‘(3) A valid United States passport for the in-8
+dividual. 9
+‘‘(4) A valid photo identification card for the in-10
+dividual issued by the Department of Defense or the 11
+Department of Veterans Affairs. 12
+‘‘(5) A valid identification document issued by 13
+a Tribal government that includes a photo of the in-14
+dividual and an expiration date.’’. 15
+(2) C LERICAL AMENDMENT .—The table of con-16
+tents of such Act is amended by inserting after the 17
+item relating to section 303 the following new item: 18
+‘‘Sec. 303A. Photo identification requirements.’’. 
+(b) C ONFORMING AMENDMENT RELATING TO VOL-19
+UNTARY GUIDANCE BY ELECTION ASSISTANCE COMMIS-20
+SION.—Section 311(b) of such Act (52 U.S.C. 21101(b)) 21
+is amended— 22
+(1) by striking ‘‘and’’ at the end of paragraph 23
+(2); 24
+July 17, 2026 (12:58 p.m.)
+G:\CMTE\HA\19\R\RCP2_STOPINSIDERTRADING.XML
+g:\VHLD\071726\D071726.041.xml           (1083043|2)
+(2) by striking the period at the end of para-1
+graph (3) and inserting ‘‘; and’’; and 2
+(3) by adding at the end the following new 3
+paragraph: 4
+‘‘(4) in the case of the recommendations with 5
+respect to section 303A, the date that is 90 days 6
+after the date of the enactment of this paragraph.’’. 7
+(c) C ONFORMING AMENDMENT RELATING TO EN-8
+FORCEMENT.—Section 401 of such Act (52 U.S.C. 21111) 9
+is amended by striking ‘‘sections 301, 302, 303, and 304’’ 10
+and inserting ‘‘subtitle A of title III’’. 11
+(d) EFFECTIVE DATE.—This section and the amend-12
+ments made by this section shall take effect on the date 13
+that is 90 days after the date of the enactment of this 14
+Act. 15
+◊ 
+July 17, 2026 (12:58 p.m.)
+G:\CMTE\HA\19\R\RCP2_STOPINSIDERTRADING.XML
+g:\VHLD\071726\D071726.041.xml           (1083043|2)

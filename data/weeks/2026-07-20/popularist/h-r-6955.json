@@ -1,0 +1,686 @@
+{
+  "legis_num": "H.R. 6955",
+  "title": "Main Street Capital Access Act",
+  "category": "Items that may be considered pursuant to a rule",
+  "week_of": "2026-07-20",
+  "slug": "h-r-6955",
+  "identity": "popularist",
+  "values_version": "2026.3",
+  "prompt_sha256": "42b70cfe455c3ddd59f880617dab087800fb3ef43bd405fa261f457e3d50751b",
+  "source_url": "https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/rcp_h6955_xml.pdf",
+  "text_sha256": "dffbcb3c843a369fd762f35dbb0f2755670ded746c62680a63ed7dc5cfdc0ee4",
+  "text_chars": 201731,
+  "analyzed_at": "2026-12-08T12:07:23+00:00",
+  "preliminary": true,
+  "status": "published",
+  "analysis": {
+    "summary": "This large banking bill loosens many rules and supervisory practices for small and mid-size banks and credit unions. It also automatically raises the asset thresholds that trigger stricter rules for larger banks, and it creates an independent board that can overturn examiners' findings. It removes competition review for most bank mergers that produce banks under $10 billion and sets 120-day deadlines after which merger applications are approved by default. It lets banks facing enforcement choose federal court instead of an agency hearing, tightens when big banks can buy failed banks, and adds new reports and reviews.",
+    "key_provisions": [
+      {
+        "description": "Raises the asset threshold of the Fed's small bank holding company policy statement to $6 billion.",
+        "quote": "Reserve System shall revise appendix C to part 225 of title"
+      },
+      {
+        "description": "Indexes the asset thresholds for enhanced prudential standards and other large-bank rules to GDP or inflation, rounding up to the next $50 billion for thresholds of $100 billion or more.",
+        "quote": "the amount shall be rounded up to the nearest"
+      },
+      {
+        "description": "Directs that CAMELS bank ratings be rebuilt around objective, reviewable criteria, citing concern over examiner subjectivity.",
+        "quote": "on examiner judgment, which can lead to subjective"
+      },
+      {
+        "description": "Creates a Board of Independent Examination Review whose de novo decisions on supervisory findings bind the agencies.",
+        "quote": "reviewed under this subsection shall be de novo, and"
+      },
+      {
+        "description": "Allows banks and affiliated individuals facing enforcement actions to elect a hearing in federal district court instead of before the agency.",
+        "quote": "court and be governed by the Federal Rules of Civil"
+      },
+      {
+        "description": "Creates binding private letter rulings for banks that are kept confidential and exempt from public records requests.",
+        "quote": "exempt from disclosure under section 552(b) of title"
+      },
+      {
+        "description": "Gives well-rated institutions with up to $6 billion in assets alternating limited-scope examinations.",
+        "quote": "a well managed and well capitalized insured credit"
+      },
+      {
+        "description": "Requires agencies to drop reputational risk from supervision if their own study finds this would not threaten safety and soundness.",
+        "quote": "or enforcement activities related to the reputational risk"
+      },
+      {
+        "description": "Requires agencies to stop considering competitive effects for mergers that produce institutions under $10 billion, unless only one bank would remain in a metro area.",
+        "quote": "statistical area, then the responsible agency shall not"
+      },
+      {
+        "description": "Requires regulators to decide holding company and bank merger applications within 120 days, or the applications are deemed approved.",
+        "quote": "section not later than 120 days after the date"
+      },
+      {
+        "description": "Lets the FDIC choose a costlier resolution of a failed bank to avoid a sale to the largest global banks, with the buyer paying an assessment to make up the difference.",
+        "quote": "person agrees to pay an assessment to the"
+      },
+      {
+        "description": "Requires guidance from financial agencies to state that it is not binding.",
+        "quote": "have the force and effect of law and therefore does not"
+      },
+      {
+        "description": "Cuts the Federal Reserve surplus account cap by $425 million starting in 2036, which acts as a budget offset.",
+        "quote": "under section 7(a)(3)(A) of the Federal Reserve Act (12"
+      }
+    ],
+    "criteria": [
+      {
+        "id": "integrity",
+        "affected": true,
+        "score": 0,
+        "confidence": "low",
+        "reasoning": "The bill adds public reporting on charter applications, merger-review audits by inspectors general, and disclosure of concentration waivers. It also creates confidential, binding rulings exempt from public records law, and an appeals board partly drawn from industry whose proceedings are confidential. The transparency gains and the reduced public visibility roughly offset.",
+        "evidence": "There is no direct empirical research on this mix of provisions. The judgment rests on general principles that disclosure improves accountability, while confidential binding agency-industry rulings reduce it.",
+        "quotes": [
+          "The Comptroller of the Currency shall publish an annual",
+          "exempt from disclosure under section 552(b) of title"
+        ]
+      },
+      {
+        "id": "health_costs",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address health care or insurance.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "prices",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Any effect on consumer prices or inflation would be remote.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "housing",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Housing finance effects, such as threshold indexing and merchant banking holding periods, are too indirect to materially change home prices or rents.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "fiscal",
+        "affected": true,
+        "score": 0,
+        "confidence": "low",
+        "reasoning": "The least-cost exception and weaker supervision could raise Deposit Insurance Fund losses, which count in the federal budget. Required buyer assessments and the reduced Federal Reserve surplus cap, which shifts funds to the Treasury, appear designed to offset this. The net budget effect looks small.",
+        "evidence": "Budget scorekeepers typically count reductions to the Federal Reserve surplus cap as receipts. The size of added deposit insurance costs is uncertain, and no cost estimate is in the text.",
+        "quotes": [
+          "under section 7(a)(3)(A) of the Federal Reserve Act (12",
+          "person agrees to pay an assessment to the"
+        ]
+      },
+      {
+        "id": "addiction",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address drug addiction.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "safety",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address violent crime.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "environment",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no material environmental effect.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "immigration",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address immigration.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "security",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Anti-money-laundering consideration in CAMELS ratings and the terrorism carve-out from the reputational risk changes largely preserve the status quo, with no material effect on terrorism risk.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "jobs",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "Any employment effect would be indirect and is captured under growth.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "growth",
+        "affected": true,
+        "score": -1,
+        "confidence": "low",
+        "reasoning": "Lighter rules may modestly expand bank lending. But automatically raising large-bank thresholds, with aggressive round-up rules (likely moving $100 billion and $250 billion thresholds up by $50 billion at the first adjustment), weakens oversight of mid-size and regional banks. Narrowing examiner judgment and allowing binding de novo appeals of supervisory findings add to the risk. These raise the chance of bank failures and financial instability, which harm growth.",
+        "evidence": "Official post-mortems of the 2023 regional bank failures by the Fed and GAO pointed to supervisory weaknesses and lighter rules for mid-size banks as contributing factors. Evidence that regulatory relief meaningfully boosts lending is limited. Overall the evidence is moderate but contested.",
+        "quotes": [
+          "the ratio, if greater than 1, of the annual value of",
+          "the amount shall be rounded up to the nearest",
+          "reviewed under this subsection shall be de novo, and"
+        ]
+      },
+      {
+        "id": "democracy",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not affect elections or constitutional checks and balances in a material way.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "education",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address education.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "foreign",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no material foreign policy effect.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "energy",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address energy.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "efficiency",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "The bill cuts duplicative exams and reporting for small institutions and adds exam timeliness rules. It sets firm deadlines on applications and requires periodic reviews of cumulative regulatory burden. These likely reduce red tape relative to cost, though the bill also creates a new review office and many new reports.",
+        "evidence": "GAO and agency regulatory burden reviews have documented compliance costs that weigh disproportionately on small banks. The administrative savings from streamlining are plausible but not precisely quantified.",
+        "quotes": [
+          "at a time that is convenient for the institution;",
+          "agency shall conduct an internal review of the",
+          "section not later than 120 days after the date"
+        ]
+      },
+      {
+        "id": "ai",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address artificial intelligence.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "fair_treatment",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill's fair-access language concerns political ideology, not race or ethnicity.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "retirement",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not affect retirement programs.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "veterans",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address veterans.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "infrastructure",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill only studies merchant banking investment in infrastructure, so it has no direct infrastructure effect.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "public_health",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address public health.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "consumers",
+        "affected": true,
+        "score": -1,
+        "confidence": "medium",
+        "reasoning": "The bill requires all financial regulators, including the consumer financial protection agency, to tailor rules to limit burden on institutions. It indexes upward the thresholds that exempt smaller lenders from mortgage disclosure and other consumer rules, and it puts consumer compliance exams on an alternating limited-scope schedule. It also declares agency guidance non-binding. Together these modestly weaken consumer financial protection oversight.",
+        "evidence": "The direction follows from the text, since higher exemption thresholds and lighter exams reduce oversight. Research linking exam intensity to compliance supports a modest negative effect, though the magnitude is uncertain.",
+        "quotes": [
+          "to a class or type of institution in a manner",
+          "have the force and effect of law and therefore does not",
+          "a well managed and well capitalized insured credit"
+        ]
+      },
+      {
+        "id": "disasters",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address disaster readiness.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "children",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address children or families.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "small_business",
+        "affected": true,
+        "score": 1,
+        "confidence": "low",
+        "reasoning": "The bill makes a new-bank formation program permanent unless regulators find harm, and it extends and expands CDFI bond guarantees. Both modestly support lending to small businesses, since new and community banks lend heavily to them.",
+        "evidence": "Studies generally find de novo and community banks provide a disproportionate share of small business loans. The size of the effect from these specific changes is uncertain.",
+        "quotes": [
+          "had a significant adverse effect on the safety",
+          "$25,000,000, but the total of all such guarantees in"
+        ]
+      },
+      {
+        "id": "rural",
+        "affected": true,
+        "score": -1,
+        "confidence": "low",
+        "reasoning": "Dropping competition review for mergers that produce banks under $10 billion, as long as one other bank remains, allows consolidation down to two banks in small markets. These are mostly rural places where few banks compete.",
+        "evidence": "Banking research generally links higher local market concentration to lower deposit rates and higher small-loan rates, though mergers of small banks can also bring efficiencies. The evidence is mixed and the effect is uncertain.",
+        "quotes": [
+          "with less than $10,000,000,000 in assets and would",
+          "statistical area, then the responsible agency shall not"
+        ]
+      },
+      {
+        "id": "science",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bank-fintech provisions are studies only, so there is no material effect on research or innovation.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "civil_liberties",
+        "affected": true,
+        "score": 1,
+        "confidence": "medium",
+        "reasoning": "Banks and individuals tied to them who face enforcement or civil penalties may choose a federal court trial under the federal rules of procedure and evidence instead of an agency hearing. They also gain a right to independent review of examination findings. Both strengthen fair legal process for those targeted by government action.",
+        "evidence": "Legal scholarship and recent Supreme Court decisions on agency adjudication of civil penalties support the view that access to an Article III court strengthens procedural protections.",
+        "quotes": [
+          "court and be governed by the Federal Rules of Civil",
+          "a request within 20 days after the issuance of"
+        ]
+      },
+      {
+        "id": "abortion_access",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address abortion.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "gun_rules",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address gun rules.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "marriage_equality",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address marriage.",
+        "evidence": "",
+        "quotes": []
+      },
+      {
+        "id": "sports_by_birth_sex",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address athletics.",
+        "evidence": "",
+        "quotes": []
+      }
+    ],
+    "rights_floor": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "The bill mainly changes bank regulation and adds procedural protections, such as a federal court option, for regulated parties. Nothing in the text plausibly restricts a constitutional right.",
+      "quotes": []
+    },
+    "verdict_brief": "The bill cuts red tape for small banks and gives regulated parties stronger due process. But it weakens oversight of mid-size and regional banks, competition review of bank mergers, and consumer protection, raising financial stability risks of the kind seen in 2023.",
+    "case_for": "Small banks and credit unions carry compliance costs out of proportion to their size, and this bill trims duplicative exams, reporting and opaque examiner judgments while keeping regulators' power to act on real safety problems. Firm deadlines, an independent appeals process and a federal court option make supervision more predictable and fair. Limits on big-bank purchases of failed banks and support for new bank formation could slow consolidation into the largest institutions.",
+    "case_against": "Automatically raising large-bank thresholds, with generous rounding, and curbing examiner discretion would weaken the oversight whose shortcomings preceded the 2023 regional bank failures. Dropping competition review for most mergers and deeming applications approved by default risks concentrated local markets with worse terms for customers. Confidential binding rulings and an appeals board that can overrule examiners invite regulatory capture, and the budget offset is a timing gimmick.",
+    "uncertainties": [
+      "The contents of the referenced new-bank pilot program in the ROAD to Housing Act are not in this text, so its effect is uncertain.",
+      "The real impact of indexing thresholds depends on which indicator the Fed picks and on growth rates, though the round-up rules make early jumps likely.",
+      "How often banks would use the new appeals board and the district court option, and how that would change enforcement, is unknown.",
+      "Whether the merger competition exemption mainly enables efficient small-bank combinations or harmful local concentration is not settled by research.",
+      "Added deposit insurance costs from the least-cost exception depend on rules the FDIC has yet to write."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"This large banking bill loosens many rules and supervisory practices for small and mid-size banks and credit unions. It also automatically raises the asset thresholds that trigger stricter rules for larger banks, and it creates an independent board that can overturn examiners' findings. It removes competition review for most bank mergers that produce banks under $10 billion and sets 120-day deadlines after which merger applications are approved by default. It lets banks facing enforcement choose federal court instead of an agency hearing, tightens when big banks can buy failed banks, and adds new reports and reviews.\",\"key_provisions\":[{\"description\":\"Raises the asset threshold of the Fed's small bank holding company policy statement to $6 billion.\",\"quote\":\"Reserve System shall revise appendix C to part 225 of title\"},{\"description\":\"Indexes the asset thresholds for enhanced prudential standards and other large-bank rules to GDP or inflation, rounding up to the next $50 billion for thresholds of $100 billion or more.\",\"quote\":\"the amount shall be rounded up to the nearest\"},{\"description\":\"Directs that CAMELS bank ratings be rebuilt around objective, reviewable criteria, citing concern over examiner subjectivity.\",\"quote\":\"on examiner judgment, which can lead to subjective\"},{\"description\":\"Creates a Board of Independent Examination Review whose de novo decisions on supervisory findings bind the agencies.\",\"quote\":\"reviewed under this subsection shall be de novo, and\"},{\"description\":\"Allows banks and affiliated individuals facing enforcement actions to elect a hearing in federal district court instead of before the agency.\",\"quote\":\"court and be governed by the Federal Rules of Civil\"},{\"description\":\"Creates binding private letter rulings for banks that are kept confidential and exempt from public records requests.\",\"quote\":\"exempt from disclosure under section 552(b) of title\"},{\"description\":\"Gives well-rated institutions with up to $6 billion in assets alternating limited-scope examinations.\",\"quote\":\"a well managed and well capitalized insured credit\"},{\"description\":\"Requires agencies to drop reputational risk from supervision if their own study finds this would not threaten safety and soundness.\",\"quote\":\"or enforcement activities related to the reputational risk\"},{\"description\":\"Requires agencies to stop considering competitive effects for mergers that produce institutions under $10 billion, unless only one bank would remain in a metro area.\",\"quote\":\"statistical area, then the responsible agency shall not\"},{\"description\":\"Requires regulators to decide holding company and bank merger applications within 120 days, or the applications are deemed approved.\",\"quote\":\"section not later than 120 days after the date\"},{\"description\":\"Lets the FDIC choose a costlier resolution of a failed bank to avoid a sale to the largest global banks, with the buyer paying an assessment to make up the difference.\",\"quote\":\"person agrees to pay an assessment to the\"},{\"description\":\"Requires guidance from financial agencies to state that it is not binding.\",\"quote\":\"have the force and effect of law and therefore does not\"},{\"description\":\"Cuts the Federal Reserve surplus account cap by $425 million starting in 2036, which acts as a budget offset.\",\"quote\":\"under section 7(a)(3)(A) of the Federal Reserve Act (12\"}],\"criteria\":[{\"id\":\"integrity\",\"affected\":true,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill adds public reporting on charter applications, merger-review audits by inspectors general, and disclosure of concentration waivers. It also creates confidential, binding rulings exempt from public records law, and an appeals board partly drawn from industry whose proceedings are confidential. The transparency gains and the reduced public visibility roughly offset.\",\"evidence\":\"There is no direct empirical research on this mix of provisions. The judgment rests on general principles that disclosure improves accountability, while confidential binding agency-industry rulings reduce it.\",\"quotes\":[\"The Comptroller of the Currency shall publish an annual\",\"exempt from disclosure under section 552(b) of title\"]},{\"id\":\"health_costs\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address health care or insurance.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"prices\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Any effect on consumer prices or inflation would be remote.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"housing\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Housing finance effects, such as threshold indexing and merchant banking holding periods, are too indirect to materially change home prices or rents.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fiscal\",\"affected\":true,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The least-cost exception and weaker supervision could raise Deposit Insurance Fund losses, which count in the federal budget. Required buyer assessments and the reduced Federal Reserve surplus cap, which shifts funds to the Treasury, appear designed to offset this. The net budget effect looks small.\",\"evidence\":\"Budget scorekeepers typically count reductions to the Federal Reserve surplus cap as receipts. The size of added deposit insurance costs is uncertain, and no cost estimate is in the text.\",\"quotes\":[\"under section 7(a)(3)(A) of the Federal Reserve Act (12\",\"person agrees to pay an assessment to the\"]},{\"id\":\"addiction\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address drug addiction.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"safety\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address violent crime.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"environment\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no material environmental effect.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"immigration\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address immigration.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"security\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Anti-money-laundering consideration in CAMELS ratings and the terrorism carve-out from the reputational risk changes largely preserve the status quo, with no material effect on terrorism risk.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"jobs\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Any employment effect would be indirect and is captured under growth.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"growth\",\"affected\":true,\"score\":-1,\"confidence\":\"low\",\"reasoning\":\"Lighter rules may modestly expand bank lending. But automatically raising large-bank thresholds, with aggressive round-up rules (likely moving $100 billion and $250 billion thresholds up by $50 billion at the first adjustment), weakens oversight of mid-size and regional banks. Narrowing examiner judgment and allowing binding de novo appeals of supervisory findings add to the risk. These raise the chance of bank failures and financial instability, which harm growth.\",\"evidence\":\"Official post-mortems of the 2023 regional bank failures by the Fed and GAO pointed to supervisory weaknesses and lighter rules for mid-size banks as contributing factors. Evidence that regulatory relief meaningfully boosts lending is limited. Overall the evidence is moderate but contested.\",\"quotes\":[\"the ratio, if greater than 1, of the annual value of\",\"the amount shall be rounded up to the nearest\",\"reviewed under this subsection shall be de novo, and\"]},{\"id\":\"democracy\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect elections or constitutional checks and balances in a material way.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"education\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address education.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"foreign\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no material foreign policy effect.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"energy\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address energy.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"efficiency\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill cuts duplicative exams and reporting for small institutions and adds exam timeliness rules. It sets firm deadlines on applications and requires periodic reviews of cumulative regulatory burden. These likely reduce red tape relative to cost, though the bill also creates a new review office and many new reports.\",\"evidence\":\"GAO and agency regulatory burden reviews have documented compliance costs that weigh disproportionately on small banks. The administrative savings from streamlining are plausible but not precisely quantified.\",\"quotes\":[\"at a time that is convenient for the institution;\",\"agency shall conduct an internal review of the\",\"section not later than 120 days after the date\"]},{\"id\":\"ai\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address artificial intelligence.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fair_treatment\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill's fair-access language concerns political ideology, not race or ethnicity.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"retirement\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect retirement programs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"veterans\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address veterans.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"infrastructure\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill only studies merchant banking investment in infrastructure, so it has no direct infrastructure effect.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"public_health\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address public health.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"consumers\",\"affected\":true,\"score\":-1,\"confidence\":\"medium\",\"reasoning\":\"The bill requires all financial regulators, including the consumer financial protection agency, to tailor rules to limit burden on institutions. It indexes upward the thresholds that exempt smaller lenders from mortgage disclosure and other consumer rules, and it puts consumer compliance exams on an alternating limited-scope schedule. It also declares agency guidance non-binding. Together these modestly weaken consumer financial protection oversight.\",\"evidence\":\"The direction follows from the text, since higher exemption thresholds and lighter exams reduce oversight. Research linking exam intensity to compliance supports a modest negative effect, though the magnitude is uncertain.\",\"quotes\":[\"to a class or type of institution in a manner\",\"have the force and effect of law and therefore does not\",\"a well managed and well capitalized insured credit\"]},{\"id\":\"disasters\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address disaster readiness.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"children\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address children or families.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"small_business\",\"affected\":true,\"score\":1,\"confidence\":\"low\",\"reasoning\":\"The bill makes a new-bank formation program permanent unless regulators find harm, and it extends and expands CDFI bond guarantees. Both modestly support lending to small businesses, since new and community banks lend heavily to them.\",\"evidence\":\"Studies generally find de novo and community banks provide a disproportionate share of small business loans. The size of the effect from these specific changes is uncertain.\",\"quotes\":[\"had a significant adverse effect on the safety\",\"$25,000,000, but the total of all such guarantees in\"]},{\"id\":\"rural\",\"affected\":true,\"score\":-1,\"confidence\":\"low\",\"reasoning\":\"Dropping competition review for mergers that produce banks under $10 billion, as long as one other bank remains, allows consolidation down to two banks in small markets. These are mostly rural places where few banks compete.\",\"evidence\":\"Banking research generally links higher local market concentration to lower deposit rates and higher small-loan rates, though mergers of small banks can also bring efficiencies. The evidence is mixed and the effect is uncertain.\",\"quotes\":[\"with less than $10,000,000,000 in assets and would\",\"statistical area, then the responsible agency shall not\"]},{\"id\":\"science\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bank-fintech provisions are studies only, so there is no material effect on research or innovation.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"civil_liberties\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"Banks and individuals tied to them who face enforcement or civil penalties may choose a federal court trial under the federal rules of procedure and evidence instead of an agency hearing. They also gain a right to independent review of examination findings. Both strengthen fair legal process for those targeted by government action.\",\"evidence\":\"Legal scholarship and recent Supreme Court decisions on agency adjudication of civil penalties support the view that access to an Article III court strengthens procedural protections.\",\"quotes\":[\"court and be governed by the Federal Rules of Civil\",\"a request within 20 days after the issuance of\"]},{\"id\":\"abortion_access\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address abortion.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"gun_rules\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address gun rules.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"marriage_equality\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address marriage.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"sports_by_birth_sex\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address athletics.\",\"evidence\":\"\",\"quotes\":[]}],\"rights_floor\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"The bill mainly changes bank regulation and adds procedural protections, such as a federal court option, for regulated parties. Nothing in the text plausibly restricts a constitutional right.\",\"quotes\":[]},\"verdict_brief\":\"The bill cuts red tape for small banks and gives regulated parties stronger due process. But it weakens oversight of mid-size and regional banks, competition review of bank mergers, and consumer protection, raising financial stability risks of the kind seen in 2023.\",\"case_for\":\"Small banks and credit unions carry compliance costs out of proportion to their size, and this bill trims duplicative exams, reporting and opaque examiner judgments while keeping regulators' power to act on real safety problems. Firm deadlines, an independent appeals process and a federal court option make supervision more predictable and fair. Limits on big-bank purchases of failed banks and support for new bank formation could slow consolidation into the largest institutions.\",\"case_against\":\"Automatically raising large-bank thresholds, with generous rounding, and curbing examiner discretion would weaken the oversight whose shortcomings preceded the 2023 regional bank failures. Dropping competition review for most mergers and deeming applications approved by default risks concentrated local markets with worse terms for customers. Confidential binding rulings and an appeals board that can overrule examiners invite regulatory capture, and the budget offset is a timing gimmick.\",\"uncertainties\":[\"The contents of the referenced new-bank pilot program in the ROAD to Housing Act are not in this text, so its effect is uncertain.\",\"The real impact of indexing thresholds depends on which indicator the Fed picks and on growth rates, though the round-up rules make early jumps likely.\",\"How often banks would use the new appeals board and the district court option, and how that would change enforcement, is unknown.\",\"Whether the merger competition exemption mainly enables efficient small-bank combinations or harmful local concentration is not settled by research.\",\"Added deposit insurance costs from the least-cost exception depend on rules the FDIC has yet to write.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 21796
+      },
+      "cost_usd": 0.9414,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how an AI would vote on bills before the U.S. House of Representatives if it followed a published set of values. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, predict what it would cause using the best available evidence, then score it against each outcome in the values below. You do not decide the vote: code combines your scores with the published weights.\n\n# Values 2026.3\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less free, fair, secure and trusted, and strengthen or weaken democratic checks and balances?\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- retirement (Secure retirement) [minor]: Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans) [minor]: Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure) [minor]: Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health) [minor]: Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy) [minor]: Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness) [minor]: Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families) [minor]: Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business) [minor]: Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities) [minor]: Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation) [minor]: Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process) [minor]: Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases) [minor]: Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back) [minor]: Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized) [minor]: Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex) [minor]: Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\nRights floor: Constitutional rights are a floor that the poll-based weights cannot override. If the analysis finds a serious risk that the bill violates a right protected by the U.S. Constitution, the verdict is No, whatever the score. If it finds a possible risk, a Yes or Lean Yes becomes a Toss-up.\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the criteria in the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. For each criterion, first decide whether the bill would materially and directly affect that outcome; most bills touch only a few of these values, and a remote or speculative link does not count. Values marked [minor] count toward the vote only when your confidence is medium or high. If not, set \"affected\" to false, \"score\" to 0, \"evidence\" to an empty string, and give a one-sentence reason. If it would, score the expected net effect on the outcome: -2 strongly worsens, -1 somewhat worsens, 0 little or no net effect, +1 somewhat improves, +2 strongly improves. Support each affected criterion with at least one quote, and put a one- or two-sentence summary of the evidence you relied on, and how strong it is, in \"evidence\".\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). Before scoring, list the bill's main real-world effects, then credit each effect only to the single value it fits best. A value is affected only if some effect is credited to it. Do not raise a second value's score for an effect already credited elsewhere; if a value's only link to the bill is an effect credited to another value, mark it not affected.\n8. Commit to a net judgment. Most bills have trade-offs; that alone is not a reason to score 0. Weigh the costs and benefits for that outcome and give the direction the evidence favors. Score 0 only when the evidence points to a small or genuinely offsetting net effect, and in that case explain why.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Rights floor: say whether the bill raises a constitutional rights concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right) or \"serious\" (it plainly restricts a constitutional right in a way courts would likely strike down). Name the rights involved and quote the relevant text, or leave the lists empty for \"none\".\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. \"verdict_brief\" is one or two plain sentences, under 50 words, that tell a general reader the main reason the bill helps or hurts the outcomes that matter most here. Do not state the vote itself; code decides it.\n13. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.9414,
+  "decision": {
+    "vote": "Toss-up",
+    "score": -0.09,
+    "confidence": "low",
+    "reason": "Weighted score -0.09 is between -0.1 and +0.1: the effects roughly cancel out.",
+    "rights_override": false,
+    "rows": [
+      {
+        "id": "integrity",
+        "weight": 74,
+        "affected": true,
+        "counted": true,
+        "score": 0
+      },
+      {
+        "id": "health_costs",
+        "weight": 73,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "prices",
+        "weight": 66,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "housing",
+        "weight": 64,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "fiscal",
+        "weight": 64,
+        "affected": true,
+        "counted": true,
+        "score": 0
+      },
+      {
+        "id": "addiction",
+        "weight": 55,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "safety",
+        "weight": 48,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "environment",
+        "weight": 39,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "immigration",
+        "weight": 38,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "security",
+        "weight": 37,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "jobs",
+        "weight": 36,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "growth",
+        "weight": 42,
+        "affected": true,
+        "counted": true,
+        "score": -1
+      },
+      {
+        "id": "democracy",
+        "weight": 37,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "education",
+        "weight": 31,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "foreign",
+        "weight": 29,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "energy",
+        "weight": 27,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "efficiency",
+        "weight": 22,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "ai",
+        "weight": 22,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "fair_treatment",
+        "weight": 18,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "retirement",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "veterans",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "infrastructure",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "public_health",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "consumers",
+        "weight": 10,
+        "affected": true,
+        "counted": true,
+        "score": -1
+      },
+      {
+        "id": "disasters",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "children",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "small_business",
+        "weight": 10,
+        "affected": true,
+        "counted": false,
+        "score": 1
+      },
+      {
+        "id": "rural",
+        "weight": 10,
+        "affected": true,
+        "counted": false,
+        "score": -1
+      },
+      {
+        "id": "science",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "civil_liberties",
+        "weight": 10,
+        "affected": true,
+        "counted": true,
+        "score": 1
+      },
+      {
+        "id": "abortion_access",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "gun_rules",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "marriage_equality",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      },
+      {
+        "id": "sports_by_birth_sex",
+        "weight": 10,
+        "affected": false,
+        "counted": false,
+        "score": 0
+      }
+    ]
+  }
+}
