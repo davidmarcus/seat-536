@@ -26,7 +26,7 @@
   <div class="up-grid">
   {% for b in upcoming %}
     <article class="up-card">
-      <p class="up-meta"><span>{{ b.legis_num }}</span>{% if b.outcome %}{{ house_tag(b) }}{% else %}<span class="pending">Vote expected{{ " next week" if b.week > this_week else " this week" }}</span>{% endif %}{{ split_tag(b) }}</p>
+      <p class="up-meta"><span>{{ b.legis_num }}</span>{% if b.outcome %}{{ house_tag(b, True) }}{% else %}<span class="pending">Vote expected{{ " next week" if b.week > this_week else " this week" }}</span>{% endif %}{{ split_tag(b) }}</p>
       <h3><a href="weeks/{{ b.week }}/{{ b.slug }}.html">{{ b.short_title }}</a></h3>
       <ul class="up-votes">
       {% for v in b.votes %}
@@ -135,10 +135,10 @@
       <summary>
         {% for v in b.votes %}<span class="only-{{ v.voter.id }} row-badge">{{ badge(v, vote_class) }}</span>{% endfor %}
         <span class="row-main">
-          <span class="row-title" title="{{ b.title }}">{{ b.short_title }}</span>
+          <span class="row-head"><span class="row-title" title="{{ b.title }}">{{ b.short_title }}</span>{{ house_tag(b) }}</span>
           <span class="row-meta">
           {% for v in b.votes %}<span class="only-{{ v.voter.id }} meta-group">{% if v.key_vote %}<span class="key">Key vote</span>{% endif %}{% if v.brief %}<span class="imp {{ 'pos' if v.brief.impact > 0 else ('neg' if v.brief.impact < 0 else '') }}">Impact {{ v.brief.impact_label }}</span>{% endif %}</span>{% endfor %}
-          <span>{{ b.legis_num }}</span><span>{{ b.date_label }}</span>{{ house_tag(b) }}
+          <span>{{ b.legis_num }}</span><span>{{ b.date_label }}</span>
           {% for v in b.votes %}<span class="only-{{ v.voter.id }} meta-group">{{ agree_tag(v) }}{% if v.brief %}{% for r in v.brief.top %}<span class="tag {{ 'up' if r.score > 0 else ('down' if r.score < 0 else 'even') }}">{{ r.name }} {{ r.label }}</span>{% endfor %}{% if v.brief.concern %}<span class="tag flag" title="For information; it doesn't change the vote.">Raises constitutional concerns</span>{% endif %}{% endif %}</span>{% endfor %}
           <span class="only-compare meta-group">{{ split_tag(b) }}</span>
           </span>
@@ -147,7 +147,6 @@
       </summary>
       <div class="row-body">
       {% if b.short_title != b.title %}<p class="muted small official">Official title: {{ b.title }}</p>{% endif %}
-      {{ house_line(b) }}
       {% for v in b.votes %}
       <div class="only-{{ v.voter.id }}">
       {% if v.status == "published" and v.brief %}
