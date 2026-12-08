@@ -127,6 +127,7 @@
     </select>
   </div>
 
+  {% if bills|selectattr("outcome")|list %}<p class="muted small list-note">House results: the bar shows the share voting Yes, and the tick marks what the bill needed to pass (a majority, or two-thirds under a fast-track rule).</p>{% endif %}
   <div class="bill-list" id="bill-list">
   {% for b in bills %}
     {% if loop.first or b.month_key != loop.previtem.month_key %}<h3 class="month" data-month="{{ b.month_key }}">{{ b.month_label }}</h3>{% endif %}

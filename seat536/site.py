@@ -454,6 +454,13 @@ def build() -> None:
                 o["passed"] = o["result"].lower().startswith(("passed", "agreed"))
                 y, m, d = (int(x) for x in o["date"].split("-"))
                 o["date_label"] = f"{MONTHS[m - 1][:3]} {d}, {y}"
+                # Share of Yes among Yes + No, and the share the question needed to pass:
+                # two-thirds to suspend the rules or override a veto, otherwise a majority.
+                cast = (o.get("yea") or 0) + (o.get("nay") or 0)
+                o["yea_pct"] = round(100 * o["yea"] / cast, 1) if cast else 0
+                two_thirds = re.search(r"Suspend the Rules|Objections of the President", o.get("question", ""), re.I)
+                o["needed_pct"] = 66.7 if two_thirds else 50
+                o["needed_label"] = "two-thirds" if two_thirds else "a majority"
             b["outcome"] = o
             for v in b["votes"]:
                 v["agree"] = outcomes.agreement(v["vote"], o["result"]) if o and v["vote"] else None
