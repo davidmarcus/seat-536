@@ -48,13 +48,19 @@ def iter_prose(analysis: dict):
     yield from analysis.get("uncertainties", [])
 
 
+# Bill PDFs print line numbers 1-25 in the margin. Depending on the PDF, the extracted
+# text has them at the start or the end of a line ("shall 17\nbe treated"), which glues
+# a stray number into a real quote. Matching also tries the text without them.
+_MARGIN_NUMBER = re.compile(r"(?m)(?:^\s*\d{1,2}(?=\s)|(?<=[\s-])\d{1,2}\s*$)")
+
+
 def check_quotes(analysis: dict, bill_text: str) -> list[str]:
-    source = normalize(bill_text)
+    sources = (normalize(bill_text), normalize(_MARGIN_NUMBER.sub(" ", bill_text)))
     errors = []
     for q in iter_quotes(analysis):
         if len(q.split()) < MIN_QUOTE_WORDS:
             errors.append(f"Quote is shorter than {MIN_QUOTE_WORDS} words: {q!r}")
-        elif normalize(q) not in source:
+        elif not any(normalize(q) in src for src in sources):
             errors.append(f"Quote not found in the bill text: {q!r}")
     return errors
 
