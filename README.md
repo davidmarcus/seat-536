@@ -40,16 +40,44 @@ A GitHub Action runs every weekday, commits new results to `data/`, and deploys 
 pip install -r requirements.txt
 python -m pytest -q                       # offline tests
 python -m seat536.run --dry-run           # which bills would be analyzed this week
-export ANTHROPIC_API_KEY=...              # or: ant auth login
+ant auth login                            # or set ANTHROPIC_API_KEY
 python -m seat536.run --week 2026-12-07   # analyze a week (Monday's date)
 python -m seat536.site                    # build the site into _site/
 ```
 
-## Setup on GitHub
+## Setup on GitHub (no stored API key)
 
-1. Add an `ANTHROPIC_API_KEY` repository secret (Settings → Secrets and variables → Actions). Set a monthly spend limit on that key in the Claude Console too.
-2. Turn on Pages with "GitHub Actions" as the source (Settings → Pages).
-3. Run the "Analyze and publish" workflow once by hand, optionally for a past week to backfill.
+The Action authenticates to the Claude API with Workload Identity Federation: GitHub issues a short-lived OIDC token for the job, and Anthropic swaps it for a short-lived access token only if it comes from the `analyze` job in `.github/workflows/run.yml`, on `main`, in the `claude-api` environment. There is no API key to leak, rotate or exfiltrate. See [Use WIF with GitHub Actions](https://platform.claude.com/docs/en/manage-claude/wif-providers/github-actions).
+
+**In the Claude Console** (an organization admin does this once):
+
+1. Optional but recommended: create a workspace `seat-536` and give it a monthly spend limit.
+2. Go to [Workload identity](https://platform.claude.com/keys/workload-identity) → **Connect workload** → **GitHub Actions**. The wizard registers the issuer `https://token.actions.githubusercontent.com` (JWKS discovery) and creates a service account, e.g. `seat-536-ci` with the Developer role.
+3. Create the federation rule with these values:
+
+   | Field | Value |
+   |---|---|
+   | Subject (exact, no `*`) | `repo:davidmarcus/seat-536:environment:claude-api` |
+   | Audience | `https://api.anthropic.com` |
+   | Claim `repository_owner` | `davidmarcus` |
+   | Claim `ref` | `refs/heads/main` |
+   | Claim `job_workflow_ref` | `davidmarcus/seat-536/.github/workflows/run.yml@refs/heads/main` |
+   | Workspace | `seat-536` |
+   | OAuth scope | `workspace:inference` (Messages and Models only) |
+   | Token lifetime | `900` seconds |
+
+4. Note the rule ID (`fdrl_...`), service account ID (`svac_...`), workspace ID (`wrkspc_...`) and organization ID (a UUID).
+
+**In GitHub:**
+
+1. Settings → Environments → **New environment** `claude-api`. Under *Deployment branches and tags*, choose *Selected branches and tags* and add `main`.
+2. In that environment, add these **variables** (not secrets; they are identifiers, not credentials): `ANTHROPIC_FEDERATION_RULE_ID`, `ANTHROPIC_ORGANIZATION_ID`, `ANTHROPIC_SERVICE_ACCOUNT_ID`, `ANTHROPIC_WORKSPACE_ID`.
+3. Settings → Pages → Source: **GitHub Actions**.
+4. Run the "Analyze and publish" workflow by hand, optionally for a past week to backfill.
+
+Local runs use `ant auth login` instead; no key needed there either.
+
+**What this protects against, and what it doesn't.** A pull request, a fork or another branch can't get a token: the rule only matches the `analyze` job on `main`. What remains is who can change `main`: anyone who can merge a change to `run.yml` or to the code that job runs could use the token, so it can only ever reach Claude inference in the `seat-536` workspace, capped by that workspace's spend limit. `.github/CODEOWNERS` marks the workflow, auth code, constitution and prompts as needing the owner's review; turn on a branch ruleset for `main` before giving anyone write access.
 
 ## Cost
 

@@ -125,10 +125,8 @@ def main(argv=None):
     client = None
     member_names: list[str] = []
     if not args.dry_run:
-        import anthropic
-
-        from . import checks
-        client = anthropic.Anthropic()
+        from . import auth, checks
+        client = auth.make_client()
         member_names = checks.load_member_names()  # fail closed: no list, no run
     for monday in weeks:
         run_week(monday, client, constitution, member_names, usage, args.dry_run)
