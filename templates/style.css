@@ -194,7 +194,7 @@ footer { margin-top:64px; padding-top:24px; padding-bottom:48px; border-top:1px 
 .bill-list { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); overflow:hidden; }
 .month { margin:0; padding:10px 20px 8px; font-size:.72rem; font-weight:700; text-transform:uppercase; letter-spacing:.1em; color:var(--muted); background:var(--surface-2); border-top:1px solid var(--line); }
 .month:first-child { border-top:0; }
-.bill-row { border-top:1px solid var(--line); scroll-margin-top:84px; }
+.bill-row { border-top:1px solid var(--line); scroll-margin-top:130px; }
 .month + .bill-row { border-top:0; }
 .bill-row > summary { list-style:none; display:grid; grid-template-columns:104px minmax(0,1fr) 14px; gap:14px; align-items:center; padding:14px 20px; cursor:pointer; }
 .bill-row > summary::-webkit-details-marker { display:none; }
@@ -385,7 +385,18 @@ body[data-voter="compare"] .row-body { padding-left:20px; }
   .differ-box, .vs-item { padding:16px; }
 }
 
-.row-head { display:flex; flex-wrap:wrap; align-items:center; gap:4px 10px; }
 .outcome { display:inline-flex; align-items:center; gap:5px; font-size:.76rem; font-weight:700; white-space:nowrap; color:var(--ink); background:var(--surface); border:1px solid var(--line); border-radius:999px; padding:1px 9px; font-variant-numeric:tabular-nums; }
 .outcome.passed span { color:var(--yes); } .outcome.failed span { color:var(--no); }
 .outcome.none { font-weight:500; color:var(--muted); border-style:dashed; }
+
+/* House result: same spot on every row, for scanning */
+.bill-row > summary { grid-template-columns:104px minmax(0,1fr) 128px 14px; }
+body[data-voter="compare"] .bill-row > summary { grid-template-columns:minmax(0,1fr) 128px 14px; }
+.row-outcome { justify-self:end; }
+@media (max-width:640px) {
+  .bill-row > summary, body[data-voter="compare"] .bill-row > summary { grid-template-columns:minmax(0,1fr) 12px; }
+  .row-outcome { grid-row:1; grid-column:1; justify-self:end; align-self:center; }
+  body[data-voter="compare"] .row-outcome { justify-self:start; }
+  .bill-row > summary .row-badge { grid-row:1; grid-column:1; justify-self:start; }
+  .bill-row > summary .row-main { grid-row:2; }
+}

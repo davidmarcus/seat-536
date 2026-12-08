@@ -68,8 +68,8 @@
 {% endif %}
 {%- endmacro %}
 
-{% macro vpills(b, vote_class) -%}
-<span class="vpills">{% for v in b.votes %}<span class="vpill" title="{{ v.voter.name }}: {{ v.vote or 'not analyzed' }}"><span class="vpill-name">{{ v.voter.short }}</span>{{ badge(v, vote_class, "sm") }}</span>{% endfor %}</span>
+{% macro vpills(b, vote_class, voters) -%}
+<span class="vpills">{% for voter in voters %}{% set v = b.by.get(voter.id) %}<span class="vpill" title="{{ voter.name }}: {{ (v.vote if v else None) or 'not analyzed' }}"><span class="vpill-name">{{ voter.short }}</span>{% if v %}{{ badge(v, vote_class, "sm") }}{% else %}<span class="vote held sm">Not analyzed</span>{% endif %}</span>{% endfor %}</span>
 {%- endmacro %}
 
 {% macro split_tag(b) -%}
