@@ -76,7 +76,7 @@
 <section class="disagree only-compare" aria-labelledby="dis-head">
   <div class="section-top">
     <h2 id="dis-head">Where the voters disagree</h2>
-    <p class="muted small">{{ disagreements|selectattr("split", "equalto", "opposite")|list|length }} bills get opposite votes and {{ disagreements|selectattr("split", "equalto", "differ")|list|length }} get different strengths of the same vote. Every voter sees the same facts, so the differences come from their values.</p>
+    <p class="muted small">{% set no = disagreements|selectattr("split", "equalto", "opposite")|list|length %}{% set nd = disagreements|selectattr("split", "equalto", "differ")|list|length %}{{ no }} bill{{ "s" if no != 1 }} get{{ "s" if no == 1 }} opposite votes{% if nd %}, and on {{ nd }} more one voter is undecided while the other takes a side{% endif %}. Every voter sees the same facts, so the differences come from their values.</p>
   </div>
   {% if disagreements %}
   <ul class="dis-list">

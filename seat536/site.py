@@ -290,8 +290,8 @@ def compare(bill: dict) -> dict | None:
     if len(pub) < 2:
         return None
     sides = {SIDE.get(v["vote"], 0) for v in pub}
-    split = ("opposite" if {1, -1} <= sides else
-             "differ" if len({v["vote"] for v in pub}) > 1 else "same")
+    # Different strengths on the same side (Yes and Lean Yes) count as agreement.
+    split = "opposite" if {1, -1} <= sides else "differ" if len(sides) > 1 else "same"
     effects_by_id = {e["id"]: e for e in (bill.get("analysis") or {}).get("effects", [])}
     order: list[str] = []
     for v in pub:
@@ -332,8 +332,8 @@ def compare(bill: dict) -> dict | None:
                 d, who = min((a["discount"], hi), (b["discount"], lo), key=lambda t: t[0])
                 why = f'{who["voter"]["name"]} discounts this long-run effect to {d:.0%}'
             elif more["weight"] >= 1.25 * less["weight"]:
-                why = (f'{mv["voter"]["name"]} weights it more '
-                       f'({more["weight"]} against {less["weight"]})')
+                why = (f'{mv["voter"]["name"]} weights it more, '
+                       f'{more["weight"]} against {less["weight"]}')
             else:
                 why = (f'it makes up more of what {mv["voter"]["name"]} weighs on this bill, '
                        f'with fewer other effects to offset it')
