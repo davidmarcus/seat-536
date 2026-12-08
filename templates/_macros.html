@@ -51,7 +51,15 @@
   <span><b class="{{ 'passed' if o.passed else 'failed' }}">{{ 'Passed' if o.passed else 'Failed' }}</b> {{ o.yea }}–{{ o.nay }}{% if o.present %}, {{ o.present }} present{% endif %} on {{ o.date_label }} (<a href="{{ o.url }}">roll call {{ o.roll }}</a>).
   {% for v in b.votes if v.vote %}<span class="pv-{{ v.voter.id }}">{{ v.voter.name }} {% if v.agree == 'agrees' %}would have voted the same way{% elif v.agree == 'disagrees' %}would have voted the other way{% else %}would have been undecided{% endif %}. </span>{% endfor %}</span>
 </p>
+{% elif b.upcoming %}
+<p class="house-line"><span class="hl-label">House vote</span><span>Expected the week of {{ b.week }}. The result will show here once the House records it.</span></p>
+{% else %}
+<p class="house-line"><span class="hl-label">House vote</span><span>No recorded roll call on passage. The House may have passed it by voice vote, or not voted on it yet.</span></p>
 {% endif %}
+{%- endmacro %}
+
+{% macro house_mini(b) -%}
+{% if b.outcome %}<span class="omini {{ 'passed' if b.outcome.passed else 'failed' }}" title="House: {{ 'passed' if b.outcome.passed else 'failed' }} {{ b.outcome.yea }}–{{ b.outcome.nay }}"><span aria-hidden="true">{{ '✓' if b.outcome.passed else '✗' }}</span> {{ 'Passed' if b.outcome.passed else 'Failed' }}</span>{% else %}<span class="omini" title="No recorded House roll call on passage">No roll call</span>{% endif %}
 {%- endmacro %}
 
 {% macro avatar(voter, size="") -%}

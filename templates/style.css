@@ -408,3 +408,17 @@ body[data-voter="compare"] .bill-row > summary { grid-template-columns:minmax(0,
 .o-bar i { position:absolute; inset:0 auto 0 0; width:var(--y); border-radius:2px; background:var(--ink-2); }
 .o-bar b { position:absolute; top:-2px; bottom:-2px; left:var(--t); width:2px; margin-left:-1px; background:var(--muted); border-radius:1px; box-shadow:0 0 0 1px var(--surface); }
 .list-note { margin:-6px 0 12px; }
+
+.dis-list li { display:grid; grid-template-columns:minmax(0,1fr) auto; gap:4px 16px; align-items:start; }
+.dis-main { display:flex; flex-wrap:wrap; gap:4px 10px; align-items:center; }
+.dis-main p, .dis-main .vpills { flex-basis:100%; margin:0; }
+.bill-eyebrow { display:flex; align-items:center; gap:12px; flex-wrap:wrap; }
+.bill-outcome { text-transform:none; letter-spacing:0; }
+.omini { flex:none; width:6.2em; text-align:left; font-size:.7rem; font-weight:600; color:var(--muted); white-space:nowrap; }
+.omini.passed span { color:var(--yes); } .omini.failed span { color:var(--no); }
+@media (max-width:640px) {
+  .dis-list li { grid-template-columns:1fr; }
+  .dis-outcome { grid-row:1; }
+  .omini { display:none; }
+}
+.ibar-label .vote { width:5.8em; justify-content:center; }

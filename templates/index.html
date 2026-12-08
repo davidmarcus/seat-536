@@ -1,5 +1,5 @@
 {% extends "base.html" %}
-{% from "_macros.html" import badge, chips, gauge, house_tag, agree_tag, house_line, avatar, picker, vpills, split_tag %}
+{% from "_macros.html" import badge, chips, gauge, house_tag, house_mini, agree_tag, house_line, avatar, picker, vpills, split_tag %}
 {% block main %}
 <section class="hero">
   <p class="eyebrow">AI voters, with their reasons on the table</p>
@@ -56,7 +56,7 @@
     <div class="ichart-axis" aria-hidden="true"><span>← Hurts</span><span>Helps →</span></div>
     {% for r in chart.rows %}{% set b = r.bill %}{% set v = r.v %}
     <a role="listitem" class="ibar{{ '' if r.shown else ' extra' }}{{ ' gap-after' if (loop.index0 + 1) in chart.gap }}" href="{{ '#' ~ b.slug if b.week < this_week else 'weeks/' ~ b.week ~ '/' ~ b.slug ~ '.html' }}" title="{{ b.short_title }}: impact {{ v.brief.impact_label }}, vote {{ v.vote }}">
-      <span class="ibar-label"><span class="ibar-title">{{ b.short_title }}</span>{{ badge(v, vote_class, "sm") }}</span>
+      <span class="ibar-label"><span class="ibar-title">{{ b.short_title }}</span>{{ house_mini(b) }}{{ badge(v, vote_class, "sm") }}</span>
       <span class="ibar-track">
         <span class="ibar-half neg">{% if r.impact < 0 %}<span class="ibar-fill neg" style="--p:{{ r.pct / 100 }}"></span><span class="ibar-val">{{ v.brief.impact_label }}</span>{% endif %}</span>
         <span class="ibar-half pos">{% if r.impact > 0 %}<span class="ibar-fill pos" style="--p:{{ r.pct / 100 }}"></span><span class="ibar-val">{{ v.brief.impact_label }}</span>{% elif r.impact == 0 %}<span class="ibar-val">0</span>{% endif %}</span>
@@ -77,9 +77,10 @@
   {% if disagreements %}
   <ul class="dis-list">
   {% for b in disagreements[:8] %}
-    <li><a href="weeks/{{ b.week }}/{{ b.slug }}.html#differ" class="dis-title">{{ b.short_title }}</a>{{ split_tag(b) }}
+    <li><div class="dis-main"><a href="weeks/{{ b.week }}/{{ b.slug }}.html#differ" class="dis-title">{{ b.short_title }}</a>{{ split_tag(b) }}
       {{ vpills(b, vote_class, voters) }}
-      {% if b.compare.reasons %}<p class="small muted">Mostly {{ b.compare.reasons[0].name }}: {{ b.compare.reasons[0].why }}.</p>{% endif %}</li>
+      {% if b.compare.reasons %}<p class="small muted">Mostly {{ b.compare.reasons[0].name }}: {{ b.compare.reasons[0].why }}.</p>{% endif %}</div>
+      <span class="dis-outcome">{{ house_tag(b, b.upcoming) }}</span></li>
   {% endfor %}
   </ul>
   {% if disagreements|length > 8 %}<p class="small muted">{{ disagreements|length - 8 }} more: use the "Votes differ" filter below.</p>{% endif %}

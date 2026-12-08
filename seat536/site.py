@@ -496,6 +496,8 @@ def build() -> None:
 
     bills, value_options = bill_list(weeks, voters)
     this_week = current_monday()
+    for b in bills:
+        b["upcoming"] = b["week"] >= this_week
     upcoming = [b for b in bills if b["week"] >= this_week]
     past = [b for b in bills if b["week"] < this_week]
     not_analyzed = sum(len(w.get("not_analyzed") or []) for w in weeks)
