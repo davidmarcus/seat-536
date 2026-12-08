@@ -504,3 +504,20 @@ def test_horizon_supplement_only_adds_tags():
     bad = {"legis_num": "H.R. 1", "status": "published", "analysis": json.loads(json.dumps(a))}
     horizons.add(FakeClient([json.dumps({"horizons": []})]), bad, CATALOG)
     assert horizons.needs(bad)
+
+def test_compare_explains_voter_differences():
+    from seat536 import site
+    def view(name, weights, rows, score, vote):
+        voter = {"id": name, "name": "The " + name.title(), "short": name.title()}
+        return {"voter": voter, "vote": vote, "vals": {"criteria": [{"id": k, "weight": w} for k, w in weights.items()]},
+                "brief": {"two_pass": True, "score": score,
+                          "rows": [{"id": k, "name": k, "contribution": c} for k, c in rows.items()]}}
+    a = view("alpha", {"jobs": 30, "biz": 10}, {"jobs": -0.75, "biz": 0.25}, -0.5, "No")
+    b = view("beta", {"jobs": 0, "biz": 10}, {"biz": 1.0}, 1.0, "Yes")
+    bill = {"votes": [a, b], "analysis": {"effects": [{"id": "jobs", "direction": "worsens", "size": "small"}]}}
+    c = site.compare(bill)
+    assert c["split"] == "opposite"
+    assert c["hi"] is b and c["lo"] is a
+    assert c["reasons"][0]["name"] == "jobs" and "The Beta gives it no weight" in c["reasons"][0]["why"]
+    assert "makes up more of what The Beta weighs" in c["reasons"][1]["why"]
+    assert site.compare({"votes": [a], "analysis": {}}) is None

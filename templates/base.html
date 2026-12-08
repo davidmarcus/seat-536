@@ -4,11 +4,40 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% block title %}{{ site_name }}{% endblock %}</title>
-<meta name="description" content="Seat 536 shows how an AI would vote on bills before the U.S. House if it followed a published set of values. AI-generated, not human-reviewed.">
+<meta name="description" content="Seat 536 shows how AI voters, each following a published set of values, would vote on bills before the U.S. House. AI-generated, not human-reviewed.">
 <meta name="color-scheme" content="light dark">
 <link rel="stylesheet" href="{{ root }}style.css">
+<style>{# Per-voter views: .only-X shows only for voter X; .pv-X for voter X or side by side. #}
+{% for v in voters %}body:not([data-voter="{{ v.id }}"]) .only-{{ v.id }},
+body:not([data-voter="{{ v.id }}"]):not([data-voter="compare"]) .pv-{{ v.id }},
+{% endfor %}body:not([data-voter="compare"]) .only-compare, body[data-voter="compare"] .only-single { display: none !important; }
+</style>
 </head>
-<body>
+<body data-voter="{{ default_voter.id }}">
+<script>
+(function () {
+  var ok = [{% for v in voters %}"{{ v.id }}", {% endfor %}{% if voters|length > 1 %}"compare"{% endif %}];
+  var q = new URLSearchParams(location.search).get("voter"), s = null;
+  try { s = localStorage.getItem("seat536-voter"); } catch (e) {}
+  var v = ok.indexOf(q) >= 0 ? q : (ok.indexOf(s) >= 0 ? s : null);
+  if (v) document.body.dataset.voter = v;
+  window.seat536SetVoter = function (v) {
+    if (ok.indexOf(v) < 0) return;
+    document.body.dataset.voter = v;
+    try { localStorage.setItem("seat536-voter", v); } catch (e) {}
+    var u = new URL(location.href); u.searchParams.set("voter", v); history.replaceState(null, "", u);
+    document.querySelectorAll(".vpick").forEach(function (b) { b.setAttribute("aria-pressed", b.dataset.v === v); });
+    document.dispatchEvent(new CustomEvent("voterchange", { detail: v }));
+  };
+  document.addEventListener("DOMContentLoaded", function () {
+    var cur = document.body.dataset.voter;
+    document.querySelectorAll(".vpick").forEach(function (b) {
+      b.setAttribute("aria-pressed", b.dataset.v === cur);
+      b.addEventListener("click", function () { window.seat536SetVoter(b.dataset.v); });
+    });
+  });
+})();
+</script>
 <header class="site">
   <div class="wrap bar">
     <a class="brand" href="{{ root }}index.html"><span class="mark">536</span><span>Seat&nbsp;536</span></a>
@@ -23,7 +52,7 @@
 {% block main %}{% endblock %}
 </main>
 <footer class="wrap">
-  <p class="foot-links">AI-generated, not human-reviewed · <a href="{{ root }}values.html">Values v{{ values.version }}</a> · <a href="{{ repo_url }}/issues/new?labels=error-report&title=Error+report">Report an error</a></p>
+  <p class="foot-links">AI-generated, not human-reviewed · <a href="{{ root }}values.html">Values</a> · <a href="{{ repo_url }}/issues/new?labels=error-report&title=Error+report">Report an error</a></p>
   <p>Seat 536 is an open-source project by {{ author }}. Code under the MIT License; analyses and values under CC BY 4.0. <a href="{{ repo_url }}">Source on GitHub</a>.</p>
   <p>Seat 536 analyzes bills, not people. It makes no claims about any lawmaker and does not support or oppose any candidate or party.</p>
 </footer>

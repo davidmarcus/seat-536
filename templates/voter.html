@@ -1,0 +1,55 @@
+{% extends "base.html" %}
+{% from "_macros.html" import avatar %}
+{% block title %}{{ voter.name }}: values v{{ values.version }} · {{ site_name }}{% endblock %}
+{% block main %}
+<p class="crumbs"><a href="{{ root }}values.html">← All voters</a></p>
+<h1 class="voter-h1">{{ avatar(voter) }}{{ voter.name }}</h1>
+<p class="lede">{{ voter.tagline }}</p>
+{% if voter.explainer %}<p class="muted">{{ voter.explainer }}</p>{% endif %}
+<p class="muted">Values v{{ values.version }}, published {{ values.published }}. <a href="{{ root }}values/{{ voter.id }}/{{ values.version }}.json">Machine-readable version</a>.</p>
+<p>{{ values.summary }}</p>
+{% if values.method %}<p>{{ values.method }}</p>{% endif %}
+
+<h2>Criteria and weights</h2>
+{% if values.weighting_rule %}<p>{{ values.weighting_rule }}</p>{% endif %}
+{% if values.budget %}<p>The values come from Seat 536's shared <a href="{{ root }}values.html#catalog">catalog of values</a> (v{{ catalog.version }}). Every voter spends the same {{ "{:,}".format(values.budget) }}-point budget across the catalog; a value it doesn't care about gets zero.</p>{% endif %}
+<table class="scores">
+<thead><tr><th>Value</th><th>Weight{% if values.budget %} (of {{ "{:,}".format(values.budget) }}){% endif %}</th><th>Based on</th></tr></thead>
+<tbody>
+{% for c in values.criteria|sort(attribute='weight', reverse=True) if c.weight %}
+<tr><td><strong>{{ c.name }}</strong><br><span class="muted">{{ c.question }}</span></td><td>{{ c.weight }}</td>
+<td>{% for e in c.evidence or [] %}{{ e.item }}: {{ e.value }}%<br>{% endfor %}{{ c.rationale or "" }}</td></tr>
+{% endfor %}
+</tbody>
+</table>
+
+{% if values.rights_floor %}
+<h2>Rights floor</h2>
+<p>{{ values.rights_floor.rule }}</p>
+<p>{{ values.rights_floor.why }}</p>
+<ul>{% for e in values.rights_floor.evidence %}<li>{{ e.item }}: {{ e.value }}</li>{% endfor %}</ul>
+{% else %}
+<h2>Constitutional rights</h2>
+<p>{{ values.constitutional_flag or 'Shown for information only; rights count through the weighted values above.' }}</p>
+{% endif %}
+
+{% if values.left_out %}<h2>Left out, and why</h2>
+<ul>{% for l in values.left_out %}<li>{{ l.item }}. {{ l.why }}</li>{% endfor %}</ul>{% endif %}
+
+{% if values.sources %}<h2>Sources</h2>
+<ul>{% for key, s in values.sources.items() %}<li><a href="{{ s.url }}">{{ s.name }}</a></li>{% endfor %}</ul>{% endif %}
+
+<h2>How the values change</h2>
+{% if values.versioning %}<p>{{ values.versioning }}</p>{% endif %}
+{% for d in diffs %}
+<h3>v{{ d.from }} to v{{ d.to }}</h3>
+<p>{{ d.note }}</p>
+<ul>
+{% for c in d.added %}<li>Added: <strong>{{ c.name }}</strong> (weight {{ c.weight }})</li>{% endfor %}
+{% for c in d.removed %}<li>Removed: <strong>{{ c.name }}</strong> (weight {{ c.weight }})</li>{% endfor %}
+{% for c in d.changed %}<li>Changed: <strong>{{ c.new.name }}</strong>{% if c.old.name != c.new.name %} (was {{ c.old.name }}){% endif %}{% if c.weight_changed %}, weight {{ c.old.weight }} to {{ c.new.weight }}{% endif %}{% if c.question_changed %}, question reworded{% endif %}</li>{% endfor %}
+</ul>
+{% endfor %}
+<p>All versions: {% for v in versions %}<a href="{{ root }}values/{{ voter.id }}/{{ v }}.json">v{{ v }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+
+{% endblock %}
