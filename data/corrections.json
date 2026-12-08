@@ -2,6 +2,11 @@
   {
     "date": "2026-12-08",
     "bill": "All bills for the week of November 30, 2026",
+    "correction": "Re-analyzed a third time, still under values v2026.3, after a method fix: the model now credits each real-world effect of a bill to a single value, so overlapping values (such as energy, prices and jobs) no longer count the same benefit or harm several times. This is the last pre-launch re-score; earlier records remain in the project's Git history."
+  },
+  {
+    "date": "2026-12-08",
+    "bill": "All bills for the week of November 30, 2026",
     "correction": "Re-analyzed a second time, under values v2026.3, which added 19 values and replaced Abstain with Lean Yes, Toss-up and Lean No. This is still part of the pre-launch pilot; the v2026.2 records remain in the project's Git history."
   },
   {
