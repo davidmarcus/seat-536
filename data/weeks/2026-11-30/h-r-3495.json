@@ -1,0 +1,172 @@
+{
+  "legis_num": "H.R. 3495",
+  "title": "Direct Seller and Real Estate Agent Harmonization Act",
+  "category": "Items that may be considered pursuant to a rule",
+  "week_of": "2026-11-30",
+  "slug": "h-r-3495",
+  "constitution_version": "1.0.0",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3495rh/xml/BILLS-119hr3495rh.xml",
+  "text_sha256": "d6d67cedb03fe727c4e456de3d04b0da0f4d1662860a197680540fd79e52d15b",
+  "text_chars": 709,
+  "analyzed_at": "2026-12-08T09:05:11+00:00",
+  "preliminary": true,
+  "status": "published",
+  "analysis": {
+    "summary": "The bill amends the Fair Labor Standards Act, the federal law that sets minimum wage and overtime rules, so that direct sellers and qualified real estate agents are not counted as \"employees\" under that law. It borrows the definitions of those two groups from an existing section of the federal tax code. As a result, people who meet those definitions would not be covered by the Act's wage and hour protections, matching how the tax code already treats them.",
+    "key_provisions": [
+      {
+        "description": "Adds a new paragraph to the Fair Labor Standards Act's definition of \"employee\" that excludes direct sellers and qualified real estate agents.",
+        "quote": "The term employee does not include any direct seller or qualified real estate agent"
+      },
+      {
+        "description": "Uses the definitions of these workers from the federal tax code instead of creating new definitions.",
+        "quote": "as such terms are defined in section 3508(b) of the Internal Revenue Code of 1986"
+      },
+      {
+        "description": "States that the purpose is to clarify the employee definition for these occupations.",
+        "quote": "To amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents"
+      }
+    ],
+    "criteria": [
+      {
+        "id": "integrity",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill changes a labor-law definition and does not address money in politics, conflicts of interest, waste, fraud or government transparency.",
+        "quotes": []
+      },
+      {
+        "id": "affordability",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill changes the legal status of sales workers and real estate agents but contains nothing that would clearly or materially change health care, housing, food or other household costs.",
+        "quotes": []
+      },
+      {
+        "id": "fiscal",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill creates no spending or revenue provisions, and no cost estimate is included; any effect on enforcement costs appears negligible.",
+        "quotes": []
+      },
+      {
+        "id": "safety",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address drugs, guns or violent crime.",
+        "quotes": []
+      },
+      {
+        "id": "environment",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no provisions related to climate or the environment.",
+        "quotes": []
+      },
+      {
+        "id": "security",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address immigration, border security or terrorism.",
+        "quotes": []
+      },
+      {
+        "id": "jobs",
+        "affected": true,
+        "score": 0,
+        "confidence": "low",
+        "reasoning": "Removing these workers from the Act's employee definition means they would not be covered by its minimum wage and overtime protections. That could lower earnings floors for some workers and narrow their legal recourse. On the other hand, the bill aligns labor law with existing tax treatment. That reduces legal uncertainty and litigation risk for companies that use independent sales agents, which could support the availability of flexible, commission-based work. Because the referenced tax-code definitions already limit who qualifies, and the bill gives no data on how many workers are affected or how they are currently paid, the net effect on jobs and opportunity appears mixed.",
+        "quotes": [
+          "The term employee does not include any direct seller or qualified real estate agent",
+          "as such terms are defined in section 3508(b) of the Internal Revenue Code of 1986"
+        ]
+      }
+    ],
+    "rights_floor": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "Congress has broad authority to define who is covered by federal wage and hour law. Narrowing the statutory definition of employee does not restrict any right protected by the U.S. Constitution.",
+      "quotes": []
+    },
+    "case_for": "Direct sellers and real estate agents are typically paid by commission and set their own schedules, and the tax code already treats qualifying workers in these fields as non-employees. Making federal wage law match the tax code gives businesses and workers one consistent rule. It also reduces the risk of costly misclassification lawsuits, which could preserve flexible, independent earning opportunities.",
+    "case_against": "The change permanently removes minimum wage and overtime protections for everyone who fits these categories, even in cases where the actual working relationship looks like employment. Tying wage protections to a tax-code definition could let companies avoid wage obligations through contract terms and pay structure, leaving lower-earning sales workers with less legal recourse.",
+    "uncertainties": [
+      "The bill relies on definitions in section 3508(b) of the Internal Revenue Code, which are not reproduced in the text, so the exact scope of workers covered depends on that external provision.",
+      "The text gives no data on how many workers are affected or how much they currently earn, so the real-world effect on wages and jobs is hard to estimate.",
+      "It is unclear how many such workers are currently found to be employees under the Fair Labor Standards Act, which determines how much this bill actually changes in practice.",
+      "The bill does not say whether the exclusion affects pending legal claims or applies only going forward."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill amends the Fair Labor Standards Act, the federal law that sets minimum wage and overtime rules, so that direct sellers and qualified real estate agents are not counted as \\\"employees\\\" under that law. It borrows the definitions of those two groups from an existing section of the federal tax code. As a result, people who meet those definitions would not be covered by the Act's wage and hour protections, matching how the tax code already treats them.\",\"key_provisions\":[{\"description\":\"Adds a new paragraph to the Fair Labor Standards Act's definition of \\\"employee\\\" that excludes direct sellers and qualified real estate agents.\",\"quote\":\"The term employee does not include any direct seller or qualified real estate agent\"},{\"description\":\"Uses the definitions of these workers from the federal tax code instead of creating new definitions.\",\"quote\":\"as such terms are defined in section 3508(b) of the Internal Revenue Code of 1986\"},{\"description\":\"States that the purpose is to clarify the employee definition for these occupations.\",\"quote\":\"To amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents\"}],\"criteria\":[{\"id\":\"integrity\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill changes a labor-law definition and does not address money in politics, conflicts of interest, waste, fraud or government transparency.\",\"quotes\":[]},{\"id\":\"affordability\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill changes the legal status of sales workers and real estate agents but contains nothing that would clearly or materially change health care, housing, food or other household costs.\",\"quotes\":[]},{\"id\":\"fiscal\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill creates no spending or revenue provisions, and no cost estimate is included; any effect on enforcement costs appears negligible.\",\"quotes\":[]},{\"id\":\"safety\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address drugs, guns or violent crime.\",\"quotes\":[]},{\"id\":\"environment\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no provisions related to climate or the environment.\",\"quotes\":[]},{\"id\":\"security\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address immigration, border security or terrorism.\",\"quotes\":[]},{\"id\":\"jobs\",\"affected\":true,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Removing these workers from the Act's employee definition means they would not be covered by its minimum wage and overtime protections. That could lower earnings floors for some workers and narrow their legal recourse. On the other hand, the bill aligns labor law with existing tax treatment. That reduces legal uncertainty and litigation risk for companies that use independent sales agents, which could support the availability of flexible, commission-based work. Because the referenced tax-code definitions already limit who qualifies, and the bill gives no data on how many workers are affected or how they are currently paid, the net effect on jobs and opportunity appears mixed.\",\"quotes\":[\"The term employee does not include any direct seller or qualified real estate agent\",\"as such terms are defined in section 3508(b) of the Internal Revenue Code of 1986\"]}],\"rights_floor\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"Congress has broad authority to define who is covered by federal wage and hour law. Narrowing the statutory definition of employee does not restrict any right protected by the U.S. Constitution.\",\"quotes\":[]},\"case_for\":\"Direct sellers and real estate agents are typically paid by commission and set their own schedules, and the tax code already treats qualifying workers in these fields as non-employees. Making federal wage law match the tax code gives businesses and workers one consistent rule. It also reduces the risk of costly misclassification lawsuits, which could preserve flexible, independent earning opportunities.\",\"case_against\":\"The change permanently removes minimum wage and overtime protections for everyone who fits these categories, even in cases where the actual working relationship looks like employment. Tying wage protections to a tax-code definition could let companies avoid wage obligations through contract terms and pay structure, leaving lower-earning sales workers with less legal recourse.\",\"uncertainties\":[\"The bill relies on definitions in section 3508(b) of the Internal Revenue Code, which are not reproduced in the text, so the exact scope of workers covered depends on that external provision.\",\"The text gives no data on how many workers are affected or how much they currently earn, so the real-world effect on wages and jobs is hard to estimate.\",\"It is unclear how many such workers are currently found to be employees under the Fair Labor Standards Act, which determines how much this bill actually changes in practice.\",\"The bill does not say whether the exclusion affects pending legal claims or applies only going forward.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 2471
+      },
+      "cost_usd": 0.063,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how an AI would vote on bills before the U.S. House of Representatives if it followed a published set of values (its \"constitution\"). Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to analyze what the bill text does, then score it against each criterion of the constitution below. You do not decide the vote: code combines your scores with the published weights.\n\n# Constitution 1.0.0\n\n- integrity (Clean, accountable government): Does the bill reduce or increase the influence of money in politics, conflicts of interest, waste and fraud, and does it strengthen or weaken government accountability and transparency?\n- affordability (Cost of living and health care): Does the bill make health care, housing, food and other everyday costs more or less affordable for Americans?\n- fiscal (Fiscal responsibility): Does the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- safety (Public safety): Does the bill reduce or increase drug addiction, gun violence and violent crime?\n- environment (Climate and environment): Does the bill reduce or worsen climate change and harm to the environment?\n- security (Border and national security): Does the bill reduce or increase illegal immigration and the threat of international and domestic terrorism?\n- jobs (Jobs and economic opportunity): Does the bill create or cost jobs, and does it widen or narrow economic opportunity?\n\nRights floor: Constitutional rights are a floor that the poll-based weights cannot override. If the analysis finds a serious risk that the bill violates a right protected by the U.S. Constitution, the verdict is No, whatever the score. If it finds a possible risk, a Yes becomes Abstain.\n\n# Rules\n\n1. Work only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote. If the effect of a provision depends on facts not in the text (for example, a cost estimate that is not included), say so in your reasoning and lower your confidence.\n2. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n3. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n4. For each criterion, first decide whether the bill materially affects it. If it does not, set \"affected\" to false, \"score\" to 0 and give a one-sentence reason. If it does, score it: -2 strongly worsens, -1 somewhat worsens, 0 mixed or offsetting, +1 somewhat improves, +2 strongly improves, judged by the criterion's question. Support each affected criterion with at least one quote.\n5. Be even-handed. Score the likely real-world effect of what the text does, not the bill's stated purpose or title. Apply the same standard you would apply to a similar bill from the other direction.\n6. Rights floor: say whether the bill raises a constitutional rights concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right) or \"serious\" (it plainly restricts a constitutional right in a way courts would likely strike down). Name the rights involved and quote the relevant text, or leave the lists empty for \"none\".\n7. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make, based on the text. Each is two to four sentences.\n8. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.063,
+  "decision": {
+    "vote": "Abstain",
+    "score": 0.0,
+    "confidence": "low",
+    "reason": "Weighted score +0.00 is between -0.5 and +0.5: a close call.",
+    "rights_override": false,
+    "rows": [
+      {
+        "id": "integrity",
+        "weight": 74,
+        "affected": false,
+        "score": 0
+      },
+      {
+        "id": "affordability",
+        "weight": 70,
+        "affected": false,
+        "score": 0
+      },
+      {
+        "id": "fiscal",
+        "weight": 64,
+        "affected": false,
+        "score": 0
+      },
+      {
+        "id": "safety",
+        "weight": 50,
+        "affected": false,
+        "score": 0
+      },
+      {
+        "id": "environment",
+        "weight": 39,
+        "affected": false,
+        "score": 0
+      },
+      {
+        "id": "security",
+        "weight": 37,
+        "affected": false,
+        "score": 0
+      },
+      {
+        "id": "jobs",
+        "weight": 36,
+        "affected": true,
+        "score": 0
+      }
+    ]
+  }
+}

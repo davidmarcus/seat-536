@@ -1,0 +1,185 @@
+{
+  "legis_num": "H.R. 5267",
+  "title": "American Franchise Act",
+  "category": "Items that may be considered pursuant to a rule",
+  "week_of": "2026-11-30",
+  "slug": "h-r-5267",
+  "constitution_version": "1.0.0",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr5267rh/xml/BILLS-119hr5267rh.xml",
+  "text_sha256": "20effcfc5977a81750c56b421b66a4d9be628457508e02b45a8f2dfd1c87b798",
+  "text_chars": 8620,
+  "analyzed_at": "2026-12-08T09:05:35+00:00",
+  "preliminary": true,
+  "status": "published",
+  "analysis": {
+    "summary": "The bill amends the National Labor Relations Act and the Fair Labor Standards Act to narrow when a franchisor can be treated as a joint employer of a franchisee's workers. Under the bill, a franchisor counts as a joint employer only if it both possesses and actually exercises substantial, direct and immediate control over at least one of eight listed terms of employment, such as wages, hiring or discipline. Brand standards, training materials, operating hours and similar franchise controls are expressly excluded. The changes do not apply to proceedings already underway when the bill becomes law.",
+    "key_provisions": [
+      {
+        "description": "Sets the core test for joint-employer status under the National Labor Relations Act: the franchisor must both possess and exercise substantial direct and immediate control.",
+        "quote": "a franchisor may be considered a joint employer of the employees of a franchisee only if the franchisor possesses and exercises substantial direct and immediate control"
+      },
+      {
+        "description": "Limits the relevant terms of employment to eight listed categories.",
+        "quote": "The term essential terms and conditions of employment means wages, benefits, hours of work, hiring, discharge, discipline, supervision, and direction."
+      },
+      {
+        "description": "Excludes occasional or minor control from counting toward joint-employer status.",
+        "quote": "does not include direct and immediate control that is only exercised on a sporadic, isolated, or de minimis basis."
+      },
+      {
+        "description": "Excludes common franchise controls, such as hiring standards for safety or brand protection, from the definition of control.",
+        "quote": "setting minimal recruiting and hiring standards, such as those required by law, for consumer or employee safety, or for brand protection."
+      },
+      {
+        "description": "Applies the same narrowed test to wage-and-hour liability under the Fair Labor Standards Act.",
+        "quote": "a franchisor may be considered a joint employer of the employees of a franchisee only if the franchisor meets the criteria for a joint employer with a franchisee under section 20 of the National Labor Relations Act"
+      },
+      {
+        "description": "Makes the changes apply only to proceedings that begin after enactment.",
+        "quote": "This Act, and the amendments made by this Act, shall not apply to any proceeding that is commenced before the date of enactment of this Act."
+      }
+    ],
+    "criteria": [
+      {
+        "id": "integrity",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill changes private employment-liability rules and does not address money in politics, conflicts of interest, government waste or government transparency.",
+        "quotes": []
+      },
+      {
+        "id": "affordability",
+        "affected": false,
+        "score": 0,
+        "confidence": "low",
+        "reasoning": "Any effect on consumer prices or on workers' wages and benefits would be indirect and speculative, and the text contains no provisions directly addressing everyday costs.",
+        "quotes": []
+      },
+      {
+        "id": "fiscal",
+        "affected": false,
+        "score": 0,
+        "confidence": "medium",
+        "reasoning": "The bill contains no spending, revenue or program changes, and no cost estimate is included that would suggest a material deficit effect.",
+        "quotes": []
+      },
+      {
+        "id": "safety",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address drug addiction, gun violence or violent crime.",
+        "quotes": []
+      },
+      {
+        "id": "environment",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address climate change or environmental harm.",
+        "quotes": []
+      },
+      {
+        "id": "security",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address immigration, border security or terrorism.",
+        "quotes": []
+      },
+      {
+        "id": "jobs",
+        "affected": true,
+        "score": 0,
+        "confidence": "low",
+        "reasoning": "By sharply limiting franchisor joint-employer liability, the bill may lower legal risk and costs for franchise systems. That could encourage franchise expansion and small-business ownership, and it lets franchisors offer support without triggering liability. On the other hand, franchise workers would generally be unable to hold franchisors liable for unpaid wages under the Fair Labor Standards Act, or to require franchisors to bargain under the National Labor Relations Act. That holds unless the franchisor actually exercises regular, substantial control, and control that is merely reserved would not count. This could weaken worker bargaining power and wage recovery. The text gives no data on net job effects, so the effects appear offsetting and uncertain.",
+        "quotes": [
+          "a franchisor may be considered a joint employer of the employees of a franchisee only if the franchisor possesses and exercises substantial direct and immediate control",
+          "does not include direct and immediate control that is only exercised on a sporadic, isolated, or de minimis basis.",
+          "offering training materials (including training demonstrations) for a franchisee to use in training the employees of the franchisee; or"
+        ]
+      }
+    ],
+    "rights_floor": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "The bill redefines statutory employer liability in private labor relationships. Because it expressly does not apply to proceedings already commenced, it avoids retroactivity concerns. No constitutional right is plainly implicated.",
+      "quotes": []
+    },
+    "case_for": "Franchisors must enforce brand and quality standards, and uncertain joint-employer rules can make such ordinary oversight a source of liability. A clear, uniform test would give independent franchise owners and franchisors predictability. It would also let franchisors offer training and support without fear, and it could encourage franchise investment and small-business ownership. The bill still holds franchisors liable when they actually and substantially control wages, hiring, firing or other core employment terms.",
+    "case_against": "The bill would generally shield franchisors from liability under federal labor and wage laws unless they actively and regularly exercise control. Reserved or indirect control, even when significant, would no longer count. Franchise workers could lose the ability to recover unpaid wages from the larger, better-resourced company or to bargain with the entity that effectively sets their working conditions. Broad exclusions for brand standards, staffing minimums and operating hours could let franchisors shape working conditions heavily while avoiding responsibility.",
+    "uncertainties": [
+      "The text provides no estimate of how many franchisors would be found joint employers under the new test compared with current law, or of the net effect on employment.",
+      "Courts and agencies will have to interpret terms like 'regular or continuous consequential effect' and 'brand protection,' which could make the test narrower or broader in practice.",
+      "It is unclear how the bill would interact with state-law joint-employer standards, since it amends only the two federal statutes.",
+      "Effects on franchise workers' wage recovery and collective bargaining depend on how often franchisees alone lack the resources to satisfy claims, which the text does not address."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill amends the National Labor Relations Act and the Fair Labor Standards Act to narrow when a franchisor can be treated as a joint employer of a franchisee's workers. Under the bill, a franchisor counts as a joint employer only if it both possesses and actually exercises substantial, direct and immediate control over at least one of eight listed terms of employment, such as wages, hiring or discipline. Brand standards, training materials, operating hours and similar franchise controls are expressly excluded. The changes do not apply to proceedings already underway when the bill becomes law.\",\"key_provisions\":[{\"description\":\"Sets the core test for joint-employer status under the National Labor Relations Act: the franchisor must both possess and exercise substantial direct and immediate control.\",\"quote\":\"a franchisor may be considered a joint employer of the employees of a franchisee only if the franchisor possesses and exercises substantial direct and immediate control\"},{\"description\":\"Limits the relevant terms of employment to eight listed categories.\",\"quote\":\"The term essential terms and conditions of employment means wages, benefits, hours of work, hiring, discharge, discipline, supervision, and direction.\"},{\"description\":\"Excludes occasional or minor control from counting toward joint-employer status.\",\"quote\":\"does not include direct and immediate control that is only exercised on a sporadic, isolated, or de minimis basis.\"},{\"description\":\"Excludes common franchise controls, such as hiring standards for safety or brand protection, from the definition of control.\",\"quote\":\"setting minimal recruiting and hiring standards, such as those required by law, for consumer or employee safety, or for brand protection.\"},{\"description\":\"Applies the same narrowed test to wage-and-hour liability under the Fair Labor Standards Act.\",\"quote\":\"a franchisor may be considered a joint employer of the employees of a franchisee only if the franchisor meets the criteria for a joint employer with a franchisee under section 20 of the National Labor Relations Act\"},{\"description\":\"Makes the changes apply only to proceedings that begin after enactment.\",\"quote\":\"This Act, and the amendments made by this Act, shall not apply to any proceeding that is commenced before the date of enactment of this Act.\"}],\"criteria\":[{\"id\":\"integrity\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill changes private employment-liability rules and does not address money in politics, conflicts of interest, government waste or government transparency.\",\"quotes\":[]},{\"id\":\"affordability\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Any effect on consumer prices or on workers' wages and benefits would be indirect and speculative, and the text contains no provisions directly addressing everyday costs.\",\"quotes\":[]},{\"id\":\"fiscal\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill contains no spending, revenue or program changes, and no cost estimate is included that would suggest a material deficit effect.\",\"quotes\":[]},{\"id\":\"safety\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address drug addiction, gun violence or violent crime.\",\"quotes\":[]},{\"id\":\"environment\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address climate change or environmental harm.\",\"quotes\":[]},{\"id\":\"security\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address immigration, border security or terrorism.\",\"quotes\":[]},{\"id\":\"jobs\",\"affected\":true,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"By sharply limiting franchisor joint-employer liability, the bill may lower legal risk and costs for franchise systems. That could encourage franchise expansion and small-business ownership, and it lets franchisors offer support without triggering liability. On the other hand, franchise workers would generally be unable to hold franchisors liable for unpaid wages under the Fair Labor Standards Act, or to require franchisors to bargain under the National Labor Relations Act. That holds unless the franchisor actually exercises regular, substantial control, and control that is merely reserved would not count. This could weaken worker bargaining power and wage recovery. The text gives no data on net job effects, so the effects appear offsetting and uncertain.\",\"quotes\":[\"a franchisor may be considered a joint employer of the employees of a franchisee only if the franchisor possesses and exercises substantial direct and immediate control\",\"does not include direct and immediate control that is only exercised on a sporadic, isolated, or de minimis basis.\",\"offering training materials (including training demonstrations) for a franchisee to use in training the employees of the franchisee; or\"]}],\"rights_floor\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"The bill redefines statutory employer liability in private labor relationships. Because it expressly does not apply to proceedings already commenced, it avoids retroactivity concerns. No constitutional right is plainly implicated.\",\"quotes\":[]},\"case_for\":\"Franchisors must enforce brand and quality standards, and uncertain joint-employer rules can make such ordinary oversight a source of liability. A clear, uniform test would give independent franchise owners and franchisors predictability. It would also let franchisors offer training and support without fear, and it could encourage franchise investment and small-business ownership. The bill still holds franchisors liable when they actually and substantially control wages, hiring, firing or other core employment terms.\",\"case_against\":\"The bill would generally shield franchisors from liability under federal labor and wage laws unless they actively and regularly exercise control. Reserved or indirect control, even when significant, would no longer count. Franchise workers could lose the ability to recover unpaid wages from the larger, better-resourced company or to bargain with the entity that effectively sets their working conditions. Broad exclusions for brand standards, staffing minimums and operating hours could let franchisors shape working conditions heavily while avoiding responsibility.\",\"uncertainties\":[\"The text provides no estimate of how many franchisors would be found joint employers under the new test compared with current law, or of the net effect on employment.\",\"Courts and agencies will have to interpret terms like 'regular or continuous consequential effect' and 'brand protection,' which could make the test narrower or broader in practice.\",\"It is unclear how the bill would interact with state-law joint-employer standards, since it amends only the two federal statutes.\",\"Effects on franchise workers' wage recovery and collective bargaining depend on how often franchisees alone lack the resources to satisfy claims, which the text does not address.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 3229
+      },
+      "cost_usd": 0.0904,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how an AI would vote on bills before the U.S. House of Representatives if it followed a published set of values (its \"constitution\"). Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to analyze what the bill text does, then score it against each criterion of the constitution below. You do not decide the vote: code combines your scores with the published weights.\n\n# Constitution 1.0.0\n\n- integrity (Clean, accountable government): Does the bill reduce or increase the influence of money in politics, conflicts of interest, waste and fraud, and does it strengthen or weaken government accountability and transparency?\n- affordability (Cost of living and health care): Does the bill make health care, housing, food and other everyday costs more or less affordable for Americans?\n- fiscal (Fiscal responsibility): Does the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- safety (Public safety): Does the bill reduce or increase drug addiction, gun violence and violent crime?\n- environment (Climate and environment): Does the bill reduce or worsen climate change and harm to the environment?\n- security (Border and national security): Does the bill reduce or increase illegal immigration and the threat of international and domestic terrorism?\n- jobs (Jobs and economic opportunity): Does the bill create or cost jobs, and does it widen or narrow economic opportunity?\n\nRights floor: Constitutional rights are a floor that the poll-based weights cannot override. If the analysis finds a serious risk that the bill violates a right protected by the U.S. Constitution, the verdict is No, whatever the score. If it finds a possible risk, a Yes becomes Abstain.\n\n# Rules\n\n1. Work only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote. If the effect of a provision depends on facts not in the text (for example, a cost estimate that is not included), say so in your reasoning and lower your confidence.\n2. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n3. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n4. For each criterion, first decide whether the bill materially affects it. If it does not, set \"affected\" to false, \"score\" to 0 and give a one-sentence reason. If it does, score it: -2 strongly worsens, -1 somewhat worsens, 0 mixed or offsetting, +1 somewhat improves, +2 strongly improves, judged by the criterion's question. Support each affected criterion with at least one quote.\n5. Be even-handed. Score the likely real-world effect of what the text does, not the bill's stated purpose or title. Apply the same standard you would apply to a similar bill from the other direction.\n6. Rights floor: say whether the bill raises a constitutional rights concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right) or \"serious\" (it plainly restricts a constitutional right in a way courts would likely strike down). Name the rights involved and quote the relevant text, or leave the lists empty for \"none\".\n7. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make, based on the text. Each is two to four sentences.\n8. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.0904,
+  "decision": {
+    "vote": "Abstain",
+    "score": 0.0,
+    "confidence": "low",
+    "reason": "Weighted score +0.00 is between -0.5 and +0.5: a close call.",
+    "rights_override": false,
+    "rows": [
+      {
+        "id": "integrity",
+        "weight": 74,
+        "affected": false,
+        "score": 0
+      },
+      {
+        "id": "affordability",
+        "weight": 70,
+        "affected": false,
+        "score": 0
+      },
+      {
+        "id": "fiscal",
+        "weight": 64,
+        "affected": false,
+        "score": 0
+      },
+      {
+        "id": "safety",
+        "weight": 50,
+        "affected": false,
+        "score": 0
+      },
+      {
+        "id": "environment",
+        "weight": 39,
+        "affected": false,
+        "score": 0
+      },
+      {
+        "id": "security",
+        "weight": 37,
+        "affected": false,
+        "score": 0
+      },
+      {
+        "id": "jobs",
+        "weight": 36,
+        "affected": true,
+        "score": 0
+      }
+    ]
+  }
+}

@@ -1,0 +1,199 @@
+{
+  "legis_num": "H.R. 11142",
+  "title": "Stop Insider Trading Act",
+  "category": "Items that may be considered pursuant to a rule",
+  "week_of": "2026-11-30",
+  "slug": "h-r-11142",
+  "constitution_version": "1.0.0",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr11142ih/xml/BILLS-119hr11142ih.xml",
+  "text_sha256": "ac6800f9a31e7ff5560f82f3c6ea08d3630859f2eeac7f7bd0fa3af3eac578c7",
+  "text_chars": 7333,
+  "analyzed_at": "2026-12-08T09:04:36+00:00",
+  "preliminary": true,
+  "status": "published",
+  "analysis": {
+    "summary": "The bill bars Members of Congress, their spouses and their dependent children from buying individual stocks and similar investments, such as options on public companies. Sales of existing holdings would require a public notice 7 to 14 days in advance. Violators would pay a fee of at least $2,000 or 10 percent of the trade, plus any profit, and could not pay it with office or campaign funds. Diversified funds, small businesses, independent trusts, dividend reinvestments and some spouse or child job-related trades are exempt.",
+    "key_provisions": [
+      {
+        "description": "Bans purchases of individual stocks and comparable derivative interests by Members of Congress, their spouses and their dependent children, subject to listed exceptions.",
+        "quote": "Except as described in subsection (c), no covered individual may purchase a covered investment."
+      },
+      {
+        "description": "Requires public advance notice before any sale of a covered investment.",
+        "quote": "publicly disclosed at least 7 calendar days, and no more than 14 calendar days, prior to the sale"
+      },
+      {
+        "description": "Requires sale notices and withdrawals to be posted on a public congressional website.",
+        "quote": "be made publicly available on a website controlled by the Clerk of the House of Representatives"
+      },
+      {
+        "description": "Excludes investments held in trusts that no covered individual controls.",
+        "quote": "investments held in a trust if no covered individual has any authority over a trustee of the trust"
+      },
+      {
+        "description": "Allows a spouse or dependent child to trade as part of their job or compensation.",
+        "quote": "a spouse or dependent child of a Member of Congress may trade any covered investment if such covered investment is"
+      },
+      {
+        "description": "Sets a penalty fee equal to the greater of $2,000 or 10 percent of the transaction.",
+        "quote": "$2,000 or ten percent of the value of the transaction in the covered investment which violates section 13152, whichever is greater"
+      },
+      {
+        "description": "Adds disgorgement of any net gain from the investment to the penalty fee.",
+        "quote": "the net gain realized, if any, from the covered investment during the period beginning on the most recent date on which the individual became a covered individual"
+      },
+      {
+        "description": "Bars paying fees with official office allowances or campaign contributions.",
+        "quote": "A Member of Congress may not pay any of the fees under this section by using amounts from the following sources:"
+      },
+      {
+        "description": "Sends collected fees to the Treasury's general fund.",
+        "quote": "Any amounts collected in fees authorized by this section shall be deposited in the general fund of the Treasury as miscellaneous receipts"
+      }
+    ],
+    "criteria": [
+      {
+        "id": "integrity",
+        "affected": true,
+        "score": 2,
+        "confidence": "medium",
+        "reasoning": "Banning new individual-stock purchases by lawmakers and their households directly reduces opportunities for conflicts of interest and trading on nonpublic information. Required public advance notice of sales adds transparency. The penalties remove any profit and cannot be paid from office or campaign funds, which strengthens accountability. Several limits temper the effect: existing holdings may be kept, and enforcement rests with congressional ethics offices that act at their own direction. Those offices may also weigh mitigating circumstances, and job-related trades by family members are exempt.",
+        "quotes": [
+          "Except as described in subsection (c), no covered individual may purchase a covered investment.",
+          "publicly disclosed at least 7 calendar days, and no more than 14 calendar days, prior to the sale",
+          "the net gain realized, if any, from the covered investment during the period beginning on the most recent date on which the individual became a covered individual",
+          "A Member of Congress may not pay any of the fees under this section by using amounts from the following sources:"
+        ]
+      },
+      {
+        "id": "affordability",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill regulates lawmakers' personal investments and does not affect consumer costs for health care, housing or food.",
+        "quotes": []
+      },
+      {
+        "id": "fiscal",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "Fee revenue deposited in the Treasury would be negligible relative to the budget, and the bill creates no new spending program.",
+        "quotes": []
+      },
+      {
+        "id": "safety",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address drugs, guns or violent crime.",
+        "quotes": []
+      },
+      {
+        "id": "environment",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill has no provisions affecting climate or the environment.",
+        "quotes": []
+      },
+      {
+        "id": "security",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "The bill does not address immigration or terrorism.",
+        "quotes": []
+      },
+      {
+        "id": "jobs",
+        "affected": false,
+        "score": 0,
+        "confidence": "high",
+        "reasoning": "Restricting stock trading by a few hundred households would not materially affect jobs or broad economic opportunity.",
+        "quotes": []
+      }
+    ],
+    "rights_floor": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "Conflict-of-interest limits on officials' financial holdings, including rules that reach spouses, have long been accepted as conditions of public office. The bill also leaves existing holdings in place and exempts spouse and child trades tied to their jobs, which reduces the burden on family members who are not officials. Penalties are civil fees imposed through ethics offices, and referral to prosecutors goes through existing statutory procedures. Any argument that the bill infringes the property or due process rights of spouses is weak.",
+      "quotes": []
+    },
+    "case_for": "Lawmakers have access to nonpublic information and shape policy that moves markets, so barring them and their households from buying individual stocks removes both real and perceived conflicts. Public advance notice of sales lets anyone see when a lawmaker is exiting a position. Penalties that claw back all profits, and that cannot be paid with campaign or office money, give the rule real teeth. Broad exemptions for diversified funds and independent trusts still let lawmakers save and invest.",
+    "case_against": "The bill does not require divesting existing holdings, so lawmakers keep current stock positions and the conflicts that come with them. Enforcement is left to congressional ethics offices that act at their own direction and may weigh mitigating circumstances, which history suggests may be lenient. The exemptions for family members' job-related trades and for certain trusts could become loopholes. Opponents may also argue that restricting the investments of spouses who hold no office is an overreach.",
+    "uncertainties": [
+      "How rigorously congressional ethics offices would enforce the rules and calculate net gains is not specified.",
+      "The scope of the occupational exception for spouses and children could be read broadly or narrowly.",
+      "The trust exclusion does not require a formally certified blind trust, so its effectiveness depends on how trustee independence is verified.",
+      "Public advance notice of large sales could affect market prices or be exploited by others; the text does not address this.",
+      "The bill does not cover executive branch officials or congressional staff."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill bars Members of Congress, their spouses and their dependent children from buying individual stocks and similar investments, such as options on public companies. Sales of existing holdings would require a public notice 7 to 14 days in advance. Violators would pay a fee of at least $2,000 or 10 percent of the trade, plus any profit, and could not pay it with office or campaign funds. Diversified funds, small businesses, independent trusts, dividend reinvestments and some spouse or child job-related trades are exempt.\",\"key_provisions\":[{\"description\":\"Bans purchases of individual stocks and comparable derivative interests by Members of Congress, their spouses and their dependent children, subject to listed exceptions.\",\"quote\":\"Except as described in subsection (c), no covered individual may purchase a covered investment.\"},{\"description\":\"Requires public advance notice before any sale of a covered investment.\",\"quote\":\"publicly disclosed at least 7 calendar days, and no more than 14 calendar days, prior to the sale\"},{\"description\":\"Requires sale notices and withdrawals to be posted on a public congressional website.\",\"quote\":\"be made publicly available on a website controlled by the Clerk of the House of Representatives\"},{\"description\":\"Excludes investments held in trusts that no covered individual controls.\",\"quote\":\"investments held in a trust if no covered individual has any authority over a trustee of the trust\"},{\"description\":\"Allows a spouse or dependent child to trade as part of their job or compensation.\",\"quote\":\"a spouse or dependent child of a Member of Congress may trade any covered investment if such covered investment is\"},{\"description\":\"Sets a penalty fee equal to the greater of $2,000 or 10 percent of the transaction.\",\"quote\":\"$2,000 or ten percent of the value of the transaction in the covered investment which violates section 13152, whichever is greater\"},{\"description\":\"Adds disgorgement of any net gain from the investment to the penalty fee.\",\"quote\":\"the net gain realized, if any, from the covered investment during the period beginning on the most recent date on which the individual became a covered individual\"},{\"description\":\"Bars paying fees with official office allowances or campaign contributions.\",\"quote\":\"A Member of Congress may not pay any of the fees under this section by using amounts from the following sources:\"},{\"description\":\"Sends collected fees to the Treasury's general fund.\",\"quote\":\"Any amounts collected in fees authorized by this section shall be deposited in the general fund of the Treasury as miscellaneous receipts\"}],\"criteria\":[{\"id\":\"integrity\",\"affected\":true,\"score\":2,\"confidence\":\"medium\",\"reasoning\":\"Banning new individual-stock purchases by lawmakers and their households directly reduces opportunities for conflicts of interest and trading on nonpublic information. Required public advance notice of sales adds transparency. The penalties remove any profit and cannot be paid from office or campaign funds, which strengthens accountability. Several limits temper the effect: existing holdings may be kept, and enforcement rests with congressional ethics offices that act at their own direction. Those offices may also weigh mitigating circumstances, and job-related trades by family members are exempt.\",\"quotes\":[\"Except as described in subsection (c), no covered individual may purchase a covered investment.\",\"publicly disclosed at least 7 calendar days, and no more than 14 calendar days, prior to the sale\",\"the net gain realized, if any, from the covered investment during the period beginning on the most recent date on which the individual became a covered individual\",\"A Member of Congress may not pay any of the fees under this section by using amounts from the following sources:\"]},{\"id\":\"affordability\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill regulates lawmakers' personal investments and does not affect consumer costs for health care, housing or food.\",\"quotes\":[]},{\"id\":\"fiscal\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"Fee revenue deposited in the Treasury would be negligible relative to the budget, and the bill creates no new spending program.\",\"quotes\":[]},{\"id\":\"safety\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address drugs, guns or violent crime.\",\"quotes\":[]},{\"id\":\"environment\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no provisions affecting climate or the environment.\",\"quotes\":[]},{\"id\":\"security\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address immigration or terrorism.\",\"quotes\":[]},{\"id\":\"jobs\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"Restricting stock trading by a few hundred households would not materially affect jobs or broad economic opportunity.\",\"quotes\":[]}],\"rights_floor\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"Conflict-of-interest limits on officials' financial holdings, including rules that reach spouses, have long been accepted as conditions of public office. The bill also leaves existing holdings in place and exempts spouse and child trades tied to their jobs, which reduces the burden on family members who are not officials. Penalties are civil fees imposed through ethics offices, and referral to prosecutors goes through existing statutory procedures. Any argument that the bill infringes the property or due process rights of spouses is weak.\",\"quotes\":[]},\"case_for\":\"Lawmakers have access to nonpublic information and shape policy that moves markets, so barring them and their households from buying individual stocks removes both real and perceived conflicts. Public advance notice of sales lets anyone see when a lawmaker is exiting a position. Penalties that claw back all profits, and that cannot be paid with campaign or office money, give the rule real teeth. Broad exemptions for diversified funds and independent trusts still let lawmakers save and invest.\",\"case_against\":\"The bill does not require divesting existing holdings, so lawmakers keep current stock positions and the conflicts that come with them. Enforcement is left to congressional ethics offices that act at their own direction and may weigh mitigating circumstances, which history suggests may be lenient. The exemptions for family members' job-related trades and for certain trusts could become loopholes. Opponents may also argue that restricting the investments of spouses who hold no office is an overreach.\",\"uncertainties\":[\"How rigorously congressional ethics offices would enforce the rules and calculate net gains is not specified.\",\"The scope of the occupational exception for spouses and children could be read broadly or narrowly.\",\"The trust exclusion does not require a formally certified blind trust, so its effectiveness depends on how trustee independence is verified.\",\"Public advance notice of large sales could affect market prices or be exploited by others; the text does not address this.\",\"The bill does not cover executive branch officials or congressional staff.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 3843
+      },
+      "cost_usd": 0.1012,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how an AI would vote on bills before the U.S. House of Representatives if it followed a published set of values (its \"constitution\"). Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to analyze what the bill text does, then score it against each criterion of the constitution below. You do not decide the vote: code combines your scores with the published weights.\n\n# Constitution 1.0.0\n\n- integrity (Clean, accountable government): Does the bill reduce or increase the influence of money in politics, conflicts of interest, waste and fraud, and does it strengthen or weaken government accountability and transparency?\n- affordability (Cost of living and health care): Does the bill make health care, housing, food and other everyday costs more or less affordable for Americans?\n- fiscal (Fiscal responsibility): Does the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- safety (Public safety): Does the bill reduce or increase drug addiction, gun violence and violent crime?\n- environment (Climate and environment): Does the bill reduce or worsen climate change and harm to the environment?\n- security (Border and national security): Does the bill reduce or increase illegal immigration and the threat of international and domestic terrorism?\n- jobs (Jobs and economic opportunity): Does the bill create or cost jobs, and does it widen or narrow economic opportunity?\n\nRights floor: Constitutional rights are a floor that the poll-based weights cannot override. If the analysis finds a serious risk that the bill violates a right protected by the U.S. Constitution, the verdict is No, whatever the score. If it finds a possible risk, a Yes becomes Abstain.\n\n# Rules\n\n1. Work only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote. If the effect of a provision depends on facts not in the text (for example, a cost estimate that is not included), say so in your reasoning and lower your confidence.\n2. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n3. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n4. For each criterion, first decide whether the bill materially affects it. If it does not, set \"affected\" to false, \"score\" to 0 and give a one-sentence reason. If it does, score it: -2 strongly worsens, -1 somewhat worsens, 0 mixed or offsetting, +1 somewhat improves, +2 strongly improves, judged by the criterion's question. Support each affected criterion with at least one quote.\n5. Be even-handed. Score the likely real-world effect of what the text does, not the bill's stated purpose or title. Apply the same standard you would apply to a similar bill from the other direction.\n6. Rights floor: say whether the bill raises a constitutional rights concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right) or \"serious\" (it plainly restricts a constitutional right in a way courts would likely strike down). Name the rights involved and quote the relevant text, or leave the lists empty for \"none\".\n7. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make, based on the text. Each is two to four sentences.\n8. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.1012,
+  "decision": {
+    "vote": "Yes",
+    "score": 2.0,
+    "confidence": "medium",
+    "reason": "Weighted score +2.00 is at or above +0.5.",
+    "rights_override": false,
+    "rows": [
+      {
+        "id": "integrity",
+        "weight": 74,
+        "affected": true,
+        "score": 2
+      },
+      {
+        "id": "affordability",
+        "weight": 70,
+        "affected": false,
+        "score": 0
+      },
+      {
+        "id": "fiscal",
+        "weight": 64,
+        "affected": false,
+        "score": 0
+      },
+      {
+        "id": "safety",
+        "weight": 50,
+        "affected": false,
+        "score": 0
+      },
+      {
+        "id": "environment",
+        "weight": 39,
+        "affected": false,
+        "score": 0
+      },
+      {
+        "id": "security",
+        "weight": 37,
+        "affected": false,
+        "score": 0
+      },
+      {
+        "id": "jobs",
+        "weight": 36,
+        "affected": false,
+        "score": 0
+      }
+    ]
+  }
+}
