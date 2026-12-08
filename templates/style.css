@@ -43,11 +43,6 @@ nav a:hover { background:var(--surface-2); color:var(--ink); }
 .avatar { display:inline-grid; place-items:center; flex:none; width:36px; height:36px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; }
 .avatar.sm { width:22px; height:22px; font-size:.72rem; margin-right:8px; }
 .who { display:flex; align-items:center; margin:0 0 -4px; font-weight:600; font-size:.9rem; }
-.tally { display:grid; grid-template-columns:repeat(auto-fit, minmax(96px,1fr)); gap:12px; margin-top:28px; }
-.tally div { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:14px 16px; }
-.tally b { display:block; font-size:1.6rem; line-height:1.1; }
-.tally span { font-size:.82rem; color:var(--muted); font-weight:600; }
-.tally .t-yes { color:var(--yes); } .tally .t-no { color:var(--no); } .tally .t-abstain { color:var(--abstain); }
 
 /* Week + cards */
 .week { margin-top:40px; }
@@ -167,7 +162,6 @@ footer { margin-top:64px; padding-top:24px; padding-bottom:48px; border-top:1px 
 
 @media (max-width:640px) {
   .wrap { padding:0 16px; }
-  .tally { grid-template-columns:repeat(2, 1fr); }
   .cases { grid-template-columns:1fr; }
   .verdict { padding:20px; }
   details.panel { padding:0 16px; }
@@ -177,7 +171,6 @@ footer { margin-top:64px; padding-top:24px; padding-bottom:48px; border-top:1px 
 }
 
 /* Five-level verdicts (values 2026.3). Toss-up reuses the old Abstain colors. */
-.tally .t-tossup { color:var(--abstain); } .tally .t-lean-yes { color:var(--lean-yes); } .tally .t-lean-no { color:var(--lean-no); }
 .card.tossup::before { background:var(--abstain); } .card.lean-yes::before { background:var(--lean-yes); } .card.lean-no::before { background:var(--lean-no); }
 .vote.tossup { color:var(--abstain); background:var(--abstain-soft); }
 .vote.lean-yes { color:var(--lean-yes); background:var(--lean-yes-soft); } .vote.lean-no { color:var(--lean-no); background:var(--lean-no-soft); }

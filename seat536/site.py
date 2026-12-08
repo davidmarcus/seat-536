@@ -107,16 +107,6 @@ def load_weeks(identity: str) -> list[dict]:
     return weeks
 
 
-def tally(weeks: list[dict]) -> dict:
-    t = {v: 0 for v in scoring.VOTES}
-    for w in weeks:
-        for b in w["bills"]:
-            if b.get("status") == "published":
-                v = b["decision"]["vote"]
-                t["Toss-up" if v == "Abstain" else v] += 1
-    return t
-
-
 # Records written before "constitution" was renamed to "values".
 LEGACY_VERSIONS = {"1.0.0": "2026.1"}
 
@@ -184,7 +174,7 @@ def build() -> None:
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(html)
 
-    render("index.html", "index.html", weeks=weeks, tally=tally(weeks))
+    render("index.html", "index.html", weeks=weeks)
     render("values.html", "values.html", diffs=diffs, versions=versions[::-1],
            system_prompt=analyze.render_system_prompt(values))
     render("about.html", "about.html", corrections=corrections)

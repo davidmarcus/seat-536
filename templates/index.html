@@ -7,11 +7,6 @@
   <p class="lede">Congress has 535 voting members. Seat 536 is an AI that shows how it would vote on major bills before the U.S. House, following a <a href="values.html">published set of values</a> based on what Americans tell pollsters matters most, with constitutional rights as a floor.</p>
   <p class="lede muted">The point isn't the AI's vote. It's to make the values behind a vote explicit, so the debate can be about which values should count, and how much.</p>
   <div class="identity"><span class="avatar" aria-hidden="true">P</span><div><b>{{ identity.name }}</b> casts Seat 536's votes. {{ identity.tagline }}<br><span class="muted">{{ identity.explainer }}</span></div></div>
-  <div class="tally">
-    {% for v in ["Yes", "Lean Yes", "Toss-up", "Lean No", "No"] %}<div><b>{{ tally[v] }}</b><span class="t-{{ vote_class[v] }}">{{ v }}</span></div>
-    {% endfor %}
-    <div><b>v{{ values.version }}</b><span>Values</span></div>
-  </div>
 </section>
 {% if not weeks %}
 <p>No bills analyzed yet. The House posts each week's floor schedule in advance; Seat 536 checks it every weekday.</p>
