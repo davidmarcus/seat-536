@@ -248,3 +248,33 @@ def test_published_verdict_not_rescored_when_values_change(tmp_path, monkeypatch
     ident = identities.load("popularist")
     run.run_week(monday, client=None, identities=[ident], member_names=[], usage={}, dry_run=False)
     assert json.loads((wd / f"{item.slug}.json").read_text()) == old
+
+
+def test_parse_weeks_range_newest_first():
+    from datetime import date
+    from seat536 import run
+    got = run.parse_weeks("2026-11-18..2026-11-02, 2026-09-09")
+    assert got == [date(2026, 11, 16), date(2026, 11, 9), date(2026, 11, 2), date(2026, 9, 7)]
+
+
+def test_backfill_cap_stops_and_records_unanalyzed(tmp_path, monkeypatch):
+    from datetime import date
+    from seat536 import run
+    items = house.curate(house.parse_schedule((FIX / "floor_20260914.xml").read_bytes()))
+    assert len(items) >= 2
+    monkeypatch.setattr(config, "DATA_DIR", tmp_path)
+    monkeypatch.setattr(run.house, "fetch_schedule", lambda m: b"<schedule/>")
+    monkeypatch.setattr(run.house, "parse_schedule", lambda xml: items)
+    monkeypatch.setattr(run.house, "curate", lambda its: its)
+    monkeypatch.setattr(run.house, "get_bill_text", lambda it: (BILL_TEXT + it.slug, "https://example.test/b"))
+    import seat536.analyze as an
+    monkeypatch.setattr(an, "analyze_bill", lambda *a, **k: {"status": "held", "cost_usd": 1.0})
+    limits = run.RunLimits(max_new=1)
+    ident = identities.load("popularist")
+    for monday in (date(2026, 9, 14), date(2026, 9, 7)):
+        run.run_week(monday, None, [ident], [], {}, False, limits)
+    meta = json.loads((tmp_path / "weeks" / "2026-09-14" / "week.json").read_text())
+    assert meta["picked"] == [items[0].slug]
+    assert meta["not_analyzed"] == [i.slug for i in items[1:]]
+    assert not (tmp_path / "weeks" / "2026-09-07").exists()  # cap reached: older week untouched
+    assert limits.new == 1 and limits.spent == 1.0

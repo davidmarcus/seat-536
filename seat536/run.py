@@ -4,12 +4,17 @@ Usage:
   python -m seat536.run                  # this week (and next week from Friday on)
   python -m seat536.run --week 2026-12-01  # a specific week, e.g. to backfill
   python -m seat536.run --dry-run        # show which bills would be analyzed; no API calls
+  python -m seat536.run --weeks 2026-09-07..2026-11-23 --max-new 30 --run-budget 25
+                                         # backfill: newest week first, stop after 30 new
+                                         # analyses or $25 spent in this run
 """
 from __future__ import annotations
 
 import argparse
 import hashlib
 import json
+import re
+from dataclasses import dataclass
 from datetime import date, datetime, timedelta, timezone
 
 from . import config, house, identities, scoring
@@ -36,26 +41,61 @@ def month_spend(usage: dict, month: str) -> float:
     return usage.get(month, 0.0)
 
 
-def run_week(monday: date, client, identities: list[dict], member_names, usage, dry_run: bool) -> None:
+@dataclass
+class RunLimits:
+    """Caps for one run, used by backfills. Cached (unchanged) verdicts don't count."""
+    max_new: int | None = None        # most new analyses (API calls) in this run
+    budget_usd: float | None = None   # most spend in this run
+    new: int = 0
+    spent: float = 0.0
+
+    def reached(self) -> str | None:
+        if self.max_new is not None and self.new >= self.max_new:
+            return f"run cap of {self.max_new} new analyses reached"
+        if self.budget_usd is not None and self.spent >= self.budget_usd:
+            return f"run budget of ${self.budget_usd:.2f} reached (spent ${self.spent:.2f})"
+        return None
+
+
+def parse_weeks(spec: str) -> list[date]:
+    """'2026-09-07 2026-09-14', '2026-09-07,2026-09-14' or a range '2026-09-07..2026-11-23'.
+    Returns Mondays, newest first, so a capped backfill keeps the most recent bills."""
+    mondays: set[date] = set()
+    for part in re.split(r"[\s,]+", spec.strip()):
+        if not part:
+            continue
+        if ".." in part:
+            a, b = (house.week_monday(date.fromisoformat(x)) for x in part.split(".."))
+            if a > b:
+                a, b = b, a
+            while a <= b:
+                mondays.add(a)
+                a += timedelta(days=7)
+        else:
+            mondays.add(house.week_monday(date.fromisoformat(part)))
+    return sorted(mondays, reverse=True)
+
+
+def run_week(monday: date, client, identities: list[dict], member_names, usage, dry_run: bool,
+             limits: RunLimits | None = None) -> None:
+    limits = limits or RunLimits()
+    if limits.reached():
+        return
     xml = house.fetch_schedule(monday)
     if xml is None:
         return
     items = house.parse_schedule(xml)
     picked = house.curate(items)
     week_dir = config.DATA_DIR / "weeks" / monday.isoformat()
-    write_json(week_dir / "week.json", {
-        "week_of": monday.isoformat(),
-        "schedule_url": config.HOUSE_SCHEDULE_URL.format(d=monday.strftime("%Y%m%d")),
-        "curation_rule": house.CURATION_RULE,
-        "considered": [{"legis_num": i.legis_num, "title": i.title, "category": i.category,
-                        "picked": i in picked} for i in items],
-        "picked": [i.slug for i in picked],
-        "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
-    })
     print(f"Week of {monday}: {len(items)} items, {len(picked)} picked")
 
+    done = []
     for item in picked:
+        if limits.reached():
+            print(f"  stopping: {limits.reached()}")
+            break
         print(f"  {item.legis_num}: {item.title[:70]}")
+        done.append(item)
         if dry_run:
             print(f"    text: {(house.choose_text_file(item) or {}).get('url')}")
             continue
@@ -67,10 +107,26 @@ def run_week(monday: date, client, identities: list[dict], member_names, usage, 
         if got is not None:
             (config.DATA_DIR / "texts" / monday.isoformat()).mkdir(parents=True, exist_ok=True)
         for ident in identities:
-            run_bill(monday, item, got, ident, client, member_names, usage)
+            run_bill(monday, item, got, ident, client, member_names, usage, limits)
+
+    meta = {
+        "week_of": monday.isoformat(),
+        "schedule_url": config.HOUSE_SCHEDULE_URL.format(d=monday.strftime("%Y%m%d")),
+        "curation_rule": house.CURATION_RULE,
+        "considered": [{"legis_num": i.legis_num, "title": i.title, "category": i.category,
+                        "picked": i in done} for i in items],
+        "picked": [i.slug for i in done],
+        "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+    }
+    if len(done) < len(picked):
+        # Only a capped backfill does this; say so rather than imply the rule left them out.
+        meta["not_analyzed"] = [i.slug for i in picked if i not in done]
+    write_json(week_dir / "week.json", meta)
 
 
-def run_bill(monday: date, item, got, ident: dict, client, member_names, usage) -> None:
+def run_bill(monday: date, item, got, ident: dict, client, member_names, usage,
+             limits: RunLimits | None = None) -> None:
+    limits = limits or RunLimits()
     values = ident["values"]
     path = config.DATA_DIR / "weeks" / monday.isoformat() / ident["id"] / f"{item.slug}.json"
     old = load_json(path, None)
@@ -113,6 +169,8 @@ def run_bill(monday: date, item, got, ident: dict, client, member_names, usage) 
 
     from .analyze import analyze_bill
     record = analyze_bill(client, values, item.legis_num, item.title, text, member_names)
+    limits.new += 1
+    limits.spent += record["cost_usd"]
     usage[month] = round(month_spend(usage, month) + record["cost_usd"], 4)
     write_json(config.DATA_DIR / "usage.json", usage)
     if record["status"] == "published":
@@ -125,11 +183,20 @@ def run_bill(monday: date, item, got, ident: dict, client, member_names, usage) 
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--week", action="append", help="Monday of a week, YYYY-MM-DD (repeatable)")
+    ap.add_argument("--weeks", help="Several weeks: Mondays separated by spaces or commas, "
+                    "or a range START..END. Processed newest first.")
+    ap.add_argument("--max-new", type=int, help="Stop after this many new analyses")
+    ap.add_argument("--run-budget", type=float, help="Stop once this run has spent this many USD")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args(argv)
 
-    weeks = [house.week_monday(date.fromisoformat(w)) for w in args.week] if args.week \
-        else weeks_to_run(date.today())
+    if args.weeks:
+        weeks = parse_weeks(args.weeks)
+    elif args.week:
+        weeks = [house.week_monday(date.fromisoformat(w)) for w in args.week]
+    else:
+        weeks = weeks_to_run(date.today())
+    limits = RunLimits(max_new=args.max_new, budget_usd=args.run_budget)
     all_identities = [identities.load(i) for i in identities.ids()]
     usage = load_json(config.DATA_DIR / "usage.json", {})
     client = None
@@ -139,7 +206,9 @@ def main(argv=None):
         client = auth.make_client()
         member_names = checks.load_member_names()  # fail closed: no list, no run
     for monday in weeks:
-        run_week(monday, client, all_identities, member_names, usage, args.dry_run)
+        run_week(monday, client, all_identities, member_names, usage, args.dry_run, limits)
+    if limits.new:
+        print(f"This run: {limits.new} new analyses, ${limits.spent:.2f}")
 
 
 if __name__ == "__main__":
