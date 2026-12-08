@@ -81,13 +81,19 @@ def run_week(monday: date, client, identities: list[dict], member_names, usage, 
     limits = limits or RunLimits()
     if limits.reached():
         return
-    xml = house.fetch_schedule(monday)
-    if xml is None:
+    got_schedule = house.fetch_schedule(monday)
+    if got_schedule is None:
         return
+    xml, schedule_url = got_schedule
     items = house.parse_schedule(xml)
-    picked = house.curate(items)
+    curated = house.curate(items)
     week_dir = config.DATA_DIR / "weeks" / monday.isoformat()
-    print(f"Week of {monday}: {len(items)} items, {len(picked)} picked")
+    # A bill listed in several weeks' schedules belongs to the latest one: earlier
+    # listings were postponed. Skip it here if a later week already has it.
+    later = {i.slug: w for i in curated if (w := later_week_with(i.slug, monday))}
+    picked = [i for i in curated if i.slug not in later]
+    print(f"Week of {monday}: {len(items)} items, {len(picked)} picked"
+          + (f" ({len(later)} more belong to a later week)" if later else ""))
 
     done = []
     for item in picked:
@@ -108,20 +114,62 @@ def run_week(monday: date, client, identities: list[dict], member_names, usage, 
             (config.DATA_DIR / "texts" / monday.isoformat()).mkdir(parents=True, exist_ok=True)
         for ident in identities:
             run_bill(monday, item, got, ident, client, member_names, usage, limits)
+        if not dry_run:
+            move_from_earlier_weeks(item.slug, monday)
 
     meta = {
         "week_of": monday.isoformat(),
-        "schedule_url": config.HOUSE_SCHEDULE_URL.format(d=monday.strftime("%Y%m%d")),
+        "schedule_url": schedule_url,
         "curation_rule": house.CURATION_RULE,
         "considered": [{"legis_num": i.legis_num, "title": i.title, "category": i.category,
                         "picked": i in done} for i in items],
         "picked": [i.slug for i in done],
         "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
     }
+    if later:
+        meta["moved_to_later_week"] = {slug: w.isoformat() for slug, w in later.items()}
     if len(done) < len(picked):
         # Only a capped backfill does this; say so rather than imply the rule left them out.
         meta["not_analyzed"] = [i.slug for i in picked if i not in done]
     write_json(week_dir / "week.json", meta)
+
+
+def _week_dirs():
+    root = config.DATA_DIR / "weeks"
+    return sorted(p for p in root.iterdir() if (p / "week.json").exists()) if root.exists() else []
+
+
+def later_week_with(slug: str, monday: date) -> date | None:
+    """The latest week after `monday` whose published list already includes this bill."""
+    for wdir in reversed(_week_dirs()):
+        w = date.fromisoformat(wdir.name)
+        if w > monday and slug in load_json(wdir / "week.json", {}).get("picked", []):
+            return w
+    return None
+
+
+def earlier_verdict(slug: str, identity: str, monday: date, sha: str) -> tuple[str, dict] | None:
+    for wdir in reversed(_week_dirs()):
+        if wdir.name >= monday.isoformat():
+            continue
+        rec = load_json(wdir / identity / f"{slug}.json", None)
+        if rec and rec.get("text_sha256") == sha and rec.get("status") in {"published", "held"}:
+            return wdir.name, rec
+    return None
+
+
+def move_from_earlier_weeks(slug: str, monday: date) -> None:
+    """Once this week has the bill, take it off earlier weeks' lists. Their verdict files
+    stay on disk as history; the bill just shows once, in the week it came up."""
+    for wdir in _week_dirs():
+        w = date.fromisoformat(wdir.name)
+        if w >= monday:
+            continue
+        meta = load_json(wdir / "week.json", {})
+        if slug in meta.get("picked", []):
+            meta["picked"].remove(slug)
+            meta.setdefault("moved_to_later_week", {})[slug] = monday.isoformat()
+            write_json(wdir / "week.json", meta)
 
 
 def run_bill(monday: date, item, got, ident: dict, client, member_names, usage,
@@ -149,6 +197,14 @@ def run_bill(monday: date, item, got, ident: dict, client, member_names, usage,
     if old and old.get("text_sha256") == sha and old.get("status") in {"published", "held"}:
         print(f"    {ident['id']}: unchanged, skipping")
         return
+    if not old:
+        prior = earlier_verdict(item.slug, ident["id"], monday, sha)
+        if prior:
+            # Same text, scheduled again in a later week: carry the verdict over as is.
+            write_json(path, {**prior[1], "week_of": monday.isoformat(),
+                              "carried_from_week": prior[0]})
+            print(f"    {ident['id']}: same text as week of {prior[0]}, carried over")
+            return
     (config.DATA_DIR / "texts" / monday.isoformat() / f"{item.slug}.txt").write_text(text)
     base.update({"source_url": source_url, "text_sha256": sha, "text_chars": len(text),
                  "analyzed_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
