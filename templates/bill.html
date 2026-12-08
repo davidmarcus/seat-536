@@ -15,7 +15,7 @@
     <div class="verdict-head">
       {{ badge(v, vote_class, "lg") }}
       <div>
-        <p class="verdict-line">Would vote <strong>{{ v.vote }}</strong> on final passage</p>
+        <p class="verdict-line">{% if v.vote in ("Toss-up", "Abstain") %}Would be <strong>undecided</strong>{% elif v.vote and v.vote.startswith("Lean") %}Would <strong>lean {{ v.vote[5:] }}</strong>{% else %}Would vote <strong>{{ v.vote }}</strong>{% endif %} on final passage</p>
         {% if v.brief %}<p class="small impact-line"><span class="imp {{ 'pos' if v.brief.impact > 0 else ('neg' if v.brief.impact < 0 else '') }}">Impact {{ v.brief.impact_label }}</span>{% if v.impact_rank %} · ranks {{ v.impact_rank }} of all bills{% endif %}{% if v.key_vote %} · <span class="key">Key vote</span>{% endif %}</p>{% endif %}
         <p class="muted small">{{ v.decision.confidence|capitalize }} confidence{% if bill.preliminary %} · Preliminary, based on the text posted before the vote{% endif %}</p>
       </div>
