@@ -2,7 +2,7 @@
 {% from "_macros.html" import badge, chips, gauge %}
 {% block title %}{{ bill.legis_num }}: {{ bill.title }} · {{ site_name }}{% endblock %}
 {% block main %}
-<p class="crumbs"><a href="{{ root }}index.html">← All votes</a><span>Week of {{ week.week_of }}</span></p>
+<p class="crumbs"><a href="{{ root }}index.html#{{ bill.slug }}">← All votes</a><span>Week of {{ week.week_of }}</span></p>
 <p class="eyebrow">{{ bill.legis_num }}</p>
 <h1 class="bill-h1">{{ bill.title }}</h1>
 

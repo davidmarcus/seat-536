@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import json
+import re
 import shutil
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
@@ -83,7 +84,8 @@ def brief(bill: dict, criteria_by_id: dict) -> dict:
         short += " Low confidence."
     gauge = None if score is None else gauge_position(score)
     return {"effects": " ".join(parts), "why": why, "short": short, "helps": helps, "hurts": hurts,
-            "mixed": mixed, "gauge": gauge, "score": score,
+            "mixed": mixed, "gauge": gauge, "score": score, "top": rows[:3],
+            "value_ids": [r["id"] for r in rows],
             "bottom_line": (bill.get("analysis") or {}).get("verdict_brief")}
 
 
@@ -107,6 +109,44 @@ def load_weeks(identity: str) -> list[dict]:
             continue  # every bill moved to a later week, where it shows instead
         weeks.append(meta)
     return weeks
+
+
+PAGE_SIZE = 25
+MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
+          "September", "October", "November", "December"]
+
+
+def bill_list(weeks: list[dict]) -> tuple[list[dict], list[dict]]:
+    """Every bill in one list, newest week first, plus the values that appear in any verdict
+    (for the filter), most-used first."""
+    bills, seen = [], {}
+    for w in weeks:  # already newest first; bills keep schedule order within a week
+        y, m, d = (int(x) for x in w["week_of"].split("-"))
+        for b in w["bills"]:
+            b["week"] = w["week_of"]
+            b["short_title"] = short_title(b.get("title", ""))
+            b["month_key"] = w["week_of"][:7]
+            b["month_label"] = f"{MONTHS[m - 1]} {y}"
+            b["date_label"] = f"Week of {MONTHS[m - 1][:3]} {d}, {y}"
+            for r in (b.get("brief") or {}).get("top", []) + _all_rows(b):
+                seen.setdefault(r["id"], {"id": r["id"], "name": r["name"], "count": 0})
+            for vid in set((b.get("brief") or {}).get("value_ids", [])):
+                seen[vid]["count"] += 1
+            bills.append(b)
+    options = sorted((v for v in seen.values() if v["count"]), key=lambda v: (-v["count"], v["name"]))
+    return bills, options
+
+
+def short_title(title: str) -> str:
+    """The popular name when the official title carries one in brackets, else the title."""
+    m = re.search(r"\[([^\[\]]+)\]\s*$", title)
+    t = m.group(1) if m else title
+    return re.sub(r",? as amended\.?$", "", t).strip()
+
+
+def _all_rows(b: dict) -> list[dict]:
+    br = b.get("brief") or {}
+    return br.get("helps", []) + br.get("hurts", []) + br.get("mixed", [])
 
 
 # Records written before "constitution" was renamed to "values".
@@ -176,7 +216,10 @@ def build() -> None:
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(html)
 
-    render("index.html", "index.html", weeks=weeks)
+    bills, value_options = bill_list(weeks)
+    not_analyzed = sum(len(w.get("not_analyzed") or []) for w in weeks)
+    render("index.html", "index.html", bills=bills, value_options=value_options,
+           not_analyzed=not_analyzed, page_size=PAGE_SIZE)
     render("values.html", "values.html", diffs=diffs, versions=versions[::-1],
            system_prompt=analyze.render_system_prompt(values))
     render("about.html", "about.html", corrections=corrections)

@@ -8,64 +8,107 @@
   <p class="lede muted">The point isn't the AI's vote. It's to make the values behind a vote explicit, so the debate can be about which values should count, and how much.</p>
   <div class="identity"><span class="avatar" aria-hidden="true">P</span><div><b>{{ identity.name }}</b> casts Seat 536's votes. {{ identity.tagline }}<br><span class="muted">{{ identity.explainer }}</span></div></div>
 </section>
-{% if not weeks %}
+{% set verdicts = [("Yes","yes"),("Lean Yes","lean-yes"),("Toss-up","tossup"),("Lean No","lean-no"),("No","no")] %}
+{% if not bills %}
 <p>No bills analyzed yet. The House posts each week's floor schedule in advance; Seat 536 checks it every weekday.</p>
-{% endif %}
-{% for w in weeks %}
-{% if loop.first %}
-<section class="week" id="week-{{ w.week_of }}">
-  <h2 class="week-head"><span class="pill">Latest</span>Week of {{ w.week_of }}</h2>
 {% else %}
-{% if loop.index == 2 %}<h2 class="earlier-head">Earlier weeks</h2>{% endif %}
-<details class="week past" id="week-{{ w.week_of }}">
-  <summary class="week-head"><span class="wk">Week of {{ w.week_of }}</span>
-    <span class="mini" aria-label="Verdicts">{% for b in w.bills %}{{ badge(b, vote_class, "sm") }}{% endfor %}</span>
-    <span class="hint">{{ w.bills|length }} bill{{ "s" if w.bills|length != 1 }}</span></summary>
-{% endif %}
-  {% if w.not_analyzed %}<p class="muted">{{ w.not_analyzed|length }} more bill{{ "s" if w.not_analyzed|length > 1 }} on this week's schedule met the curation rule but {{ "weren't" if w.not_analyzed|length > 1 else "wasn't" }} analyzed, because the backfill of past weeks was capped.</p>{% endif %}
-  {% if not w.bills %}<p class="muted">No bills on this week's schedule met the <a href="about.html#curation">curation rule</a>.</p>{% endif %}
-  {% if w.bills|length > 1 %}
-  <ol class="week-index" aria-label="This week's bills">
-  {% for b in w.bills %}
-    <li><a href="#{{ b.slug }}">{{ badge(b, vote_class) }}<span class="wi-num">{{ b.legis_num }}</span><span class="wi-title">{{ b.title }}</span></a></li>
-  {% endfor %}
-  </ol>
-  {% endif %}
-  <div class="cards">
-  {% for b in w.bills %}
-    <article id="{{ b.slug }}" class="card {{ vote_class.get(b.decision.vote, 'held') if b.decision else 'held' }}">
-      <div class="card-top">
+<section class="bills" aria-labelledby="bills-head">
+  <div class="bills-top">
+    <h2 id="bills-head">Bills <span class="count" id="bill-count">{{ bills|length }}</span></h2>
+    <input type="search" id="q" class="search" placeholder="Search bills" aria-label="Search bills by title or number">
+  </div>
+  <div class="filters" role="group" aria-label="Filter by verdict">
+    <button type="button" class="f-vote on" data-vote="all" aria-pressed="true">All</button>
+    {% for label, cls in verdicts %}{% set n = bills|selectattr("decision")|selectattr("decision.vote", "equalto", label)|list|length %}{% if n %}
+    <button type="button" class="f-vote {{ cls }}" data-vote="{{ cls }}" aria-pressed="false">{{ label }} <span>{{ n }}</span></button>{% endif %}{% endfor %}
+    <select id="f-value" class="f-value" aria-label="Filter by value">
+      <option value="">All values</option>
+      {% for v in value_options %}<option value="{{ v.id }}">{{ v.name }} ({{ v.count }})</option>{% endfor %}
+    </select>
+  </div>
+
+  <div class="bill-list" id="bill-list">
+  {% for b in bills %}
+    {% if loop.first or b.month_key != loop.previtem.month_key %}<h3 class="month" data-month="{{ b.month_key }}">{{ b.month_label }}</h3>{% endif %}
+    {% set cls = vote_class.get(b.decision.vote, 'held') if b.decision else 'held' %}
+    <details class="bill-row {{ cls }}" id="{{ b.slug }}" data-vote="{{ cls }}" data-month="{{ b.month_key }}"
+      data-values="{{ (b.brief.value_ids if b.brief else [])|join(' ') }}" data-search="{{ (b.legis_num ~ ' ' ~ b.title)|lower }}">
+      <summary>
         {{ badge(b, vote_class) }}
-        <span class="num">{{ b.legis_num }}</span>
-        {% if b.status == "published" %}<span class="conf">{{ b.decision.confidence|capitalize }} confidence</span>{% endif %}
-      </div>
-      <h3><a href="weeks/{{ w.week_of }}/{{ b.slug }}.html">{{ b.title }}</a></h3>
+        <span class="row-main">
+          <span class="row-title" title="{{ b.title }}">{{ b.short_title }}</span>
+          <span class="row-meta"><span>{{ b.legis_num }}</span><span>{{ b.date_label }}</span>
+          {% if b.brief %}{% for r in b.brief.top %}<span class="tag {{ 'up' if r.score > 0 else ('down' if r.score < 0 else 'even') }}">{{ r.name }} {{ "%+d"|format(r.score) if r.score else "±0" }}</span>{% endfor %}{% endif %}</span>
+        </span>
+      </summary>
+      <div class="row-body">
+      {% if b.short_title != b.title %}<p class="muted small official">Official title: {{ b.title }}</p>{% endif %}
       {% if b.status == "published" %}
         <p class="why">{{ b.brief.bottom_line or b.brief.effects }}</p>
         {{ chips(b.brief, b.slug) }}
         {{ gauge(b.brief, yes_threshold, no_threshold, lean_threshold) }}
-        <p class="short">{{ b.brief.short }}</p>
+        <p class="short">{{ b.brief.short }} {{ b.decision.confidence|capitalize }} confidence.</p>
         <details class="more">
           <summary>What the bill does</summary>
           <p>{{ b.analysis.summary }}</p>
         </details>
       {% elif b.status == "held" %}<p class="muted">The analysis failed an automated check (a quote didn't match the bill text, or it mentioned a person or party), so nothing was published.</p>
       {% else %}<p class="muted">{{ b.reason }}</p>{% endif %}
-      <a class="go" href="weeks/{{ w.week_of }}/{{ b.slug }}.html">Full analysis <span aria-hidden="true">→</span></a>
-    </article>
+        <a class="go" href="weeks/{{ b.week }}/{{ b.slug }}.html">Full analysis <span aria-hidden="true">→</span></a>
+      </div>
+    </details>
   {% endfor %}
   </div>
-{% if loop.first %}</section>{% else %}</details>{% endif %}
-{% endfor %}
+  <p class="empty" id="empty" hidden>No bills match these filters.</p>
+  <button type="button" class="more-btn" id="more" hidden>Show more</button>
+  {% if not_analyzed %}<p class="muted small">{{ not_analyzed }} more scheduled bill{{ "s" if not_analyzed != 1 }} met the <a href="about.html#curation">curation rule</a> but {{ "weren't" if not_analyzed != 1 else "wasn't" }} analyzed, because the backfill of past weeks was capped.</p>{% endif %}
+</section>
+{% endif %}
 <script>
-// Open a collapsed week when a link points at it or at one of its bills.
-function openFromHash() {
-  var id = decodeURIComponent(location.hash.slice(1));
-  var el = id && document.getElementById(id);
-  var d = el && (el.tagName === "DETAILS" ? el : el.closest("details.week"));
-  if (d && !d.open) { d.open = true; el.scrollIntoView(); }
-}
-window.addEventListener("hashchange", openFromHash);
-openFromHash();
+(function () {
+  var PAGE = {{ page_size }}, limit = PAGE, vote = "all", value = "", q = "";
+  var rows = [].slice.call(document.querySelectorAll(".bill-row"));
+  var months = [].slice.call(document.querySelectorAll(".month"));
+  var more = document.getElementById("more"), empty = document.getElementById("empty");
+  var count = document.getElementById("bill-count");
+  if (!rows.length) return;
+  function apply() {
+    var matched = 0;
+    rows.forEach(function (r) {
+      var ok = (vote === "all" || r.dataset.vote === vote)
+        && (!value || (" " + r.dataset.values + " ").indexOf(" " + value + " ") >= 0)
+        && (!q || r.dataset.search.indexOf(q) >= 0);
+      if (ok) matched++;
+      r.hidden = !(ok && matched <= limit);
+    });
+    months.forEach(function (m) {
+      m.hidden = !rows.some(function (r) { return !r.hidden && r.dataset.month === m.dataset.month; });
+    });
+    more.hidden = matched <= limit;
+    more.textContent = "Show more (" + (matched - limit) + " left)";
+    empty.hidden = matched > 0;
+    count.textContent = matched;
+  }
+  document.querySelectorAll(".f-vote").forEach(function (b) {
+    b.addEventListener("click", function () {
+      vote = b.dataset.vote; limit = PAGE;
+      document.querySelectorAll(".f-vote").forEach(function (x) {
+        x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b);
+      });
+      apply();
+    });
+  });
+  document.getElementById("f-value").addEventListener("change", function (e) { value = e.target.value; limit = PAGE; apply(); });
+  document.getElementById("q").addEventListener("input", function (e) { q = e.target.value.trim().toLowerCase(); limit = PAGE; apply(); });
+  more.addEventListener("click", function () { limit += PAGE; apply(); });
+  function openFromHash() {
+    var el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
+    if (!el || !el.classList.contains("bill-row")) return;
+    vote = "all"; value = ""; q = ""; limit = Math.max(limit, rows.indexOf(el) + 1); apply();
+    el.open = true; el.scrollIntoView();
+  }
+  window.addEventListener("hashchange", openFromHash);
+  apply(); openFromHash();
+})();
 </script>
 {% endblock %}
