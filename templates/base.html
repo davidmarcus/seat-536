@@ -19,11 +19,11 @@
     </nav>
   </div>
 </header>
-<div class="wrap"><p class="label"><span class="dot" aria-hidden="true"></span>AI-generated, not human-reviewed. Every verdict follows the published <a href="{{ root }}values.html">values v{{ values.version }}</a>. <a href="{{ repo_url }}/issues/new?labels=error-report&title=Error+report">Report an error</a></p></div>
 <main class="wrap">
 {% block main %}{% endblock %}
 </main>
 <footer class="wrap">
+  <p class="foot-links">AI-generated, not human-reviewed · <a href="{{ root }}values.html">Values v{{ values.version }}</a> · <a href="{{ repo_url }}/issues/new?labels=error-report&title=Error+report">Report an error</a></p>
   <p>Seat 536 is an open-source project by {{ author }}. Code under the MIT License; analyses and values under CC BY 4.0. <a href="{{ repo_url }}">Source on GitHub</a>.</p>
   <p>Seat 536 analyzes bills, not people. It makes no claims about any lawmaker and does not support or oppose any candidate or party.</p>
 </footer>
