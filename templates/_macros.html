@@ -6,9 +6,9 @@
 
 {% macro chip(r, cls, key) -%}
 <li class="chip-item"><details class="chip {{ cls }}" name="chips-{{ key }}">
-  <summary>{{ r.name }} <b>{{ "%+d"|format(r.score) if r.score else "±0" }}</b></summary>
+  <summary>{{ r.name }} <b>{{ r.label }}</b></summary>
   <div class="chip-pop">
-    <p class="math">Score {{ "%+d"|format(r.score) if r.score else "0" }} × weight {{ r.weight }} ÷ total weight {{ r.total_weight }} = <b>{{ "%+.2f"|format(r.contribution) }}</b> toward the verdict</p>
+    <p class="math">{{ r.math }}</p>
     {% if r.evidence %}<p>{{ r.evidence }}</p>{% endif %}
   </div>
 </details></li>
@@ -25,7 +25,7 @@
 
 {% macro gauge(b, yes_threshold, no_threshold, lean_threshold=0.1) -%}
 {% if b.gauge is not none %}
-<div class="gauge" role="img" aria-label="Weighted score {{ '%+.2f'|format(b.score) }}">
+<div class="gauge" role="img" aria-label="{{ 'Net direction' if b.two_pass else 'Weighted score' }} {{ '%+.2f'|format(b.score) }}">
   <div class="track">
     <span class="zone no"></span><span class="zone lean-no"></span><span class="zone tossup"></span><span class="zone lean-yes"></span><span class="zone yes"></span>
     <span class="marker" style="left:{{ '%.1f'|format(b.gauge) }}%"></span>

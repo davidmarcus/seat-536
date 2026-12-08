@@ -20,11 +20,11 @@
   <div class="ichart" role="list" style="--neg:{{ chart.neg_share }}fr; --pos:{{ 100 - chart.neg_share }}fr">
     <div class="ichart-axis" aria-hidden="true"><span>← Hurts</span><span>Helps →</span></div>
     {% for r in chart.rows %}{% set b = r.bill %}
-    <a role="listitem" class="ibar{{ '' if r.shown else ' extra' }}{{ ' gap-after' if (loop.index0 + 1) in chart.gap }}" href="#{{ b.slug }}" title="{{ b.short_title }}: impact {{ '%+d'|format(r.impact) }}, vote {{ b.decision.vote }}">
+    <a role="listitem" class="ibar{{ '' if r.shown else ' extra' }}{{ ' gap-after' if (loop.index0 + 1) in chart.gap }}" href="#{{ b.slug }}" title="{{ b.short_title }}: impact {{ b.brief.impact_label }}, vote {{ b.decision.vote }}">
       <span class="ibar-label"><span class="ibar-title">{{ b.short_title }}</span>{{ badge(b, vote_class, "sm") }}</span>
       <span class="ibar-track">
-        <span class="ibar-half neg">{% if r.impact < 0 %}<span class="ibar-fill neg" style="--p:{{ r.pct / 100 }}"></span><span class="ibar-val">{{ '%+d'|format(r.impact)|replace('-', '−') }}</span>{% endif %}</span>
-        <span class="ibar-half pos">{% if r.impact > 0 %}<span class="ibar-fill pos" style="--p:{{ r.pct / 100 }}"></span><span class="ibar-val">{{ '%+d'|format(r.impact) }}</span>{% elif r.impact == 0 %}<span class="ibar-val">0</span>{% endif %}</span>
+        <span class="ibar-half neg">{% if r.impact < 0 %}<span class="ibar-fill neg" style="--p:{{ r.pct / 100 }}"></span><span class="ibar-val">{{ b.brief.impact_label }}</span>{% endif %}</span>
+        <span class="ibar-half pos">{% if r.impact > 0 %}<span class="ibar-fill pos" style="--p:{{ r.pct / 100 }}"></span><span class="ibar-val">{{ b.brief.impact_label }}</span>{% elif r.impact == 0 %}<span class="ibar-val">0</span>{% endif %}</span>
       </span>
     </a>
     {% endfor %}
@@ -63,8 +63,8 @@
         {{ badge(b, vote_class) }}
         <span class="row-main">
           <span class="row-title" title="{{ b.title }}">{{ b.short_title }}</span>
-          <span class="row-meta">{% if b.key_vote %}<span class="key">Key vote</span>{% endif %}{% if b.brief %}<span class="imp {{ 'pos' if b.brief.impact > 0 else ('neg' if b.brief.impact < 0 else '') }}">Impact {{ '%+d'|format(b.brief.impact)|replace('-', '−') if b.brief.impact else '0' }}</span>{% endif %}<span>{{ b.legis_num }}</span><span>{{ b.date_label }}</span>
-          {% if b.brief %}{% for r in b.brief.top %}<span class="tag {{ 'up' if r.score > 0 else ('down' if r.score < 0 else 'even') }}">{{ r.name }} {{ "%+d"|format(r.score) if r.score else "±0" }}</span>{% endfor %}{% endif %}
+          <span class="row-meta">{% if b.key_vote %}<span class="key">Key vote</span>{% endif %}{% if b.brief %}<span class="imp {{ 'pos' if b.brief.impact > 0 else ('neg' if b.brief.impact < 0 else '') }}">Impact {{ b.brief.impact_label }}</span>{% endif %}<span>{{ b.legis_num }}</span><span>{{ b.date_label }}</span>
+          {% if b.brief %}{% for r in b.brief.top %}<span class="tag {{ 'up' if r.score > 0 else ('down' if r.score < 0 else 'even') }}">{{ r.name }} {{ r.label }}</span>{% endfor %}{% endif %}
           {% if b.brief and b.brief.concern %}<span class="tag flag" title="For information; it doesn't change the vote.">Raises constitutional concerns</span>{% endif %}</span>
         </span>
       </summary>

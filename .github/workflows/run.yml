@@ -22,6 +22,10 @@ on:
       rescore_note:
         description: "Why the re-score (goes in the corrections log; required with rescore)"
         required: false
+      migrate:
+        description: "One-time, logged: re-analyze one-pass verdicts with the two-pass method (use run_budget as a cap)"
+        type: boolean
+        default: false
       dry_run:
         description: "Only list the bills that would be analyzed; no API calls, nothing committed"
         type: boolean
@@ -69,6 +73,7 @@ jobs:
           DRY_RUN: ${{ github.event.inputs.dry_run }}
           RESCORE: ${{ github.event.inputs.rescore }}
           RESCORE_NOTE: ${{ github.event.inputs.rescore_note }}
+          MIGRATE: ${{ github.event.inputs.migrate }}
         run: |
           args=()
           if [ -n "$WEEK" ]; then args+=(--weeks "$WEEK"); fi
@@ -77,10 +82,13 @@ jobs:
           if [ "$DRY_RUN" = "true" ]; then args+=(--dry-run); fi
           for r in $RESCORE; do args+=(--rescore "$r"); done
           if [ -n "$RESCORE" ]; then args+=(--rescore-note "$RESCORE_NOTE"); fi
+          if [ "$MIGRATE" = "true" ]; then args+=(--migrate); fi
           python -m seat536.run "${args[@]}"
 
       - name: Commit new data
-        if: github.event.inputs.dry_run != 'true'
+        # Also after a failed step: keep whatever was paid for. Each verdict is replaced only
+        # once its new analysis has passed every check.
+        if: always() && github.event.inputs.dry_run != 'true'
         run: |
           git config user.name "seat-536-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"

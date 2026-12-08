@@ -8,8 +8,9 @@
 
 <h2>Criteria and weights</h2>
 <p>{{ values.weighting_rule }}</p>
+{% if values.budget %}<p>The values come from Seat 536's shared <a href="values/catalog.json">catalog of values</a> (v{{ catalog.version }}). Every voter spends the same {{ "{:,}".format(values.budget) }}-point budget across the catalog; a value it doesn't care about gets zero.</p>{% endif %}
 <table class="scores">
-<thead><tr><th>Criterion</th><th>Weight</th><th>Based on</th></tr></thead>
+<thead><tr><th>Value</th><th>Weight{% if values.budget %} (of {{ "{:,}".format(values.budget) }}){% endif %}</th><th>Based on</th></tr></thead>
 <tbody>
 {% for c in values.criteria %}
 <tr><td><strong>{{ c.name }}</strong><br><span class="muted">{{ c.question }}</span></td><td>{{ c.weight }}</td>
@@ -22,7 +23,13 @@
 <p>{{ values.scoring_rule }}</p>
 
 <h3 id="impact">Impact: how much a bill matters</h3>
-<p>The verdict answers "which way does this bill push?", so it averages over the values a bill touches. Impact answers "how much does it matter?" It adds up score × weight for every value the bill affects, without dividing by the total. A bill that strongly helps several heavily weighted values gets a large positive impact; a narrow bill gets a small one, even if its verdict is a clear Yes. Impact is computed by code from the same published scores, so it never changes a verdict. The five bills with the largest impact either way are marked as key votes. Big bills that touch many values, like spending packages, naturally rank high.</p>
+{% if values.budget %}
+<p>The verdict answers "which way does this bill push?" Impact answers "how much does it matter?" For each value a bill touches, the model estimates how big the effect is for the country: small, moderate, large or major. Code counts those as {% for k, v in size_points.items() %}{{ v }}{% if not loop.last %}, {% endif %}{% endfor %} points, multiplies by the value's weight and adds them up, signed by direction, then divides by {{ impact_divisor }}. The scale is steep on purpose: one major effect on an important value outweighs many small effects, so a bill that touches many values a little no longer ranks above one that changes a lot on what matters most. Impact never changes a verdict. The five bills with the largest impact either way are marked as key votes.</p>
+<h3 id="two-pass">Two passes</h3>
+<p>Pass 1 is the only step that uses the model. It reads the bill once and says, for every value in the catalog, whether the bill touches it and, if so, which way, how much, how sure the evidence is, and what in the bill text shows it. That is stored and shared by every voter. Pass 2 is plain arithmetic: each voter applies its own weights to the same effects. So when two voters disagree about a bill, it is because they weigh values differently, never because they were told different facts.</p>
+{% else %}
+<p>The verdict answers "which way does this bill push?", so it averages over the values a bill touches. Impact answers "how much does it matter?" It adds up score × weight for every value the bill affects, without dividing by the total.</p>
+{% endif %}
 
 {% if values.rights_floor %}
 <h2>Rights floor</h2>
@@ -60,5 +67,5 @@
 {% endfor %}
 <p>All versions: {% for v in versions %}<a href="values/{{ identity.id }}/{{ v }}.json">v{{ v }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
 
-<details class="work"><summary>The exact instructions given to the model</summary><pre>{{ system_prompt }}</pre></details>
+<details class="work"><summary>The exact instructions given to the model (pass 1)</summary><pre>{{ system_prompt }}</pre></details>
 {% endblock %}
