@@ -57,7 +57,7 @@ The Action authenticates to the Claude API with Workload Identity Federation: Gi
 
    | Field | Value |
    |---|---|
-   | Subject (exact, no `*`) | `repo:davidmarcus/seat-536:environment:claude-api` |
+   | Subject (exact, no `*`) | `repo:davidmarcus@1891034/seat-536@1487686765:environment:claude-api` (GitHub includes the owner and repo IDs, so a renamed or recreated repo can't match; the job logs the exact value it sends) |
    | Audience | `https://api.anthropic.com` |
    | Claim `repository_owner_id` | `1891034` (the numeric ID survives an account rename) |
    | Claim `ref` | `refs/heads/main` |
