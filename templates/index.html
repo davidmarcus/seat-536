@@ -8,9 +8,8 @@
   <p class="lede muted">The point isn't the AI's vote. It's to make the values behind a vote explicit, so the debate can be about which values should count, and how much.</p>
   <div class="identity"><span class="avatar" aria-hidden="true">P</span><div><b>{{ identity.name }}</b> casts Seat 536's votes. {{ identity.tagline }}<br><span class="muted">{{ identity.explainer }}</span></div></div>
   <div class="tally">
-    <div><b>{{ tally.Yes }}</b><span class="t-yes">Yes</span></div>
-    <div><b>{{ tally.No }}</b><span class="t-no">No</span></div>
-    <div><b>{{ tally.Abstain }}</b><span class="t-abstain">Abstain</span></div>
+    {% for v in ["Yes", "Lean Yes", "Toss-up", "Lean No", "No"] %}<div><b>{{ tally[v] }}</b><span class="t-{{ vote_class[v] }}">{{ v }}</span></div>
+    {% endfor %}
     <div><b>v{{ values.version }}</b><span>Values</span></div>
   </div>
 </section>
@@ -33,7 +32,7 @@
       {% if b.status == "published" %}
         <p class="why">{{ b.brief.bottom_line or b.brief.effects }}</p>
         {{ chips(b.brief) }}
-        {{ gauge(b.brief, yes_threshold, no_threshold) }}
+        {{ gauge(b.brief, yes_threshold, no_threshold, lean_threshold) }}
         <p class="short">{{ b.brief.short }}</p>
         <details class="more">
           <summary>What the bill does</summary>

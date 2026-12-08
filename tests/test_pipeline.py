@@ -100,16 +100,19 @@ def test_name_in_official_title_is_allowed():
 
 # --- scoring ---
 
-def test_no_criteria_affected_abstains():
+def test_no_criteria_affected_is_tossup():
     d = scoring.decide(make_analysis(), VALUES)
-    assert d["vote"] == "Abstain" and d["score"] is None
+    assert d["vote"] == "Toss-up" and d["score"] is None
 
 
 def test_weighted_vote():
     a = set_crit(set_crit(make_analysis(), "fiscal", -1), "jobs", 2)
     d = scoring.decide(a, VALUES)
-    # (64*-1 + 36*2) / 100 = 0.08 -> Abstain
-    assert d["vote"] == "Abstain" and abs(d["score"] - 0.08) < 1e-9
+    # (64*-1 + 36*2) / 100 = 0.08 -> Toss-up
+    assert d["vote"] == "Toss-up" and abs(d["score"] - 0.08) < 1e-9
+    a = set_crit(set_crit(make_analysis(), "fiscal", -1), "jobs", 1)
+    # (64*-1 + 36*1) / 100 = -0.28 -> Lean No
+    assert scoring.decide(a, VALUES)["vote"] == "Lean No"
     a = set_crit(make_analysis(), "safety", 1)
     assert scoring.decide(a, VALUES)["vote"] == "Yes"
     a = set_crit(make_analysis(), "safety", -2)
@@ -122,7 +125,23 @@ def test_rights_floor_overrides():
     d = scoring.decide(a, VALUES)
     assert d["vote"] == "No" and d["rights_override"]
     a["rights_floor"]["concern"] = "possible"
-    assert scoring.decide(a, VALUES)["vote"] == "Abstain"
+    assert scoring.decide(a, VALUES)["vote"] == "Toss-up"
+
+
+def test_vote_levels():
+    assert [scoring.vote_for(x) for x in (0.5, 0.1, 0.09, -0.09, -0.1, -0.5)] == \
+        ["Yes", "Lean Yes", "Toss-up", "Toss-up", "Lean No", "No"]
+
+
+def test_minor_value_needs_confidence():
+    a = set_crit(make_analysis(), "veterans", 2, confidence="low")
+    d = scoring.decide(a, VALUES)
+    assert d["score"] is None and d["vote"] == "Toss-up"
+    a = set_crit(make_analysis(), "veterans", 2, confidence="medium")
+    assert scoring.decide(a, VALUES)["vote"] == "Yes"
+    # A low-confidence core value still counts.
+    a = set_crit(make_analysis(), "jobs", 1, confidence="low")
+    assert scoring.decide(a, VALUES)["vote"] == "Yes"
 
 
 # --- analysis loop with a fake model ---

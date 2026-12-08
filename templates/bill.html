@@ -21,7 +21,7 @@
   {% if br.bottom_line %}<p class="why lg">{{ br.bottom_line }}</p>{% endif %}
   <p class="why">{{ br.effects }} {{ br.why }}</p>
   {{ chips(br) }}
-  {{ gauge(br, yes_threshold, no_threshold) }}
+  {{ gauge(br, yes_threshold, no_threshold, lean_threshold) }}
 </section>
 
 <p class="summary">{{ a.summary }}</p>
@@ -45,7 +45,7 @@
     </li>
   {% endfor %}
   </ul>
-  <p class="muted small">Verdict score = weighted average of the scores for affected criteria{% if bill.decision.score is not none %} = {{ "%+.2f"|format(bill.decision.score) }}{% endif %}. Yes at +{{ yes_threshold }} or above, No at {{ no_threshold }} or below, otherwise Abstain. Computed by code, not the model.</p>
+  <p class="muted small">Verdict score = weighted average of the scores for affected criteria{% if bill.decision.score is not none %} = {{ "%+.2f"|format(bill.decision.score) }}{% endif %}. Yes at +{{ yes_threshold }} or above, Lean Yes from +{{ lean_threshold }}, Toss-up in between, Lean No from -{{ lean_threshold }}, No at {{ no_threshold }} or below. Minor values count only at medium or high confidence. Computed by code, not the model.</p>
 </details>
 
 <details class="panel">
@@ -64,8 +64,8 @@
 <details class="panel">
   <summary><span>The other side</span><span class="hint">Strongest case for and against</span></summary>
   <div class="cases">
-    <div class="{{ 'counter' if bill.decision.vote != 'Yes' else '' }}"><h3>Case for</h3><p>{{ a.case_for }}</p></div>
-    <div class="{{ 'counter' if bill.decision.vote != 'No' else '' }}"><h3>Case against</h3><p>{{ a.case_against }}</p></div>
+    <div class="{{ 'counter' if bill.decision.vote not in ['Yes', 'Lean Yes'] else '' }}"><h3>Case for</h3><p>{{ a.case_for }}</p></div>
+    <div class="{{ 'counter' if bill.decision.vote not in ['No', 'Lean No'] else '' }}"><h3>Case against</h3><p>{{ a.case_against }}</p></div>
   </div>
 </details>
 
