@@ -422,3 +422,4 @@ body[data-voter="compare"] .bill-row > summary { grid-template-columns:minmax(0,
   .omini { display:none; }
 }
 .ibar-label .vote { width:5.8em; justify-content:center; }
+.shared-line { margin:16px 2px 0; }
