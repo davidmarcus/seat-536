@@ -37,15 +37,41 @@
 {%- endmacro %}
 
 {% macro house_tag(b) -%}
-{% if b.outcome %}<span class="house {{ 'passed' if b.outcome.passed else 'failed' }}">House: {{ 'passed' if b.outcome.passed else 'failed' }} {{ b.outcome.yea }}–{{ b.outcome.nay }}</span>{% if b.outcome.agree %}<span class="agree {{ b.outcome.agree }}">{{ '✓ Agrees' if b.outcome.agree == 'agrees' else '✗ Disagrees' }}</span>{% endif %}{% endif %}
+{% if b.outcome %}<span class="house {{ 'passed' if b.outcome.passed else 'failed' }}">House: {{ 'passed' if b.outcome.passed else 'failed' }} {{ b.outcome.yea }}–{{ b.outcome.nay }}</span>{% endif %}
 {%- endmacro %}
 
-{% macro house_line(b, identity) -%}
+{% macro agree_tag(v) -%}
+{% if v.agree %}<span class="agree {{ v.agree }}">{{ '✓ Agrees' if v.agree == 'agrees' else '✗ Disagrees' }}</span>{% endif %}
+{%- endmacro %}
+
+{% macro house_line(b) -%}
 {% if b.outcome %}{% set o = b.outcome %}
 <p class="house-line">
   <span class="hl-label">House vote</span>
   <span><b class="{{ 'passed' if o.passed else 'failed' }}">{{ 'Passed' if o.passed else 'Failed' }}</b> {{ o.yea }}–{{ o.nay }}{% if o.present %}, {{ o.present }} present{% endif %} on {{ o.date_label }} (<a href="{{ o.url }}">roll call {{ o.roll }}</a>).
-  {% if o.agree == 'agrees' %}{{ identity.name }} would have voted the same way.{% elif o.agree == 'disagrees' %}{{ identity.name }} would have voted the other way.{% else %}{{ identity.name }} called it a toss-up.{% endif %}</span>
+  {% for v in b.votes if v.vote %}<span class="pv-{{ v.voter.id }}">{{ v.voter.name }} {% if v.agree == 'agrees' %}would have voted the same way{% elif v.agree == 'disagrees' %}would have voted the other way{% else %}called it a toss-up{% endif %}. </span>{% endfor %}</span>
 </p>
 {% endif %}
+{%- endmacro %}
+
+{% macro avatar(voter, size="") -%}
+<span class="avatar {{ size }} av-{{ voter.id }}" aria-hidden="true">{{ voter.avatar }}</span>
+{%- endmacro %}
+
+{% macro picker(voters, label="Show votes by") -%}
+{% if voters|length > 1 %}
+<div class="picker" role="group" aria-label="{{ label }}">
+  <span class="picker-label">{{ label }}</span>
+  {% for v in voters %}<button type="button" class="vpick" data-v="{{ v.id }}" aria-pressed="{{ 'true' if loop.first else 'false' }}">{{ avatar(v, "xs") }}{{ v.short }}</button>{% endfor %}
+  <button type="button" class="vpick cmp" data-v="compare" aria-pressed="false"><span class="cmp-ico" aria-hidden="true">⇄</span>Side by side</button>
+</div>
+{% endif %}
+{%- endmacro %}
+
+{% macro vpills(b, vote_class) -%}
+<span class="vpills">{% for v in b.votes %}<span class="vpill" title="{{ v.voter.name }}: {{ v.vote or 'not analyzed' }}"><span class="vpill-name">{{ v.voter.short }}</span>{{ badge(v, vote_class, "sm") }}</span>{% endfor %}</span>
+{%- endmacro %}
+
+{% macro split_tag(b) -%}
+{% if b.split == "opposite" %}<span class="split opposite">Opposite votes</span>{% elif b.split == "differ" %}<span class="split differ">Votes differ</span>{% endif %}
 {%- endmacro %}

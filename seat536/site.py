@@ -73,7 +73,9 @@ def brief_two_pass(bill: dict, criteria_by_id: dict) -> dict:
         rows.append({**r, "name": criteria_by_id.get(r["id"], {"name": r["id"]})["name"],
                      "label": f'{SIGN[r["score"]]} {r["size"]}',
                      "contribution": contribution,
-                     "math": (f'{r["size"].capitalize()} effect ({r["points"]} pts) × weight {r["weight"]} = '
+                     "math": (f'{r["size"].capitalize()} effect ({r["points"]} pts) × weight {r["weight"]}'
+                              + (f' × {r["discount"]:.2f} long-run discount' if r.get("discount", 1) < 1 else '')
+                              + ' = '
                               f'{SIGN[r["score"]]}{r["mass"]:,} of {total:,} weighted points: '
                               f'{contribution:+.2f} toward the net direction'),
                      "evidence": e.get("headline", "")})
@@ -87,7 +89,7 @@ def brief_two_pass(bill: dict, criteria_by_id: dict) -> dict:
             "helps": [r for r in rows if r["score"] > 0], "hurts": [r for r in rows if r["score"] < 0],
             "mixed": [r for r in rows if r["score"] == 0],
             "gauge": None if score is None else gauge_position(score, 1.0), "score": score,
-            "top": rows[:3], "impact": decision.get("impact", 0),
+            "top": rows[:3], "rows": rows, "impact": decision.get("impact", 0),
             "impact_label": impact_label(decision.get("impact", 0)),
             "value_ids": [r["id"] for r in rows], "bottom_line": decision.get("bottom_line"),
             "concern": rights if rights != "none" else None, "two_pass": True}
@@ -153,7 +155,8 @@ def brief(bill: dict, criteria_by_id: dict) -> dict:
             "concern": rights if rights != "none" and not decision.get("rights_override") else None}
 
 
-def load_weeks(identity: str) -> list[dict]:
+def load_weeks(voter_ids: list[str]) -> list[dict]:
+    """Every week with its bills; each bill carries one raw record per voter that has one."""
     weeks = []
     root = config.DATA_DIR / "weeks"
     if not root.exists():
@@ -165,9 +168,13 @@ def load_weeks(identity: str) -> list[dict]:
         meta = json.loads(meta_path.read_text())
         bills = []
         for slug in meta["picked"]:
-            p = wdir / identity / f"{slug}.json"
-            if p.exists():
-                bills.append(json.loads(p.read_text()))
+            recs = {}
+            for vid in voter_ids:
+                p = wdir / vid / f"{slug}.json"
+                if p.exists():
+                    recs[vid] = json.loads(p.read_text())
+            if recs:
+                bills.append({"records": recs})
         meta["bills"] = bills
         if not bills and meta.get("moved_to_later_week") and not meta.get("not_analyzed"):
             continue  # every bill moved to a later week, where it shows instead
@@ -180,11 +187,25 @@ KEY_VOTES = 5
 CHART_ROWS = 10
 MONTHS = ["January", "February", "March", "April", "May", "June", "July", "August",
           "September", "October", "November", "December"]
+# Which side of the question a verdict is on: disagreement means opposite sides.
+SIDE = {"Yes": 1, "Lean Yes": 1, "Toss-up": 0, "Abstain": 0, "Lean No": -1, "No": -1}
+# Bill fields that are the same for every voter (they come from the shared text and pass 1).
+SHARED = ("legis_num", "title", "category", "week_of", "slug", "source_url", "text_sha256",
+          "text_chars", "preliminary", "analyzed_at", "effects_file", "cost_usd", "reason")
 
 
-def bill_list(weeks: list[dict]) -> tuple[list[dict], list[dict]]:
+def voter_meta(ident: dict) -> dict:
+    """How a voter is shown: its name, a short name for tight spots and a two-letter avatar."""
+    short = re.sub(r"^The ", "", ident["name"])
+    return {"id": ident["id"], "name": ident["name"], "short": short,
+            "avatar": ident.get("avatar") or short[:2], "tagline": ident.get("tagline", ""),
+            "explainer": ident.get("explainer", ""), "current": ident["values"],
+            "versions": ident["versions"]}
+
+
+def bill_list(weeks: list[dict], voters: list[dict]) -> tuple[list[dict], list[dict]]:
     """Every bill in one list, newest week first, plus the values that appear in any verdict
-    (for the filter), most-used first."""
+    (for the filter), most-used first. Key votes and impact ranks are per voter."""
     bills, seen = [], {}
     for w in weeks:  # already newest first; bills keep schedule order within a week
         y, m, d = (int(x) for x in w["week_of"].split("-"))
@@ -194,10 +215,14 @@ def bill_list(weeks: list[dict]) -> tuple[list[dict], list[dict]]:
             b["month_key"] = w["week_of"][:7]
             b["month_label"] = f"{MONTHS[m - 1]} {y}"
             b["date_label"] = f"Week of {MONTHS[m - 1][:3]} {d}, {y}"
-            for r in (b.get("brief") or {}).get("top", []) + _all_rows(b):
-                seen.setdefault(r["id"], {"id": r["id"], "name": r["name"], "count": 0})
-            for vid in set((b.get("brief") or {}).get("value_ids", [])):
+            ids = set()
+            for v in b["votes"]:
+                for r in _all_rows(v):
+                    seen.setdefault(r["id"], {"id": r["id"], "name": r["name"], "count": 0})
+                ids |= set((v.get("brief") or {}).get("value_ids", []))
+            for vid in ids:
                 seen[vid]["count"] += 1
+            b["value_ids"] = sorted(ids)
             bills.append(b)
     options = sorted((v for v in seen.values() if v["count"]), key=lambda v: (-v["count"], v["name"]))
     # Different bills can share a popular name (e.g. a reintroduced or combined version):
@@ -208,42 +233,115 @@ def bill_list(weeks: list[dict]) -> tuple[list[dict], list[dict]]:
     for b in bills:
         if names[b["short_title"]] > 1:
             b["short_title"] = f'{b["short_title"]} ({b["legis_num"]})'
-    # Key votes: the bills with the largest impact either way.
-    scored = sorted((b for b in bills if b.get("brief") and b["brief"]["impact"]),
-                    key=lambda b: -abs(b["brief"]["impact"]))
-    for i, b in enumerate(scored):
-        b["impact_rank"] = i + 1
-        b["key_vote"] = i < KEY_VOTES
+    # Key votes: each voter's bills with the largest impact either way.
+    for voter in voters:
+        mine = [b["by"][voter["id"]] for b in bills if voter["id"] in b["by"]]
+        scored = sorted((v for v in mine if v.get("brief") and v["brief"]["impact"]),
+                        key=lambda v: -abs(v["brief"]["impact"]))
+        for i, v in enumerate(scored):
+            v["impact_rank"] = i + 1
+            v["key_vote"] = i < KEY_VOTES
     return bills, options
 
 
-def impact_chart(bills: list[dict]) -> dict:
-    """Rows for the diverging impact chart, most positive to most negative. By default it shows
-    the CHART_ROWS // 2 most helpful and most harmful bills; the rest open with "Show all"."""
-    rows = sorted((b for b in bills if b.get("brief")), key=lambda b: -b["brief"]["impact"])
-    pos_max = max([b["brief"]["impact"] for b in rows] + [0])
-    neg_max = max([-b["brief"]["impact"] for b in rows] + [0])
+def impact_chart(bills: list[dict], voter_id: str) -> dict:
+    """Rows for one voter's diverging impact chart, most positive to most negative. By default it
+    shows the CHART_ROWS // 2 most helpful and most harmful bills; the rest open with "Show all"."""
+    rows = sorted(({"bill": b, "v": b["by"][voter_id], "impact": b["by"][voter_id]["brief"]["impact"]}
+                   for b in bills if (b["by"].get(voter_id) or {}).get("brief")),
+                  key=lambda r: -r["impact"])
+    pos_max = max([r["impact"] for r in rows] + [0])
+    neg_max = max([-r["impact"] for r in rows] + [0])
     total = (pos_max + neg_max) or 1
     # Each side's width is proportional to its largest bar, so one scale covers both sides;
     # a small floor leaves room for the value labels.
     neg_share = min(max(neg_max / total, 0.14), 0.86)
     half = CHART_ROWS // 2
-    pos = [b for b in rows if b["brief"]["impact"] > 0]
-    neg = [b for b in rows if b["brief"]["impact"] < 0]
-    shown = {id(b) for b in pos[:half] + neg[-half:]}
+    pos = [r for r in rows if r["impact"] > 0]
+    neg = [r for r in rows if r["impact"] < 0]
+    shown = {id(r) for r in pos[:half] + neg[-half:]}
     if len(shown) < CHART_ROWS:  # one side is short: fill from the other
-        extra = [b for b in pos[half:] + neg[:-half or None][::-1] if id(b) not in shown]
-        shown |= {id(b) for b in extra[:CHART_ROWS - len(shown)]}
-    out = []
-    for b in rows:
-        i = b["brief"]["impact"]
+        extra = [r for r in pos[half:] + neg[:-half or None][::-1] if id(r) not in shown]
+        shown |= {id(r) for r in extra[:CHART_ROWS - len(shown)]}
+    for r in rows:
+        i = r["impact"]
         # Same units per pixel on both sides: each side's capacity follows its share of the width.
         cap = (pos_max or 1) if i > 0 else (pos_max or neg_max or 1) * neg_share / (1 - neg_share)
-        out.append({"bill": b, "impact": i, "shown": id(b) in shown,
-                    "pct": round(min(abs(i) / cap, 1) * 100, 1)})
-    return {"rows": out, "neg_share": round(neg_share * 100, 1),
-            "hidden": sum(1 for r in out if not r["shown"]),
-            "gap": [k for k in range(1, len(out)) if out[k - 1]["shown"] and not out[k]["shown"]]}
+        r["shown"] = id(r) in shown
+        r["pct"] = round(min(abs(i) / cap, 1) * 100, 1)
+    return {"rows": rows, "neg_share": round(neg_share * 100, 1),
+            "hidden": sum(1 for r in rows if not r["shown"]),
+            "gap": [k for k in range(1, len(rows)) if rows[k - 1]["shown"] and not rows[k]["shown"]]}
+
+
+def _signed(x: float) -> str:
+    return f"{x:+.2f}".replace("-", "−")
+
+
+def compare(bill: dict) -> dict | None:
+    """Why the voters' verdicts on one bill differ, from the pass-2 arithmetic alone.
+
+    Every voter sees the same effects, so a difference can only come from weights (including a
+    weight of zero) or from how much a voter discounts long-run effects. For each value the bill
+    touches, a voter's contribution is its pull ÷ that voter's total weighted points; the
+    contributions add up to the voter's net direction."""
+    pub = [v for v in bill["votes"] if v.get("brief") and v["brief"].get("two_pass")
+           and v["brief"].get("score") is not None]
+    if len(pub) < 2:
+        return None
+    sides = {SIDE.get(v["vote"], 0) for v in pub}
+    split = ("opposite" if {1, -1} <= sides else
+             "differ" if len({v["vote"] for v in pub}) > 1 else "same")
+    effects_by_id = {e["id"]: e for e in (bill.get("analysis") or {}).get("effects", [])}
+    order: list[str] = []
+    for v in pub:
+        for r in v["brief"]["rows"]:
+            if r["id"] not in order:
+                order.append(r["id"])
+    rows = []
+    for vid in order:
+        cells = []
+        for v in pub:
+            r = next((x for x in v["brief"]["rows"] if x["id"] == vid), None)
+            w = next((c["weight"] for c in v["vals"]["criteria"] if c["id"] == vid), 0)
+            cells.append({"voter": v["voter"], "weight": w, "counted": r is not None,
+                          "contribution": r["contribution"] if r else 0.0,
+                          "label": _signed(r["contribution"]) if r else "0",
+                          "discount": (r.get("discount", 1.0) if r else 1.0)})
+        cs = [c["contribution"] for c in cells]
+        e = effects_by_id.get(vid, {})
+        name = next((x["name"] for v in pub for x in v["brief"]["rows"] if x["id"] == vid), vid)
+        rows.append({"id": vid, "name": name, "cells": cells, "spread": max(cs) - min(cs),
+                     "effect": f'{e.get("direction", "")}, {e.get("size", "")}'.strip(", "),
+                     "horizon": e.get("horizon")})
+    rows.sort(key=lambda r: -r["spread"])
+    hi = max(pub, key=lambda v: v["brief"]["score"])
+    lo = min(pub, key=lambda v: v["brief"]["score"])
+    reasons = []
+    if hi is not lo:
+        ih, il = pub.index(hi), pub.index(lo)
+        for r in rows[:3]:
+            a, b = r["cells"][ih], r["cells"][il]
+            if abs(a["contribution"] - b["contribution"]) < 0.03:
+                continue
+            more, less = (a, b) if abs(a["contribution"]) > abs(b["contribution"]) else (b, a)
+            mv, lv = (hi, lo) if more is a else (lo, hi)
+            if less["weight"] == 0:
+                why = f'{lv["voter"]["name"]} gives it no weight'
+            elif abs(a["discount"] - b["discount"]) >= 0.05:
+                d, who = min((a["discount"], hi), (b["discount"], lo), key=lambda t: t[0])
+                why = f'{who["voter"]["name"]} discounts this long-run effect to {d:.0%}'
+            elif more["weight"] >= 1.25 * less["weight"]:
+                why = (f'{mv["voter"]["name"]} weights it more '
+                       f'({more["weight"]} against {less["weight"]})')
+            else:
+                why = (f'it makes up more of what {mv["voter"]["name"]} weighs on this bill, '
+                       f'with fewer other effects to offset it')
+            reasons.append({"name": r["name"], "effect": r["effect"], "hi": a["label"],
+                            "lo": b["label"], "why": why})
+    return {"split": split, "voters": [v["voter"] for v in pub], "rows": rows,
+            "top": [r for r in rows if r["spread"] >= 0.02][:6], "hi": hi, "lo": lo,
+            "gap": hi["brief"]["score"] - lo["brief"]["score"], "reasons": reasons}
 
 
 def short_title(title: str) -> str:
@@ -253,8 +351,8 @@ def short_title(title: str) -> str:
     return re.sub(r",? as amended\.?$", "", t).strip()
 
 
-def _all_rows(b: dict) -> list[dict]:
-    br = b.get("brief") or {}
+def _all_rows(v: dict) -> list[dict]:
+    br = v.get("brief") or {}
     return br.get("helps", []) + br.get("hurts", []) + br.get("mixed", [])
 
 
@@ -288,61 +386,89 @@ def values_diff(old: dict, new: dict) -> dict:
     }
 
 
+def _voter_view(voter: dict, rec: dict, shared: dict) -> dict:
+    """One voter's verdict on a bill, with its code-built summary."""
+    all_values = voter["versions"]
+    # Show each verdict against the values version it was actually scored with.
+    ver = rec.get("values_version") or LEGACY_VERSIONS.get(rec.get("constitution_version"))
+    used = all_values.get(ver, voter["current"])
+    v = {**rec, "voter": voter, "vals": used, "brief": None,
+         "vote": (rec.get("decision") or {}).get("vote")}
+    if rec.get("status") == "published" and rec.get("decision"):
+        by_id = {c["id"]: c for c in used["criteria"]}
+        if rec.get("effects_file"):
+            v["brief"] = brief_two_pass({**rec, "analysis": shared.get("analysis") or {}}, by_id)
+        else:
+            v["brief"] = brief(rec, by_id)
+    v["cls"] = VOTE_CLASS.get(v["vote"], "held") if v["vote"] else "held"
+    return v
+
+
+def current_monday() -> str:
+    from datetime import datetime
+    from zoneinfo import ZoneInfo
+    return house.week_monday(datetime.now(ZoneInfo("America/New_York")).date()).isoformat()
+
+
 def build() -> None:
-    # Only the default identity has pages so far; the data for every identity is published.
-    ident = identities.load(config.DEFAULT_IDENTITY)
-    all_values = ident["versions"]
-    values = ident["values"]
-    criteria_by_id = {c["id"]: c for c in values["criteria"]}
-    versions = list(all_values)
-    diffs = [values_diff(all_values[a], all_values[b]) for a, b in zip(versions, versions[1:])][::-1]
+    voters_all = [voter_meta(identities.load(i)) for i in identities.ids()]
     corrections = json.loads((config.DATA_DIR / "corrections.json").read_text())
-    weeks = load_weeks(ident["id"])
+    weeks = load_weeks([v["id"] for v in voters_all])
+    # Only voters with at least one verdict appear on the site.
+    have = {vid for w in weeks for b in w["bills"] for vid in b["records"]}
+    voters = [v for v in voters_all if v["id"] in have] or voters_all[:1]
+    by_voter = {v["id"]: v for v in voters}
+    default = voters[0]
     any_two_pass = False
     for w in weeks:
         for b in w["bills"]:
-            # Show each verdict against the values version it was actually scored with.
-            ver = b.get("values_version") or LEGACY_VERSIONS.get(b.get("constitution_version"))
-            b["_values"] = all_values.get(ver, values)
-            by_id = {c["id"]: c for c in b["_values"]["criteria"]}
+            recs = b.pop("records")
+            first = next(iter(recs.values()))
+            b.update({k: first[k] for k in SHARED if k in first})
+            b["status"] = first.get("status")
             if b.get("effects_file"):
                 fx = json.loads((config.DATA_DIR / b["effects_file"]).read_text())
-                b["fx"] = fx
-                b["analysis"] = fx.get("analysis")
-                b["attempts"] = fx.get("attempts")
-                b["system_prompt"] = fx.get("system_prompt")
-                if b.get("status") == "published":
-                    b["brief"] = brief_two_pass(b, by_id)
-                    any_two_pass = True
-            elif b.get("status") == "published":
-                b["brief"] = brief(b, by_id)
+                b.update(fx=fx, analysis=fx.get("analysis"), attempts=fx.get("attempts"),
+                         system_prompt=fx.get("system_prompt"), status=fx.get("status", b["status"]))
+            else:  # one-pass records carry their own analysis
+                b.update(analysis=first.get("analysis"), attempts=first.get("attempts"),
+                         system_prompt=first.get("system_prompt"))
+            b["votes"] = [_voter_view(by_voter[vid], recs[vid], b) for vid in by_voter if vid in recs]
+            b["by"] = {v["voter"]["id"]: v for v in b["votes"]}
+            any_two_pass |= any(v["brief"] and v["brief"]["two_pass"] for v in b["votes"])
     if any_two_pass:
         # Impact from the one-pass method used other units; while any verdict still has it
         # (only during the move to two passes), leave it out of rankings.
         for w in weeks:
             for b in w["bills"]:
-                if b.get("brief") and not b["brief"]["two_pass"]:
-                    b["brief"].update(impact=0, impact_label="—")
+                for v in b["votes"]:
+                    if v["brief"] and not v["brief"]["two_pass"]:
+                        v["brief"].update(impact=0, impact_label="—")
 
     # What the House actually did (recorded final-passage votes; whole-House totals only).
     rollcalls = outcomes.load_all()
     for w in weeks:
         for b in w["bills"]:
-            v = outcomes.find_vote(b["legis_num"], rollcalls)
-            if v:
-                v["agree"] = (outcomes.agreement(b["decision"]["vote"], v["result"])
-                              if b.get("decision") else None)
-                v["passed"] = v["result"].lower().startswith(("passed", "agreed"))
-                y, m, d = (int(x) for x in v["date"].split("-"))
-                v["date_label"] = f"{MONTHS[m - 1][:3]} {d}, {y}"
-            b["outcome"] = v
+            o = outcomes.find_vote(b["legis_num"], rollcalls)
+            if o:
+                o["passed"] = o["result"].lower().startswith(("passed", "agreed"))
+                y, m, d = (int(x) for x in o["date"].split("-"))
+                o["date_label"] = f"{MONTHS[m - 1][:3]} {d}, {y}"
+            b["outcome"] = o
+            for v in b["votes"]:
+                v["agree"] = outcomes.agreement(v["vote"], o["result"]) if o and v["vote"] else None
+            b["compare"] = compare(b)
+            b["split"] = b["compare"]["split"] if b["compare"] else "same"
+            b["vdata"] = {v["voter"]["id"]: [v["cls"], v["brief"]["impact"] if v["brief"] else 0, v["agree"]]
+                          for v in b["votes"]}
 
     env = Environment(loader=FileSystemLoader(config.TEMPLATE_DIR),
                       autoescape=select_autoescape(["html"]))
+    env.filters["signed"] = _signed
     common = {
         "site_name": config.SITE_NAME, "site_url": config.SITE_URL, "repo_url": config.REPO_URL,
-        "author": config.AUTHOR_NAME, "values": values, "identity": ident, "vote_class": VOTE_CLASS,
-        "model": config.MODEL, "effort": config.EFFORT, "criteria_by_id": criteria_by_id,
+        "author": config.AUTHOR_NAME, "voters": voters, "default_voter": default,
+        "vote_class": VOTE_CLASS, "model": config.MODEL, "effort": config.EFFORT,
         "curation_rule": house.CURATION_RULE,
         "yes_threshold": scoring.YES_THRESHOLD, "no_threshold": scoring.NO_THRESHOLD,
         "lean_threshold": scoring.LEAN_THRESHOLD,
@@ -360,28 +486,47 @@ def build() -> None:
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(html)
 
-    bills, value_options = bill_list(weeks)
+    bills, value_options = bill_list(weeks, voters)
+    this_week = current_monday()
+    upcoming = [b for b in bills if b["week"] >= this_week]
+    past = [b for b in bills if b["week"] < this_week]
     not_analyzed = sum(len(w.get("not_analyzed") or []) for w in weeks)
-    render("index.html", "index.html", bills=bills, value_options=value_options,
-           chart=impact_chart(bills), chart_rows=CHART_ROWS, key_votes=KEY_VOTES,
-           not_analyzed=not_analyzed, page_size=PAGE_SIZE)
+    split_counts = {k: sum(1 for b in past if b["split"] == k) for k in ("same", "differ", "opposite")}
+    vote_counts = {v["id"]: {label: sum(1 for b in past if (b["by"].get(v["id"]) or {}).get("vote") == label)
+                             for label in VOTE_CLASS} for v in voters}
+    disagreements = sorted((b for b in bills if b["split"] != "same"),
+                           key=lambda b: (b["split"] != "opposite", -b["compare"]["gap"]))
+    render("index.html", "index.html", bills=past, upcoming=upcoming, this_week=this_week,
+           all_bills=bills, value_options=value_options,
+           charts={v["id"]: impact_chart(bills, v["id"]) for v in voters},
+           chart_rows=CHART_ROWS, key_votes=KEY_VOTES, split_counts=split_counts, vote_counts=vote_counts,
+           disagreements=disagreements, not_analyzed=not_analyzed, page_size=PAGE_SIZE)
     cat = identities.catalog()
-    render("values.html", "values.html", diffs=diffs, versions=versions[::-1], catalog=cat,
-           system_prompt=effects.render_system_prompt(cat, identities.scored_value_ids([ident])),
+    weights = []
+    for c in cat["values"]:
+        ws = [next((x["weight"] for x in v["current"]["criteria"] if x["id"] == c["id"]), 0) for v in voters]
+        if any(ws):
+            weights.append({"value": c, "weights": ws})
+    weights.sort(key=lambda r: -max(r["weights"]))
+    render("values.html", "values.html", catalog=cat, weights=weights,
+           system_prompt=effects.render_system_prompt(
+               cat, identities.scored_value_ids([identities.load(v["id"]) for v in voters])),
            impact_divisor=scoring.IMPACT_DIVISOR, size_points=scoring.SIZE_POINTS)
+    for v in voters:
+        vers = list(v["versions"])
+        diffs = [values_diff(v["versions"][a], v["versions"][b]) for a, b in zip(vers, vers[1:])][::-1]
+        render("voter.html", f'voters/{v["id"]}.html', depth=1, voter=v, values=v["current"],
+               diffs=diffs, versions=vers[::-1], catalog=cat)
     render("about.html", "about.html", corrections=corrections)
-    for w in weeks:
-        for b in w["bills"]:
-            used = b["_values"]
-            render("bill.html", f'weeks/{w["week_of"]}/{b["slug"]}.html', depth=2, bill=b, week=w,
-                   bill_values=used, criteria_by_id={c["id"]: c for c in used["criteria"]},
-                   catalog_by_id=cat["by_id"])
+    for b in bills:
+        render("bill.html", f'weeks/{b["week"]}/{b["slug"]}.html', depth=2, bill=b,
+               catalog_by_id=cat["by_id"])
 
     # Raw data, so anyone can check the work.
     shutil.copytree(config.DATA_DIR, out / "data")
     shutil.copytree(config.VALUES_DIR, out / "values")
     (out / ".nojekyll").write_text("")
-    print(f"Built site with {sum(len(w['bills']) for w in weeks)} bills in {out}")
+    print(f"Built site with {len(bills)} bills and {len(voters)} voter(s) in {out}")
 
 
 if __name__ == "__main__":

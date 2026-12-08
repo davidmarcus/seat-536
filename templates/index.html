@@ -1,57 +1,124 @@
 {% extends "base.html" %}
-{% from "_macros.html" import badge, chips, gauge, house_tag, house_line %}
+{% from "_macros.html" import badge, chips, gauge, house_tag, agree_tag, house_line, avatar, picker, vpills, split_tag %}
 {% block main %}
 <section class="hero">
-  <p class="eyebrow">An AI's vote, with its reasons on the table</p>
+  <p class="eyebrow">AI voters, with their reasons on the table</p>
   <h1>The 536th seat in Congress</h1>
-  <p class="lede">Congress has 535 voting members. Seat 536 is an AI that shows how it would vote on major bills before the U.S. House, following a <a href="values.html">published set of values</a> based on what Americans tell pollsters matters most, with constitutional rights weighted the same way.</p>
-  <p class="lede muted">The point isn't the AI's vote. It's to make the values behind a vote explicit, so the debate can be about which values should count, and how much.</p>
-  <div class="identity"><span class="avatar" aria-hidden="true">P</span><div><b>{{ identity.name }}</b> casts Seat 536's votes. {{ identity.tagline }}<br><span class="muted">{{ identity.explainer }}</span></div></div>
+  <p class="lede">Congress has 535 voting members. Seat 536 shows how AI voters would vote on major bills before the U.S. House. Each voter follows its own <a href="values.html">published set of values</a>, and every voter works from the same analysis of each bill.</p>
+  <p class="lede muted">The point isn't any one vote. It's to make the values behind a vote explicit, so the debate can be about which values should count, and how much.</p>
+  <div class="voters">
+  {% for v in voters %}
+    <a class="voter-card" href="voters/{{ v.id }}.html">{{ avatar(v) }}<span><b>{{ v.name }}</b><span class="small">{{ v.tagline }}</span></span></a>
+  {% endfor %}
+  </div>
 </section>
-{% set verdicts = [("Yes","yes"),("Lean Yes","lean-yes"),("Toss-up","tossup"),("Lean No","lean-no"),("No","no")] %}
-{% if not bills %}
+
+{% if not all_bills %}
 <p>No bills analyzed yet. The House posts each week's floor schedule in advance; Seat 536 checks it every weekday.</p>
 {% else %}
-<section class="impact" aria-labelledby="impact-head">
-  <div class="impact-top">
-    <h2 id="impact-head">Biggest impact</h2>
-    <p class="muted small">The bills that help or hurt the values most. <a href="values.html#impact">How impact works</a></p>
+<section class="upcoming" aria-labelledby="up-head">
+  <div class="section-top">
+    <h2 id="up-head">This week in the House</h2>
+    {% set y, m, d = this_week.split("-") %}
+    <p class="muted small">Week of {{ ["Jan","Feb","Mar","Apr","May","Jun","Jul","Aug","Sep","Oct","Nov","Dec"][m|int - 1] }} {{ d|int }}, {{ y }}</p>
+  </div>
+  {% if upcoming %}
+  <div class="up-grid">
+  {% for b in upcoming %}
+    <article class="up-card">
+      <p class="up-meta"><span>{{ b.legis_num }}</span>{% if b.outcome %}{{ house_tag(b) }}{% else %}<span class="pending">Vote expected{{ " next week" if b.week > this_week else " this week" }}</span>{% endif %}{{ split_tag(b) }}</p>
+      <h3><a href="weeks/{{ b.week }}/{{ b.slug }}.html">{{ b.short_title }}</a></h3>
+      <ul class="up-votes">
+      {% for v in b.votes %}
+        <li>{{ avatar(v.voter, "sm") }}<span class="up-name">{{ v.voter.name }}</span>{{ badge(v, vote_class, "sm") }}{% if v.brief %}<span class="imp {{ 'pos' if v.brief.impact > 0 else ('neg' if v.brief.impact < 0 else '') }}">Impact {{ v.brief.impact_label }}</span>{% endif %}
+          {% if v.brief and v.brief.bottom_line %}<p class="up-why">{{ v.brief.bottom_line }}</p>{% endif %}</li>
+      {% endfor %}
+      </ul>
+      {% if b.compare and b.compare.reasons and b.split != "same" %}<p class="up-diff small"><b>Why they differ:</b> mostly {{ b.compare.reasons[0].name }} ({{ b.compare.reasons[0].why }}).</p>{% endif %}
+      <a class="go" href="weeks/{{ b.week }}/{{ b.slug }}.html">Full analysis{% if b.compare %} and comparison{% endif %} <span aria-hidden="true">→</span></a>
+    </article>
+  {% endfor %}
+  </div>
+  {% else %}
+  <p class="muted">Nothing analyzed for this week yet. The House posts its floor schedule in advance, usually by Friday, and Seat 536 checks it every weekday.</p>
+  {% endif %}
+</section>
+
+{% if voters|length > 1 %}<div class="picker-bar">{{ picker(voters) }}</div>{% endif %}
+
+{% for voter in voters %}{% set chart = charts[voter.id] %}
+<section class="impact only-{{ voter.id }}" aria-labelledby="impact-head-{{ voter.id }}">
+  <div class="section-top">
+    <h2 id="impact-head-{{ voter.id }}">Biggest impact{% if voters|length > 1 %} for {{ voter.name }}{% endif %}</h2>
+    <p class="muted small">The bills that help or hurt {{ "these" if voters|length == 1 else "this voter's" }} values most. <a href="values.html#impact">How impact works</a></p>
   </div>
   <div class="ichart" role="list" style="--neg:{{ chart.neg_share }}fr; --pos:{{ 100 - chart.neg_share }}fr">
     <div class="ichart-axis" aria-hidden="true"><span>← Hurts</span><span>Helps →</span></div>
-    {% for r in chart.rows %}{% set b = r.bill %}
-    <a role="listitem" class="ibar{{ '' if r.shown else ' extra' }}{{ ' gap-after' if (loop.index0 + 1) in chart.gap }}" href="#{{ b.slug }}" title="{{ b.short_title }}: impact {{ b.brief.impact_label }}, vote {{ b.decision.vote }}">
-      <span class="ibar-label"><span class="ibar-title">{{ b.short_title }}</span>{{ badge(b, vote_class, "sm") }}</span>
+    {% for r in chart.rows %}{% set b = r.bill %}{% set v = r.v %}
+    <a role="listitem" class="ibar{{ '' if r.shown else ' extra' }}{{ ' gap-after' if (loop.index0 + 1) in chart.gap }}" href="{{ '#' ~ b.slug if b.week < this_week else 'weeks/' ~ b.week ~ '/' ~ b.slug ~ '.html' }}" title="{{ b.short_title }}: impact {{ v.brief.impact_label }}, vote {{ v.vote }}">
+      <span class="ibar-label"><span class="ibar-title">{{ b.short_title }}</span>{{ badge(v, vote_class, "sm") }}</span>
       <span class="ibar-track">
-        <span class="ibar-half neg">{% if r.impact < 0 %}<span class="ibar-fill neg" style="--p:{{ r.pct / 100 }}"></span><span class="ibar-val">{{ b.brief.impact_label }}</span>{% endif %}</span>
-        <span class="ibar-half pos">{% if r.impact > 0 %}<span class="ibar-fill pos" style="--p:{{ r.pct / 100 }}"></span><span class="ibar-val">{{ b.brief.impact_label }}</span>{% elif r.impact == 0 %}<span class="ibar-val">0</span>{% endif %}</span>
+        <span class="ibar-half neg">{% if r.impact < 0 %}<span class="ibar-fill neg" style="--p:{{ r.pct / 100 }}"></span><span class="ibar-val">{{ v.brief.impact_label }}</span>{% endif %}</span>
+        <span class="ibar-half pos">{% if r.impact > 0 %}<span class="ibar-fill pos" style="--p:{{ r.pct / 100 }}"></span><span class="ibar-val">{{ v.brief.impact_label }}</span>{% elif r.impact == 0 %}<span class="ibar-val">0</span>{% endif %}</span>
       </span>
     </a>
     {% endfor %}
   </div>
-  {% if chart.hidden %}<button type="button" class="more-btn" id="chart-more">Show all {{ chart.rows|length }}</button>{% endif %}
+  {% if chart.hidden %}<button type="button" class="more-btn chart-more">Show all {{ chart.rows|length }}</button>{% endif %}
 </section>
+{% endfor %}
 
+{% if voters|length > 1 %}
+<section class="disagree only-compare" aria-labelledby="dis-head">
+  <div class="section-top">
+    <h2 id="dis-head">Where the voters disagree</h2>
+    <p class="muted small">{{ disagreements|selectattr("split", "equalto", "opposite")|list|length }} bills get opposite votes and {{ disagreements|selectattr("split", "equalto", "differ")|list|length }} get different strengths of the same vote. Every voter sees the same facts, so the differences come from their values.</p>
+  </div>
+  {% if disagreements %}
+  <ul class="dis-list">
+  {% for b in disagreements[:8] %}
+    <li><a href="weeks/{{ b.week }}/{{ b.slug }}.html#differ" class="dis-title">{{ b.short_title }}</a>{{ split_tag(b) }}
+      {{ vpills(b, vote_class) }}
+      {% if b.compare.reasons %}<p class="small muted">Mostly {{ b.compare.reasons[0].name }}: {{ b.compare.reasons[0].why }}.</p>{% endif %}</li>
+  {% endfor %}
+  </ul>
+  {% if disagreements|length > 8 %}<p class="small muted">{{ disagreements|length - 8 }} more: use the "Votes differ" filter below.</p>{% endif %}
+  {% else %}<p class="muted">The voters agree on every bill so far.</p>{% endif %}
+</section>
+{% endif %}
+
+{% set verdicts = [("Yes","yes"),("Lean Yes","lean-yes"),("Toss-up","tossup"),("Lean No","lean-no"),("No","no")] %}
 <section class="bills" aria-labelledby="bills-head">
   <div class="bills-top">
-    <h2 id="bills-head">Bills <span class="count" id="bill-count">{{ bills|length }}</span></h2>
+    <h2 id="bills-head">Past votes <span class="count" id="bill-count">{{ bills|length }}</span></h2>
     <input type="search" id="q" class="search" placeholder="Search bills" aria-label="Search bills by title or number">
   </div>
-  <div class="filters" role="group" aria-label="Filter by verdict">
-    <button type="button" class="f-vote on" data-vote="all" aria-pressed="true">All</button>
-    {% for label, cls in verdicts %}{% set n = bills|selectattr("decision")|selectattr("decision.vote", "equalto", label)|list|length %}{% if n %}
-    <button type="button" class="f-vote {{ cls }}" data-vote="{{ cls }}" aria-pressed="false">{{ label }} <span>{{ n }}</span></button>{% endif %}{% endfor %}
+  <div class="filters">
+    {% for voter in voters %}
+    <span class="fgroup only-{{ voter.id }}" role="group" aria-label="Filter by {{ voter.name }}'s verdict">
+      <button type="button" class="f-vote on" data-vote="all" aria-pressed="true">All</button>
+      {% for label, cls in verdicts %}{% set n = vote_counts[voter.id][label] %}{% if n %}
+      <button type="button" class="f-vote {{ cls }}" data-vote="{{ cls }}" aria-pressed="false">{{ label }} <span>{{ n }}</span></button>{% endif %}{% endfor %}
+    </span>
+    {% endfor %}
+    {% if voters|length > 1 %}
+    <span class="fgroup only-compare" role="group" aria-label="Filter by agreement between voters">
+      <button type="button" class="f-vote on" data-split="all" aria-pressed="true">All</button>
+      <button type="button" class="f-vote" data-split="differ" aria-pressed="false">Votes differ <span>{{ split_counts.differ + split_counts.opposite }}</span></button>
+      <button type="button" class="f-vote" data-split="opposite" aria-pressed="false">Opposite votes <span>{{ split_counts.opposite }}</span></button>
+    </span>
+    {% endif %}
     <select id="sort" class="f-value sort" aria-label="Sort bills">
+      <option value="newest">By month</option>
       <option value="impact">Biggest impact</option>
-      <option value="newest">Newest</option>
       <option value="pos">Most positive</option>
       <option value="neg">Most negative</option>
     </select>
     {% set nv = bills|selectattr("outcome")|list|length %}{% if nv %}
     <select id="f-house" class="f-value house-f" aria-label="Filter by House outcome">
       <option value="">Any House outcome</option>
-      <option value="agrees">Agrees with the House ({{ bills|selectattr("outcome")|selectattr("outcome.agree", "equalto", "agrees")|list|length }})</option>
-      <option value="disagrees">Disagrees with the House ({{ bills|selectattr("outcome")|selectattr("outcome.agree", "equalto", "disagrees")|list|length }})</option>
+      <option value="agrees">Agrees with the House</option>
+      <option value="disagrees">Disagrees with the House</option>
       <option value="pending">No recorded House vote yet ({{ bills|length - nv }})</option>
     </select>{% endif %}
     <select id="f-value" class="f-value value-f" aria-label="Filter by value">
@@ -63,33 +130,49 @@
   <div class="bill-list" id="bill-list">
   {% for b in bills %}
     {% if loop.first or b.month_key != loop.previtem.month_key %}<h3 class="month" data-month="{{ b.month_key }}">{{ b.month_label }}</h3>{% endif %}
-    {% set cls = vote_class.get(b.decision.vote, 'held') if b.decision else 'held' %}
-    <details class="bill-row {{ cls }}" id="{{ b.slug }}" data-vote="{{ cls }}" data-month="{{ b.month_key }}" data-order="{{ loop.index }}" data-impact="{{ b.brief.impact if b.brief else 0 }}" data-house="{{ (b.outcome.agree or 'voted') if b.outcome else 'pending' }}"
-      data-values="{{ (b.brief.value_ids if b.brief else [])|join(' ') }}" data-search="{{ (b.legis_num ~ ' ' ~ b.title)|lower }}">
+    <details class="bill-row" id="{{ b.slug }}" data-month="{{ b.month_key }}" data-order="{{ loop.index }}" data-v="{{ b.vdata|tojson|forceescape }}" data-split="{{ b.split }}" data-voted="{{ 'yes' if b.outcome else 'no' }}"
+      data-values="{{ b.value_ids|join(' ') }}" data-search="{{ (b.legis_num ~ ' ' ~ b.title)|lower }}">
       <summary>
-        {{ badge(b, vote_class) }}
+        {% for v in b.votes %}<span class="only-{{ v.voter.id }} row-badge">{{ badge(v, vote_class) }}</span>{% endfor %}
         <span class="row-main">
           <span class="row-title" title="{{ b.title }}">{{ b.short_title }}</span>
-          <span class="row-meta">{% if b.key_vote %}<span class="key">Key vote</span>{% endif %}{% if b.brief %}<span class="imp {{ 'pos' if b.brief.impact > 0 else ('neg' if b.brief.impact < 0 else '') }}">Impact {{ b.brief.impact_label }}</span>{% endif %}<span>{{ b.legis_num }}</span><span>{{ b.date_label }}</span>{{ house_tag(b) }}
-          {% if b.brief %}{% for r in b.brief.top %}<span class="tag {{ 'up' if r.score > 0 else ('down' if r.score < 0 else 'even') }}">{{ r.name }} {{ r.label }}</span>{% endfor %}{% endif %}
-          {% if b.brief and b.brief.concern %}<span class="tag flag" title="For information; it doesn't change the vote.">Raises constitutional concerns</span>{% endif %}</span>
+          <span class="row-meta">
+          {% for v in b.votes %}<span class="only-{{ v.voter.id }} meta-group">{% if v.key_vote %}<span class="key">Key vote</span>{% endif %}{% if v.brief %}<span class="imp {{ 'pos' if v.brief.impact > 0 else ('neg' if v.brief.impact < 0 else '') }}">Impact {{ v.brief.impact_label }}</span>{% endif %}</span>{% endfor %}
+          <span>{{ b.legis_num }}</span><span>{{ b.date_label }}</span>{{ house_tag(b) }}
+          {% for v in b.votes %}<span class="only-{{ v.voter.id }} meta-group">{{ agree_tag(v) }}{% if v.brief %}{% for r in v.brief.top %}<span class="tag {{ 'up' if r.score > 0 else ('down' if r.score < 0 else 'even') }}">{{ r.name }} {{ r.label }}</span>{% endfor %}{% if v.brief.concern %}<span class="tag flag" title="For information; it doesn't change the vote.">Raises constitutional concerns</span>{% endif %}{% endif %}</span>{% endfor %}
+          <span class="only-compare meta-group">{{ split_tag(b) }}</span>
+          </span>
+          <span class="only-compare">{{ vpills(b, vote_class) }}</span>
         </span>
       </summary>
       <div class="row-body">
-      {{ house_line(b, identity) }}
       {% if b.short_title != b.title %}<p class="muted small official">Official title: {{ b.title }}</p>{% endif %}
-      {% if b.status == "published" %}
-        <p class="why">{{ b.brief.bottom_line or b.brief.effects }}</p>
-        {% if b.brief.concern %}<p class="flag-note small">⚖ Raises constitutional concerns. This is shown for information and doesn't change the vote; see the full analysis.</p>{% endif %}
-        {{ chips(b.brief, b.slug) }}
-        {{ gauge(b.brief, yes_threshold, no_threshold, lean_threshold) }}
-        <p class="short">{{ b.brief.short }} {{ b.decision.confidence|capitalize }} confidence.</p>
+      {{ house_line(b) }}
+      {% for v in b.votes %}
+      <div class="only-{{ v.voter.id }}">
+      {% if v.status == "published" and v.brief %}
+        <p class="why">{{ v.brief.bottom_line or v.brief.effects }}</p>
+        {% if v.brief.concern %}<p class="flag-note small">⚖ Raises constitutional concerns. This is shown for information and doesn't change the vote; see the full analysis.</p>{% endif %}
+        {{ chips(v.brief, b.slug ~ "-" ~ v.voter.id) }}
+        {{ gauge(v.brief, yes_threshold, no_threshold, lean_threshold) }}
+        <p class="short">{{ v.brief.short }} {{ v.decision.confidence|capitalize }} confidence.</p>
+      {% elif b.status == "held" %}<p class="muted">The analysis failed an automated check (a quote didn't match the bill text, or it mentioned a person or party), so nothing was published.</p>
+      {% else %}<p class="muted">{{ b.reason or v.reason }}</p>{% endif %}
+      </div>
+      {% endfor %}
+      {% if b.compare %}
+      <div class="only-compare">
+        <ul class="cmp-votes">{% for v in b.votes %}<li>{{ badge(v, vote_class, "sm") }}<span><b>{{ v.voter.name }}</b>{% if v.brief %} · net {{ v.brief.score|signed }} · impact {{ v.brief.impact_label }}{% endif %}{% if v.brief and v.brief.bottom_line %}<br><span class="muted">{{ v.brief.bottom_line }}</span>{% endif %}</span></li>{% endfor %}</ul>
+        {% if b.compare.reasons %}<p class="small"><b>Why they differ:</b> {% for r in b.compare.reasons %}{{ r.name }} counts {{ r.hi }} for {{ b.compare.hi.voter.short }} and {{ r.lo }} for {{ b.compare.lo.voter.short }} ({{ r.why }}){{ "; " if not loop.last else "." }}{% endfor %}</p>
+        {% elif b.split == "same" %}<p class="small muted">Same verdict from every voter.</p>{% endif %}
+      </div>
+      {% endif %}
+      {% if b.analysis and b.analysis.summary %}
         <details class="more">
           <summary>What the bill does</summary>
           <p>{{ b.analysis.summary }}</p>
         </details>
-      {% elif b.status == "held" %}<p class="muted">The analysis failed an automated check (a quote didn't match the bill text, or it mentioned a person or party), so nothing was published.</p>
-      {% else %}<p class="muted">{{ b.reason }}</p>{% endif %}
+      {% endif %}
         <a class="go" href="weeks/{{ b.week }}/{{ b.slug }}.html">Full analysis <span aria-hidden="true">→</span></a>
       </div>
     </details>
@@ -102,30 +185,37 @@
 {% endif %}
 <script>
 (function () {
-  var PAGE = {{ page_size }}, limit = PAGE, vote = "all", value = "", q = "", sort = "impact", hv = "";
+  var PAGE = {{ page_size }}, limit = PAGE, vote = "all", split = "all", value = "", q = "", sort = "newest", hv = "";
   var list = document.getElementById("bill-list");
-  var cm = document.getElementById("chart-more");
-  if (cm) cm.addEventListener("click", function () {
-    var open = document.querySelector(".ichart").classList.toggle("all");
-    cm.textContent = open ? "Show fewer" : "Show all " + document.querySelectorAll(".ibar").length;
+  document.querySelectorAll(".chart-more").forEach(function (cm) {
+    cm.addEventListener("click", function () {
+      var chart = cm.parentNode.querySelector(".ichart");
+      var open = chart.classList.toggle("all");
+      cm.textContent = open ? "Show fewer" : "Show all " + chart.querySelectorAll(".ibar").length;
+    });
   });
-  var rows = [].slice.call(document.querySelectorAll(".bill-row"));
-  var months = [].slice.call(document.querySelectorAll(".month"));
+  if (!list) return;
+  var rows = [].slice.call(list.querySelectorAll(".bill-row"));
+  var months = [].slice.call(list.querySelectorAll(".month"));
   var more = document.getElementById("more"), empty = document.getElementById("empty");
   var count = document.getElementById("bill-count");
-  if (!rows.length) return;
+  rows.forEach(function (r) { r._v = JSON.parse(r.dataset.v); });
+  function voter() { return document.body.dataset.voter; }
+  function impact(r) {
+    var v = voter(), d = r._v;
+    if (v !== "compare") return d[v] ? d[v][1] : 0;
+    var ks = Object.keys(d), best = 0, sum = 0;
+    ks.forEach(function (k) { sum += d[k][1]; if (Math.abs(d[k][1]) > Math.abs(best)) best = d[k][1]; });
+    return sort === "impact" ? best : (ks.length ? sum / ks.length : 0);
+  }
   function key(r) {
-    var i = +r.dataset.impact, o = +r.dataset.order;
-    if (sort === "newest") return o;
+    var i = impact(r), o = +r.dataset.order;
+    if (sort === "newest") return [o, 0];
     if (sort === "pos") return [-i, o];
     if (sort === "neg") return [i, o];
     return [-Math.abs(i), o];
   }
-  function cmp(a, b) {
-    var x = key(a), y = key(b);
-    if (typeof x === "number") return x - y;
-    return x[0] - y[0] || x[1] - y[1];
-  }
+  function cmp(a, b) { var x = key(a), y = key(b); return x[0] - y[0] || x[1] - y[1]; }
   function reorder() {
     rows.sort(cmp);
     var placed = {};
@@ -136,15 +226,25 @@
       }
       list.appendChild(r);
     });
-    list.classList.toggle("by-date", sort === "newest");
+  }
+  function house(r) {
+    if (r.dataset.voted !== "yes") return "pending";
+    var v = voter(), d = r._v;
+    if (v !== "compare") return d[v] ? d[v][2] : "";
+    var ks = Object.keys(d);
+    if (ks.some(function (k) { return d[k][2] === "disagrees"; })) return "disagrees";
+    return ks.every(function (k) { return d[k][2] === "agrees"; }) ? "agrees" : "";
   }
   function apply() {
-    var matched = 0;
+    var matched = 0, v = voter();
     rows.forEach(function (r) {
-      var ok = (vote === "all" || r.dataset.vote === vote)
+      var mine = r._v[v];
+      var ok = (v === "compare"
+          ? (split === "all" || (split === "differ" ? r.dataset.split !== "same" : r.dataset.split === "opposite"))
+          : (vote === "all" || (mine && mine[0] === vote)))
         && (!value || (" " + r.dataset.values + " ").indexOf(" " + value + " ") >= 0)
         && (!q || r.dataset.search.indexOf(q) >= 0)
-        && (!hv || r.dataset.house === hv);
+        && (!hv || house(r) === hv);
       if (ok) matched++;
       r.hidden = !(ok && matched <= limit);
     });
@@ -156,14 +256,23 @@
     empty.hidden = matched > 0;
     count.textContent = matched;
   }
-  document.querySelectorAll(".f-vote").forEach(function (b) {
-    b.addEventListener("click", function () {
-      vote = b.dataset.vote; limit = PAGE;
-      document.querySelectorAll(".f-vote").forEach(function (x) {
-        x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b);
-      });
-      apply();
+  function press(group, b) {
+    group.querySelectorAll(".f-vote").forEach(function (x) {
+      x.classList.toggle("on", x === b); x.setAttribute("aria-pressed", x === b);
     });
+  }
+  document.querySelectorAll(".fgroup").forEach(function (g) {
+    g.querySelectorAll(".f-vote").forEach(function (b) {
+      b.addEventListener("click", function () {
+        if (b.dataset.split) split = b.dataset.split; else vote = b.dataset.vote;
+        limit = PAGE; press(g, b); apply();
+      });
+    });
+  });
+  document.addEventListener("voterchange", function () {
+    vote = "all"; split = "all"; limit = PAGE;
+    document.querySelectorAll(".fgroup").forEach(function (g) { press(g, g.querySelector(".f-vote")); });
+    reorder(); apply();
   });
   document.getElementById("sort").addEventListener("change", function (e) { sort = e.target.value; limit = PAGE; reorder(); apply(); });
   var fh = document.getElementById("f-house");
@@ -174,7 +283,7 @@
   function openFromHash() {
     var el = document.getElementById(decodeURIComponent(location.hash.slice(1)));
     if (!el || !el.classList.contains("bill-row")) return;
-    vote = "all"; value = ""; q = ""; hv = ""; limit = Math.max(limit, rows.indexOf(el) + 1); apply();
+    vote = "all"; split = "all"; value = ""; q = ""; hv = ""; limit = Math.max(limit, rows.indexOf(el) + 1); apply();
     el.open = true; el.scrollIntoView();
   }
   window.addEventListener("hashchange", openFromHash);

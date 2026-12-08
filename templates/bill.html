@@ -1,30 +1,71 @@
 {% extends "base.html" %}
-{% from "_macros.html" import house_line, badge, chips, gauge %}
+{% from "_macros.html" import house_line, badge, chips, gauge, avatar, picker %}
 {% block title %}{{ bill.legis_num }}: {{ bill.title }} · {{ site_name }}{% endblock %}
 {% block main %}
-<p class="crumbs"><a href="{{ root }}index.html#{{ bill.slug }}">← All votes</a><span>Week of {{ week.week_of }}</span></p>
+<p class="crumbs"><a href="{{ root }}index.html#{{ bill.slug }}">← All votes</a><span>Week of {{ bill.week }}</span></p>
 <p class="eyebrow">{{ bill.legis_num }}</p>
 <h1 class="bill-h1">{{ bill.title }}</h1>
 
 {% if bill.status == "published" %}
-{% set a = bill.analysis %}{% set br = bill.brief %}
-<section class="verdict {{ vote_class[bill.decision.vote] }}" data-identity="{{ identity.id }}">
-  <p class="who"><span class="avatar sm" aria-hidden="true">P</span>{{ identity.name }}<span class="muted" title="{{ identity.explainer }}">&nbsp;· values v{{ bill_values.version }}</span></p>
-  <div class="verdict-head">
-    {{ badge(bill, vote_class, "lg") }}
-    <div>
-      <p class="verdict-line">{{ identity.name }} would vote <strong>{{ bill.decision.vote }}</strong> on final passage</p>
-      {% if br.impact is defined %}<p class="small impact-line"><span class="imp {{ 'pos' if br.impact > 0 else ('neg' if br.impact < 0 else '') }}">Impact {{ br.impact_label }}</span>{% if bill.impact_rank %} · ranks {{ bill.impact_rank }} of all bills by size of impact{% endif %}{% if bill.key_vote %} · <span class="key">Key vote</span>{% endif %} · <a href="{{ root }}values.html#impact">what's this?</a></p>{% endif %}
-      {% if br and br.concern %}<p class="flag-note small">⚖ Raises constitutional concerns (details below). This doesn't change the vote.</p>{% endif %}
-      <p class="muted small">{{ bill.decision.confidence|capitalize }} confidence{% if bill.preliminary %} · Preliminary, based on the text posted before the vote{% endif %}</p>
+{% set a = bill.analysis %}
+<section class="votes-strip" id="votes" aria-label="How each voter would vote">
+  {% for v in bill.votes %}
+  <div class="vs-item {{ v.cls }}" data-identity="{{ v.voter.id }}">
+    <p class="who">{{ avatar(v.voter, "sm") }}<a href="{{ root }}voters/{{ v.voter.id }}.html">{{ v.voter.name }}</a><span class="muted">&nbsp;· values v{{ v.vals.version }}</span></p>
+    <div class="verdict-head">
+      {{ badge(v, vote_class, "lg") }}
+      <div>
+        <p class="verdict-line">Would vote <strong>{{ v.vote }}</strong> on final passage</p>
+        {% if v.brief %}<p class="small impact-line"><span class="imp {{ 'pos' if v.brief.impact > 0 else ('neg' if v.brief.impact < 0 else '') }}">Impact {{ v.brief.impact_label }}</span>{% if v.impact_rank %} · ranks {{ v.impact_rank }} of all bills{% endif %}{% if v.key_vote %} · <span class="key">Key vote</span>{% endif %}</p>{% endif %}
+        <p class="muted small">{{ v.decision.confidence|capitalize }} confidence{% if bill.preliminary %} · Preliminary, based on the text posted before the vote{% endif %}</p>
+      </div>
     </div>
+    {% if v.brief and v.brief.bottom_line %}<p class="why">{{ v.brief.bottom_line }}</p>{% endif %}
+    {% if v.brief and v.brief.concern %}<p class="flag-note small">⚖ Raises constitutional concerns (details below). This doesn't change the vote.</p>{% endif %}
   </div>
-  {{ house_line(bill, identity) }}
-  <h2 class="mini">How it got there</h2>
-  {% if br.bottom_line %}<p class="why lg">{{ br.bottom_line }}</p>{% endif %}
-  <p class="why">{{ br.effects }} {{ br.why }}</p>
-  {{ chips(br, bill.slug) }}
-  {{ gauge(br, yes_threshold, no_threshold, lean_threshold) }}
+  {% endfor %}
+</section>
+{{ house_line(bill) }}
+
+{% if bill.compare %}{% set c = bill.compare %}
+<section class="differ-box" id="differ" aria-labelledby="differ-head">
+  <h2 class="mini" id="differ-head">{{ "Why they differ" if c.split != "same" else "How their reasons compare" }}</h2>
+  {% if c.split != "same" %}
+  <p>{{ c.hi.voter.name }} ends up at {{ c.hi.brief.score|signed }} ({{ c.hi.vote }}) and {{ c.lo.voter.name }} at {{ c.lo.brief.score|signed }} ({{ c.lo.vote }}). Both start from the same effects; the gap comes from how much each one weighs them.</p>
+  {% if c.reasons %}<ul class="reasons">{% for r in c.reasons %}<li><b>{{ r.name }}</b> ({{ r.effect }}): counts {{ r.hi }} for {{ c.hi.voter.short }} and {{ r.lo }} for {{ c.lo.voter.short }}, because {{ r.why }}.</li>{% endfor %}</ul>{% endif %}
+  {% else %}
+  <p>Every voter reaches {{ c.hi.vote }}, with net directions from {{ c.lo.brief.score|signed }} to {{ c.hi.brief.score|signed }}.</p>
+  {% endif %}
+  <div class="table-scroll">
+  <table class="cmp-table">
+    <caption class="muted small">What each value adds to each voter's net direction (weight in brackets). The rows add up to the net direction.</caption>
+    <thead><tr><th scope="col">Value</th><th scope="col">Effect</th>{% for vt in c.voters %}<th scope="col">{{ vt.short }}</th>{% endfor %}</tr></thead>
+    <tbody>
+    {% for r in c.top %}
+      <tr><th scope="row">{{ r.name }}</th><td class="muted">{{ r.effect }}{% if r.horizon %}, {{ r.horizon }} term{% endif %}</td>
+      {% for cell in r.cells %}<td class="num {{ 'up' if cell.contribution > 0 else ('down' if cell.contribution < 0 else '') }}">{{ cell.label }} <span class="muted">({{ cell.weight }})</span></td>{% endfor %}</tr>
+    {% endfor %}
+    {% if c.rows|length > c.top|length %}<tr><th scope="row" class="muted">{{ c.rows|length - c.top|length }} other values</th><td></td>{% for vt in c.voters %}<td class="muted num">small</td>{% endfor %}</tr>{% endif %}
+      <tr class="total"><th scope="row">Net direction</th><td></td>{% for vt in c.voters %}{% set v = bill.by[vt.id] %}<td class="num"><b>{{ v.brief.score|signed }}</b> {{ v.vote }}</td>{% endfor %}</tr>
+    </tbody>
+  </table>
+  </div>
+</section>
+{% endif %}
+
+<section class="how" aria-labelledby="how-head">
+  <div class="section-top">
+    <h2 class="mini" id="how-head">How it got there</h2>
+    {{ picker(bill.votes|map(attribute="voter")|list, "Show") }}
+  </div>
+  {% for v in bill.votes if v.brief %}{% set br = v.brief %}
+  <div class="verdict {{ v.cls }} pv-{{ v.voter.id }}">
+    {% if bill.votes|length > 1 %}<p class="who">{{ avatar(v.voter, "sm") }}{{ v.voter.name }}: {{ v.vote }}</p>{% endif %}
+    <p class="why">{{ br.effects }} {{ br.why }}</p>
+    {{ chips(br, bill.slug ~ "-" ~ v.voter.id) }}
+    {{ gauge(br, yes_threshold, no_threshold, lean_threshold) }}
+  </div>
+  {% endfor %}
 </section>
 
 <p class="summary">{{ a.summary }}</p>
@@ -34,14 +75,13 @@
 {% if bill.fx %}
 <details class="panel">
   <summary><span>How each value scored</span><span class="hint">{{ a.effects|length }} of {{ bill.fx.values_considered|length }} values touched</span></summary>
-  {% set rows = bill.decision.rows %}
   <ul class="crit">
-  {% for e in a.effects %}{% set crit = criteria_by_id.get(e.id) or catalog_by_id[e.id] %}{% set row = rows|selectattr("id", "equalto", e.id)|first %}
+  {% for e in a.effects %}{% set crit = catalog_by_id.get(e.id) or {"name": e.id} %}
     <li class="affected">
       <div class="crit-head">
         <strong>{{ crit.name }}</strong>
-        <span class="w">weight {{ row.weight if row else 0 }}</span>
-        <span class="score {{ {'improves': 'up', 'worsens': 'down'}.get(e.direction, 'even') }}">{{ e.direction }}, {{ e.size }}</span><span class="w">{{ e.confidence }} confidence{% if row and not row.counted %}, not counted (minor value needs medium or high confidence){% endif %}</span>
+        <span class="score {{ {'improves': 'up', 'worsens': 'down'}.get(e.direction, 'even') }}">{{ e.direction }}, {{ e.size }}</span><span class="w">{{ e.confidence }} confidence{% if e.horizon %}, {{ e.horizon }} term{% endif %}</span>
+        <span class="w">{% for v in bill.votes if v.decision %}{% set row = v.decision.rows|selectattr("id", "equalto", e.id)|first %}{{ v.voter.short }} weight {{ row.weight if row else 0 }}{% if row and row.touched and not row.counted %} (not counted: minor value needs medium or high confidence){% endif %}{% if not loop.last %} · {% endif %}{% endfor %}</span>
       </div>
       <p><strong>{{ e.headline }}</strong> {{ e.reasoning }}</p>
       {% if e.evidence %}<p class="evidence"><span>Evidence</span> {{ e.evidence }}</p>{% endif %}
@@ -50,13 +90,13 @@
   {% endfor %}
   </ul>
   {% if a.untouched %}<p class="muted small">Not touched by the bill: {% for i in a.untouched %}{{ (catalog_by_id.get(i) or {"name": i}).name }}{% if not loop.last %}, {% endif %}{% endfor %}.</p>{% endif %}
-  <p class="muted small">Each effect counts weight × size (small 1, moderate 3, large 10, major 30 points), signed by its direction. Net direction = signed total ÷ unsigned total{% if bill.decision.score is not none %} = {{ "%+.2f"|format(bill.decision.score) }}{% endif %}. Yes at +{{ yes_threshold }} or above, Lean Yes from +{{ lean_threshold }}, Toss-up in between, Lean No from -{{ lean_threshold }}, No at {{ no_threshold }} or below. Impact = signed total ÷ 10 = {{ br.impact_label }}. Minor values count only at medium or high confidence. The model describes each effect once for every voter; code, not the model, applies this voter's weights.</p>
+  <p class="muted small">Each effect counts weight × size (small 1, moderate 3, large 10, major 30 points), signed by its direction. Net direction = signed total ÷ unsigned total. Yes at +{{ yes_threshold }} or above, Lean Yes from +{{ lean_threshold }}, Toss-up in between, Lean No from -{{ lean_threshold }}, No at {{ no_threshold }} or below. Impact = signed total ÷ 10. Minor values count only at medium or high confidence. The model describes each effect once for every voter; code, not the model, applies each voter's weights{% if bill.votes|selectattr('decision.discount_rate')|list %} and long-run discount{% endif %}.</p>
 </details>
 {% else %}
 <details class="panel">
   <summary><span>How each value scored</span><span class="hint">{{ a.criteria|selectattr("affected")|list|length }} of {{ a.criteria|length }} affected</span></summary>
   <ul class="crit">
-  {% for c in a.criteria|sort(attribute="affected", reverse=True) %}{% set crit = criteria_by_id[c.id] %}
+  {% for c in a.criteria|sort(attribute="affected", reverse=True) %}{% set crit = (bill.votes[0]["vals"].criteria|selectattr("id", "equalto", c.id)|first) or {"name": c.id, "weight": 0} %}
     <li class="{{ 'affected' if c.affected else 'unaffected' }}">
       <div class="crit-head">
         <strong>{{ crit.name }}</strong>
@@ -70,7 +110,7 @@
     </li>
   {% endfor %}
   </ul>
-  <p class="muted small">Verdict score = weighted average of the scores for affected criteria{% if bill.decision.score is not none %} = {{ "%+.2f"|format(bill.decision.score) }}{% endif %}. Yes at +{{ yes_threshold }} or above, Lean Yes from +{{ lean_threshold }}, Toss-up in between, Lean No from -{{ lean_threshold }}, No at {{ no_threshold }} or below. Minor values count only at medium or high confidence. Computed by code, not the model.</p>
+  <p class="muted small">Verdict score = weighted average of the scores for affected criteria. Yes at +{{ yes_threshold }} or above, Lean Yes from +{{ lean_threshold }}, Toss-up in between, Lean No from -{{ lean_threshold }}, No at {{ no_threshold }} or below. Minor values count only at medium or high confidence. Computed by code, not the model.</p>
 </details>
 {% endif %}
 
@@ -84,7 +124,7 @@
 {% set cc = a.constitutional_concerns or a.rights_floor %}
 <details class="panel">
   <summary><span>{{ "Rights floor" if a.rights_floor else "Constitutional concerns" }}</span><span class="hint">{{ {"none": "None found", "possible": "Possible concern", "serious": "Serious concern"}[cc.concern] }}</span></summary>
-  {% if not a.rights_floor %}<p class="muted small">Shown for information. Under values v{{ bill.values_version }}, rights count only through the weighted rights values; this doesn't change the vote.</p>{% endif %}
+  {% if not a.rights_floor %}<p class="muted small">Shown for information. Rights count only through the weighted rights values; this flag doesn't change any vote.</p>{% endif %}
   <p>{% if cc.rights_involved %}<strong>{{ cc.rights_involved|join(", ") }}.</strong> {% endif %}{{ cc.reasoning }}</p>
   {% for q in cc.quotes %}<blockquote>“{{ q }}”</blockquote>{% endfor %}
 </details>
@@ -92,8 +132,8 @@
 <details class="panel">
   <summary><span>The other side</span><span class="hint">Strongest case for and against</span></summary>
   <div class="cases">
-    <div class="{{ 'counter' if bill.decision.vote not in ['Yes', 'Lean Yes'] else '' }}"><h3>Case for</h3><p>{{ a.case_for }}</p></div>
-    <div class="{{ 'counter' if bill.decision.vote not in ['No', 'Lean No'] else '' }}"><h3>Case against</h3><p>{{ a.case_against }}</p></div>
+    <div><h3>Case for</h3><p>{{ a.case_for }}</p></div>
+    <div><h3>Case against</h3><p>{{ a.case_against }}</p></div>
   </div>
 </details>
 
@@ -116,8 +156,8 @@
   <summary><span>Show your work</span><span class="hint">Sources, raw output, prompt</span></summary>
   <ul>
     <li>Bill text used: <a href="{{ bill.source_url }}">official source</a> · <a href="{{ root }}data/texts/{{ bill.week_of }}/{{ bill.slug }}.txt">extracted text</a> (sha256 {{ bill.text_sha256[:12] }}…)</li>
-    <li>Analyzed {{ bill.analyzed_at }} with values v{{ bill_values.version }}{% if bill_values.version != values.version %} (current values are v{{ values.version }}; past verdicts are never re-scored){% endif %}. Cost: ${{ "%.2f"|format(bill.cost_usd) }}{% if bill.fx %}, shared by every voter{% endif %}.</li>
-    <li><a href="{{ root }}data/weeks/{{ bill.week_of }}/{{ identity.id }}/{{ bill.slug }}.json">Verdict (JSON)</a>{% if bill.fx %} · <a href="{{ root }}data/{{ bill.effects_file }}">Effects, pass 1 (JSON)</a>{% endif %}</li>
+    <li>Analyzed {{ bill.analyzed_at }}. Cost: ${{ "%.2f"|format(bill.cost_usd or 0) }}{% if bill.fx %}, shared by every voter{% endif %}.{% for v in bill.votes %} {{ v.voter.name }} used values v{{ v.vals.version }}{% if v.vals.version != v.voter.current.version %} (current: v{{ v.voter.current.version }}; past verdicts are never re-scored){% endif %}.{% endfor %}</li>
+    <li>{% for v in bill.votes %}<a href="{{ root }}data/weeks/{{ bill.week }}/{{ v.voter.id }}/{{ bill.slug }}.json">{{ v.voter.short }} verdict (JSON)</a> · {% endfor %}{% if bill.fx %}<a href="{{ root }}data/{{ bill.effects_file }}">Effects, pass 1 (JSON)</a>{% endif %}</li>
   </ul>
   {% for t in bill.attempts %}
   <h3>Attempt {{ loop.index }}: model {{ t.model }}</h3>
@@ -129,13 +169,15 @@
 {% endif %}
 </div>
 
-{% if bill.migrated %}
-<p class="muted small">Re-analyzed {{ bill.migrated.date }} with the two-pass method, from the same text. The earlier one-pass analysis (values v{{ bill.migrated.previous.values_version }}) voted {{ bill.migrated.previous.vote or "nothing (held back)" }}. See <a href="{{ root }}about.html#corrections">corrections</a>.</p>
+{% for v in bill.votes %}
+{% if v.migrated %}
+<p class="muted small">{{ v.voter.name }}: re-analyzed {{ v.migrated.date }} with the two-pass method, from the same text. The earlier one-pass analysis (values v{{ v.migrated.previous.values_version }}) voted {{ v.migrated.previous.vote or "nothing (held back)" }}. See <a href="{{ root }}about.html#corrections">corrections</a>.</p>
 {% endif %}
-{% if bill.rescored and bill.rescored.previous.decision %}
-<p class="muted small">Re-analyzed {{ bill.analyzed_at[:10] }} under values v{{ bill.values_version }}. {{ bill.rescored.note }} The earlier analysis (values v{{ bill.rescored.previous.values_version }}) voted {{ bill.rescored.previous.decision.vote }}. See <a href="{{ root }}about.html#corrections">corrections</a>.</p>
+{% if v.rescored and v.rescored.previous.decision %}
+<p class="muted small">{{ v.voter.name }}: re-analyzed {{ v.analyzed_at[:10] }} under values v{{ v.values_version }}. {{ v.rescored.note }} The earlier analysis (values v{{ v.rescored.previous.values_version }}) voted {{ v.rescored.previous.decision.vote }}. See <a href="{{ root }}about.html#corrections">corrections</a>.</p>
 {% endif %}
-{% if bill.previous and bill.previous.decision %}
-<p class="muted small">An earlier analysis of a different version of the text ({{ bill.previous.analyzed_at }}) voted {{ bill.previous.decision.vote }}.</p>
+{% if v.previous and v.previous.decision %}
+<p class="muted small">{{ v.voter.name }}: an earlier analysis of a different version of the text ({{ v.previous.analyzed_at }}) voted {{ v.previous.decision.vote }}.</p>
 {% endif %}
+{% endfor %}
 {% endblock %}

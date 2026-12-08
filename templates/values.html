@@ -1,71 +1,50 @@
 {% extends "base.html" %}
-{% block title %}Values v{{ values.version }} · {{ site_name }}{% endblock %}
+{% from "_macros.html" import avatar %}
+{% block title %}Values · {{ site_name }}{% endblock %}
 {% block main %}
-<h1>Seat 536 values, v{{ values.version }}</h1>
-<p class="muted">Published {{ values.published }}. <a href="values/{{ identity.id }}/{{ values.version }}.json">Machine-readable version</a>.</p>
-<p>{{ values.summary }}</p>
-<p>{{ values.method }}</p>
+<h1>Values</h1>
+<p class="lede">Seat 536's voters share one <a href="#catalog">catalog of values</a>: outcome goals such as affordable housing or safe communities. Each voter spends the same {{ "{:,}".format(default_voter.current.budget or 1000) }}-point budget across that catalog. The weights are the only thing that differs between voters.</p>
 
-<h2>Criteria and weights</h2>
-<p>{{ values.weighting_rule }}</p>
-{% if values.budget %}<p>The values come from Seat 536's shared <a href="values/catalog.json">catalog of values</a> (v{{ catalog.version }}). Every voter spends the same {{ "{:,}".format(values.budget) }}-point budget across the catalog; a value it doesn't care about gets zero.</p>{% endif %}
-<table class="scores">
-<thead><tr><th>Value</th><th>Weight{% if values.budget %} (of {{ "{:,}".format(values.budget) }}){% endif %}</th><th>Based on</th></tr></thead>
+<div class="voters">
+{% for v in voters %}
+  <a class="voter-card" href="voters/{{ v.id }}.html">{{ avatar(v) }}<span><b>{{ v.name }}</b><span class="small">{{ v.tagline }}</span><span class="small muted">Values v{{ v.current.version }} · sources and history →</span></span></a>
+{% endfor %}
+</div>
+
+<h2 id="weights">{{ "How the voters weigh each value" if voters|length > 1 else "Weights" }}</h2>
+<p class="muted small">Weights out of {{ "{:,}".format(default_voter.current.budget or 1000) }}. A zero means the voter doesn't count that value at all.</p>
+<div class="table-scroll">
+<table class="scores weights">
+<thead><tr><th scope="col">Value</th>{% for v in voters %}<th scope="col" class="num">{{ v.short }}</th>{% endfor %}</tr></thead>
 <tbody>
-{% for c in values.criteria %}
-<tr><td><strong>{{ c.name }}</strong><br><span class="muted">{{ c.question }}</span></td><td>{{ c.weight }}</td>
-<td>{% for e in c.evidence %}{{ e.item }}: {{ e.value }}%<br>{% endfor %}</td></tr>
+{% set top = weights|map(attribute="weights")|map("max")|max %}
+{% for r in weights %}
+<tr><td><strong>{{ r.value.name }}</strong><br><span class="muted small">{{ r.value.question }}</span></td>
+{% for w in r.weights %}<td class="num"><span class="wbar" style="--w:{{ (w / top)|round(3) }}"></span>{{ w }}</td>{% endfor %}</tr>
 {% endfor %}
 </tbody>
 </table>
+</div>
 
 <h2>How the vote is decided</h2>
-<p>{{ values.scoring_rule }}</p>
+{% if default_voter.current.scoring_rule %}<p>{{ default_voter.current.scoring_rule }}</p>{% endif %}
 
-<h3 id="impact">Impact: how much a bill matters</h3>
-{% if values.budget %}
-<p>The verdict answers "which way does this bill push?" Impact answers "how much does it matter?" For each value a bill touches, the model estimates how big the effect is for the country: small, moderate, large or major. Code counts those as {% for k, v in size_points.items() %}{{ v }}{% if not loop.last %}, {% endif %}{% endfor %} points, multiplies by the value's weight and adds them up, signed by direction, then divides by {{ impact_divisor }}. The scale is steep on purpose: one major effect on an important value outweighs many small effects, so a bill that touches many values a little no longer ranks above one that changes a lot on what matters most. Impact never changes a verdict. The five bills with the largest impact either way are marked as key votes.</p>
 <h3 id="two-pass">Two passes</h3>
 <p>Pass 1 is the only step that uses the model. It reads the bill once and says, for every value in the catalog, whether the bill touches it and, if so, which way, how much, how sure the evidence is, and what in the bill text shows it. That is stored and shared by every voter. Pass 2 is plain arithmetic: each voter applies its own weights to the same effects. So when two voters disagree about a bill, it is because they weigh values differently, never because they were told different facts.</p>
-{% else %}
-<p>The verdict answers "which way does this bill push?", so it averages over the values a bill touches. Impact answers "how much does it matter?" It adds up score × weight for every value the bill affects, without dividing by the total.</p>
-{% endif %}
 
-{% if values.rights_floor %}
-<h2>Rights floor</h2>
-<p>{{ values.rights_floor.rule }}</p>
-<p>{{ values.rights_floor.why }}</p>
-<ul>{% for e in values.rights_floor.evidence %}<li>{{ e.item }}: {{ e.value }}</li>{% endfor %}</ul>
-{% else %}
-<h2>Constitutional rights</h2>
-<p>{{ values.constitutional_flag }}</p>
-{% endif %}
+<h3 id="impact">Impact: how much a bill matters</h3>
+<p>The verdict answers "which way does this bill push?" Impact answers "how much does it matter?" For each value a bill touches, the model estimates how big the effect is for the country: small, moderate, large or major. Code counts those as {% for k, v in size_points.items() %}{{ v }}{% if not loop.last %}, {% endif %}{% endfor %} points, multiplies by the value's weight and adds them up, signed by direction, then divides by {{ impact_divisor }}. The scale is steep on purpose: one major effect on an important value outweighs many small effects. Impact never changes a verdict. Each voter's five bills with the largest impact either way are marked as key votes.</p>
 
-<h2>Left out, and why</h2>
-<ul>{% for l in values.left_out %}<li>{{ l.item }}. {{ l.why }}</li>{% endfor %}</ul>
+<h2 id="catalog">The catalog</h2>
+<p class="muted">Catalog v{{ catalog.version }}{% if catalog.published %}, published {{ catalog.published }}{% endif %}. {{ catalog.summary }} <a href="values/catalog.json">Machine-readable version</a>.</p>
+<ul class="catalog">{% for c in catalog["values"] %}<li><b>{{ c.name }}</b> <span class="muted">{{ c.question }}</span></li>{% endfor %}</ul>
 
 <h2>Known limits</h2>
 <ul>
-  <li>Polls measure what people call a problem, not how they trade one goal against another. The weights are a starting point for debate, not a claim about the right answer.</li>
-  <li>Choosing the criteria is itself a value judgment. You can disagree with these and still check whether each verdict follows from them.</li>
-  <li>Language models have known political leanings. The fixed criteria, mechanical scoring and published reasoning are there so any lean is visible.</li>
+  <li>Choosing the values and their weights is itself a value judgment. You can disagree with them and still check whether each verdict follows from them.</li>
+  <li>Polls measure what people call a problem, not how they trade one goal against another, and evidence on what makes people better off is often uncertain. The weights are a starting point for debate, not a claim about the right answer.</li>
+  <li>Language models have known political leanings. The fixed values, mechanical scoring and published reasoning are there so any lean is visible.</li>
 </ul>
-
-<h2>Sources</h2>
-<ul>{% for key, s in values.sources.items() %}<li><a href="{{ s.url }}">{{ s.name }}</a></li>{% endfor %}</ul>
-
-<h2>How the values change</h2>
-<p>{{ values.versioning }}</p>
-{% for d in diffs %}
-<h3>v{{ d.from }} to v{{ d.to }}</h3>
-<p>{{ d.note }}</p>
-<ul>
-{% for c in d.added %}<li>Added: <strong>{{ c.name }}</strong> (weight {{ c.weight }})</li>{% endfor %}
-{% for c in d.removed %}<li>Removed: <strong>{{ c.name }}</strong> (weight {{ c.weight }})</li>{% endfor %}
-{% for c in d.changed %}<li>Changed: <strong>{{ c.new.name }}</strong>{% if c.old.name != c.new.name %} (was {{ c.old.name }}){% endif %}{% if c.weight_changed %}, weight {{ c.old.weight }} to {{ c.new.weight }}{% endif %}{% if c.question_changed %}, question reworded{% endif %}</li>{% endfor %}
-</ul>
-{% endfor %}
-<p>All versions: {% for v in versions %}<a href="values/{{ identity.id }}/{{ v }}.json">v{{ v }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
 
 <details class="work"><summary>The exact instructions given to the model (pass 1)</summary><pre>{{ system_prompt }}</pre></details>
 {% endblock %}
