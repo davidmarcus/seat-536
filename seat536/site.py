@@ -478,7 +478,8 @@ def build() -> None:
     if out.exists():
         shutil.rmtree(out)
     out.mkdir(parents=True)
-    shutil.copy(config.ROOT / "templates" / "style.css", out / "style.css")
+    for asset in ("style.css", "favicon.svg"):
+        shutil.copy(config.ROOT / "templates" / asset, out / asset)
 
     def render(name: str, dest: str, depth: int = 0, **ctx):
         html = env.get_template(name).render({**common, **ctx, "root": "../" * depth})

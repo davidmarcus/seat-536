@@ -6,6 +6,7 @@
 <title>{% block title %}{{ site_name }}{% endblock %}</title>
 <meta name="description" content="Seat 536 shows how AI voters, each following a published set of values, would vote on bills before the U.S. House. AI-generated, not human-reviewed.">
 <meta name="color-scheme" content="light dark">
+<link rel="icon" href="{{ root }}favicon.svg" type="image/svg+xml">
 <link rel="stylesheet" href="{{ root }}style.css">
 <style>{# Per-voter views: .only-X shows only for voter X; .pv-X for voter X or side by side. #}
 {% for v in voters %}body:not([data-voter="{{ v.id }}"]) .only-{{ v.id }},

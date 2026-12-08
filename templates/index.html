@@ -78,7 +78,7 @@
   <ul class="dis-list">
   {% for b in disagreements[:8] %}
     <li><a href="weeks/{{ b.week }}/{{ b.slug }}.html#differ" class="dis-title">{{ b.short_title }}</a>{{ split_tag(b) }}
-      {{ vpills(b, vote_class) }}
+      {{ vpills(b, vote_class, voters) }}
       {% if b.compare.reasons %}<p class="small muted">Mostly {{ b.compare.reasons[0].name }}: {{ b.compare.reasons[0].why }}.</p>{% endif %}</li>
   {% endfor %}
   </ul>
@@ -133,20 +133,25 @@
     <details class="bill-row" id="{{ b.slug }}" data-month="{{ b.month_key }}" data-order="{{ loop.index }}" data-v="{{ b.vdata|tojson|forceescape }}" data-split="{{ b.split }}" data-voted="{{ 'yes' if b.outcome else 'no' }}"
       data-values="{{ b.value_ids|join(' ') }}" data-search="{{ (b.legis_num ~ ' ' ~ b.title)|lower }}">
       <summary>
-        {% for v in b.votes %}<span class="only-{{ v.voter.id }} row-badge">{{ badge(v, vote_class) }}</span>{% endfor %}
+        {% for voter in voters %}{% set v = b.by.get(voter.id) %}<span class="only-{{ voter.id }} row-badge">{% if v %}{{ badge(v, vote_class) }}{% else %}<span class="vote held">Not analyzed</span>{% endif %}</span>{% endfor %}
         <span class="row-main">
-          <span class="row-head"><span class="row-title" title="{{ b.title }}">{{ b.short_title }}</span>{{ house_tag(b) }}</span>
+          <span class="row-title" title="{{ b.title }}">{{ b.short_title }}</span>
           <span class="row-meta">
           {% for v in b.votes %}<span class="only-{{ v.voter.id }} meta-group">{% if v.key_vote %}<span class="key">Key vote</span>{% endif %}{% if v.brief %}<span class="imp {{ 'pos' if v.brief.impact > 0 else ('neg' if v.brief.impact < 0 else '') }}">Impact {{ v.brief.impact_label }}</span>{% endif %}</span>{% endfor %}
           <span>{{ b.legis_num }}</span><span>{{ b.date_label }}</span>
           {% for v in b.votes %}<span class="only-{{ v.voter.id }} meta-group">{{ agree_tag(v) }}{% if v.brief %}{% for r in v.brief.top %}<span class="tag {{ 'up' if r.score > 0 else ('down' if r.score < 0 else 'even') }}">{{ r.name }} {{ r.label }}</span>{% endfor %}{% if v.brief.concern %}<span class="tag flag" title="For information; it doesn't change the vote.">Raises constitutional concerns</span>{% endif %}{% endif %}</span>{% endfor %}
           <span class="only-compare meta-group">{{ split_tag(b) }}</span>
           </span>
-          <span class="only-compare">{{ vpills(b, vote_class) }}</span>
+          <span class="only-compare">{{ vpills(b, vote_class, voters) }}</span>
         </span>
+        <span class="row-outcome">{{ house_tag(b) }}</span>
       </summary>
       <div class="row-body">
       {% if b.short_title != b.title %}<p class="muted small official">Official title: {{ b.title }}</p>{% endif %}
+      {% if b.status != "published" and b.reason %}<p class="muted only-compare">{{ b.reason }}</p>{% endif %}
+      {% for voter in voters if voter.id not in b.by %}
+      <p class="muted only-{{ voter.id }}">{{ voter.name }} has no verdict on this bill. {{ b.reason or "" }}</p>
+      {% endfor %}
       {% for v in b.votes %}
       <div class="only-{{ v.voter.id }}">
       {% if v.status == "published" and v.brief %}
