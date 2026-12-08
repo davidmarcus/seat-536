@@ -17,7 +17,8 @@ CURATION_RULE = (
     "every bill or joint resolution that is not listed under suspension of the rules. Bills "
     "under suspension are usually uncontroversial and often pass by voice vote; the rest are "
     "the ones that get debated and get recorded votes. Simple House resolutions (H. Res.) are "
-    "left out, because they are mostly procedural rules or concern individual members. Items "
+    "left out, because they are mostly procedural rules or concern individual members, and so "
+    "are concurrent resolutions (H. Con. Res., S. Con. Res.), which don't become law. Items "
     f"are taken in schedule order, up to {config.MAX_BILLS_PER_WEEK} a week. Items later "
     "removed from the schedule are dropped."
 )
@@ -101,7 +102,9 @@ def curate(items: list[FloorItem]) -> list[FloorItem]:
     for it in items:
         if "suspension" in it.category.lower():
             continue
-        if re.match(r"^H\.\s*Res\.", it.legis_num):
+        # Bills and joint resolutions only, as the rule says: no simple (H. Res.) or
+        # concurrent (H. Con. Res., S. Con. Res.) resolutions, which don't become law.
+        if re.match(r"^(H\.\s*Res|[HS]\.\s*Con\.\s*Res)\.", it.legis_num):
             continue
         if not any(f["url"] for f in it.files):
             continue

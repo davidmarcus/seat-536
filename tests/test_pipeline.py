@@ -307,3 +307,11 @@ def test_bill_shows_only_in_latest_week(tmp_path, monkeypatch):
     run.run_week(early, None, [ident], [], {}, False)
     e = json.loads((tmp_path / "weeks" / early.isoformat() / "week.json").read_text())
     assert e["picked"] == [] and len(calls) == 1
+
+
+def test_curation_skips_concurrent_resolutions():
+    mk = lambda n: house.FloorItem("1", n, "t", "Items that may be considered pursuant to a rule",
+                                   [{"url": "https://x/y.xml", "type": "XML"}])
+    got = [i.legis_num for i in house.curate([mk("H. Con. Res. 113"), mk("S. Con. Res. 33"),
+                                              mk("H. Res. 5"), mk("H.J. Res. 210"), mk("H.R. 1")])]
+    assert got == ["H.J. Res. 210", "H.R. 1"]
