@@ -14,6 +14,8 @@ import base64
 import json
 import os
 import sys
+import time
+import urllib.error
 import urllib.request
 
 import anthropic
@@ -50,8 +52,17 @@ def github_oidc_token() -> str:
     req = urllib.request.Request(
         url, headers={"Authorization": "Bearer " + os.environ["ACTIONS_ID_TOKEN_REQUEST_TOKEN"]}
     )
-    with urllib.request.urlopen(req, timeout=30) as r:
-        jwt = json.load(r)["value"]
+    # GitHub's token endpoint sometimes answers 503 for a moment; a long run refreshes the
+    # token many times, so one blip must not end it.
+    for attempt in range(6):
+        try:
+            with urllib.request.urlopen(req, timeout=30) as r:
+                jwt = json.load(r)["value"]
+            break
+        except (urllib.error.URLError, TimeoutError):
+            if attempt == 5:
+                raise
+            time.sleep(5 * 2 ** attempt)
     try:
         log_claims_once(jwt)
     except Exception:  # never let logging break auth

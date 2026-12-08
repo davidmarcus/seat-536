@@ -14,9 +14,11 @@ Plan a bill without API calls:  python -m seat536.giant data/texts/<week>/<slug>
 """
 from __future__ import annotations
 
+import hashlib
 import json
 import re
 import sys
+from pathlib import Path
 
 from . import checks, config, effects
 
@@ -335,39 +337,76 @@ def synth_content(legis_num: str, title: str, contents: str, parts: list[dict],
 
 # --- the whole thing ---
 
+def _checkpoint_key(text: str, system: str, tri_system: str, parts: list[dict]) -> str:
+    h = hashlib.sha256()
+    for x in (text, system, tri_system, config.TRIAGE_MODEL, config.MODEL,
+              json.dumps([(p["start"], p["end"]) for p in parts])):
+        h.update(x.encode())
+        h.update(b"\0")
+    return h.hexdigest()
+
+
 def score_giant(client, catalog: dict, value_ids: list[str], legis_num: str, title: str,
-                text: str, member_names: list[str], cap_usd: float, log=print) -> dict:
+                text: str, member_names: list[str], cap_usd: float, log=print,
+                checkpoint: Path | None = None) -> dict:
     """Like effects.score_bill, for a giant bill. Status "published" or "held" (cached like any
-    pass 1), or "over_budget" (not cached: nothing to publish, rerun once there is budget)."""
+    pass 1), or "over_budget" / "interrupted" (not cached: rerun once there is budget).
+
+    Triage and part analyses are saved to `checkpoint` as they finish, so a run that stops
+    part way (budget, an outage) doesn't pay for them again. `cap_usd` is what this run may
+    spend; the bill as a whole never goes over config.GIANT_BILL_CAP_USD.
+    cost_usd is the bill's total over all runs; run_cost_usd is this run's share."""
     contents, parts = split(text)
     system = effects.render_system_prompt(catalog, value_ids)
-    spend = Spend(cap_usd)
-    rec = {"method": "giant", "cap_usd": cap_usd, "system_prompt": system,
-           "triage_model": config.TRIAGE_MODEL, "triage_prompt": None, "parts": []}
+    tri_system = render_triage_prompt(catalog, value_ids)
+    key = _checkpoint_key(text, system, tri_system, parts)
+    saved = json.loads(checkpoint.read_text()) if checkpoint and checkpoint.exists() else {}
+    if saved.get("key") != key:
+        saved = {}
+    prior = saved.get("cost_usd", 0.0)
+    spend = Spend(min(cap_usd, config.GIANT_BILL_CAP_USD - prior))
+    rec = {"method": "giant", "cap_usd": config.GIANT_BILL_CAP_USD, "system_prompt": system,
+           "triage_model": config.TRIAGE_MODEL, "triage_prompt": tri_system,
+           "parts": saved.get("parts", [])}
+    if prior:
+        log(f"    giant bill: resuming; ${prior:.2f} already spent in earlier runs")
+
+    def save() -> None:
+        if checkpoint:
+            checkpoint.parent.mkdir(parents=True, exist_ok=True)
+            checkpoint.write_text(json.dumps({"key": key, "legis_num": legis_num,
+                                              "cost_usd": round(prior + spend.spent, 4),
+                                              "parts": rec["parts"]}, ensure_ascii=False) + "\n")
 
     def done(status: str, **kw) -> dict:
-        rec.update({"status": status, "cost_usd": round(spend.spent, 4), **kw})
+        rec.update({"status": status, "cost_usd": round(prior + spend.spent, 4),
+                    "run_cost_usd": round(spend.spent, 4), **kw})
+        if status in ("published", "held") and checkpoint and checkpoint.exists():
+            checkpoint.unlink()  # everything is in the pass-1 record now
+        else:
+            save()
         return rec
 
     try:
-        spend.check(estimate(text, parts, None, len(system))["triage"], "Triage")
-        tri_system = render_triage_prompt(catalog, value_ids)
-        rec["triage_prompt"] = tri_system
+        todo = parts[len(rec["parts"]):]
+        spend.check(estimate(text, todo, None, len(system))["triage"] if todo else 0, "Triage")
         tri_schema = triage_schema(value_ids)
-        for p in parts:
+        for p in todo:
             got, cost = triage(client, tri_system, tri_schema, legis_num, p, text[p["start"]:p["end"]])
             spend.spent += cost
             rec["parts"].append({**p, "chars": p["end"] - p["start"], "triage": got,
                                  "triage_cost_usd": round(cost, 4)})
+            save()
         relevant = [i for i, p in enumerate(rec["parts"]) if p["triage"]["relevant"]]
-        est = estimate(text, parts, relevant, len(system))
+        pending = [i for i in relevant if "analysis" not in rec["parts"][i]]
+        est = estimate(text, parts, pending, len(system))
         rec["estimate_after_triage"] = est
-        log(f"    giant bill: {len(parts)} parts, {len(relevant)} relevant; "
-            f"worst case ${spend.spent + est['analyze'] + est['synthesize']:.2f}")
+        log(f"    giant bill: {len(parts)} parts, {len(relevant)} relevant, {len(pending)} to analyze; "
+            f"worst case for this run ${spend.spent + est['analyze'] + est['synthesize']:.2f}")
         spend.check(est["analyze"] + est["synthesize"], "Analyzing the relevant parts")
 
         schema = part_schema(value_ids)
-        for i in relevant:
+        for i in pending:
             p = rec["parts"][i]
             body = text[p["start"]:p["end"]]
             spend.check(_opus_cost(len(body) + len(system), PART_OUTPUT_TOKENS), f"Part {i + 1}")
@@ -375,6 +414,7 @@ def score_giant(client, catalog: dict, value_ids: list[str], legis_num: str, tit
                              member_names)
             spend.spent += a["cost_usd"]
             p["analysis"] = a
+            save()
             n = len((a.get("analysis") or {}).get("effects", []))
             log(f"    part {i + 1}/{len(parts)} {p['label'][:50]}: {n} effects, ${a['cost_usd']:.2f}")
 
@@ -411,6 +451,9 @@ def score_giant(client, catalog: dict, value_ids: list[str], legis_num: str, tit
     except OverBudget as e:
         log(f"    giant bill stopped: {e}")
         return done("over_budget", analysis=None, reason=str(e))
+    except Exception as e:  # an outage: keep what was paid for, record the spend, retry later
+        log(f"    giant bill interrupted: {e!r}")
+        return done("interrupted", analysis=None, reason=repr(e))
 
 
 def main(argv=None):
