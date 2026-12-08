@@ -8,6 +8,7 @@
   <h1>How would an AI vote?</h1>
   <p class="lede">Congress has 535 voting members. Seat 536 shows how AI voters would vote on major bills before the U.S. House. Each voter follows its own <a href="values.html">published set of values</a>, and every voter works from the same analysis of each bill.</p>
   <p class="lede muted">Every vote rests on values. Seat 536 puts them on the table, so the debate can move from bills to values: which ones should count, and how much.</p>
+  <h2 class="voters-title">The Personas</h2>
   <div class="voters">
   {% for v in voters %}
     <a class="voter-card" href="voters/{{ v.id }}.html">{{ avatar(v) }}<span><b>{{ v.name }}</b><span class="small">{{ v.tagline }}</span></span></a>

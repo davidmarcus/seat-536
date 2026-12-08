@@ -463,3 +463,6 @@ body[data-voter="compare"] .bill-row > summary { grid-template-columns:minmax(0,
   .db-axis > :first-child { display:none; }
   .db { padding:12px; }
 }
+
+.hero .voters-title { margin:28px 0 0; font-size:1.15rem; }
+.hero .voters-title + .voters { margin-top:12px; }
