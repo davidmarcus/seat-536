@@ -4,8 +4,8 @@
   "published": "2026-12-08",
   "title": "Seat 536 values",
   "summary": "Seat 536 judges each bill by the outcomes Americans say matter most to them, using recent nonpartisan polling. Each value is a goal, such as lower health care costs, not a political leaning. For every bill, the question is whether it would actually move the country toward those goals, judged by the best available evidence. Constitutional rights are a floor that no weight can override.",
-  "weighting_rule": "Values come in three tiers. Core values: the weight is the share of U.S. adults who called the issue a \"very big problem for the country\" in Pew Research Center's April 2026 survey (housing uses Pew's July 2026 survey, the share \"very concerned\" about the cost of housing). Broader values: issues Pew's October 2026 survey found \"very important\" to voters that the core list doesn't cover; the weight is half that share, because caring about an issue in an election is a weaker signal than calling it a very big problem. Minor values: goals nearly everyone shares but national priority polls don't measure; each gets a weight of 10. Where a value covers several poll items, its weight is their average, rounded. Weights are relative, so only their proportions matter.",
-  "scoring_rule": "For each value the bill affects, the model gives a score from -2 (strongly worsens) to +2 (strongly improves). Code, not the model, combines them: the verdict score is the weighted average of the scores for affected values. A minor value only counts when the model's confidence is medium or high, so weak guesses on small issues can't tip a vote. Score +0.5 or higher: Yes. +0.1 up to +0.5: Lean Yes. -0.1 down to -0.5: Lean No. -0.5 or lower: No. Between -0.1 and +0.1: Toss-up. A bill that affects none of the values is a Toss-up.",
+  "weighting_rule": "Values come in three tiers. Core values: the weight is the share of U.S. adults who called the issue a \"very big problem for the country\" in Pew Research Center's April 2026 survey (housing uses Pew's July 2026 survey, the share \"very concerned\" about the cost of housing). Broader values: issues Pew's October 2026 survey found \"very important\" to voters that the core list doesn't cover; the weight is half that share, because caring about an issue in an election is a weaker signal than calling it a very big problem. Minor values: goals nearly everyone shares but national priority polls don't measure; each gets a weight of 10. Majority positions: on issues where Americans disagree, the Popularist takes the side of a clear majority, 60% or more in a recent national poll, at a weight of 10. Below 60%, it takes no side. Where a value covers several poll items, its weight is their average, rounded. Weights are relative, so only their proportions matter.",
+  "scoring_rule": "For each value the bill affects, the model gives a score from -2 (strongly worsens) to +2 (strongly improves). Code, not the model, combines them: the verdict score is the weighted average of the scores for affected values. A minor value or majority position only counts when the model's confidence is medium or high, so weak guesses on small issues can't tip a vote. Score +0.5 or higher: Yes. +0.1 up to +0.5: Lean Yes. -0.1 down to -0.5: Lean No. -0.5 or lower: No. Between -0.1 and +0.1: Toss-up. A bill that affects none of the values is a Toss-up.",
   "rights_floor": {
     "rule": "Constitutional rights are a floor that the poll-based weights cannot override. If the analysis finds a serious risk that the bill violates a right protected by the U.S. Constitution, the verdict is No, whatever the score. If it finds a possible risk, a Yes or Lean Yes becomes a Toss-up.",
     "why": "Majority priorities are not the whole story. A purely poll-weighted vote could back a popular bill that tramples a minority's rights.",
@@ -396,6 +396,77 @@
       "weight": 10,
       "tier": "minor",
       "evidence": []
+    },
+    {
+      "id": "abortion_access",
+      "name": "Abortion legal in most cases",
+      "question": "Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?",
+      "weight": 10,
+      "tier": "majority",
+      "evidence": [
+        {
+          "source": "pew-2026-03-abortion",
+          "item": "Abortion should be legal in all or most cases",
+          "value": 60
+        }
+      ]
+    },
+    {
+      "id": "gun_rules",
+      "name": "Gun rules most Americans back",
+      "question": "Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?",
+      "weight": 10,
+      "tier": "majority",
+      "evidence": [
+        {
+          "source": "pew-2023-06-guns",
+          "item": "Preventing people with mental illnesses from purchasing guns",
+          "value": 88
+        },
+        {
+          "source": "pew-2023-06-guns",
+          "item": "Raising the minimum age for buying guns to 21",
+          "value": 79
+        },
+        {
+          "source": "pew-2023-06-guns",
+          "item": "Banning high-capacity magazines",
+          "value": 66
+        },
+        {
+          "source": "pew-2023-06-guns",
+          "item": "Banning assault-style weapons",
+          "value": 64
+        }
+      ]
+    },
+    {
+      "id": "marriage_equality",
+      "name": "Same-sex marriage recognized",
+      "question": "Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?",
+      "weight": 10,
+      "tier": "majority",
+      "evidence": [
+        {
+          "source": "gallup-2026-05-lgbtq",
+          "item": "Same-sex marriages should be recognized by law as valid",
+          "value": 65
+        }
+      ]
+    },
+    {
+      "id": "sports_by_birth_sex",
+      "name": "Sports teams by birth sex",
+      "question": "Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?",
+      "weight": 10,
+      "tier": "majority",
+      "evidence": [
+        {
+          "source": "pew-2025-02-trans",
+          "item": "Requiring transgender athletes to compete on teams that match their sex at birth",
+          "value": 66
+        }
+      ]
     }
   ],
   "left_out": [
@@ -408,8 +479,8 @@
       "why": "Judging it would mean making claims about a named person, which Seat 536 never does."
     },
     {
-      "item": "Abortion, gun policy, and policies on gay, lesbian and transgender people (Pew October 2026: 46%, 45%, 23%)",
-      "why": "Americans care about these issues but disagree about the direction. How the Popularist should handle them is still being decided; until then, only the rights floor applies."
+      "item": "Contested positions without a 60% majority, such as stricter gun laws in general (58%), medication abortion (55%) and anti-discrimination protections for transgender people (56%)",
+      "why": "The Popularist only takes a side on contested issues when a clear majority, 60% or more, agrees. These fall short."
     }
   ],
   "sources": {
@@ -432,13 +503,29 @@
     "pew-2026-10": {
       "name": "Pew Research Center, survey of 5,062 U.S. adults (3,917 registered voters), Sept. 28-Oct. 4, 2026: share of registered voters calling each issue \"very important\" to their vote",
       "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2026/10/PP_2026.10.8_midterms_report.pdf"
+    },
+    "pew-2026-03-abortion": {
+      "name": "Pew Research Center, March 2026: share of U.S. adults saying abortion should be legal in all or most cases",
+      "url": "https://www.pewresearch.org/politics/2026/03/12/majority-of-americans-continue-to-say-abortion-should-be-legal-in-all-or-most-cases/"
+    },
+    "pew-2023-06-guns": {
+      "name": "Pew Research Center, survey of 5,115 U.S. adults, June 5-11, 2023: support for gun policy proposals (most recent Pew data on these items)",
+      "url": "https://www.pewresearch.org/wp-content/uploads/sites/20/2023/06/PP_2023.06.28_gun-violence_REPORT.pdf"
+    },
+    "pew-2025-02-trans": {
+      "name": "Pew Research Center, survey of 5,097 U.S. adults, Feb. 10-17, 2025: transgender policy items",
+      "url": "https://pewresearch.org/short-reads/2026/08/11/most-americans-are-uncomfortable-with-transgender-athletes-on-sports-teams-that-dont-match-their-birth-sex/"
+    },
+    "gallup-2026-05-lgbtq": {
+      "name": "Gallup, telephone survey of 1,001 U.S. adults, May 1-17, 2026: same-sex marriage",
+      "url": "https://news.gallup.com/poll/710810/support-lgbtq-issues-remains-down-peak.aspx"
     }
   },
   "changelog": [
     {
       "version": "2026.3",
       "date": "2026-12-08",
-      "change": "Added 8 broader values from Pew's October 2026 survey (economy, elections, education, foreign policy, energy, efficient government, AI, equal treatment) and 11 minor values at weight 10 (retirement, veterans, infrastructure, public health, consumers, disasters, children and families, small business, rural communities, science, privacy and due process). Minor values count only at medium or high confidence. Verdicts now use five levels: Yes, Lean Yes, Toss-up, Lean No, No; Abstain is replaced by a narrow Toss-up band."
+      "change": "Added 8 broader values from Pew's October 2026 survey (economy, elections, education, foreign policy, energy, efficient government, AI, equal treatment) and 11 minor values at weight 10 (retirement, veterans, infrastructure, public health, consumers, disasters, children and families, small business, rural communities, science, privacy and due process). Minor values count only at medium or high confidence. Verdicts now use five levels: Yes, Lean Yes, Toss-up, Lean No, No; Abstain is replaced by a narrow Toss-up band. Added 4 majority positions on contested issues at weight 10 (abortion legal in most cases, gun rules most Americans back, same-sex marriage, sports teams by birth sex), each backed by a 60%+ poll majority."
     },
     {
       "version": "2026.2",

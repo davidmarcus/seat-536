@@ -32,10 +32,10 @@ def explain(score: float) -> str:
 
 
 def counts(c: dict, crit: dict) -> bool:
-    """Minor values only count when the model is reasonably sure, so weak guesses can't tip a vote."""
+    """Minor values and majority positions only count when the model is reasonably sure, so weak guesses can't tip a vote."""
     if not c["affected"]:
         return False
-    return not (crit.get("tier") == "minor" and c["confidence"] == "low")
+    return not (crit.get("tier") in {"minor", "majority"} and c["confidence"] == "low")
 
 
 def decide(analysis: dict, values: dict) -> dict:
