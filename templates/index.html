@@ -12,8 +12,16 @@
 <p>No bills analyzed yet. The House posts each week's floor schedule in advance; Seat 536 checks it every weekday.</p>
 {% endif %}
 {% for w in weeks %}
-<section class="week">
-  <h2 class="week-head">{% if loop.first %}<span class="pill">Latest</span>{% endif %}Week of {{ w.week_of }}</h2>
+{% if loop.first %}
+<section class="week" id="week-{{ w.week_of }}">
+  <h2 class="week-head"><span class="pill">Latest</span>Week of {{ w.week_of }}</h2>
+{% else %}
+{% if loop.index == 2 %}<h2 class="earlier-head">Earlier weeks</h2>{% endif %}
+<details class="week past" id="week-{{ w.week_of }}">
+  <summary class="week-head"><span class="wk">Week of {{ w.week_of }}</span>
+    <span class="mini" aria-label="Verdicts">{% for b in w.bills %}{{ badge(b, vote_class, "sm") }}{% endfor %}</span>
+    <span class="hint">{{ w.bills|length }} bill{{ "s" if w.bills|length != 1 }}</span></summary>
+{% endif %}
   {% if w.not_analyzed %}<p class="muted">{{ w.not_analyzed|length }} more bill{{ "s" if w.not_analyzed|length > 1 }} on this week's schedule met the curation rule but {{ "weren't" if w.not_analyzed|length > 1 else "wasn't" }} analyzed, because the backfill of past weeks was capped.</p>{% endif %}
   {% if not w.bills %}<p class="muted">No bills on this week's schedule met the <a href="about.html#curation">curation rule</a>.</p>{% endif %}
   {% if w.bills|length > 1 %}
@@ -47,6 +55,17 @@
     </article>
   {% endfor %}
   </div>
-</section>
+{% if loop.first %}</section>{% else %}</details>{% endif %}
 {% endfor %}
+<script>
+// Open a collapsed week when a link points at it or at one of its bills.
+function openFromHash() {
+  var id = decodeURIComponent(location.hash.slice(1));
+  var el = id && document.getElementById(id);
+  var d = el && (el.tagName === "DETAILS" ? el : el.closest("details.week"));
+  if (d && !d.open) { d.open = true; el.scrollIntoView(); }
+}
+window.addEventListener("hashchange", openFromHash);
+openFromHash();
+</script>
 {% endblock %}

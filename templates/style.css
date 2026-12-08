@@ -47,6 +47,16 @@ nav a:hover { background:var(--surface-2); color:var(--ink); }
 /* Week + cards */
 .week { margin-top:40px; }
 .week-head { display:flex; align-items:center; gap:10px; font-size:1.25rem; margin:0 0 16px; }
+.earlier-head { font-size:1rem; text-transform:uppercase; letter-spacing:.08em; color:var(--muted); margin:48px 0 8px; }
+details.week.past { margin-top:10px; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:0 18px; }
+details.week.past > summary { list-style:none; cursor:pointer; margin:0; padding:14px 0; font-size:1.05rem; flex-wrap:wrap; }
+details.week.past > summary::-webkit-details-marker { display:none; }
+details.week.past > summary::after { content:""; width:9px; height:9px; border-right:2px solid var(--muted); border-bottom:2px solid var(--muted); transform:rotate(45deg); transition:transform .2s; margin-left:auto; flex:none; }
+details.week.past[open] > summary::after { transform:rotate(-135deg); }
+details.week.past[open] { padding-bottom:18px; }
+details.week.past .mini { display:flex; flex-wrap:wrap; align-items:center; gap:4px; line-height:1; }
+details.week.past .hint { line-height:1; font-weight:400; font-size:.85rem; color:var(--muted); }
+.vote.sm { font-size:.68rem; padding:2px 7px; }
 .pill { font-size:.7rem; text-transform:uppercase; letter-spacing:.08em; background:var(--accent-soft); color:var(--accent); padding:4px 8px; border-radius:999px; }
 .cards { display:grid; grid-template-columns:repeat(auto-fill, minmax(min(100%, 460px), 1fr)); gap:18px; }
 .week-index { list-style:none; margin:0 0 20px; padding:6px; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); }
