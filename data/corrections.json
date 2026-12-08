@@ -1,6 +1,31 @@
 [
   {
     "date": "2026-12-08",
+    "bill": "H.R. 10326 (week of 2026-09-14)",
+    "correction": "Re-analyzed under values v2026.4, which removed the rights floor: in the earlier analysis a possible constitutional concern had overridden the weighted score and lowered the vote to Toss-up. Rights now count as weighted values, and the concern is shown as a flag that does not change the vote. Only bills where the rights floor changed the verdict were re-analyzed. Before: Toss-up under values v2026.3. After: Yes under v2026.4. The earlier record remains in the project's Git history."
+  },
+  {
+    "date": "2026-12-08",
+    "bill": "H.R. 4795 (week of 2026-08-31)",
+    "correction": "Re-analyzed under values v2026.4, which removed the rights floor: in the earlier analysis a possible constitutional concern had overridden the weighted score and lowered the vote to Toss-up. Rights now count as weighted values, and the concern is shown as a flag that does not change the vote. Only bills where the rights floor changed the verdict were re-analyzed. Before: Toss-up under values v2026.3. After: Lean No under v2026.4. The earlier record remains in the project's Git history."
+  },
+  {
+    "date": "2026-12-08",
+    "bill": "H.R. 7008 (week of 2026-07-20)",
+    "correction": "Re-analyzed under values v2026.4, which removed the rights floor: in the earlier analysis a possible constitutional concern had overridden the weighted score and lowered the vote to Toss-up. Rights now count as weighted values, and the concern is shown as a flag that does not change the vote. Only bills where the rights floor changed the verdict were re-analyzed. Before: Toss-up under values v2026.3. After: Lean Yes under v2026.4. The earlier record remains in the project's Git history."
+  },
+  {
+    "date": "2026-12-08",
+    "bill": "H.R. 8595 (week of 2026-07-13)",
+    "correction": "Re-analyzed under values v2026.4, which removed the rights floor: in the earlier analysis a possible constitutional concern had overridden the weighted score and lowered the vote to Toss-up. Rights now count as weighted values, and the concern is shown as a flag that does not change the vote. Only bills where the rights floor changed the verdict were re-analyzed. Before: Toss-up under values v2026.3. After: Yes under v2026.4. The earlier record remains in the project's Git history."
+  },
+  {
+    "date": "2026-12-08",
+    "bill": "H.R. 8646 (week of 2026-06-01)",
+    "correction": "Re-analyzed under values v2026.4, which removed the rights floor: in the earlier analysis a possible constitutional concern had overridden the weighted score and lowered the vote to Toss-up. Rights now count as weighted values, and the concern is shown as a flag that does not change the vote. Only bills where the rights floor changed the verdict were re-analyzed. Before: Toss-up under values v2026.3. After: Yes under v2026.4. The earlier record remains in the project's Git history."
+  },
+  {
+    "date": "2026-12-08",
     "bill": "H.R. 7008 (week of 2026-07-20)",
     "correction": "This analysis was held because an automated check said a quote was not in the bill. The check was wrong: the quote is in the bill, split by a printed line number. With the check fixed, the same analysis, unchanged and not re-scored, is now published."
   },
