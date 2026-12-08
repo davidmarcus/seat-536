@@ -369,7 +369,7 @@ body[data-voter="compare"] .row-body { padding-left:20px; }
 .cmp-table th, .cmp-table td { padding:7px 10px; border-top:1px solid var(--line); text-align:left; vertical-align:top; }
 .cmp-table thead th { border-top:0; font-size:.8rem; color:var(--muted); }
 .cmp-table td.num, .cmp-table th.num { text-align:right; white-space:nowrap; font-variant-numeric:tabular-nums; color:var(--ink); font-weight:500; }
-.cmp-table td.up { box-shadow:inset 3px 0 0 var(--yes); } .cmp-table td.down { box-shadow:inset 3px 0 0 var(--no); }
+.cmp-table td.up .val { color:var(--yes); font-weight:650; } .cmp-table td.down .val { color:var(--no); font-weight:650; }
 .cmp-table tr.total th, .cmp-table tr.total td { border-top:2px solid var(--line); }
 .how { margin-top:22px; display:flex; flex-direction:column; gap:14px; }
 .how .verdict { padding:20px 22px; }
