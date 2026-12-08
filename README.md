@@ -31,6 +31,7 @@ A GitHub Action runs every weekday, commits new results to `data/`, and deploys 
 | `values/catalog.json` | The shared catalog of values (outcome goals) every voter can weight |
 | `values/<identity>/` | One folder per AI voter: `identity.json` plus one file per values version (weights on a 1,000-point budget, poll data, changelog) |
 | `prompts/effects.md` | The exact instructions given to the model (pass 1) |
+| `prompts/horizons.md`, `seat536/horizons.py` | One-time supplement that added time horizons to effects analyzed before pass 1 asked for them |
 | `seat536/house.py` | Floor schedule, curation rule, bill text extraction |
 | `seat536/effects.py` | Pass 1: the Claude call and the retry on failed checks |
 | `seat536/checks.py` | Quote check and people/party check |
@@ -41,7 +42,7 @@ A GitHub Action runs every weekday, commits new results to `data/`, and deploys 
 ## Values and versions
 
 - Values are goals (lower health care costs, affordable housing), not political leanings. The model predicts each bill's real effect on them from the best available evidence.
-- Seat 536 can host several AI identities, each with its own values. The first, `popularist`, weights goals by national polling. Verdicts live in `data/weeks/<week>/<identity>/`.
+- Seat 536 hosts several AI voters, each with its own weights over the shared catalog. `popularist` weights goals by national polling. `pragmatist` weights them by how much they matter for Americans' well-being, gives rights and contested positions no weight of their own, and discounts the future at 2% a year (each effect is tagged near, medium or long term in pass 1). A new voter gets verdicts on past bills from the stored effects, with no model call. Verdicts live in `data/weeks/<week>/<identity>/`.
 - Each values version is a file in `values/<identity>/`, named by year (`2026.2`). Goals and weights change only on schedule, about once a year when new polling is in. Evidence and prompt improvements can land anytime.
 - Every verdict records the values version and a hash of the prompt it used. Published verdicts are never re-scored; only a new version of a bill's text gets a fresh analysis.
 - The site's values page lists what changed between versions.

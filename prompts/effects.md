@@ -23,6 +23,7 @@ Your job is to work out what the bill text does, then predict, from the best ava
      - "large": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.
      - "major": among the largest changes to this outcome in a decade.
      Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.
+   - "horizon": when most of the effect would be felt: "near" (within about 2 years of enactment), "medium" (2 to 10 years) or "long" (more than 10 years). Judge by when the outcome changes, not when the law takes effect: a research program's benefits are usually long, a price cap's near.
    - "confidence": "low", "medium" or "high", for how firmly the evidence supports the direction and size together.
    - "headline": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example "Caps what Medicare patients pay for insulin, lowering their costs."). Readers see it as the reason behind a vote.
    - "reasoning": two to four sentences on how the bill produces the effect and why it is this size.

@@ -30,7 +30,7 @@ def make_analysis(**over):
 def set_fx(a, cid, direction, size="moderate", confidence="high", headline=None):
     a["untouched"] = [i for i in a["untouched"] if i != cid]
     a["effects"] = [e for e in a["effects"] if e["id"] != cid] + [{
-        "id": cid, "direction": direction, "size": size, "confidence": confidence,
+        "id": cid, "direction": direction, "size": size, "horizon": "near", "confidence": confidence,
         "headline": headline or f"Changes {cid}.", "reasoning": "Because.", "quotes": [QUOTE],
         "evidence": "Studies of public research funding generally find positive spillovers."}]
     return a
@@ -437,3 +437,70 @@ def test_migrate_replaces_legacy_only_on_success(tmp_path, monkeypatch):
     # Idempotent: a second run does nothing.
     run.migrate([IDENT], None, [], usage, run.RunLimits())
     assert len(json.loads((tmp_path / "corrections.json").read_text())) == 1
+
+
+# --- multiple voters ---
+
+PRAG = identities.load("pragmatist")
+
+
+def test_pragmatist_weights_budget_and_zeros():
+    v = PRAG["values"]
+    assert sum(c["weight"] for c in v["criteria"]) == v["budget"] == 1000
+    zero = {c["id"] for c in v["criteria"] if c["weight"] == 0}
+    assert {"gun_rights", "free_speech", "abortion_access", "gun_rules"} <= zero
+    assert all(c.get("rationale") for c in v["criteria"])
+    assert {c["id"] for c in v["criteria"]} == set(CATALOG["by_id"])
+
+
+def test_discount_counts_long_run_less_only_for_discounting_voter():
+    a = set_fx(make_analysis(), "jobs", "improves", "moderate")
+    set_fx(a, "growth", "worsens", "moderate")
+    for e in a["effects"]:
+        e["horizon"] = "near" if e["id"] == "jobs" else "long"
+    pop = scoring.decide(a, VALUES)
+    prag = scoring.decide(a, PRAG["values"])
+    assert all(r["discount"] == 1.0 for r in pop["rows"] if r["touched"])
+    g = next(r for r in prag["rows"] if r["id"] == "growth")
+    assert abs(g["discount"] - 1 / 1.02 ** 20) < 1e-3 and prag["discount_rate"] == 0.02
+    assert prag["score"] > 0  # the near-term help outweighs the discounted long-run harm
+    rows = {r["id"] for r in prag["rows"]}
+    assert "gun_rights" not in rows  # zero-weight values are left out
+
+
+def no_horizons(a):
+    for e in a["effects"]:
+        e.pop("horizon", None)
+    return a
+
+
+def test_fill_voters_adds_missing_voter_without_model(tmp_path, monkeypatch):
+    from seat536 import run
+    monkeypatch.setattr(config, "DATA_DIR", tmp_path)
+    p, sha = _held_setup(tmp_path, no_horizons(set_fx(make_analysis(), "safety", "improves")))
+    run.write_json(tmp_path / "weeks" / "2026-09-14" / "week.json", {"picked": ["h-r-1"]})
+    run.recheck_held([IDENT, PRAG], [])
+    run.fill_voters([IDENT, PRAG])
+    pp = tmp_path / "weeks" / "2026-09-14" / "pragmatist" / "h-r-1.json"
+    assert not pp.exists()  # no horizons yet: the discounting voter waits
+    fx = json.loads(run.effects_path(sha).read_text())
+    for e in fx["analysis"]["effects"]:
+        e["horizon"] = "near"
+    run.write_json(run.effects_path(sha), fx)
+    run.fill_voters([IDENT, PRAG])
+    got = json.loads(pp.read_text())
+    assert got["decision"]["vote"] == "Yes" and got["values_version"] == "2026.1"
+
+
+def test_horizon_supplement_only_adds_tags():
+    from seat536 import horizons
+    a = no_horizons(set_fx(make_analysis(), "jobs", "improves"))
+    fx = {"legis_num": "H.R. 1", "status": "published", "analysis": json.loads(json.dumps(a))}
+    out = json.dumps({"horizons": [{"id": "jobs", "horizon": "medium"}]})
+    horizons.add(FakeClient([out]), fx, CATALOG)
+    assert fx["analysis"]["effects"][0]["horizon"] == "medium" and not horizons.needs(fx)
+    assert {k: v for k, v in fx["analysis"].items() if k != "effects"} == \
+        {k: v for k, v in a.items() if k != "effects"}
+    bad = {"legis_num": "H.R. 1", "status": "published", "analysis": json.loads(json.dumps(a))}
+    horizons.add(FakeClient([json.dumps({"horizons": []})]), bad, CATALOG)
+    assert horizons.needs(bad)

@@ -1,6 +1,7 @@
 """Pass 2: turn a bill's shared effects (pass 1) into one voter's verdict and impact.
 
-Pure arithmetic, no model. Each effect counts weight x size, signed by its direction:
+Pure arithmetic, no model. Each effect counts weight x size (x a discount for voters that
+discount the future), signed by its direction:
   verdict score = signed total / unsigned total   (net direction, -1 to +1)
   impact        = signed total / 10               (intensity: how much the bill matters)
 """
@@ -15,6 +16,17 @@ CONFIDENCE_VALUE = {"low": 1, "medium": 2, "high": 3}
 CONFIDENCE_NAME = {1: "low", 2: "medium", 3: "high"}
 SIZE_POINTS = {"small": 1, "moderate": 3, "large": 10, "major": 30}
 DIRECTION_SIGN = {"improves": 1, "worsens": -1, "mixed": 0}
+# When most of an effect arrives (pass 1 tags each effect), in years from now, for voters that
+# discount the future. A voter without a discount_rate counts every horizon the same.
+HORIZON_YEARS = {"near": 1, "medium": 5, "long": 20}
+
+
+def discount_factor(values: dict, horizon: str | None) -> float:
+    rate = values.get("discount_rate", 0) or 0
+    if not rate:
+        return 1.0
+    years = values.get("horizon_years", HORIZON_YEARS).get(horizon or "near", 1)
+    return round(1 / (1 + rate) ** years, 4)
 
 
 def vote_for(score: float) -> str:
@@ -83,10 +95,12 @@ def decide(analysis: dict, values: dict, considered: list[str] | None = None) ->
         sign = DIRECTION_SIGN[e["direction"]]
         points = SIZE_POINTS[e["size"]]
         counted = counts(e, crit)
+        disc = discount_factor(values, e.get("horizon"))
         row = {"id": crit["id"], "weight": w, "touched": True, "counted": counted, "score": sign,
                "direction": e["direction"], "size": e["size"], "points": points,
                "confidence": e["confidence"], "headline": e.get("headline", ""),
-               "pull": w * sign * points, "mass": w * points}
+               "horizon": e.get("horizon"), "discount": disc,
+               "pull": round(w * sign * points * disc, 2), "mass": round(w * points * disc, 2)}
         rows.append(row)
         if counted:
             mass += row["mass"]
@@ -94,8 +108,9 @@ def decide(analysis: dict, values: dict, considered: list[str] | None = None) ->
             conf += row["mass"] * CONFIDENCE_VALUE[e["confidence"]]
 
     concern = (analysis.get("constitutional_concerns") or {}).get("concern", "none")
+    rate = values.get("discount_rate", 0) or 0
     if mass == 0:
-        return {"vote": "Toss-up", "score": None, "impact": 0, "confidence": "high",
+        return {"vote": "Toss-up", "score": None, "impact": 0, "confidence": "high", "discount_rate": rate,
                 "reason": "The bill does not materially affect any of the values this voter weighs.",
                 "constitutional_concern": concern, "bottom_line": bottom_line(rows), "rows": rows}
     score = pull / mass
@@ -104,6 +119,7 @@ def decide(analysis: dict, values: dict, considered: list[str] | None = None) ->
         "score": round(score, 3),
         "impact": round(pull / IMPACT_DIVISOR, 1),
         "confidence": CONFIDENCE_NAME[max(1, min(3, round(conf / mass)))],
+        "discount_rate": rate,
         "reason": explain(score),
         "constitutional_concern": concern,
         "bottom_line": bottom_line(rows),

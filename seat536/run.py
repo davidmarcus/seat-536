@@ -445,6 +445,57 @@ def migrate(all_identities: list[dict], client, member_names, usage, limits: Run
     _log_migration(changes, done, all_identities)
 
 
+def add_horizons(client, usage: dict, limits: RunLimits) -> None:
+    """One-time: tag each effect in pass-1 records made before horizons existed. Cheap: it reads
+    the stored analysis, not the bill text."""
+    from . import horizons
+    cat = identities.catalog()
+    month = date.today().strftime("%Y-%m")
+    root = config.DATA_DIR / "effects"
+    for path in sorted(root.glob("*.json")) if root.exists() else []:
+        fx = load_json(path, None)
+        if not horizons.needs(fx):
+            continue
+        if limits.reached() or month_spend(usage, month) >= config.MONTHLY_BUDGET_USD:
+            print("Horizons: budget reached, stopping")
+            return
+        cost = horizons.add(client, fx, cat)
+        limits.spent += cost
+        usage[month] = round(month_spend(usage, month) + cost, 4)
+        write_json(config.DATA_DIR / "usage.json", usage)
+        ok = not horizons.needs(fx)
+        if ok:
+            write_json(path, fx)
+        print(f"Horizons {fx['legis_num']}: {'added' if ok else 'answer did not fit, unchanged'}, ${cost:.3f}")
+
+
+def fill_voters(all_identities: list[dict]) -> None:
+    """Give every voter a verdict on every shown bill that has published effects. Pass 2 only,
+    no model call: a new voter gets verdicts on past bills from the same shared effects. A voter
+    that discounts the future waits until the effects have time horizons."""
+    from . import horizons
+    for wdir in _week_dirs():
+        for slug in load_json(wdir / "week.json", {}).get("picked", []):
+            recs = [load_json(wdir / i["id"] / f"{slug}.json", None) for i in all_identities]
+            src = next((r for r in recs if is_two_pass(r)), None)
+            if not src:
+                continue
+            fx = load_json(effects_path(src["effects_sha256"]), None)
+            if not fx or fx.get("status") != "published":
+                continue
+            for ident, rec in zip(all_identities, recs):
+                if rec is not None:
+                    continue
+                if ident["values"].get("discount_rate") and horizons.needs(fx):
+                    continue
+                base = {k: src[k] for k in ("legis_num", "title", "category", "week_of", "slug",
+                                            "source_url", "text_sha256", "text_chars", "preliminary",
+                                            "carried_from_week", "analyzed_at") if k in src}
+                new = verdict(base, fx, ident)
+                write_json(wdir / ident["id"] / f"{slug}.json", new)
+                print(f"Filled {wdir.name}/{slug} for {ident['id']}: {new['decision']['vote']}")
+
+
 def _log_migration(changes: list[str], done: int, all_identities: list[dict]) -> None:
     if not done:
         return
@@ -469,6 +520,8 @@ def main(argv=None):
                     help="One-time: re-analyze one-pass verdicts with the two-pass method "
                     "(logged correction). Runs only this, no weeks.")
     ap.add_argument("--rescore-note", default="", help="Why, for the corrections log")
+    ap.add_argument("--add-horizons", action="store_true",
+                    help="One-time: add time horizons to effects made before pass 1 asked for them")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args(argv)
 
@@ -488,22 +541,28 @@ def main(argv=None):
         client = auth.make_client()
         member_names = checks.load_member_names()  # fail closed: no list, no run
         recheck_held(all_identities, member_names)
+        if args.add_horizons:
+            add_horizons(client, usage, limits)
     if args.rescore:
         if args.dry_run or not args.rescore_note:
             raise SystemExit("--rescore needs --rescore-note and can't be a dry run")
         for spec in args.rescore:
             for ident in all_identities:
                 rescore(spec, ident, args.rescore_note)
+        fill_voters(all_identities)
         return
     if args.migrate:
         if args.dry_run:
             raise SystemExit("--migrate can't be a dry run")
         migrate(all_identities, client, member_names, usage, limits)
+        fill_voters(all_identities)
         if limits.new:
             print(f"This run: {limits.new} new analyses, ${limits.spent:.2f}")
         return
     for monday in weeks:
         run_week(monday, client, all_identities, member_names, usage, args.dry_run, limits)
+    if not args.dry_run:
+        fill_voters(all_identities)
     if limits.new:
         print(f"This run: {limits.new} new analyses, ${limits.spent:.2f}")
 

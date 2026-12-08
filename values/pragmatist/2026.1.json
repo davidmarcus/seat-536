@@ -1,0 +1,236 @@
+{
+  "identity": "pragmatist",
+  "version": "2026.1",
+  "published": "2026-12-08",
+  "title": "The Pragmatist's values",
+  "budget": 1000,
+  "discount_rate": 0.02,
+  "horizon_years": {
+    "near": 1,
+    "medium": 5,
+    "long": 20
+  },
+  "summary": "The Pragmatist asks one question of every bill: on the best evidence, would it make Americans' lives better? It weighs the same catalog of outcomes as every Seat 536 voter, but by how much each one matters for Americans' well-being (health, length of life, life satisfaction and income, with a dollar counting for more to someone with less), not by how much people say they care. Rights and contested social positions get no weight of their own; a bill's effects on them count only through what they do to people's lives.",
+  "weighting_rule": "Weights are set by judgment from well-being research, not from polls, and each comes with its reason below. They add up to a 1,000-point budget, the same as every voter's. Health and length of life, jobs and long-run income, and the costs that weigh most on lower-income households get the most weight, because evidence on life satisfaction and mortality points there, and because a dollar matters more to someone with less. Only Americans count: effects abroad count only through what they do to Americans.",
+  "scoring_rule": "Same arithmetic as every voter: each effect counts weight × size (small 1, moderate 3, large 10, major 30 points), signed by its direction. The Pragmatist also discounts the future at 2% a year: an effect felt within 2 years counts 98%, in 2 to 10 years (taken as 5) 91%, and after more than 10 years (taken as 20) 67%. Uncertainty is not handled by discounting; it is handled by the model's confidence, and by counting minor values only at medium or high confidence. Net direction and impact then work exactly as for other voters: +0.5 or higher Yes, +0.1 up to +0.5 Lean Yes, between -0.1 and +0.1 Toss-up, -0.1 down to -0.5 Lean No, -0.5 or lower No.",
+  "method": "Values are outcomes, not sides. The facts are shared: every voter uses the same pass-1 analysis of what a bill does. The Pragmatist differs only in what it weighs, so when it disagrees with another voter, it is because they value things differently, not because they were told different facts.",
+  "discounting": "Why 2%: federal guidance for weighing future against present effects used a 3% rate for consumption from 2003 and lowered it to 2% in its 2023 revision of OMB Circular A-4, based on long-run real interest rates. The 2003 guidance (3% and 7%) has since been used again. The Pragmatist uses 2%, at the low end, because it counts uncertainty separately and wants future Americans' well-being to count nearly as much as today's.",
+  "criteria": [
+    {
+      "id": "public_health",
+      "weight": 82,
+      "rationale": "Disease, mental illness and unsafe food and medicine are leading causes of lost life-years and lower life satisfaction; mental health is among the strongest predictors of life satisfaction in well-being research."
+    },
+    {
+      "id": "jobs",
+      "weight": 77,
+      "rationale": "Losing a job is one of the largest and most lasting hits to life satisfaction in well-being research, beyond the lost income; wages and job security drive most households' living standards."
+    },
+    {
+      "id": "health_costs",
+      "weight": 73,
+      "rationale": "Access to affordable care reduces deaths and financial strain; the gains are largest for lower-income and uninsured Americans, who benefit most per dollar."
+    },
+    {
+      "id": "growth",
+      "weight": 73,
+      "rationale": "Sustained growth is the main source of rising incomes and health over decades; small changes in the growth rate compound into large differences for future Americans."
+    },
+    {
+      "id": "safety",
+      "weight": 64,
+      "rationale": "Homicide and violent crime take many life-years, mostly among young Americans, and fear of crime lowers well-being well beyond victims."
+    },
+    {
+      "id": "prices",
+      "weight": 55,
+      "rationale": "Prices set real incomes; inflation and essentials costs weigh most on lower-income households, whose well-being rises most per dollar."
+    },
+    {
+      "id": "housing",
+      "weight": 55,
+      "rationale": "Housing is the largest cost for most households, especially renters with low incomes, and shortages limit moves to better-paying places."
+    },
+    {
+      "id": "addiction",
+      "weight": 55,
+      "rationale": "Overdoses kill tens of thousands of Americans a year, many of them young, and addiction harms families and children."
+    },
+    {
+      "id": "children",
+      "weight": 54,
+      "rationale": "Gains in childhood health, poverty and early learning pay off for a lifetime; such programs have some of the highest measured returns in public policy."
+    },
+    {
+      "id": "fiscal",
+      "weight": 45,
+      "rationale": "Deficits shift costs onto future taxpayers and can crowd out investment; counted for their effect on Americans' future incomes, not as a goal in themselves."
+    },
+    {
+      "id": "environment",
+      "weight": 45,
+      "rationale": "Air and water pollution cause many premature deaths in the U.S.; climate damages count to the extent they fall on Americans."
+    },
+    {
+      "id": "education",
+      "weight": 45,
+      "rationale": "Learning and skills raise lifetime earnings and health."
+    },
+    {
+      "id": "science",
+      "weight": 36,
+      "rationale": "Research and invention drive long-run gains in health and income."
+    },
+    {
+      "id": "retirement",
+      "weight": 32,
+      "rationale": "Retirement income and Medicare protect older Americans from poverty and loss of care."
+    },
+    {
+      "id": "security",
+      "weight": 23,
+      "rationale": "Terrorism kills relatively few Americans compared with other risks, but a large attack has very large costs."
+    },
+    {
+      "id": "foreign",
+      "weight": 23,
+      "rationale": "War, foreign threats and trade relationships affect Americans' safety and incomes; counted only for their effect on Americans."
+    },
+    {
+      "id": "energy",
+      "weight": 23,
+      "rationale": "Reliable, affordable energy matters for household budgets and the economy."
+    },
+    {
+      "id": "infrastructure",
+      "weight": 23,
+      "rationale": "Roads, water and broadband raise productivity and safety, with returns that vary widely by project."
+    },
+    {
+      "id": "integrity",
+      "weight": 18,
+      "rationale": "Corruption and waste divert resources from what improves lives."
+    },
+    {
+      "id": "efficiency",
+      "weight": 18,
+      "rationale": "Programs that deliver more for what they cost leave more for everything else."
+    },
+    {
+      "id": "consumers",
+      "weight": 18,
+      "rationale": "Fraud and unsafe products cause real losses, concentrated among vulnerable consumers."
+    },
+    {
+      "id": "disasters",
+      "weight": 18,
+      "rationale": "Preparedness saves lives and property, with well-documented returns on mitigation spending."
+    },
+    {
+      "id": "democracy",
+      "weight": 14,
+      "rationale": "Strong institutions and checks and balances support long-run prosperity; counted for that, not as a right in itself."
+    },
+    {
+      "id": "ai",
+      "weight": 14,
+      "rationale": "AI may bring large gains and serious risks; the evidence on either is still thin."
+    },
+    {
+      "id": "veterans",
+      "weight": 9,
+      "rationale": "Veterans' health and income count like anyone else's; this small weight covers services specific to them."
+    },
+    {
+      "id": "small_business",
+      "weight": 4,
+      "rationale": "Business formation matters mostly through jobs and growth, which are counted there."
+    },
+    {
+      "id": "rural",
+      "weight": 4,
+      "rationale": "Farm and rural well-being counts like anyone else's, mostly through other values; this covers effects specific to rural places."
+    },
+    {
+      "id": "immigration",
+      "weight": 0,
+      "rationale": "No weight of its own: the Pragmatist treats this as a policy goal rather than a measure of well-being, not a measure of well-being. Any effect it has on Americans' health, safety or incomes is counted under those values."
+    },
+    {
+      "id": "fair_treatment",
+      "weight": 0,
+      "rationale": "No weight of its own: the Pragmatist treats this as a matter of equal treatment, not a measure of well-being. Any effect it has on Americans' health, safety or incomes is counted under those values."
+    },
+    {
+      "id": "free_speech",
+      "weight": 0,
+      "rationale": "No weight of its own: the Pragmatist treats this as a right, not a measure of well-being. Any effect it has on Americans' health, safety or incomes is counted under those values."
+    },
+    {
+      "id": "right_to_vote",
+      "weight": 0,
+      "rationale": "No weight of its own: the Pragmatist treats this as a right, not a measure of well-being. Any effect it has on Americans' health, safety or incomes is counted under those values."
+    },
+    {
+      "id": "religious_freedom",
+      "weight": 0,
+      "rationale": "No weight of its own: the Pragmatist treats this as a right, not a measure of well-being. Any effect it has on Americans' health, safety or incomes is counted under those values."
+    },
+    {
+      "id": "gun_rights",
+      "weight": 0,
+      "rationale": "No weight of its own: the Pragmatist treats this as a right, not a measure of well-being. Any effect it has on Americans' health, safety or incomes is counted under those values."
+    },
+    {
+      "id": "civil_liberties",
+      "weight": 0,
+      "rationale": "No weight of its own: the Pragmatist treats this as a right, not a measure of well-being. Any effect it has on Americans' health, safety or incomes is counted under those values."
+    },
+    {
+      "id": "abortion_access",
+      "weight": 0,
+      "rationale": "No weight of its own: the Pragmatist treats this as a contested position, not a measure of well-being. Any effect it has on Americans' health, safety or incomes is counted under those values."
+    },
+    {
+      "id": "gun_rules",
+      "weight": 0,
+      "rationale": "No weight of its own: the Pragmatist treats this as a contested position, not a measure of well-being. Any effect it has on Americans' health, safety or incomes is counted under those values."
+    },
+    {
+      "id": "marriage_equality",
+      "weight": 0,
+      "rationale": "No weight of its own: the Pragmatist treats this as a contested position, not a measure of well-being. Any effect it has on Americans' health, safety or incomes is counted under those values."
+    },
+    {
+      "id": "sports_by_birth_sex",
+      "weight": 0,
+      "rationale": "No weight of its own: the Pragmatist treats this as a contested position, not a measure of well-being. Any effect it has on Americans' health, safety or incomes is counted under those values."
+    }
+  ],
+  "caveats": [
+    "The weights are judgment calls informed by research, not measurements. Reasonable people who share the goal of improving Americans' lives would set them differently.",
+    "The pass-1 analysis says how big an effect is, not who gets it. Giving more weight to lower-income Americans is approximated by weighting the outcomes that matter most to them (health costs, prices, housing, jobs), not measured bill by bill.",
+    "Zero weight on rights does not mean the Pragmatist thinks rights don't matter. It means it judges a bill by its effects on people's lives, and counts what a rights change does to those lives under health, safety and income. A different voter could treat rights as ends in themselves.",
+    "Only Americans count. That is a deliberate scope for a voter in the U.S. House, not a claim that other people's welfare doesn't matter."
+  ],
+  "sources": {
+    "omb-a4-2023": {
+      "name": "OMB Circular A-4 (2023 revision), discount rates",
+      "url": "https://www.whitehouse.gov/wp-content/uploads/2023/11/CircularA-4.pdf"
+    },
+    "omb-a4-eo14192": {
+      "name": "OMB, accounting methods under Executive Order 14192 (2025)",
+      "url": "https://www.reginfo.gov/public/pdf/eo14192/Accounting_Methods_under_EO_14192.pdf"
+    }
+  },
+  "versioning": "Weights change only with a new numbered version, with every change and its reason listed here. Past verdicts are never re-decided under newer weights except as logged corrections.",
+  "constitutional_flag": "Like every voter, the Pragmatist shows a bill's constitutional concerns as a flag that does not change its vote.",
+  "left_out": [],
+  "changelog": [
+    {
+      "version": "2026.1",
+      "date": "2026-12-08",
+      "change": "First version. Verdicts on past bills were computed from the same shared analysis every voter uses, with time horizons added to it."
+    }
+  ]
+}

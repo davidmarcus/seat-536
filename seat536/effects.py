@@ -12,6 +12,7 @@ from . import checks, config
 
 PROMPT_PATH = config.ROOT / "prompts" / "effects.md"
 DIRECTIONS = ["improves", "worsens", "mixed"]
+HORIZONS = ["near", "medium", "long"]
 SIZES = {"small": 1, "moderate": 3, "large": 10, "major": 30}
 
 
@@ -49,13 +50,14 @@ def output_schema(value_ids: list[str]) -> dict:
                         "id": {"type": "string", "enum": value_ids},
                         "direction": {"type": "string", "enum": DIRECTIONS},
                         "size": {"type": "string", "enum": list(SIZES)},
+                        "horizon": {"type": "string", "enum": HORIZONS},
                         "confidence": {"type": "string", "enum": ["low", "medium", "high"]},
                         "headline": {"type": "string"},
                         "reasoning": {"type": "string"},
                         "evidence": {"type": "string"},
                         "quotes": str_list,
                     },
-                    "required": ["id", "direction", "size", "confidence", "headline", "reasoning",
+                    "required": ["id", "direction", "size", "horizon", "confidence", "headline", "reasoning",
                                  "evidence", "quotes"],
                     "additionalProperties": False,
                 },
