@@ -20,7 +20,7 @@
   <h2 class="mini">How it got there</h2>
   {% if br.bottom_line %}<p class="why lg">{{ br.bottom_line }}</p>{% endif %}
   <p class="why">{{ br.effects }} {{ br.why }}</p>
-  {{ chips(br) }}
+  {{ chips(br, bill.slug) }}
   {{ gauge(br, yes_threshold, no_threshold, lean_threshold) }}
 </section>
 

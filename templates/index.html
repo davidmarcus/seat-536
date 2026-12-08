@@ -31,7 +31,7 @@
       <h3><a href="weeks/{{ w.week_of }}/{{ b.slug }}.html">{{ b.title }}</a></h3>
       {% if b.status == "published" %}
         <p class="why">{{ b.brief.bottom_line or b.brief.effects }}</p>
-        {{ chips(b.brief) }}
+        {{ chips(b.brief, b.slug) }}
         {{ gauge(b.brief, yes_threshold, no_threshold, lean_threshold) }}
         <p class="short">{{ b.brief.short }}</p>
         <details class="more">
