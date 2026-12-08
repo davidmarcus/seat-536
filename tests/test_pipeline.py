@@ -604,3 +604,25 @@ def test_giant_bill_over_budget_is_not_cached(tmp_path, monkeypatch):
                          object(), [], usage, run.RunLimits())
     assert fx is None and not (tmp_path / "effects").exists()
     assert sum(usage.values()) == 0.07
+
+
+def test_giant_bill_resumes_after_outage_without_paying_twice(tmp_path):
+    text = giant_text()
+    _, parts = giant.split(text)
+    hit = [GIANT_QUOTE in text[p["start"]:p["end"]] for p in parts]
+    tri = [json.dumps({"relevant": h, "value_ids": [], "reason": "x"}) for h in hit]
+    part = {"summary": "Housing.", "key_provisions": [{"description": "Housing.", "quote": GIANT_QUOTE}],
+            "effects": [], "constitutional_concerns": {"concern": "none", "rights_involved": [],
+                                                       "reasoning": "", "quotes": []}}
+    ck = tmp_path / "parts" / "x.json"
+    # First run: triage and the part finish, then the connection drops (no output left).
+    first = giant.score_giant(FakeClient(tri + [json.dumps(part)]), CATALOG, VALUE_IDS, "H.R. 1",
+                              "Defense Act", text, [], cap_usd=15, log=lambda *_: None, checkpoint=ck)
+    assert first["status"] == "interrupted" and first["run_cost_usd"] > 0 and ck.exists()
+    # Second run: only the combining call is made.
+    final = make_analysis(key_provisions=[{"description": "Housing.", "quote": GIANT_QUOTE}])
+    client = FakeClient([json.dumps(final)])
+    second = giant.score_giant(client, CATALOG, VALUE_IDS, "H.R. 1", "Defense Act", text, [],
+                               cap_usd=15, log=lambda *_: None, checkpoint=ck)
+    assert second["status"] == "published" and len(client.calls) == 1
+    assert second["cost_usd"] > second["run_cost_usd"] and not ck.exists()

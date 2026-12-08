@@ -213,16 +213,19 @@ def get_effects(meta: dict, text: str, sha: str, all_identities: list[dict], cli
         if limits.budget_usd is not None:
             cap = min(cap, limits.budget_usd - limits.spent)
         record = giant.score_giant(client, cat, value_ids, meta["legis_num"], meta["title"], text,
-                                   member_names, cap_usd=round(cap, 2))
+                                   member_names, cap_usd=round(cap, 2),
+                                   checkpoint=config.DATA_DIR / "effects" / "parts" / f"{sha[:16]}.json")
     else:
         record = effects.score_bill(client, cat, value_ids, meta["legis_num"], meta["title"], text,
                                     member_names)
+    run_cost = record.get("run_cost_usd", record["cost_usd"])
     limits.new += 1
-    limits.spent += record["cost_usd"]
-    usage[month] = round(month_spend(usage, month) + record["cost_usd"], 4)
+    limits.spent += run_cost
+    usage[month] = round(month_spend(usage, month) + run_cost, 4)
     write_json(config.DATA_DIR / "usage.json", usage)
-    if record["status"] == "over_budget":
-        # Nothing to publish and nothing cached: the bill is tried again once there is budget.
+    if record["status"] in ("over_budget", "interrupted"):
+        # Nothing to publish and nothing cached: the bill is tried again later. Finished parts
+        # of a giant bill are kept in data/effects/parts/ and not paid for again.
         print(f"    pass 1 not finished: {record['reason']} (spent ${record['cost_usd']:.2f})")
         return None
     full = {"legis_num": meta["legis_num"], "title": meta["title"], "text_sha256": sha,
@@ -303,8 +306,9 @@ def run_bill(monday: date, item, got, all_identities: list[dict], client, member
         if month_spend(usage, date.today().strftime("%Y-%m")) >= config.MONTHLY_BUDGET_USD:
             skip("The monthly analysis budget was reached.")
         elif is_giant(text):
-            skip("This very long bill is analyzed in parts, and that would have gone over the "
-                 "budget left this month. It will be analyzed when there is budget.")
+            skip("This very long bill is analyzed in parts, and the analysis didn't finish in "
+                 "this run (budget left this month, or a connection problem). It will be finished "
+                 "in a later run.")
         return
     for ident, path, old in pending:
         rec = verdict(base, fx, ident)
