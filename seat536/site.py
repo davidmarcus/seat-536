@@ -465,6 +465,14 @@ def build() -> None:
             for v in b["votes"]:
                 v["agree"] = outcomes.agreement(v["vote"], o["result"]) if o and v["vote"] else None
             b["compare"] = compare(b)
+            # When every voter's one-line reason is the same (it comes from the shared effects),
+            # show it once and give each voter the values that moved its own score most.
+            lines = [v["brief"].get("bottom_line") for v in b["votes"] if v["brief"]]
+            b["shared_line"] = (lines[0] if len(b["votes"]) > 1 and len(lines) == len(b["votes"])
+                                and lines[0] and len(set(lines)) == 1 else None)
+            for v in b["votes"]:
+                rows = (v["brief"] or {}).get("rows") or []
+                v["drivers"] = ", ".join(f'{r["name"]} {_signed(r["contribution"])}' for r in rows[:3])
             b["split"] = b["compare"]["split"] if b["compare"] else "same"
             b["vdata"] = {v["voter"]["id"]: [v["cls"], v["brief"]["impact"] if v["brief"] else 0, v["agree"]]
                           for v in b["votes"]}

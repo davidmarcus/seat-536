@@ -31,9 +31,11 @@
       <ul class="up-votes">
       {% for v in b.votes %}
         <li>{{ avatar(v.voter, "sm") }}<span class="up-name">{{ v.voter.name }}</span>{{ badge(v, vote_class, "sm") }}{% if v.brief %}<span class="imp {{ 'pos' if v.brief.impact > 0 else ('neg' if v.brief.impact < 0 else '') }}">Impact {{ v.brief.impact_label }}</span>{% endif %}
-          {% if v.brief and v.brief.bottom_line %}<p class="up-why">{{ v.brief.bottom_line }}</p>{% endif %}</li>
+          {% if b.shared_line %}{% if v.drivers %}<p class="up-why small"><span class="muted">Moved most by:</span> {{ v.drivers }}</p>{% endif %}
+          {% elif v.brief and v.brief.bottom_line %}<p class="up-why">{{ v.brief.bottom_line }}</p>{% endif %}</li>
       {% endfor %}
       </ul>
+      {% if b.shared_line %}<p class="up-why">{{ b.shared_line }}</p>{% endif %}
       {% if b.compare and b.compare.reasons and b.split != "same" %}<p class="up-diff small"><b>Why they differ:</b> mostly {{ b.compare.reasons[0].name }} ({{ b.compare.reasons[0].why }}).</p>{% endif %}
       <a class="go" href="weeks/{{ b.week }}/{{ b.slug }}.html">Full analysis{% if b.compare %} and comparison{% endif %} <span aria-hidden="true">→</span></a>
     </article>
@@ -168,8 +170,9 @@
       {% endfor %}
       {% if b.compare %}
       <div class="only-compare">
-        <ul class="cmp-votes">{% for v in b.votes %}<li>{{ badge(v, vote_class, "sm") }}<span><b>{{ v.voter.name }}</b>{% if v.brief %} · net {{ v.brief.score|signed }} · impact {{ v.brief.impact_label }}{% endif %}{% if v.brief and v.brief.bottom_line %}<br><span class="muted">{{ v.brief.bottom_line }}</span>{% endif %}</span></li>{% endfor %}</ul>
-        {% if b.compare.reasons %}<p class="small"><b>Why they differ:</b> {% for r in b.compare.reasons %}{{ r.name }} counts {{ r.hi }} for {{ b.compare.hi.voter.short }} and {{ r.lo }} for {{ b.compare.lo.voter.short }} ({{ r.why }}){{ "; " if not loop.last else "." }}{% endfor %}</p>
+        {% if b.shared_line %}<p class="why">{{ b.shared_line }}</p>{% endif %}
+        <ul class="cmp-votes">{% for v in b.votes %}<li>{{ badge(v, vote_class, "sm") }}<span><b>{{ v.voter.name }}</b>{% if v.brief %} · net {{ v.brief.score|signed }} · impact {{ v.brief.impact_label }}{% endif %}{% if b.shared_line %}{% if v.drivers %}<br><span class="muted">Moved most by: {{ v.drivers }}</span>{% endif %}{% elif v.brief and v.brief.bottom_line %}<br><span class="muted">{{ v.brief.bottom_line }}</span>{% endif %}</span></li>{% endfor %}</ul>
+        {% if b.compare.reasons and b.split != "same" %}<p class="small"><b>Why they differ:</b> {% for r in b.compare.reasons %}{{ r.name }} counts {{ r.hi }} for {{ b.compare.hi.voter.short }} and {{ r.lo }} for {{ b.compare.lo.voter.short }} ({{ r.why }}){{ "; " if not loop.last else "." }}{% endfor %}</p>
         {% elif b.split == "same" %}<p class="small muted">Same verdict from every voter.</p>{% endif %}
       </div>
       {% endif %}

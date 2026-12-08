@@ -20,11 +20,13 @@
         <p class="muted small">{{ v.decision.confidence|capitalize }} confidence{% if bill.preliminary %} · Preliminary, based on the text posted before the vote{% endif %}</p>
       </div>
     </div>
-    {% if v.brief and v.brief.bottom_line %}<p class="why">{{ v.brief.bottom_line }}</p>{% endif %}
+    {% if bill.shared_line %}{% if v.drivers %}<p class="why small"><span class="muted">Moved most by:</span> {{ v.drivers }}</p>{% endif %}
+    {% elif v.brief and v.brief.bottom_line %}<p class="why">{{ v.brief.bottom_line }}</p>{% endif %}
     {% if v.brief and v.brief.concern %}<p class="flag-note small">⚖ Raises constitutional concerns (details below). This doesn't change the vote.</p>{% endif %}
   </div>
   {% endfor %}
 </section>
+{% if bill.shared_line %}<p class="why shared-line">{{ bill.shared_line }}</p>{% endif %}
 {{ house_line(bill) }}
 
 {% if bill.compare %}{% set c = bill.compare %}
