@@ -1,85 +1,107 @@
 {% extends "base.html" %}
-{% from "_macros.html" import badge %}
+{% from "_macros.html" import badge, chips, gauge %}
 {% block title %}{{ bill.legis_num }}: {{ bill.title }} · {{ site_name }}{% endblock %}
 {% block main %}
-<p class="muted"><a href="{{ root }}index.html">All votes</a> · Week of {{ week.week_of }}</p>
-<h1>{{ bill.legis_num }}: {{ bill.title }}</h1>
-<div class="verdict">
-  {{ badge(bill, vote_class) }}
-  {% if bill.status == "published" %}
-  <div>
-    <p><strong>Seat 536 would vote {{ bill.decision.vote }}</strong> on final passage. Confidence: {{ bill.decision.confidence }}.</p>
-    <p class="muted">{{ bill.decision.reason }}</p>
-    {% if bill.preliminary %}<p class="muted">Preliminary: based on the text posted before the vote. If the text changes, the analysis is redone.</p>{% endif %}
-  </div>
-  {% endif %}
-</div>
+<p class="crumbs"><a href="{{ root }}index.html">← All votes</a><span>Week of {{ week.week_of }}</span></p>
+<p class="eyebrow">{{ bill.legis_num }}</p>
+<h1 class="bill-h1">{{ bill.title }}</h1>
 
 {% if bill.status == "published" %}
-{% set a = bill.analysis %}
-{% if a.verdict_brief %}<p class="brief"><strong>Why:</strong> {{ a.verdict_brief }}</p>{% endif %}
+{% set a = bill.analysis %}{% set br = bill.brief %}
+<section class="verdict {{ vote_class[bill.decision.vote] }}" data-identity="{{ identity.id }}">
+  <p class="who"><span class="avatar sm" aria-hidden="true">P</span>{{ identity.name }}<span class="muted" title="{{ identity.explainer }}">&nbsp;· values v{{ bill_values.version }}</span></p>
+  <div class="verdict-head">
+    {{ badge(bill, vote_class, "lg") }}
+    <div>
+      <p class="verdict-line">{{ identity.name }} would vote <strong>{{ bill.decision.vote }}</strong> on final passage</p>
+      <p class="muted small">{{ bill.decision.confidence|capitalize }} confidence{% if bill.preliminary %} · Preliminary, based on the text posted before the vote{% endif %}</p>
+    </div>
+  </div>
+  <h2 class="mini">How it got there</h2>
+  {% if br.bottom_line %}<p class="why lg">{{ br.bottom_line }}</p>{% endif %}
+  <p class="why">{{ br.effects }} {{ br.why }}</p>
+  {{ chips(br) }}
+  {{ gauge(br, yes_threshold, no_threshold) }}
+</section>
 
-<h2>What the bill does</h2>
-<p>{{ a.summary }}</p>
-<ul class="provisions">
-{% for p in a.key_provisions %}<li>{{ p.description }}<blockquote>“{{ p.quote }}”</blockquote></li>{% endfor %}
-</ul>
+<p class="summary">{{ a.summary }}</p>
 
-<h2>Scored against the values</h2>
-<table class="scores">
-<thead><tr><th>Criterion</th><th>Weight</th><th>Score</th><th>Confidence</th></tr></thead>
-<tbody>
-{% for c in a.criteria %}{% set crit = criteria_by_id[c.id] %}
-<tr class="{{ 'affected' if c.affected else 'unaffected' }}">
-  <td><strong>{{ crit.name }}</strong><br><span class="muted">{{ c.reasoning }}</span>
-  {% if c.evidence %}<br><span class="muted"><em>Evidence:</em> {{ c.evidence }}</span>{% endif %}
-  {% for q in c.quotes %}<blockquote>“{{ q }}”</blockquote>{% endfor %}</td>
-  <td>{{ crit.weight }}</td>
-  <td class="score">{% if c.affected %}{{ "%+d"|format(c.score) }}{% else %}not affected{% endif %}</td>
-  <td>{% if c.affected %}{{ c.confidence }}{% endif %}</td>
-</tr>
-{% endfor %}
-</tbody>
-</table>
-<p class="muted">Verdict score = weighted average of the scores for affected criteria{% if bill.decision.score is not none %} = {{ "%+.2f"|format(bill.decision.score) }}{% endif %}. Yes at +0.5 or above, No at -0.5 or below, otherwise Abstain.</p>
+<h2 class="section">The full explanation</h2>
+<div class="stack">
+<details class="panel">
+  <summary><span>How each value scored</span><span class="hint">{{ a.criteria|selectattr("affected")|list|length }} of {{ a.criteria|length }} affected</span></summary>
+  <ul class="crit">
+  {% for c in a.criteria|sort(attribute="affected", reverse=True) %}{% set crit = criteria_by_id[c.id] %}
+    <li class="{{ 'affected' if c.affected else 'unaffected' }}">
+      <div class="crit-head">
+        <strong>{{ crit.name }}</strong>
+        <span class="w">weight {{ crit.weight }}</span>
+        {% if c.affected %}<span class="score {{ 'up' if c.score > 0 else ('down' if c.score < 0 else 'even') }}">{{ "%+d"|format(c.score) if c.score else "±0" }}</span><span class="w">{{ c.confidence }} confidence</span>
+        {% else %}<span class="score na">not affected</span>{% endif %}
+      </div>
+      <p>{{ c.reasoning }}</p>
+      {% if c.evidence %}<p class="evidence"><span>Evidence</span> {{ c.evidence }}</p>{% endif %}
+      {% for q in c.quotes %}<blockquote>“{{ q }}”</blockquote>{% endfor %}
+    </li>
+  {% endfor %}
+  </ul>
+  <p class="muted small">Verdict score = weighted average of the scores for affected criteria{% if bill.decision.score is not none %} = {{ "%+.2f"|format(bill.decision.score) }}{% endif %}. Yes at +{{ yes_threshold }} or above, No at {{ no_threshold }} or below, otherwise Abstain. Computed by code, not the model.</p>
+</details>
 
-<h2>Rights floor</h2>
-<p><strong>Concern: {{ a.rights_floor.concern }}</strong>{% if a.rights_floor.rights_involved %} ({{ a.rights_floor.rights_involved|join(", ") }}){% endif %}. {{ a.rights_floor.reasoning }}</p>
-{% for q in a.rights_floor.quotes %}<blockquote>“{{ q }}”</blockquote>{% endfor %}
+<details class="panel">
+  <summary><span>What the bill does</span><span class="hint">{{ a.key_provisions|length }} key provisions</span></summary>
+  <ul class="provisions">
+  {% for p in a.key_provisions %}<li>{{ p.description }}<blockquote>“{{ p.quote }}”</blockquote></li>{% endfor %}
+  </ul>
+</details>
 
-<h2>The other side</h2>
-<div class="cases">
-  <div class="{{ 'counter' if bill.decision.vote != 'Yes' else '' }}"><h3>Strongest case for</h3><p>{{ a.case_for }}</p></div>
-  <div class="{{ 'counter' if bill.decision.vote != 'No' else '' }}"><h3>Strongest case against</h3><p>{{ a.case_against }}</p></div>
-</div>
+<details class="panel">
+  <summary><span>Rights floor</span><span class="hint">Concern: {{ a.rights_floor.concern }}</span></summary>
+  <p>{% if a.rights_floor.rights_involved %}<strong>{{ a.rights_floor.rights_involved|join(", ") }}.</strong> {% endif %}{{ a.rights_floor.reasoning }}</p>
+  {% for q in a.rights_floor.quotes %}<blockquote>“{{ q }}”</blockquote>{% endfor %}
+</details>
+
+<details class="panel">
+  <summary><span>The other side</span><span class="hint">Strongest case for and against</span></summary>
+  <div class="cases">
+    <div class="{{ 'counter' if bill.decision.vote != 'Yes' else '' }}"><h3>Case for</h3><p>{{ a.case_for }}</p></div>
+    <div class="{{ 'counter' if bill.decision.vote != 'No' else '' }}"><h3>Case against</h3><p>{{ a.case_against }}</p></div>
+  </div>
+</details>
+
 {% if a.uncertainties %}
-<h2>What the text can't tell us</h2>
-<ul>{% for u in a.uncertainties %}<li>{{ u }}</li>{% endfor %}</ul>
+<details class="panel">
+  <summary><span>What the text can't tell us</span><span class="hint">{{ a.uncertainties|length }} open questions</span></summary>
+  <ul>{% for u in a.uncertainties %}<li>{{ u }}</li>{% endfor %}</ul>
+</details>
 {% endif %}
 {% elif bill.status == "held" %}
-<p>The analysis failed Seat 536's automated checks, so nothing was published. Every quote must match the bill text, and the analysis may not mention any person or party. The failed attempts are shown below.</p>
+<section class="verdict held"><div class="verdict-head">{{ badge(bill, vote_class, "lg") }}<p>The analysis failed Seat 536's automated checks, so nothing was published. Every quote must match the bill text, and the analysis may not mention any person or party. The failed attempts are shown below.</p></div></section>
+<div class="stack">
 {% else %}
-<p>{{ bill.reason }}</p>
-{% endif %}
-
-{% if bill.previous and bill.previous.decision %}
-<p class="muted">An earlier analysis of a different version of the text ({{ bill.previous.analyzed_at }}) voted {{ bill.previous.decision.vote }}.</p>
+<section class="verdict held"><div class="verdict-head">{{ badge(bill, vote_class, "lg") }}<p>{{ bill.reason }}</p></div></section>
+<div class="stack">
 {% endif %}
 
 {% if bill.attempts %}
-<details class="work">
-<summary>Show your work</summary>
-<ul>
-  <li>Bill text used: <a href="{{ bill.source_url }}">official source</a> · <a href="{{ root }}data/texts/{{ bill.week_of }}/{{ bill.slug }}.txt">extracted text</a> (sha256 {{ bill.text_sha256[:12] }}…)</li>
-  <li>Analyzed {{ bill.analyzed_at }} with values v{{ bill_values.version }}{% if bill_values.version != values.version %} (current values are v{{ values.version }}; past verdicts are never re-scored){% endif %}. Cost: ${{ "%.2f"|format(bill.cost_usd) }}.</li>
-  <li><a href="{{ root }}data/weeks/{{ bill.week_of }}/{{ bill.slug }}.json">Full record (JSON)</a></li>
-</ul>
-{% for t in bill.attempts %}
-<h3>Attempt {{ loop.index }}: model {{ t.model }}</h3>
-{% if t.errors %}<p>Failed checks:</p><ul>{% for e in t.errors %}<li>{{ e }}</li>{% endfor %}</ul>{% else %}<p>Passed all checks.</p>{% endif %}
-<details><summary>Raw model output</summary><pre>{{ t.raw_output }}</pre></details>
-{% endfor %}
-<details><summary>System prompt</summary><pre>{{ bill.system_prompt }}</pre></details>
+<details class="panel work">
+  <summary><span>Show your work</span><span class="hint">Sources, raw output, prompt</span></summary>
+  <ul>
+    <li>Bill text used: <a href="{{ bill.source_url }}">official source</a> · <a href="{{ root }}data/texts/{{ bill.week_of }}/{{ bill.slug }}.txt">extracted text</a> (sha256 {{ bill.text_sha256[:12] }}…)</li>
+    <li>Analyzed {{ bill.analyzed_at }} with values v{{ bill_values.version }}{% if bill_values.version != values.version %} (current values are v{{ values.version }}; past verdicts are never re-scored){% endif %}. Cost: ${{ "%.2f"|format(bill.cost_usd) }}.</li>
+    <li><a href="{{ root }}data/weeks/{{ bill.week_of }}/{{ identity.id }}/{{ bill.slug }}.json">Full record (JSON)</a></li>
+  </ul>
+  {% for t in bill.attempts %}
+  <h3>Attempt {{ loop.index }}: model {{ t.model }}</h3>
+  {% if t.errors %}<p>Failed checks:</p><ul>{% for e in t.errors %}<li>{{ e }}</li>{% endfor %}</ul>{% else %}<p>Passed all checks.</p>{% endif %}
+  <details><summary>Raw model output</summary><pre>{{ t.raw_output }}</pre></details>
+  {% endfor %}
+  <details><summary>System prompt</summary><pre>{{ bill.system_prompt }}</pre></details>
 </details>
+{% endif %}
+</div>
+
+{% if bill.previous and bill.previous.decision %}
+<p class="muted small">An earlier analysis of a different version of the text ({{ bill.previous.analyzed_at }}) voted {{ bill.previous.decision.vote }}.</p>
 {% endif %}
 {% endblock %}
