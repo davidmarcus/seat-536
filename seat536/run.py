@@ -236,6 +236,57 @@ def run_bill(monday: date, item, got, ident: dict, client, member_names, usage,
           + (f", vote {record['decision']['vote']}" if record.get("decision") else ""))
 
 
+def recheck_held(identity_list: list[dict], member_names) -> None:
+    """Re-run today's checks on the stored output of held verdicts. When a check was
+    wrong (say, a quote that is in the bill but was missed), the same analysis is
+    published as it was written: no new model call, no re-scoring. Logged as a correction."""
+    from . import checks
+    from .analyze import structural_errors
+    by_id = {i["id"]: i for i in identity_list}
+    for path in sorted((config.DATA_DIR / "weeks").glob("*/*/*.json")):
+        rec = load_json(path, None)
+        if not rec or rec.get("status") != "held" or rec.get("identity") not in by_id:
+            continue
+        text_path = config.DATA_DIR / "texts" / rec["week_of"] / f"{rec['slug']}.txt"
+        if not text_path.exists():
+            continue
+        text = text_path.read_text()
+        if hashlib.sha256(text.encode()).hexdigest() != rec.get("text_sha256"):
+            continue
+        values = by_id[rec["identity"]]["versions"].get(rec["values_version"])
+        if not values:
+            continue
+        for i in range(len(rec.get("attempts", [])) - 1, -1, -1):
+            att = rec["attempts"][i]
+            if att.get("stop_reason") != "end_turn":
+                continue
+            try:
+                analysis = json.loads(att["raw_output"])
+            except (json.JSONDecodeError, KeyError):
+                continue
+            errors = (structural_errors(analysis, values) + checks.check_quotes(analysis, text)
+                      + checks.check_people(analysis, member_names, rec["title"]))
+            if errors:
+                continue
+            rec.update({"status": "published", "analysis": analysis,
+                        "decision": scoring.decide(analysis, values),
+                        "rechecked": {"date": date.today().isoformat(), "attempt": i + 1,
+                                      "old_errors": att.get("errors", [])}})
+            att["errors"] = []
+            write_json(path, rec)
+            log = load_json(config.DATA_DIR / "corrections.json", [])
+            log.insert(0, {"date": date.today().isoformat(),
+                           "bill": f"{rec['legis_num']} (week of {rec['week_of']})",
+                           "correction": "This analysis was held because an automated check said "
+                           "a quote was not in the bill. The check was wrong: the quote is in the "
+                           "bill, split by a printed line number. With the check fixed, the same "
+                           "analysis, unchanged and not re-scored, is now published."})
+            write_json(config.DATA_DIR / "corrections.json", log)
+            print(f"Re-checked {path.relative_to(config.DATA_DIR)}: now published "
+                  f"({rec['decision']['vote']})")
+            break
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--week", action="append", help="Monday of a week, YYYY-MM-DD (repeatable)")
@@ -261,6 +312,7 @@ def main(argv=None):
         from . import auth, checks
         client = auth.make_client()
         member_names = checks.load_member_names()  # fail closed: no list, no run
+        recheck_held(all_identities, member_names)
     for monday in weeks:
         run_week(monday, client, all_identities, member_names, usage, args.dry_run, limits)
     if limits.new:

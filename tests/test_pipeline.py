@@ -315,3 +315,42 @@ def test_curation_skips_concurrent_resolutions():
     got = [i.legis_num for i in house.curate([mk("H. Con. Res. 113"), mk("S. Con. Res. 33"),
                                               mk("H. Res. 5"), mk("H.J. Res. 210"), mk("H.R. 1")])]
     assert got == ["H.J. Res. 210", "H.R. 1"]
+
+
+def test_quote_check_ignores_pdf_margin_line_numbers():
+    from seat536 import checks
+    text = ("organized pursu-16\nant to section 7 of this Act shall 17\nbe treated as lawful under "
+            "the antitrust laws and any simi-18\nlar State provision. 19\n")
+    ok = {"key_provisions": [{"quote": "section 7 of this Act shall be treated as lawful under the antitrust laws"},
+                             {"quote": "the antitrust laws and any similar State provision"}]}
+    assert checks.check_quotes(ok, text) == []
+    bad = {"key_provisions": [{"quote": "section 8 of this Act shall be treated as lawful under the antitrust laws"}]}
+    assert checks.check_quotes(bad, text)
+
+
+def test_recheck_publishes_held_verdict_without_new_call(tmp_path, monkeypatch):
+    import hashlib
+    from seat536 import run
+    monkeypatch.setattr(config, "DATA_DIR", tmp_path)
+    ident = identities.load("popularist")
+    values = ident["values"]
+    analysis = {"summary": "s", "key_provisions": [], "verdict_brief": "b",
+                "rights_floor": {"concern": "none", "quotes": []},
+                "criteria": [{"id": c["id"], "affected": False, "score": 0, "confidence": "low",
+                              "quotes": [], "evidence": "", "reasoning": ""} for c in values["criteria"]]}
+    text = BILL_TEXT
+    (tmp_path / "texts" / "2026-09-14").mkdir(parents=True)
+    (tmp_path / "texts" / "2026-09-14" / "h-r-1.txt").write_text(text)
+    rec = {"legis_num": "H.R. 1", "title": "T", "slug": "h-r-1", "week_of": "2026-09-14",
+           "identity": "popularist", "values_version": values["version"], "status": "held",
+           "text_sha256": hashlib.sha256(text.encode()).hexdigest(),
+           "attempts": [{"stop_reason": "end_turn", "raw_output": json.dumps(analysis),
+                         "errors": ["Quote not found in the bill text: 'x'"]}]}
+    p = tmp_path / "weeks" / "2026-09-14" / "popularist" / "h-r-1.json"
+    p.parent.mkdir(parents=True)
+    p.write_text(json.dumps(rec))
+    run.recheck_held([ident], [])
+    got = json.loads(p.read_text())
+    assert got["status"] == "published" and got["decision"]["vote"] == "Toss-up"
+    assert got["rechecked"]["old_errors"]
+    assert json.loads((tmp_path / "corrections.json").read_text())[0]["bill"].startswith("H.R. 1")
