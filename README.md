@@ -19,6 +19,9 @@ docs.house.gov floor schedule ─► curation rule ─► official bill text (XM
       ─► pass 1: Claude scores it once against the shared value catalog: for each value it
          touches, direction, size of effect, confidence, evidence, quotes
          ─► data/effects/<text hash>.json (cached: same text, no new call)
+         (bills over ~300,000 tokens: split at titles, a cheap triage sets aside routine
+         parts, each relevant part is analyzed, one more call combines them into the same
+         format; capped at $15 a bill, seat536/giant.py)
       ─► checks: quotes match the text, no people or parties (one retry, then held)
       ─► pass 2 (code, no model): each voter's weights over the catalog give its verdict
          (net direction) and impact (size) ─► data/weeks/<week>/<voter>/<bill>.json ─► static site
@@ -34,6 +37,7 @@ A GitHub Action runs every weekday, commits new results to `data/`, and deploys 
 | `prompts/horizons.md`, `seat536/horizons.py` | One-time supplement that added time horizons to effects analyzed before pass 1 asked for them |
 | `seat536/house.py` | Floor schedule, curation rule, bill text extraction |
 | `seat536/effects.py` | Pass 1: the Claude call and the retry on failed checks |
+| `prompts/giant_triage.md`, `seat536/giant.py` | Pass 1 for bills too long for one call: split, triage, analyze parts, combine. `python -m seat536.giant <text file>` shows the parts and a worst-case cost, with no API calls |
 | `seat536/checks.py` | Quote check and people/party check |
 | `seat536/scoring.py` | Pass 2: effects to each voter's verdict and impact (code, not the model) |
 | `seat536/site.py`, `templates/` | Static site |
@@ -97,7 +101,7 @@ Local runs use `ant auth login` instead; no key needed there either.
 
 ## Cost
 
-The model is pinned to `claude-opus-5-5` ($4 / $20 per million input/output tokens). A typical bill costs roughly $0.10–$0.50 to analyze, a very long one up to about $1.50. At 3–5 bills a week that's about $5–25 a month. The pipeline also stops itself once `SEAT536_MONTHLY_BUDGET_USD` (default $40) is reached.
+The model is pinned to `claude-opus-5-5` ($4 / $20 per million input/output tokens). A typical bill costs roughly $0.10–$0.50 to analyze, a very long one up to about $1.50. A giant bill analyzed in parts (the NDAA, an omnibus) costs roughly $5–10 and is capped at $15. At 3–5 bills a week that's about $5–25 a month. The pipeline also stops itself once `SEAT536_MONTHLY_BUDGET_USD` (default $40) is reached.
 
 ## License
 

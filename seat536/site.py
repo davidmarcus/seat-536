@@ -483,7 +483,7 @@ def build() -> None:
     common = {
         "site_name": config.SITE_NAME, "site_url": config.SITE_URL, "repo_url": config.REPO_URL,
         "author": config.AUTHOR_NAME, "voters": voters, "default_voter": default,
-        "vote_class": VOTE_CLASS, "model": config.MODEL, "effort": config.EFFORT,
+        "vote_class": VOTE_CLASS, "model": config.MODEL, "triage_model": config.TRIAGE_MODEL, "effort": config.EFFORT,
         "curation_rule": house.CURATION_RULE,
         "yes_threshold": scoring.YES_THRESHOLD, "no_threshold": scoring.NO_THRESHOLD,
         "lean_threshold": scoring.LEAN_THRESHOLD,

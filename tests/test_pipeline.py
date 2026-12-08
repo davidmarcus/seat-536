@@ -521,3 +521,86 @@ def test_compare_explains_voter_differences():
     assert c["reasons"][0]["name"] == "jobs" and "The Beta gives it no weight" in c["reasons"][0]["why"]
     assert "makes up more of what The Beta weighs" in c["reasons"][1]["why"]
     assert site.compare({"votes": [a], "analysis": {}}) is None
+
+
+# --- giant bills (analyzed in parts) ---
+
+from seat536 import giant
+
+GIANT_QUOTE = "The Secretary shall establish a program to expand housing for members of the armed forces"
+
+
+def giant_text(filler=3000):
+    pad = "This section makes a routine technical and conforming amendment to existing law.\n" * filler
+    return ("SECTION 1. SHORT TITLE.\nSec. 1. Short title.\nTITLE I—HOUSING\nSec. 101. Housing.\n"
+            "TITLE II—REPORTS\nSec. 201. Reports.\n"
+            "DIVISION A—DEFENSE AUTHORIZATIONS\nTITLE I—HOUSING\nSEC. 101. HOUSING.\n"
+            f"{GIANT_QUOTE} in high-cost areas.\n{pad}"
+            "TITLE II—REPORTS\nSEC. 201. REPORTS.\n" + pad + "SEC. 202. MORE REPORTS.\n" + pad)
+
+
+def test_giant_split_skips_contents_and_labels_parts():
+    contents, parts = giant.split(giant_text(), limit=300_000)
+    assert "Sec. 101. Housing." in contents and "SEC. 101" not in contents
+    assert [p["label"] for p in parts][0].startswith("DIVISION A—DEFENSE AUTHORIZATIONS")
+    contents, parts = giant.split(giant_text(), limit=100_000)
+    assert len(parts) >= 3 and all(p["end"] - p["start"] <= 100_000 for p in parts)
+    assert any("TITLE II—REPORTS (part 1 of" in p["label"] for p in parts)
+    # Parts cover the body exactly, in order.
+    assert all(a["end"] == b["start"] for a, b in zip(parts, parts[1:]))
+
+
+def test_giant_bill_triages_analyzes_and_combines():
+    text = giant_text()
+    _, parts = giant.split(text)
+    hit = [GIANT_QUOTE in text[p["start"]:p["end"]] for p in parts]
+    assert hit[0]
+    tri = [json.dumps({"relevant": h, "value_ids": ["housing"] if h else [],
+                       "reason": "Housing program." if h else "Reports only."}) for h in hit]
+    part = {"summary": "Expands military housing.",
+            "key_provisions": [{"description": "Housing program.", "quote": GIANT_QUOTE},
+                               {"description": "Invented.", "quote": "This sentence was never in the bill at all"}],
+            "effects": [{"id": "housing", "direction": "improves", "size": "small", "horizon": "medium",
+                         "confidence": "medium", "headline": "Adds military housing.", "reasoning": "More units.",
+                         "evidence": "Supply studies.", "quotes": [GIANT_QUOTE]}],
+            "constitutional_concerns": {"concern": "none", "rights_involved": [], "reasoning": "", "quotes": []}}
+    final = make_analysis(key_provisions=[{"description": "Housing.", "quote": GIANT_QUOTE}])
+    final = set_fx(final, "housing", "improves", size="small")
+    final["effects"][0]["quotes"] = [GIANT_QUOTE]
+    client = FakeClient(tri + [json.dumps(part), json.dumps(final)])
+    rec = giant.score_giant(client, CATALOG, VALUE_IDS, "H.R. 1", "Defense Act", text, [],
+                            cap_usd=15, log=lambda *_: None)
+    assert rec["status"] == "published" and rec["method"] == "giant"
+    assert rec["analysis"]["effects"][0]["id"] == "housing"
+    assert [c["model"] for c in client.calls[:len(parts)]] == [config.TRIAGE_MODEL] * len(parts)
+    assert "fallbacks" not in client.calls[0] and client.calls[-1]["fallbacks"] == "default"
+    # Only the relevant part went to the analyst; its invented quote was dropped first.
+    assert len(client.calls) == len(parts) + 2
+    a = rec["parts"][0]["analysis"]
+    assert len(a["analysis"]["key_provisions"]) == 1 and a["dropped"]
+    assert "Invented." not in client.calls[-1]["messages"][0]["content"][0]["text"]
+    assert "Reports only." in client.calls[-1]["messages"][0]["content"][0]["text"]
+
+
+def test_giant_bill_stops_before_going_over_cap():
+    text = giant_text()
+    _, parts = giant.split(text)
+    tri = [json.dumps({"relevant": True, "value_ids": [], "reason": "x"}) for _ in parts]
+    client = FakeClient(tri)
+    rec = giant.score_giant(client, CATALOG, VALUE_IDS, "H.R. 1", "Defense Act", text, [],
+                            cap_usd=0.05, log=lambda *_: None)
+    assert rec["status"] == "over_budget" and rec["analysis"] is None
+    assert len(client.calls) == len(parts)  # triage only, no analysis calls
+
+
+def test_giant_bill_over_budget_is_not_cached(tmp_path, monkeypatch):
+    from seat536 import run
+    monkeypatch.setattr(config, "DATA_DIR", tmp_path)
+    monkeypatch.setattr(config, "MAX_BILL_TOKENS", 1000)
+    monkeypatch.setattr(giant, "score_giant", lambda *a, **k: {
+        "status": "over_budget", "reason": "cap", "cost_usd": 0.07, "analysis": None})
+    usage = {}
+    fx = run.get_effects({"legis_num": "H.R. 1", "title": "x"}, giant_text(), "ab" * 32, [IDENT],
+                         object(), [], usage, run.RunLimits())
+    assert fx is None and not (tmp_path / "effects").exists()
+    assert sum(usage.values()) == 0.07
