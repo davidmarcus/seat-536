@@ -2,7 +2,7 @@
 {% block title %}Values v{{ values.version }} · {{ site_name }}{% endblock %}
 {% block main %}
 <h1>Seat 536 values, v{{ values.version }}</h1>
-<p class="muted">Published {{ values.published }}. <a href="values/{{ values.version }}.json">Machine-readable version</a>.</p>
+<p class="muted">Published {{ values.published }}. <a href="values/{{ identity.id }}/{{ values.version }}.json">Machine-readable version</a>.</p>
 <p>{{ values.summary }}</p>
 <p>{{ values.method }}</p>
 
@@ -50,7 +50,7 @@
 {% for c in d.changed %}<li>Changed: <strong>{{ c.new.name }}</strong>{% if c.old.name != c.new.name %} (was {{ c.old.name }}){% endif %}{% if c.weight_changed %}, weight {{ c.old.weight }} to {{ c.new.weight }}{% endif %}{% if c.question_changed %}, question reworded{% endif %}</li>{% endfor %}
 </ul>
 {% endfor %}
-<p>All versions: {% for v in versions %}<a href="values/{{ v }}.json">v{{ v }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
+<p>All versions: {% for v in versions %}<a href="values/{{ identity.id }}/{{ v }}.json">v{{ v }}</a>{% if not loop.last %} · {% endif %}{% endfor %}</p>
 
 <details class="work"><summary>The exact instructions given to the model</summary><pre>{{ system_prompt }}</pre></details>
 {% endblock %}

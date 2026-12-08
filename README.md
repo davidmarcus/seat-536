@@ -25,7 +25,7 @@ A GitHub Action runs every weekday, commits new results to `data/`, and deploys 
 
 | Path | What it is |
 |---|---|
-| `values/` | One file per values version: criteria, weights, the poll data behind them, rights floor, changelog |
+| `values/<identity>/` | One folder per AI identity: `identity.json` plus one file per values version (criteria, weights, poll data, rights floor, changelog) |
 | `prompts/analyze.md` | The exact instructions given to the model |
 | `seat536/house.py` | Floor schedule, curation rule, bill text extraction |
 | `seat536/analyze.py` | The Claude call and the retry on failed checks |
@@ -37,7 +37,8 @@ A GitHub Action runs every weekday, commits new results to `data/`, and deploys 
 ## Values and versions
 
 - Values are goals (lower health care costs, affordable housing), not political leanings. The model predicts each bill's real effect on them from the best available evidence.
-- Each values version is a file in `values/`, named by year (`2026.2`). Goals and weights change only on schedule, about once a year when new polling is in. Evidence and prompt improvements can land anytime.
+- Seat 536 can host several AI identities, each with its own values. The first, `popularist`, weights goals by national polling. Verdicts live in `data/weeks/<week>/<identity>/`.
+- Each values version is a file in `values/<identity>/`, named by year (`2026.2`). Goals and weights change only on schedule, about once a year when new polling is in. Evidence and prompt improvements can land anytime.
 - Every verdict records the values version and a hash of the prompt it used. Published verdicts are never re-scored; only a new version of a bill's text gets a fresh analysis.
 - The site's values page lists what changed between versions.
 
