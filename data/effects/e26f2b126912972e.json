@@ -1,0 +1,187 @@
+{
+  "legis_num": "H.R. 6047",
+  "title": "Sharri Briley and Eric Edmundson Veterans Benefits Expansion Act of 2026",
+  "text_sha256": "e26f2b126912972eb1a09c94977404111228ac2f37f5a1d3b00920b489f69079",
+  "text_path": "texts/2026-05-18/h-r-6047.txt",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr6047rh/xml/BILLS-119hr6047rh.xml",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "0938c9351dbb8b7e1778ae63e87f7130a0eea582921dcddbdf0e7528ac4c8ebd",
+  "analyzed_at": "2026-12-08T16:11:02+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "The bill raises several veterans' benefits: a new $833.33 monthly supplement for the most severely disabled veterans who qualify for aid-and-attendance allowances, and two above-inflation raises for surviving-spouse dependency and indemnity compensation. It also opens VA-guaranteed home loans to more National Guard and Reserve members. These costs are partly paid for by raising two VA loan fee rates, extending the VA loan fee schedule to 2036, and extending a limit on pension payments to certain veterans in Medicaid nursing homes.",
+    "key_provisions": [
+      {
+        "description": "Adds a $833.33 monthly supplement for veterans eligible for aid-and-attendance allowances under 38 U.S.C. 1114(r) or (t), starting December 1, 2026.",
+        "quote": "pay the veteran a supplemental monthly allowance at the rate of $833.33"
+      },
+      {
+        "description": "Raises surviving-spouse dependency and indemnity compensation by the Social Security cost-of-living rate plus 1 percent the first year and plus 0.5 percent the second year.",
+        "quote": "the Secretary shall carry out paragraph (1)(B) by substituting one half of one percent for one percent"
+      },
+      {
+        "description": "Extends the VA home loan fee schedule to 2036 and raises fees in two loan categories.",
+        "quote": "in subparagraph (E), by striking 0.50 both places it appears and inserting 1.40; and"
+      },
+      {
+        "description": "Extends to 2036 an existing limit on pension payments to certain veterans.",
+        "quote": "Section 5503(d)(7) of such title is amended by striking January 31, 2033 and inserting September 30, 2036."
+      },
+      {
+        "description": "Counts Guard and Reserve training and full-time duty toward VA home loan eligibility, applied back to service since September 11, 2001.",
+        "quote": "The amendments made by this subsection shall apply with respect to any service performed on or after September 11, 2001."
+      },
+      {
+        "description": "Makes Guard and Reserve members with at least 14 days of qualifying service plus completed initial training eligible for VA home loans, with a 1 percentage point higher fee.",
+        "quote": "has completed a total service of at least 14 days on active duty under paragraph (B) or (C) of paragraph (9); and"
+      }
+    ],
+    "untouched": [
+      "integrity",
+      "health_costs",
+      "prices",
+      "addiction",
+      "safety",
+      "environment",
+      "immigration",
+      "security",
+      "jobs",
+      "growth",
+      "democracy",
+      "education",
+      "foreign",
+      "energy",
+      "efficiency",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "infrastructure",
+      "public_health",
+      "consumers",
+      "disasters",
+      "children",
+      "small_business",
+      "rural",
+      "science",
+      "civil_liberties",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "fiscal",
+        "direction": "mixed",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Adds new benefit spending while raising VA loan fees and extending a pension limit that partly or fully offset it.",
+        "reasoning": "The supplemental allowance and the dependency and indemnity compensation raises add direct federal spending, likely in the hundreds of millions of dollars a year. The bill also raises two loan fee rates, extends the fee schedule from 2034 to 2036, and extends the pension limit from 2033 to 2036. These provisions bring in revenue or cut outlays and look designed as offsets. Without a cost estimate in the text, the net ten-year effect is unclear but probably close to neutral relative to the federal budget.",
+        "evidence": "Congressional budget scoring routinely treats VA loan fee and pension limit extensions as offsets for veterans' benefit increases. The exact balance here cannot be confirmed from the text alone.",
+        "quotes": [
+          "by striking June 9, 2034 each place it appears and inserting September 30, 2036;",
+          "pay the veteran a supplemental monthly allowance at the rate of $833.33"
+        ]
+      },
+      {
+        "id": "housing",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Opens no-down-payment VA home loans to more National Guard and Reserve members, easing their path to homeownership.",
+        "reasoning": "Counting Guard and Reserve training and full-time duty, and adding a short-service eligibility path, makes more service members eligible for VA-guaranteed loans. These loans usually require no down payment and carry favorable terms. The newly eligible group is limited, and higher fees on some loans and the extra 1 percentage point fee for short-service borrowers reduce the benefit. The national effect on housing affordability is therefore small.",
+        "evidence": "Research on VA loans generally finds they increase homeownership among eligible borrowers by removing down-payment barriers. The size of the newly eligible group is not specified.",
+        "quotes": [
+          "shall be applied to the veteran or other obligor (as applicable) by adding 1.00 to the percentage in the table",
+          "The amendments made by this subsection shall apply with respect to any service performed on or after September 11, 2001."
+        ]
+      },
+      {
+        "id": "veterans",
+        "direction": "improves",
+        "size": "moderate",
+        "confidence": "high",
+        "headline": "Gives severely disabled veterans about $10,000 more a year and raises survivor benefits beyond inflation, offset slightly by higher loan fees.",
+        "reasoning": "Veterans who qualify for aid-and-attendance allowances, among the most severely disabled, would receive an extra $833.33 per month, a substantial raise for that group. Hundreds of thousands of surviving spouses would get two raises totaling 1.5 percentage points above the cost-of-living adjustment. Against these gains, some veteran borrowers would pay higher loan fees (0.50 to 1.40 percent in one category), and the pension limit for some nursing-home residents would continue longer. On net the bill clearly improves veterans' benefits for a sizable group.",
+        "evidence": "These are direct changes to benefit amounts, so the direction is certain. The size depends on recipient counts, which are not given in the text.",
+        "quotes": [
+          "pay the veteran a supplemental monthly allowance at the rate of $833.33",
+          "the percentage by which such benefit amounts are increased; and",
+          "in subparagraph (E), by striking 0.50 both places it appears and inserting 1.40; and"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "The bill adjusts federal benefit amounts, fees and eligibility under Congress's spending and military powers and raises no evident constitutional issue.",
+      "quotes": []
+    },
+    "case_for": "The most severely disabled veterans and their caregivers face very high costs, and surviving spouses' compensation has lagged; this bill targets real help to both groups. It also recognizes the service of Guard and Reserve members by opening the VA home loan benefit to them. It pays for much of this by adjusting fees and extending existing limits rather than adding unchecked costs.",
+    "case_against": "The bill pays for higher benefits for some veterans partly by charging other veterans more, raising fees on some refinancing loans by nearly threefold and extending a pension limit on nursing-home residents. Expanding home loan eligibility to people with as little as 14 days of service weakens the link between the benefit and substantial military service. Above-inflation increases may also set a costly precedent if made permanent later.",
+    "uncertainties": [
+      "The net budget effect depends on cost estimates not included in the text.",
+      "The number of veterans eligible for the aid-and-attendance supplement and the number of newly eligible Guard and Reserve borrowers are not specified.",
+      "The exact loan types covered by subparagraphs (E) and (I) of the fee table, and how many borrowers pay those fees, affect how much the fee increases burden veterans."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill raises several veterans' benefits: a new $833.33 monthly supplement for the most severely disabled veterans who qualify for aid-and-attendance allowances, and two above-inflation raises for surviving-spouse dependency and indemnity compensation. It also opens VA-guaranteed home loans to more National Guard and Reserve members. These costs are partly paid for by raising two VA loan fee rates, extending the VA loan fee schedule to 2036, and extending a limit on pension payments to certain veterans in Medicaid nursing homes.\",\"key_provisions\":[{\"description\":\"Adds a $833.33 monthly supplement for veterans eligible for aid-and-attendance allowances under 38 U.S.C. 1114(r) or (t), starting December 1, 2026.\",\"quote\":\"pay the veteran a supplemental monthly allowance at the rate of $833.33\"},{\"description\":\"Raises surviving-spouse dependency and indemnity compensation by the Social Security cost-of-living rate plus 1 percent the first year and plus 0.5 percent the second year.\",\"quote\":\"the Secretary shall carry out paragraph (1)(B) by substituting one half of one percent for one percent\"},{\"description\":\"Extends the VA home loan fee schedule to 2036 and raises fees in two loan categories.\",\"quote\":\"in subparagraph (E), by striking 0.50 both places it appears and inserting 1.40; and\"},{\"description\":\"Extends to 2036 an existing limit on pension payments to certain veterans.\",\"quote\":\"Section 5503(d)(7) of such title is amended by striking January 31, 2033 and inserting September 30, 2036.\"},{\"description\":\"Counts Guard and Reserve training and full-time duty toward VA home loan eligibility, applied back to service since September 11, 2001.\",\"quote\":\"The amendments made by this subsection shall apply with respect to any service performed on or after September 11, 2001.\"},{\"description\":\"Makes Guard and Reserve members with at least 14 days of qualifying service plus completed initial training eligible for VA home loans, with a 1 percentage point higher fee.\",\"quote\":\"has completed a total service of at least 14 days on active duty under paragraph (B) or (C) of paragraph (9); and\"}],\"untouched\":[\"integrity\",\"health_costs\",\"prices\",\"addiction\",\"safety\",\"environment\",\"immigration\",\"security\",\"jobs\",\"growth\",\"democracy\",\"education\",\"foreign\",\"energy\",\"efficiency\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"infrastructure\",\"public_health\",\"consumers\",\"disasters\",\"children\",\"small_business\",\"rural\",\"science\",\"civil_liberties\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"fiscal\",\"direction\":\"mixed\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Adds new benefit spending while raising VA loan fees and extending a pension limit that partly or fully offset it.\",\"reasoning\":\"The supplemental allowance and the dependency and indemnity compensation raises add direct federal spending, likely in the hundreds of millions of dollars a year. The bill also raises two loan fee rates, extends the fee schedule from 2034 to 2036, and extends the pension limit from 2033 to 2036. These provisions bring in revenue or cut outlays and look designed as offsets. Without a cost estimate in the text, the net ten-year effect is unclear but probably close to neutral relative to the federal budget.\",\"evidence\":\"Congressional budget scoring routinely treats VA loan fee and pension limit extensions as offsets for veterans' benefit increases. The exact balance here cannot be confirmed from the text alone.\",\"quotes\":[\"by striking June 9, 2034 each place it appears and inserting September 30, 2036;\",\"pay the veteran a supplemental monthly allowance at the rate of $833.33\"]},{\"id\":\"housing\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Opens no-down-payment VA home loans to more National Guard and Reserve members, easing their path to homeownership.\",\"reasoning\":\"Counting Guard and Reserve training and full-time duty, and adding a short-service eligibility path, makes more service members eligible for VA-guaranteed loans. These loans usually require no down payment and carry favorable terms. The newly eligible group is limited, and higher fees on some loans and the extra 1 percentage point fee for short-service borrowers reduce the benefit. The national effect on housing affordability is therefore small.\",\"evidence\":\"Research on VA loans generally finds they increase homeownership among eligible borrowers by removing down-payment barriers. The size of the newly eligible group is not specified.\",\"quotes\":[\"shall be applied to the veteran or other obligor (as applicable) by adding 1.00 to the percentage in the table\",\"The amendments made by this subsection shall apply with respect to any service performed on or after September 11, 2001.\"]},{\"id\":\"veterans\",\"direction\":\"improves\",\"size\":\"moderate\",\"confidence\":\"high\",\"headline\":\"Gives severely disabled veterans about $10,000 more a year and raises survivor benefits beyond inflation, offset slightly by higher loan fees.\",\"reasoning\":\"Veterans who qualify for aid-and-attendance allowances, among the most severely disabled, would receive an extra $833.33 per month, a substantial raise for that group. Hundreds of thousands of surviving spouses would get two raises totaling 1.5 percentage points above the cost-of-living adjustment. Against these gains, some veteran borrowers would pay higher loan fees (0.50 to 1.40 percent in one category), and the pension limit for some nursing-home residents would continue longer. On net the bill clearly improves veterans' benefits for a sizable group.\",\"evidence\":\"These are direct changes to benefit amounts, so the direction is certain. The size depends on recipient counts, which are not given in the text.\",\"quotes\":[\"pay the veteran a supplemental monthly allowance at the rate of $833.33\",\"the percentage by which such benefit amounts are increased; and\",\"in subparagraph (E), by striking 0.50 both places it appears and inserting 1.40; and\"]}],\"constitutional_concerns\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"The bill adjusts federal benefit amounts, fees and eligibility under Congress's spending and military powers and raises no evident constitutional issue.\",\"quotes\":[]},\"case_for\":\"The most severely disabled veterans and their caregivers face very high costs, and surviving spouses' compensation has lagged; this bill targets real help to both groups. It also recognizes the service of Guard and Reserve members by opening the VA home loan benefit to them. It pays for much of this by adjusting fees and extending existing limits rather than adding unchecked costs.\",\"case_against\":\"The bill pays for higher benefits for some veterans partly by charging other veterans more, raising fees on some refinancing loans by nearly threefold and extending a pension limit on nursing-home residents. Expanding home loan eligibility to people with as little as 14 days of service weakens the link between the benefit and substantial military service. Above-inflation increases may also set a costly precedent if made permanent later.\",\"uncertainties\":[\"The net budget effect depends on cost estimates not included in the text.\",\"The number of veterans eligible for the aid-and-attendance supplement and the number of newly eligible Guard and Reserve borrowers are not specified.\",\"The exact loan types covered by subparagraphs (E) and (I) of the fee table, and how many borrowers pay those fees, affect how much the fee increases burden veterans.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 4382
+      },
+      "cost_usd": 0.129,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.129
+}

@@ -1,0 +1,203 @@
+{
+  "legis_num": "H.R. 8312",
+  "title": "Fraud Prevention and Accountability Act",
+  "text_sha256": "5711e840e495ddce8ee9bcf13b73930f4395b031ec9ce24dac8b76fb3ddb4b92",
+  "text_path": "texts/2026-06-08/h-r-8312.txt",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8312rh/xml/BILLS-119hr8312rh.xml",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "0938c9351dbb8b7e1778ae63e87f7130a0eea582921dcddbdf0e7528ac4c8ebd",
+  "analyzed_at": "2026-12-08T16:02:21+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "The bill sets up a permanent fraud-prevention structure centered in the Treasury Department. It gives the Bureau of the Fiscal Service a voluntary, governmentwide data-analysis program to screen payments for fraud and makes an existing data analysis center mandatory. It creates a new Senate-confirmed Inspector General for Fraud, Accountability, and Recovery to oversee a broad set of federal spending, and replaces the pandemic-era oversight committee by ending it early, on December 31, 2028, and moving its staff, data and unspent money to the new office. The new office's records get law-enforcement treatment under privacy and public-records laws.",
+    "key_provisions": [
+      {
+        "description": "Creates a permanent, Senate-confirmed Inspector General for Fraud, Accountability, and Recovery inside Treasury, with oversight reaching beyond Treasury.",
+        "quote": "There is established within the Department of the Treasury, the Office of the Inspector General for Fraud, Accountability, and Recovery."
+      },
+      {
+        "description": "Directs the Fiscal Service to run a voluntary data program that screens award recipients and payees against a central fraud database.",
+        "quote": "Screening awardees and payees against the centralized fraud database prior to award or payment issuance, as feasible and in accordance with individual program requirements."
+      },
+      {
+        "description": "Allows the Fiscal Service program to receive program data in bulk and in real time.",
+        "quote": "that is capable of receiving (including in bulk data formats and through systems that facilitate real-time data access) any data asset, information, or record related to the administration of Federal programs"
+      },
+      {
+        "description": "Makes the existing data analysis center under the 2006 federal spending transparency law mandatory rather than optional.",
+        "quote": "Section 6(c)(1) of the Federal Funding Accountability and Transparency Act of 2006 (Public Law 109–282; 31 U.S.C. 6101 note) is amended by striking may and inserting shall."
+      },
+      {
+        "description": "Ends the Pandemic Response Accountability Committee early and folds its assets into the new office.",
+        "quote": "Section 15010(k) of the CARES Act (Public Law 116–136; 15 U.S.C. 9053) is amended by striking September 30, 2034 and inserting December 31, 2028."
+      },
+      {
+        "description": "Treats the new office as a criminal law enforcement component for purposes of the Privacy Act and the Freedom of Information Act.",
+        "quote": "for the purposes of sections 552 and 552a of title 5, be considered to be a component which performs as its principal function an activity pertaining to the enforcement of criminal laws"
+      },
+      {
+        "description": "Authorizes $10 million a year for the office starting in fiscal 2035 and lets it use transferred pandemic-committee balances for any purpose.",
+        "quote": "Beginning in fiscal year 2035, and annually thereafter, there is authorized to be appropriated $10,000,000 to the Office to carry out the duties and functions of this section."
+      }
+    ],
+    "untouched": [
+      "health_costs",
+      "prices",
+      "housing",
+      "addiction",
+      "safety",
+      "environment",
+      "immigration",
+      "security",
+      "jobs",
+      "growth",
+      "democracy",
+      "education",
+      "foreign",
+      "energy",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "infrastructure",
+      "public_health",
+      "consumers",
+      "disasters",
+      "children",
+      "small_business",
+      "rural",
+      "science",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "integrity",
+        "direction": "improves",
+        "size": "moderate",
+        "confidence": "medium",
+        "headline": "Makes pandemic-era fraud oversight permanent and expands it to broad federal spending, adding data screening and public reporting.",
+        "reasoning": "The pandemic oversight committee and its data analytics platform would otherwise wind down in 2034. The bill instead turns them into a permanent inspector general covering major spending laws, unemployment insurance, SBA loans, federal awards of $50,000 or more and emergency spending. It also adds pre-payment screening through Treasury and a public oversight website, and requires agencies to act on findings or formally certify that they disagree. Because much of the program is voluntary and depends on agency participation and funding, the effect is noticeable but not sweeping; treating the office's records as law-enforcement records also trims public transparency somewhat.",
+        "evidence": "GAO has long reported that improper payments run well over $100 billion a year and that fraud losses are large. GAO and inspector general reviews credit data analytics and Do Not Pay screening with catching some fraud, but how much is prevented varies widely by program.",
+        "quotes": [
+          "Screening awardees and payees against the centralized fraud database prior to award or payment issuance, as feasible and in accordance with individual program requirements.",
+          "The Office shall establish and maintain a user-friendly, public-facing website"
+        ]
+      },
+      {
+        "id": "fiscal",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Adds a modest authorized cost while aiming to reduce fraudulent and improper federal payments.",
+        "reasoning": "Direct costs are small: $10 million a year authorized starting in 2035, plus reuse of the pandemic committee's leftover funds. Savings depend on how much fraud the screening and oversight actually prevent or recover. That could exceed the cost, but voluntary participation and uncertain appropriations make the net deficit effect small and hard to pin down.",
+        "evidence": "Past oversight bodies and Treasury's Do Not Pay system report recoveries and prevented payments that exceed their budgets. However, independent estimates of net budget savings from such programs are limited.",
+        "quotes": [
+          "Beginning in fiscal year 2035, and annually thereafter, there is authorized to be appropriated $10,000,000 to the Office to carry out the duties and functions of this section."
+        ]
+      },
+      {
+        "id": "efficiency",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Consolidates fraud data tools and cross-agency oversight to reduce duplication among inspectors general and agencies.",
+        "reasoning": "The bill gives agencies and inspectors general a shared data analytics platform and shared services instead of separate systems. It makes the Treasury data analysis center mandatory and creates an advisory committee charged with preventing duplicate oversight. It also requires Treasury to recommend, for large spending bills, how to use existing anti-fraud functions rather than creating new ones. These are process improvements with limited reach.",
+        "evidence": "GAO has repeatedly recommended shared data analytics and centralized anti-fraud capacity as cost-effective. Evidence on the size of the efficiency gains is qualitative.",
+        "quotes": [
+          "With a view to preventing duplication in government functions and provide for ongoing coordination of resources to prevent fraud and improper payments in Federal programs and spending the advisory committee may",
+          "Section 6(c)(1) of the Federal Funding Accountability and Transparency Act of 2006 (Public Law 109–282; 31 U.S.C. 6101 note) is amended by striking may and inserting shall."
+        ]
+      },
+      {
+        "id": "civil_liberties",
+        "direction": "worsens",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Expands bulk and real-time government data pooling on payees and gives the new office law-enforcement exemptions from privacy laws.",
+        "reasoning": "The Fiscal Service program can receive bulk and real-time data on people who receive federal funds, such as unemployment recipients and loan borrowers, and share it with the new inspector general. Designating the office as a law-enforcement component lets agencies disclose Privacy Act records to it without the individual's consent. It may also let the office claim exemptions that limit people's access to records about themselves. The bill requires compliance with existing privacy law and keeps data-sharing voluntary, which limits the effect.",
+        "evidence": "Privacy researchers and GAO have noted that the Privacy Act's law-enforcement exceptions are broad and that large data-matching systems raise accuracy and due-process risks. The real-world impact depends on how the system is implemented.",
+        "quotes": [
+          "be considered to be conducting civil or criminal law enforcement activity for the purposes of section 552a(b)(7) of title 5",
+          "that is capable of receiving (including in bulk data formats and through systems that facilitate real-time data access) any data asset, information, or record related to the administration of Federal programs"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "The bill creates an executive-branch inspector general appointed with Senate consent and removable under existing inspector general law, and it organizes data sharing within the government. Congress routinely sets such terms. The data provisions raise statutory privacy questions rather than a clear constitutional violation.",
+      "quotes": []
+    },
+    "case_for": "Fraud and improper payments cost taxpayers enormous sums, and the pandemic showed that oversight built after the money goes out comes too late. The bill keeps the proven data analytics tools of the pandemic oversight committee rather than letting them lapse. It puts them on permanent footing and lets agencies and states screen payments before they are made. It does this at low cost and while discouraging duplicate oversight bodies.",
+    "case_against": "The bill builds a permanent, broad data-pooling system that can take in bulk and real-time records on millions of benefit recipients. It also shields the new office from parts of the Privacy Act and FOIA. It gives the office wide reach across many spending programs but little guaranteed funding before 2035, which could leave it underpowered. The new office may also overlap with existing agency inspectors general.",
+    "uncertainties": [
+      "How many agencies and states will voluntarily join the Fiscal Service data program.",
+      "Whether Congress will appropriate enough money for the new office between 2028 and 2035.",
+      "How much fraud the screening and analytics will actually prevent or recover compared with their cost.",
+      "How the law-enforcement designation will be used to share or withhold records, and its effect on people wrongly flagged.",
+      "The OMB directive refers to a definition at section 317(n), while covered funds are defined in section 317(l), which may cause confusion over scope."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill sets up a permanent fraud-prevention structure centered in the Treasury Department. It gives the Bureau of the Fiscal Service a voluntary, governmentwide data-analysis program to screen payments for fraud and makes an existing data analysis center mandatory. It creates a new Senate-confirmed Inspector General for Fraud, Accountability, and Recovery to oversee a broad set of federal spending, and replaces the pandemic-era oversight committee by ending it early, on December 31, 2028, and moving its staff, data and unspent money to the new office. The new office's records get law-enforcement treatment under privacy and public-records laws.\",\"key_provisions\":[{\"description\":\"Creates a permanent, Senate-confirmed Inspector General for Fraud, Accountability, and Recovery inside Treasury, with oversight reaching beyond Treasury.\",\"quote\":\"There is established within the Department of the Treasury, the Office of the Inspector General for Fraud, Accountability, and Recovery.\"},{\"description\":\"Directs the Fiscal Service to run a voluntary data program that screens award recipients and payees against a central fraud database.\",\"quote\":\"Screening awardees and payees against the centralized fraud database prior to award or payment issuance, as feasible and in accordance with individual program requirements.\"},{\"description\":\"Allows the Fiscal Service program to receive program data in bulk and in real time.\",\"quote\":\"that is capable of receiving (including in bulk data formats and through systems that facilitate real-time data access) any data asset, information, or record related to the administration of Federal programs\"},{\"description\":\"Makes the existing data analysis center under the 2006 federal spending transparency law mandatory rather than optional.\",\"quote\":\"Section 6(c)(1) of the Federal Funding Accountability and Transparency Act of 2006 (Public Law 109–282; 31 U.S.C. 6101 note) is amended by striking may and inserting shall.\"},{\"description\":\"Ends the Pandemic Response Accountability Committee early and folds its assets into the new office.\",\"quote\":\"Section 15010(k) of the CARES Act (Public Law 116–136; 15 U.S.C. 9053) is amended by striking September 30, 2034 and inserting December 31, 2028.\"},{\"description\":\"Treats the new office as a criminal law enforcement component for purposes of the Privacy Act and the Freedom of Information Act.\",\"quote\":\"for the purposes of sections 552 and 552a of title 5, be considered to be a component which performs as its principal function an activity pertaining to the enforcement of criminal laws\"},{\"description\":\"Authorizes $10 million a year for the office starting in fiscal 2035 and lets it use transferred pandemic-committee balances for any purpose.\",\"quote\":\"Beginning in fiscal year 2035, and annually thereafter, there is authorized to be appropriated $10,000,000 to the Office to carry out the duties and functions of this section.\"}],\"untouched\":[\"health_costs\",\"prices\",\"housing\",\"addiction\",\"safety\",\"environment\",\"immigration\",\"security\",\"jobs\",\"growth\",\"democracy\",\"education\",\"foreign\",\"energy\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"infrastructure\",\"public_health\",\"consumers\",\"disasters\",\"children\",\"small_business\",\"rural\",\"science\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"integrity\",\"direction\":\"improves\",\"size\":\"moderate\",\"confidence\":\"medium\",\"headline\":\"Makes pandemic-era fraud oversight permanent and expands it to broad federal spending, adding data screening and public reporting.\",\"reasoning\":\"The pandemic oversight committee and its data analytics platform would otherwise wind down in 2034. The bill instead turns them into a permanent inspector general covering major spending laws, unemployment insurance, SBA loans, federal awards of $50,000 or more and emergency spending. It also adds pre-payment screening through Treasury and a public oversight website, and requires agencies to act on findings or formally certify that they disagree. Because much of the program is voluntary and depends on agency participation and funding, the effect is noticeable but not sweeping; treating the office's records as law-enforcement records also trims public transparency somewhat.\",\"evidence\":\"GAO has long reported that improper payments run well over $100 billion a year and that fraud losses are large. GAO and inspector general reviews credit data analytics and Do Not Pay screening with catching some fraud, but how much is prevented varies widely by program.\",\"quotes\":[\"Screening awardees and payees against the centralized fraud database prior to award or payment issuance, as feasible and in accordance with individual program requirements.\",\"The Office shall establish and maintain a user-friendly, public-facing website\"]},{\"id\":\"fiscal\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Adds a modest authorized cost while aiming to reduce fraudulent and improper federal payments.\",\"reasoning\":\"Direct costs are small: $10 million a year authorized starting in 2035, plus reuse of the pandemic committee's leftover funds. Savings depend on how much fraud the screening and oversight actually prevent or recover. That could exceed the cost, but voluntary participation and uncertain appropriations make the net deficit effect small and hard to pin down.\",\"evidence\":\"Past oversight bodies and Treasury's Do Not Pay system report recoveries and prevented payments that exceed their budgets. However, independent estimates of net budget savings from such programs are limited.\",\"quotes\":[\"Beginning in fiscal year 2035, and annually thereafter, there is authorized to be appropriated $10,000,000 to the Office to carry out the duties and functions of this section.\"]},{\"id\":\"efficiency\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Consolidates fraud data tools and cross-agency oversight to reduce duplication among inspectors general and agencies.\",\"reasoning\":\"The bill gives agencies and inspectors general a shared data analytics platform and shared services instead of separate systems. It makes the Treasury data analysis center mandatory and creates an advisory committee charged with preventing duplicate oversight. It also requires Treasury to recommend, for large spending bills, how to use existing anti-fraud functions rather than creating new ones. These are process improvements with limited reach.\",\"evidence\":\"GAO has repeatedly recommended shared data analytics and centralized anti-fraud capacity as cost-effective. Evidence on the size of the efficiency gains is qualitative.\",\"quotes\":[\"With a view to preventing duplication in government functions and provide for ongoing coordination of resources to prevent fraud and improper payments in Federal programs and spending the advisory committee may\",\"Section 6(c)(1) of the Federal Funding Accountability and Transparency Act of 2006 (Public Law 109–282; 31 U.S.C. 6101 note) is amended by striking may and inserting shall.\"]},{\"id\":\"civil_liberties\",\"direction\":\"worsens\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Expands bulk and real-time government data pooling on payees and gives the new office law-enforcement exemptions from privacy laws.\",\"reasoning\":\"The Fiscal Service program can receive bulk and real-time data on people who receive federal funds, such as unemployment recipients and loan borrowers, and share it with the new inspector general. Designating the office as a law-enforcement component lets agencies disclose Privacy Act records to it without the individual's consent. It may also let the office claim exemptions that limit people's access to records about themselves. The bill requires compliance with existing privacy law and keeps data-sharing voluntary, which limits the effect.\",\"evidence\":\"Privacy researchers and GAO have noted that the Privacy Act's law-enforcement exceptions are broad and that large data-matching systems raise accuracy and due-process risks. The real-world impact depends on how the system is implemented.\",\"quotes\":[\"be considered to be conducting civil or criminal law enforcement activity for the purposes of section 552a(b)(7) of title 5\",\"that is capable of receiving (including in bulk data formats and through systems that facilitate real-time data access) any data asset, information, or record related to the administration of Federal programs\"]}],\"constitutional_concerns\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"The bill creates an executive-branch inspector general appointed with Senate consent and removable under existing inspector general law, and it organizes data sharing within the government. Congress routinely sets such terms. The data provisions raise statutory privacy questions rather than a clear constitutional violation.\",\"quotes\":[]},\"case_for\":\"Fraud and improper payments cost taxpayers enormous sums, and the pandemic showed that oversight built after the money goes out comes too late. The bill keeps the proven data analytics tools of the pandemic oversight committee rather than letting them lapse. It puts them on permanent footing and lets agencies and states screen payments before they are made. It does this at low cost and while discouraging duplicate oversight bodies.\",\"case_against\":\"The bill builds a permanent, broad data-pooling system that can take in bulk and real-time records on millions of benefit recipients. It also shields the new office from parts of the Privacy Act and FOIA. It gives the office wide reach across many spending programs but little guaranteed funding before 2035, which could leave it underpowered. The new office may also overlap with existing agency inspectors general.\",\"uncertainties\":[\"How many agencies and states will voluntarily join the Fiscal Service data program.\",\"Whether Congress will appropriate enough money for the new office between 2028 and 2035.\",\"How much fraud the screening and analytics will actually prevent or recover compared with their cost.\",\"How the law-enforcement designation will be used to share or withhold records, and its effect on people wrongly flagged.\",\"The OMB directive refers to a definition at section 317(n), while covered funds are defined in section 317(l), which may cause confusion over scope.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 5960
+      },
+      "cost_usd": 0.2025,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.2025
+}

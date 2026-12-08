@@ -1,0 +1,373 @@
+{
+  "legis_num": "H.R. 8646",
+  "title": "Agriculture, Rural Development, Food and Drug Administration, and Related Agency Appropriations Act, 2027",
+  "text_sha256": "deec7946ab3b3180c8ab6ed5264c20f2b94a087174eb70ff060af07f09937aa8",
+  "text_path": "texts/2026-06-01/h-r-8646.txt",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8646rh/xml/BILLS-119hr8646rh.xml",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "0938c9351dbb8b7e1778ae63e87f7130a0eea582921dcddbdf0e7528ac4c8ebd",
+  "analyzed_at": "2026-12-08T16:06:55+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "This bill sets fiscal 2027 funding for the Department of Agriculture, the Food and Drug Administration, the Commodity Futures Trading Commission and the Farm Credit Administration. It funds SNAP, WIC and school meals, rural housing, water, broadband and electric loans, farm credit, agricultural research and FDA operations. It also carries many policy riders. These include blocking or delaying several food-safety, sodium and livestock-market rules, requiring $200 million for e-cigarette enforcement, preempting state pet food labeling laws, and shielding people who hold a traditional view of marriage from certain federal actions.",
+    "key_provisions": [
+      {
+        "description": "Funds SNAP at about $101 billion.",
+        "quote": "For necessary expenses to carry out the Food and Nutrition Act of 2008 (7 U.S.C. 2011 et seq.), $101,241,955,000"
+      },
+      {
+        "description": "Funds WIC at $8 billion and keeps the enhanced fruit and vegetable benefit.",
+        "quote": "the Secretary shall use funds made available under this heading to provide a cash-value voucher for women and children participants"
+      },
+      {
+        "description": "Supports $25 billion in guaranteed rural home loans.",
+        "quote": "$25,000,000,000, to remain available until September 30, 2028, shall be for section 502 unsubsidized guaranteed loans"
+      },
+      {
+        "description": "Blocks enforcement of the FDA food traceability rule until mid-2028.",
+        "quote": "or any other rule promulgated in accordance with section 204 of the FDA Food Safety Modernization Act (21 U.S.C. 2223), prior to July 20, 2028."
+      },
+      {
+        "description": "Requires at least $200 million in tobacco user fees to go to e-cigarette enforcement.",
+        "quote": "not less than $200,000,000 shall be used by the Commissioner of Food and Drugs for enforcement activities related to e-cigarettes, vapes, and other electronic nicotine delivery systems"
+      },
+      {
+        "description": "Orders USDA to withdraw recent Packers and Stockyards rules on poultry grower contracts and fair competition.",
+        "quote": "except that funds may be used to, and the Secretary of Agriculture shall, withdraw or rescind any such proposed rules"
+      },
+      {
+        "description": "Preempts state pet food and animal food labeling laws.",
+        "quote": "No State or a political subdivision of a State may directly or indirectly establish, maintain, implement, or enforce any law, regulation, or other requirement relating to the labels, labeling, or advertising of animal food"
+      },
+      {
+        "description": "Bars funds for adverse federal action against people who act on a belief that marriage is between one man and one woman.",
+        "quote": "in accordance with a sincerely held religious belief, or moral conviction, that marriage is, or should be recognized as, a union of one man and one woman"
+      },
+      {
+        "description": "Adds the Secretary of Agriculture to foreign-investment reviews involving agricultural land.",
+        "quote": "The Secretary of Agriculture shall be included as a member of the Committee on Foreign Investment in the United States (CFIUS) on a case by case basis"
+      }
+    ],
+    "untouched": [
+      "health_costs",
+      "prices",
+      "fiscal",
+      "safety",
+      "immigration",
+      "security",
+      "jobs",
+      "growth",
+      "democracy",
+      "education",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "civil_liberties",
+      "abortion_access",
+      "gun_rules",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "integrity",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Funds USDA and FDA inspectors general and requires advance notice to Congress before large grant terminations.",
+        "reasoning": "The bill funds the USDA Office of Inspector General at about $100 million and adds money for HHS inspector general oversight of the FDA. It also adds notification and reporting duties, such as advance notice of grant terminations of $1 million or more and limits on agency lobbying and unlabeled prepackaged news. These are mostly continuations of existing oversight, so the effect is small.",
+        "evidence": "GAO and inspector general reports consistently show that audit and investigative funding recovers money and deters fraud. Because these provisions largely continue current practice, the marginal change is modest.",
+        "quotes": [
+          "For necessary expenses of the Office of Inspector General, including employment pursuant to the Inspector General Act of 1978",
+          "The Secretary of Agriculture shall provide written notification to the House and Senate Committees on Appropriations no fewer than 3 business days in advance of termination of any grant"
+        ]
+      },
+      {
+        "id": "housing",
+        "direction": "improves",
+        "size": "moderate",
+        "confidence": "medium",
+        "headline": "Funds rural home loans, rental assistance and vouchers that keep housing affordable for rural low-income families.",
+        "reasoning": "The bill supports $25 billion in guaranteed and $1 billion in direct section 502 home loans. It funds about $1.8 billion in rental assistance for USDA multifamily properties, plus vouchers and preservation money for aging rental properties. These programs matter for rural buyers and renters, but rural housing is a modest share of the national market.",
+        "evidence": "Research on rental assistance consistently finds it reduces rent burdens and homelessness risk. GAO has documented the risk of losing USDA rental units as their loans mature.",
+        "quotes": [
+          "$25,000,000,000, to remain available until September 30, 2028, shall be for section 502 unsubsidized guaranteed loans",
+          "For rental assistance agreements entered into or renewed pursuant to the authority under section 521(a)(2) of the Housing Act of 1949"
+        ]
+      },
+      {
+        "id": "addiction",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Directs at least $200 million to enforcement against illegal e-cigarettes, including flavored disposables popular with youth.",
+        "reasoning": "The bill requires the FDA to spend at least $200 million in tobacco user fees on enforcement against unauthorized vaping products. It funds a multi-agency task force and requires the FDA to prioritize flavored disposable products. Reducing the supply of illegal flavored disposables is likely to modestly reduce youth nicotine use, though enforcement against imports has had uneven results.",
+        "evidence": "Survey data show flavored disposables dominate youth vaping, and studies of flavor restrictions generally find reduced youth use. Evidence on how well import enforcement works is thinner.",
+        "quotes": [
+          "not less than $200,000,000 shall be used by the Commissioner of Food and Drugs for enforcement activities related to e-cigarettes, vapes, and other electronic nicotine delivery systems"
+        ]
+      },
+      {
+        "id": "environment",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Funds soil and water conservation assistance and watershed work, while cancelling some prior climate-law balances.",
+        "reasoning": "The bill funds $800 million for conservation technical assistance that helps farmers reduce erosion and nutrient runoff. It also funds watershed programs. It permanently cancels $95 million in unobligated balances from a 2022 law, whose environmental use is not clear from the text. The net effect is a small continuation of conservation support.",
+        "evidence": "Studies of conservation practices show reductions in erosion and runoff where they are adopted. The net environmental effect relative to prior funding cannot be determined from the text.",
+        "quotes": [
+          "including preparation of conservation plans and establishment of measures to conserve soil and water"
+        ]
+      },
+      {
+        "id": "foreign",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Funds overseas food aid and adds USDA to foreign-investment reviews of farmland purchases by adversary nations.",
+        "reasoning": "The bill provides $900 million for Food for Peace and $240 million for school feeding abroad, which support U.S. standing and humanitarian goals. It also gives USDA a role in CFIUS reviews of agricultural land deals, with emphasis on China, Russia, Iran and North Korea. Both are modest in national scale.",
+        "evidence": "Food aid is widely viewed by nonpartisan analysts as a soft-power tool. The security value of farmland reviews is plausible but not well measured.",
+        "quotes": [
+          "for commodities and expenses supplied in connection with dispositions abroad under title II of said Act, $900,000,000",
+          "The Secretary of Agriculture shall be included as a member of the Committee on Foreign Investment in the United States (CFIUS) on a case by case basis"
+        ]
+      },
+      {
+        "id": "energy",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Supports billions in loans to rural electric cooperatives for generation and transmission.",
+        "reasoning": "The bill authorizes about $4.5 billion in direct and $2.9 billion in guaranteed rural electric loans, plus underwriting loans. It lets the Secretary raise electric loan levels by up to 50 percent. This low-cost credit helps rural utilities maintain and upgrade their systems, a modest contribution to national grid reliability.",
+        "evidence": "Rural Utilities Service lending is a long-standing source of financing for cooperatives that serve rural areas. The effect relative to prior years is roughly a continuation.",
+        "quotes": [
+          "guaranteed rural electric loans made pursuant to section 306 of that Act, $2,867,000,000"
+        ]
+      },
+      {
+        "id": "efficiency",
+        "direction": "mixed",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Caps advisory committee costs and adds IT controls, but bars closing local offices even when consolidation might save money.",
+        "reasoning": "The bill adds IT investment approval rules, caps advisory committee spending and requires detailed obligation plans. At the same time, it bars closing Farm Service Agency, conservation and rural development field offices or shrinking them without congressional approval, which can block cost-saving consolidation. The net effect on cost-effectiveness is unclear.",
+        "evidence": "GAO has flagged both weak IT management and underused field offices at USDA. The provisions push in opposite directions.",
+        "quotes": [
+          "shall be used to close Natural Resources Conservation Service or Rural Development mission area field offices",
+          "not more than $2,900,000 shall be used to cover necessary expenses of activities related to all advisory committees"
+        ]
+      },
+      {
+        "id": "religious_freedom",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Shields people who hold a traditional view of marriage from adverse USDA and FDA funding actions.",
+        "reasoning": "The bill bars funds for federal actions such as denying grants, licenses, tax treatment or benefits to a person because they speak or act on a religious or moral belief that marriage is between a man and a woman. This protects people of that belief from government pressure. Its reach is limited to funds in this and prior agriculture appropriations acts.",
+        "evidence": "This is a legal protection, so its effect follows from the text rather than empirical research. How often such actions arise under these agencies is unknown and likely rare.",
+        "quotes": [
+          "none of the funds provided by this Act, or previous appropriations Acts, shall be used in whole or in part to take any discriminatory action against a person",
+          "in accordance with a sincerely held religious belief, or moral conviction, that marriage is, or should be recognized as, a union of one man and one woman"
+        ]
+      },
+      {
+        "id": "infrastructure",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Funds rural water and wastewater loans and grants and continues rural broadband grants and loans.",
+        "reasoning": "The bill supports about $1 billion in direct water and waste loans plus about $385 million in subsidies and grants. It funds a $40 million broadband loan and grant program targeting unserved areas, but rescinds $40 million in prior broadband balances, so net new broadband money is limited. Water projects must use U.S.-made iron and steel, which can raise costs. The overall effect is real but small nationally.",
+        "evidence": "USDA water programs serve small systems with documented infrastructure gaps. The rescission offset limits net new broadband funding.",
+        "quotes": [
+          "$1,015,000,000 for direct loans; and $50,000,000 for guaranteed loans",
+          "at least 90 percent of the households to be served by a project receiving a loan or grant under the pilot program shall be in a rural area without sufficient access to broadband"
+        ]
+      },
+      {
+        "id": "public_health",
+        "direction": "mixed",
+        "size": "moderate",
+        "confidence": "medium",
+        "headline": "Funds FDA and meat inspection but delays food traceability rules, blocks sodium guidance and exempts some crops from produce safety rules.",
+        "reasoning": "The bill funds FDA food and drug oversight, meat and poultry inspection and pilots for unannounced foreign drug inspections. It also requires adding peanut foods to infant WIC packages, which follows strong evidence on preventing allergies. Against that, it blocks enforcement of food traceability rules until 2028, which would speed outbreak tracebacks. It also blocks new sodium reduction guidance and Listeria guidance, and exempts some crops from the produce safety rule. These gains and losses are of broadly similar weight.",
+        "evidence": "Clinical trials strongly support early peanut introduction, and research links sodium reduction to lower blood pressure. Outbreak investigations repeatedly cite slow tracing as a problem.",
+        "quotes": [
+          "or any other rule promulgated in accordance with section 204 of the FDA Food Safety Modernization Act (21 U.S.C. 2223), prior to July 20, 2028.",
+          "to develop, issue, promote, or advance any new guidelines or regulations applicable to food manufacturers for population-wide sodium reduction actions",
+          "amend the covered Food Packages to require the inclusion of peanut-containing foods for the purposes of early introduction of potentially allergenic foods"
+        ]
+      },
+      {
+        "id": "consumers",
+        "direction": "mixed",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Funds commodity-market fraud oversight and labels genetically engineered animals, but preempts state pet food labeling rules and loosens ingredient review.",
+        "reasoning": "The bill funds the CFTC at $355 million to police commodity and derivatives markets. It also requires 'genetically engineered' in the market name of certain engineered animals. However, it preempts all state animal food labeling laws and deems ingredients listed by a private feed association to be safe additives. It also makes FDA notice of animal food ingredients 'generally recognized as safe' voluntary, which reduces regulatory review. These effects partly offset.",
+        "evidence": "Evidence on the consumer effects of uniform federal pet food rules versus state rules is thin. Market oversight funding is widely seen as deterring fraud.",
+        "quotes": [
+          "No State or a political subdivision of a State may directly or indirectly establish, maintain, implement, or enforce any law, regulation, or other requirement relating to the labels, labeling, or advertising of animal food",
+          "An animal food manufacturer is not required to notify the Food and Drug Administration of GRAS ingredients used in animal food",
+          "shall include the words genetically engineered prior to the existing acceptable market name"
+        ]
+      },
+      {
+        "id": "disasters",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Funds flood prevention, emergency farm loans and research into frost insurance for fruit and vegetable growers.",
+        "reasoning": "The bill funds watershed and flood prevention projects and emergency farm loans. It lets USDA transfer funds to fight animal and plant disease emergencies. It also orders crop insurance research on an index-based frost policy. These help farm disaster readiness on a limited scale.",
+        "evidence": "Watershed projects and crop insurance are established tools for reducing disaster losses. The amounts are modest.",
+        "quotes": [
+          "For necessary expenses to carry out preventive measures, including but not limited to surveys and investigations, engineering operations, works of improvement",
+          "to carry out research and development, regarding an index-based policy to insure crops"
+        ]
+      },
+      {
+        "id": "children",
+        "direction": "improves",
+        "size": "moderate",
+        "confidence": "medium",
+        "headline": "Funds school meals, WIC with its enhanced produce benefit, and SNAP, sustaining food support for millions of children.",
+        "reasoning": "The bill provides about $37.9 billion for child nutrition, $8 billion for WIC and $101 billion for SNAP. It keeps the larger WIC fruit and vegetable benefit and bars buying Chinese poultry or seafood for school meals. It also eases rules that push schools to raise paid lunch prices. These programs reach tens of millions of children, but mostly continue existing benefits, so the change is moderate rather than large.",
+        "evidence": "A large body of research finds SNAP, WIC and school meals reduce food insecurity and improve child health. The enhanced WIC produce benefit has been linked to higher fruit and vegetable intake.",
+        "quotes": [
+          "For necessary expenses to carry out the special supplemental nutrition program as authorized by section 17 of the Child Nutrition Act of 1966 (42 U.S.C. 1786), $8,000,000,000, to remain available through September 30, 2028",
+          "the Secretary shall use funds made available under this heading to provide a cash-value voucher for women and children participants",
+          "only a school food authority that had a negative balance in the nonprofit school food service account as of June 30, 2026, shall be required to establish a price for paid lunches"
+        ]
+      },
+      {
+        "id": "small_business",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Backs $2 billion in rural business loan guarantees plus microloans and cooperative grants.",
+        "reasoning": "The bill supports $2 billion in business and industry loan guarantees, microentrepreneur loans and grants, and cooperative development and value-added producer grants. These ease credit for rural small firms. National reach is limited.",
+        "evidence": "Evaluations of federal loan guarantees find they expand credit access for small firms, though some lending would happen anyway.",
+        "quotes": [
+          "For gross obligations for the principal amount of guaranteed loans as authorized by section 310B of the Consolidated Farm and Rural Development Act (7 U.S.C. 1932(g)), $2,000,000,000."
+        ]
+      },
+      {
+        "id": "rural",
+        "direction": "improves",
+        "size": "moderate",
+        "confidence": "medium",
+        "headline": "Funds farm loans, county offices, crop insurance and rural programs, but scraps rules meant to protect poultry growers.",
+        "reasoning": "The bill funds billions in farm ownership and operating loans, crop insurance and animal and plant disease control. It keeps Farm Service Agency county offices open and pays for local staff hiring. These broadly sustain farm and rural economies. On the other side, it orders USDA to withdraw rules on poultry grower contract transparency and fair competition, which would have given contract growers more information and protection. That trims the net benefit.",
+        "evidence": "USDA credit and insurance programs are well documented as major supports for farm finances. Economic studies of poultry tournament contracts find growers bear significant income risk, which the withdrawn rules aimed to address.",
+        "quotes": [
+          "$4,663,756,000 for guaranteed farm ownership loans and $1,241,992,000 for farm ownership direct loans",
+          "none of the funds available for any department or agency in this or any other appropriations Acts, including prior year Acts, shall be used to close Farm Service Agency county offices",
+          "except that funds may be used to, and the Secretary of Agriculture shall, withdraw or rescind any such proposed rules"
+        ]
+      },
+      {
+        "id": "science",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Funds about $2.8 billion in agricultural research and extension at USDA labs and land-grant universities.",
+        "reasoning": "The bill funds the Agricultural Research Service at about $1.8 billion and university research and education grants at about $1 billion, plus extension. It requires congressional approval before research labs close. It continues a bar on FDA review of research involving heritable gene editing of human embryos. Overall it sustains agricultural research, a meaningful but continuing effort.",
+        "evidence": "Economic studies consistently find high returns to public agricultural research. Funding here largely continues prior levels.",
+        "quotes": [
+          "For necessary expenses of the Agricultural Research Service and for acquisition of lands by donation",
+          "research in which a human embryo is intentionally created or modified to include a heritable genetic modification"
+        ]
+      },
+      {
+        "id": "marriage_equality",
+        "direction": "worsens",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Overrides federal marriage-recognition laws to bar penalties on those who refuse to treat same-sex marriages as valid on belief grounds.",
+        "reasoning": "The bill applies 'notwithstanding' the federal statutes that define and recognize marriage for federal purposes. It bars USDA and FDA from denying grants, contracts, licenses or benefits to people who act on the belief that marriage is between a man and a woman. This could limit enforcement against funded entities that decline to recognize same-sex marriages. Legal recognition of the marriages themselves is unchanged, and the scope is limited to these agencies' funds.",
+        "evidence": "The effect depends on how often such conflicts arise under USDA and FDA programs, which is likely rare. Evidence is limited.",
+        "quotes": [
+          "Notwithstanding section 7 of title 1, United States Code, section 1738C of title 28, United States Code, or any other provision of law"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "possible",
+      "rights_involved": [
+        "Establishment Clause",
+        "Equal protection (Fifth Amendment due process)"
+      ],
+      "reasoning": "Section 764 protects only one side of a contested belief about marriage and applies notwithstanding federal marriage-recognition laws. A reasonable argument exists that it favors particular religious views or disadvantages same-sex couples. However, courts generally uphold religious accommodations, and the provision covers secular moral convictions too, so a successful challenge is uncertain.",
+      "quotes": [
+        "none of the funds provided by this Act, or previous appropriations Acts, shall be used in whole or in part to take any discriminatory action against a person",
+        "in accordance with a sincerely held religious belief, or moral conviction, that marriage is, or should be recognized as, a union of one man and one woman"
+      ]
+    },
+    "case_for": "The bill keeps food assistance flowing to tens of millions of families. It sustains rural housing, water, electric and broadband lending, and funds food safety inspection, farm credit and agricultural research. It strengthens enforcement against illegal youth vaping products and adds safeguards against foreign adversaries buying U.S. farmland. Supporters would also argue that delaying costly traceability and sodium rules gives businesses time to comply sensibly.",
+    "case_against": "Opponents would argue the bill uses funding riders to weaken food safety, delaying traceability rules that speed outbreak response and blocking sodium reduction efforts. It orders withdrawal of protections for poultry growers in concentrated markets. It also preempts state pet food labeling laws and lets ingredients skip FDA review. And it inserts a contested marriage-belief provision unrelated to agriculture.",
+    "uncertainties": [
+      "The bill text does not show prior-year funding levels, so whether total spending rises or falls relative to baseline, and thus the fiscal effect, cannot be determined.",
+      "The purpose of the $95 million in cancelled 2022 balances is not stated in the text, so its environmental or farm effect is unclear.",
+      "Many funding amounts are allocated by tables in an accompanying report that is not included in the bill text.",
+      "How often the marriage-belief protection would actually change agency actions is unknown.",
+      "The public health cost of delaying traceability and sodium rules depends on how quickly the FDA would otherwise have acted."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"This bill sets fiscal 2027 funding for the Department of Agriculture, the Food and Drug Administration, the Commodity Futures Trading Commission and the Farm Credit Administration. It funds SNAP, WIC and school meals, rural housing, water, broadband and electric loans, farm credit, agricultural research and FDA operations. It also carries many policy riders. These include blocking or delaying several food-safety, sodium and livestock-market rules, requiring $200 million for e-cigarette enforcement, preempting state pet food labeling laws, and shielding people who hold a traditional view of marriage from certain federal actions.\",\"key_provisions\":[{\"description\":\"Funds SNAP at about $101 billion.\",\"quote\":\"For necessary expenses to carry out the Food and Nutrition Act of 2008 (7 U.S.C. 2011 et seq.), $101,241,955,000\"},{\"description\":\"Funds WIC at $8 billion and keeps the enhanced fruit and vegetable benefit.\",\"quote\":\"the Secretary shall use funds made available under this heading to provide a cash-value voucher for women and children participants\"},{\"description\":\"Supports $25 billion in guaranteed rural home loans.\",\"quote\":\"$25,000,000,000, to remain available until September 30, 2028, shall be for section 502 unsubsidized guaranteed loans\"},{\"description\":\"Blocks enforcement of the FDA food traceability rule until mid-2028.\",\"quote\":\"or any other rule promulgated in accordance with section 204 of the FDA Food Safety Modernization Act (21 U.S.C. 2223), prior to July 20, 2028.\"},{\"description\":\"Requires at least $200 million in tobacco user fees to go to e-cigarette enforcement.\",\"quote\":\"not less than $200,000,000 shall be used by the Commissioner of Food and Drugs for enforcement activities related to e-cigarettes, vapes, and other electronic nicotine delivery systems\"},{\"description\":\"Orders USDA to withdraw recent Packers and Stockyards rules on poultry grower contracts and fair competition.\",\"quote\":\"except that funds may be used to, and the Secretary of Agriculture shall, withdraw or rescind any such proposed rules\"},{\"description\":\"Preempts state pet food and animal food labeling laws.\",\"quote\":\"No State or a political subdivision of a State may directly or indirectly establish, maintain, implement, or enforce any law, regulation, or other requirement relating to the labels, labeling, or advertising of animal food\"},{\"description\":\"Bars funds for adverse federal action against people who act on a belief that marriage is between one man and one woman.\",\"quote\":\"in accordance with a sincerely held religious belief, or moral conviction, that marriage is, or should be recognized as, a union of one man and one woman\"},{\"description\":\"Adds the Secretary of Agriculture to foreign-investment reviews involving agricultural land.\",\"quote\":\"The Secretary of Agriculture shall be included as a member of the Committee on Foreign Investment in the United States (CFIUS) on a case by case basis\"}],\"untouched\":[\"health_costs\",\"prices\",\"fiscal\",\"safety\",\"immigration\",\"security\",\"jobs\",\"growth\",\"democracy\",\"education\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"gun_rights\",\"retirement\",\"veterans\",\"civil_liberties\",\"abortion_access\",\"gun_rules\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"integrity\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Funds USDA and FDA inspectors general and requires advance notice to Congress before large grant terminations.\",\"reasoning\":\"The bill funds the USDA Office of Inspector General at about $100 million and adds money for HHS inspector general oversight of the FDA. It also adds notification and reporting duties, such as advance notice of grant terminations of $1 million or more and limits on agency lobbying and unlabeled prepackaged news. These are mostly continuations of existing oversight, so the effect is small.\",\"evidence\":\"GAO and inspector general reports consistently show that audit and investigative funding recovers money and deters fraud. Because these provisions largely continue current practice, the marginal change is modest.\",\"quotes\":[\"For necessary expenses of the Office of Inspector General, including employment pursuant to the Inspector General Act of 1978\",\"The Secretary of Agriculture shall provide written notification to the House and Senate Committees on Appropriations no fewer than 3 business days in advance of termination of any grant\"]},{\"id\":\"housing\",\"direction\":\"improves\",\"size\":\"moderate\",\"confidence\":\"medium\",\"headline\":\"Funds rural home loans, rental assistance and vouchers that keep housing affordable for rural low-income families.\",\"reasoning\":\"The bill supports $25 billion in guaranteed and $1 billion in direct section 502 home loans. It funds about $1.8 billion in rental assistance for USDA multifamily properties, plus vouchers and preservation money for aging rental properties. These programs matter for rural buyers and renters, but rural housing is a modest share of the national market.\",\"evidence\":\"Research on rental assistance consistently finds it reduces rent burdens and homelessness risk. GAO has documented the risk of losing USDA rental units as their loans mature.\",\"quotes\":[\"$25,000,000,000, to remain available until September 30, 2028, shall be for section 502 unsubsidized guaranteed loans\",\"For rental assistance agreements entered into or renewed pursuant to the authority under section 521(a)(2) of the Housing Act of 1949\"]},{\"id\":\"addiction\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Directs at least $200 million to enforcement against illegal e-cigarettes, including flavored disposables popular with youth.\",\"reasoning\":\"The bill requires the FDA to spend at least $200 million in tobacco user fees on enforcement against unauthorized vaping products. It funds a multi-agency task force and requires the FDA to prioritize flavored disposable products. Reducing the supply of illegal flavored disposables is likely to modestly reduce youth nicotine use, though enforcement against imports has had uneven results.\",\"evidence\":\"Survey data show flavored disposables dominate youth vaping, and studies of flavor restrictions generally find reduced youth use. Evidence on how well import enforcement works is thinner.\",\"quotes\":[\"not less than $200,000,000 shall be used by the Commissioner of Food and Drugs for enforcement activities related to e-cigarettes, vapes, and other electronic nicotine delivery systems\"]},{\"id\":\"environment\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Funds soil and water conservation assistance and watershed work, while cancelling some prior climate-law balances.\",\"reasoning\":\"The bill funds $800 million for conservation technical assistance that helps farmers reduce erosion and nutrient runoff. It also funds watershed programs. It permanently cancels $95 million in unobligated balances from a 2022 law, whose environmental use is not clear from the text. The net effect is a small continuation of conservation support.\",\"evidence\":\"Studies of conservation practices show reductions in erosion and runoff where they are adopted. The net environmental effect relative to prior funding cannot be determined from the text.\",\"quotes\":[\"including preparation of conservation plans and establishment of measures to conserve soil and water\"]},{\"id\":\"foreign\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Funds overseas food aid and adds USDA to foreign-investment reviews of farmland purchases by adversary nations.\",\"reasoning\":\"The bill provides $900 million for Food for Peace and $240 million for school feeding abroad, which support U.S. standing and humanitarian goals. It also gives USDA a role in CFIUS reviews of agricultural land deals, with emphasis on China, Russia, Iran and North Korea. Both are modest in national scale.\",\"evidence\":\"Food aid is widely viewed by nonpartisan analysts as a soft-power tool. The security value of farmland reviews is plausible but not well measured.\",\"quotes\":[\"for commodities and expenses supplied in connection with dispositions abroad under title II of said Act, $900,000,000\",\"The Secretary of Agriculture shall be included as a member of the Committee on Foreign Investment in the United States (CFIUS) on a case by case basis\"]},{\"id\":\"energy\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Supports billions in loans to rural electric cooperatives for generation and transmission.\",\"reasoning\":\"The bill authorizes about $4.5 billion in direct and $2.9 billion in guaranteed rural electric loans, plus underwriting loans. It lets the Secretary raise electric loan levels by up to 50 percent. This low-cost credit helps rural utilities maintain and upgrade their systems, a modest contribution to national grid reliability.\",\"evidence\":\"Rural Utilities Service lending is a long-standing source of financing for cooperatives that serve rural areas. The effect relative to prior years is roughly a continuation.\",\"quotes\":[\"guaranteed rural electric loans made pursuant to section 306 of that Act, $2,867,000,000\"]},{\"id\":\"efficiency\",\"direction\":\"mixed\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Caps advisory committee costs and adds IT controls, but bars closing local offices even when consolidation might save money.\",\"reasoning\":\"The bill adds IT investment approval rules, caps advisory committee spending and requires detailed obligation plans. At the same time, it bars closing Farm Service Agency, conservation and rural development field offices or shrinking them without congressional approval, which can block cost-saving consolidation. The net effect on cost-effectiveness is unclear.\",\"evidence\":\"GAO has flagged both weak IT management and underused field offices at USDA. The provisions push in opposite directions.\",\"quotes\":[\"shall be used to close Natural Resources Conservation Service or Rural Development mission area field offices\",\"not more than $2,900,000 shall be used to cover necessary expenses of activities related to all advisory committees\"]},{\"id\":\"religious_freedom\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Shields people who hold a traditional view of marriage from adverse USDA and FDA funding actions.\",\"reasoning\":\"The bill bars funds for federal actions such as denying grants, licenses, tax treatment or benefits to a person because they speak or act on a religious or moral belief that marriage is between a man and a woman. This protects people of that belief from government pressure. Its reach is limited to funds in this and prior agriculture appropriations acts.\",\"evidence\":\"This is a legal protection, so its effect follows from the text rather than empirical research. How often such actions arise under these agencies is unknown and likely rare.\",\"quotes\":[\"none of the funds provided by this Act, or previous appropriations Acts, shall be used in whole or in part to take any discriminatory action against a person\",\"in accordance with a sincerely held religious belief, or moral conviction, that marriage is, or should be recognized as, a union of one man and one woman\"]},{\"id\":\"infrastructure\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Funds rural water and wastewater loans and grants and continues rural broadband grants and loans.\",\"reasoning\":\"The bill supports about $1 billion in direct water and waste loans plus about $385 million in subsidies and grants. It funds a $40 million broadband loan and grant program targeting unserved areas, but rescinds $40 million in prior broadband balances, so net new broadband money is limited. Water projects must use U.S.-made iron and steel, which can raise costs. The overall effect is real but small nationally.\",\"evidence\":\"USDA water programs serve small systems with documented infrastructure gaps. The rescission offset limits net new broadband funding.\",\"quotes\":[\"$1,015,000,000 for direct loans; and $50,000,000 for guaranteed loans\",\"at least 90 percent of the households to be served by a project receiving a loan or grant under the pilot program shall be in a rural area without sufficient access to broadband\"]},{\"id\":\"public_health\",\"direction\":\"mixed\",\"size\":\"moderate\",\"confidence\":\"medium\",\"headline\":\"Funds FDA and meat inspection but delays food traceability rules, blocks sodium guidance and exempts some crops from produce safety rules.\",\"reasoning\":\"The bill funds FDA food and drug oversight, meat and poultry inspection and pilots for unannounced foreign drug inspections. It also requires adding peanut foods to infant WIC packages, which follows strong evidence on preventing allergies. Against that, it blocks enforcement of food traceability rules until 2028, which would speed outbreak tracebacks. It also blocks new sodium reduction guidance and Listeria guidance, and exempts some crops from the produce safety rule. These gains and losses are of broadly similar weight.\",\"evidence\":\"Clinical trials strongly support early peanut introduction, and research links sodium reduction to lower blood pressure. Outbreak investigations repeatedly cite slow tracing as a problem.\",\"quotes\":[\"or any other rule promulgated in accordance with section 204 of the FDA Food Safety Modernization Act (21 U.S.C. 2223), prior to July 20, 2028.\",\"to develop, issue, promote, or advance any new guidelines or regulations applicable to food manufacturers for population-wide sodium reduction actions\",\"amend the covered Food Packages to require the inclusion of peanut-containing foods for the purposes of early introduction of potentially allergenic foods\"]},{\"id\":\"consumers\",\"direction\":\"mixed\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Funds commodity-market fraud oversight and labels genetically engineered animals, but preempts state pet food labeling rules and loosens ingredient review.\",\"reasoning\":\"The bill funds the CFTC at $355 million to police commodity and derivatives markets. It also requires 'genetically engineered' in the market name of certain engineered animals. However, it preempts all state animal food labeling laws and deems ingredients listed by a private feed association to be safe additives. It also makes FDA notice of animal food ingredients 'generally recognized as safe' voluntary, which reduces regulatory review. These effects partly offset.\",\"evidence\":\"Evidence on the consumer effects of uniform federal pet food rules versus state rules is thin. Market oversight funding is widely seen as deterring fraud.\",\"quotes\":[\"No State or a political subdivision of a State may directly or indirectly establish, maintain, implement, or enforce any law, regulation, or other requirement relating to the labels, labeling, or advertising of animal food\",\"An animal food manufacturer is not required to notify the Food and Drug Administration of GRAS ingredients used in animal food\",\"shall include the words genetically engineered prior to the existing acceptable market name\"]},{\"id\":\"disasters\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Funds flood prevention, emergency farm loans and research into frost insurance for fruit and vegetable growers.\",\"reasoning\":\"The bill funds watershed and flood prevention projects and emergency farm loans. It lets USDA transfer funds to fight animal and plant disease emergencies. It also orders crop insurance research on an index-based frost policy. These help farm disaster readiness on a limited scale.\",\"evidence\":\"Watershed projects and crop insurance are established tools for reducing disaster losses. The amounts are modest.\",\"quotes\":[\"For necessary expenses to carry out preventive measures, including but not limited to surveys and investigations, engineering operations, works of improvement\",\"to carry out research and development, regarding an index-based policy to insure crops\"]},{\"id\":\"children\",\"direction\":\"improves\",\"size\":\"moderate\",\"confidence\":\"medium\",\"headline\":\"Funds school meals, WIC with its enhanced produce benefit, and SNAP, sustaining food support for millions of children.\",\"reasoning\":\"The bill provides about $37.9 billion for child nutrition, $8 billion for WIC and $101 billion for SNAP. It keeps the larger WIC fruit and vegetable benefit and bars buying Chinese poultry or seafood for school meals. It also eases rules that push schools to raise paid lunch prices. These programs reach tens of millions of children, but mostly continue existing benefits, so the change is moderate rather than large.\",\"evidence\":\"A large body of research finds SNAP, WIC and school meals reduce food insecurity and improve child health. The enhanced WIC produce benefit has been linked to higher fruit and vegetable intake.\",\"quotes\":[\"For necessary expenses to carry out the special supplemental nutrition program as authorized by section 17 of the Child Nutrition Act of 1966 (42 U.S.C. 1786), $8,000,000,000, to remain available through September 30, 2028\",\"the Secretary shall use funds made available under this heading to provide a cash-value voucher for women and children participants\",\"only a school food authority that had a negative balance in the nonprofit school food service account as of June 30, 2026, shall be required to establish a price for paid lunches\"]},{\"id\":\"small_business\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Backs $2 billion in rural business loan guarantees plus microloans and cooperative grants.\",\"reasoning\":\"The bill supports $2 billion in business and industry loan guarantees, microentrepreneur loans and grants, and cooperative development and value-added producer grants. These ease credit for rural small firms. National reach is limited.\",\"evidence\":\"Evaluations of federal loan guarantees find they expand credit access for small firms, though some lending would happen anyway.\",\"quotes\":[\"For gross obligations for the principal amount of guaranteed loans as authorized by section 310B of the Consolidated Farm and Rural Development Act (7 U.S.C. 1932(g)), $2,000,000,000.\"]},{\"id\":\"rural\",\"direction\":\"improves\",\"size\":\"moderate\",\"confidence\":\"medium\",\"headline\":\"Funds farm loans, county offices, crop insurance and rural programs, but scraps rules meant to protect poultry growers.\",\"reasoning\":\"The bill funds billions in farm ownership and operating loans, crop insurance and animal and plant disease control. It keeps Farm Service Agency county offices open and pays for local staff hiring. These broadly sustain farm and rural economies. On the other side, it orders USDA to withdraw rules on poultry grower contract transparency and fair competition, which would have given contract growers more information and protection. That trims the net benefit.\",\"evidence\":\"USDA credit and insurance programs are well documented as major supports for farm finances. Economic studies of poultry tournament contracts find growers bear significant income risk, which the withdrawn rules aimed to address.\",\"quotes\":[\"$4,663,756,000 for guaranteed farm ownership loans and $1,241,992,000 for farm ownership direct loans\",\"none of the funds available for any department or agency in this or any other appropriations Acts, including prior year Acts, shall be used to close Farm Service Agency county offices\",\"except that funds may be used to, and the Secretary of Agriculture shall, withdraw or rescind any such proposed rules\"]},{\"id\":\"science\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Funds about $2.8 billion in agricultural research and extension at USDA labs and land-grant universities.\",\"reasoning\":\"The bill funds the Agricultural Research Service at about $1.8 billion and university research and education grants at about $1 billion, plus extension. It requires congressional approval before research labs close. It continues a bar on FDA review of research involving heritable gene editing of human embryos. Overall it sustains agricultural research, a meaningful but continuing effort.\",\"evidence\":\"Economic studies consistently find high returns to public agricultural research. Funding here largely continues prior levels.\",\"quotes\":[\"For necessary expenses of the Agricultural Research Service and for acquisition of lands by donation\",\"research in which a human embryo is intentionally created or modified to include a heritable genetic modification\"]},{\"id\":\"marriage_equality\",\"direction\":\"worsens\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Overrides federal marriage-recognition laws to bar penalties on those who refuse to treat same-sex marriages as valid on belief grounds.\",\"reasoning\":\"The bill applies 'notwithstanding' the federal statutes that define and recognize marriage for federal purposes. It bars USDA and FDA from denying grants, contracts, licenses or benefits to people who act on the belief that marriage is between a man and a woman. This could limit enforcement against funded entities that decline to recognize same-sex marriages. Legal recognition of the marriages themselves is unchanged, and the scope is limited to these agencies' funds.\",\"evidence\":\"The effect depends on how often such conflicts arise under USDA and FDA programs, which is likely rare. Evidence is limited.\",\"quotes\":[\"Notwithstanding section 7 of title 1, United States Code, section 1738C of title 28, United States Code, or any other provision of law\"]}],\"constitutional_concerns\":{\"concern\":\"possible\",\"rights_involved\":[\"Establishment Clause\",\"Equal protection (Fifth Amendment due process)\"],\"reasoning\":\"Section 764 protects only one side of a contested belief about marriage and applies notwithstanding federal marriage-recognition laws. A reasonable argument exists that it favors particular religious views or disadvantages same-sex couples. However, courts generally uphold religious accommodations, and the provision covers secular moral convictions too, so a successful challenge is uncertain.\",\"quotes\":[\"none of the funds provided by this Act, or previous appropriations Acts, shall be used in whole or in part to take any discriminatory action against a person\",\"in accordance with a sincerely held religious belief, or moral conviction, that marriage is, or should be recognized as, a union of one man and one woman\"]},\"case_for\":\"The bill keeps food assistance flowing to tens of millions of families. It sustains rural housing, water, electric and broadband lending, and funds food safety inspection, farm credit and agricultural research. It strengthens enforcement against illegal youth vaping products and adds safeguards against foreign adversaries buying U.S. farmland. Supporters would also argue that delaying costly traceability and sodium rules gives businesses time to comply sensibly.\",\"case_against\":\"Opponents would argue the bill uses funding riders to weaken food safety, delaying traceability rules that speed outbreak response and blocking sodium reduction efforts. It orders withdrawal of protections for poultry growers in concentrated markets. It also preempts state pet food labeling laws and lets ingredients skip FDA review. And it inserts a contested marriage-belief provision unrelated to agriculture.\",\"uncertainties\":[\"The bill text does not show prior-year funding levels, so whether total spending rises or falls relative to baseline, and thus the fiscal effect, cannot be determined.\",\"The purpose of the $95 million in cancelled 2022 balances is not stated in the text, so its environmental or farm effect is unclear.\",\"Many funding amounts are allocated by tables in an accompanying report that is not included in the bill text.\",\"How often the marriage-belief protection would actually change agency actions is unknown.\",\"The public health cost of delaying traceability and sodium rules depends on how quickly the FDA would otherwise have acted.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 15994
+      },
+      "cost_usd": 0.6321,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.6321
+}

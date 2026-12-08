@@ -1,0 +1,200 @@
+{
+  "legis_num": "H.R. 1041",
+  "title": "Veterans 2nd Amendment Protection Act",
+  "text_sha256": "3cd1464257f64e7fe5486572d96c7dd01f92bee4ffae3ca4468ee5a7416c77f2",
+  "text_path": "texts/2026-05-18/h-r-1041.txt",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1041rh/xml/BILLS-119hr1041rh.xml",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "0938c9351dbb8b7e1778ae63e87f7130a0eea582921dcddbdf0e7528ac4c8ebd",
+  "analyzed_at": "2026-12-08T16:10:22+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "The bill bars the Department of Veterans Affairs from sending a veteran's information to the national gun background check system (NICS) only because the VA has assigned the veteran a fiduciary to manage benefits. It allows such reporting only if a judge or other judicial authority finds the person is a danger to themselves or others. The bill also requires the VA, within 30 days, to tell the Attorney General that past reports made on that basis since 1993 no longer apply, which would lead to their removal. It also bars the VA from treating its own finding of mental incompetence as an adjudication that the person is a \"mental defective.\"",
+    "key_provisions": [
+      {
+        "description": "Bars the VA from reporting beneficiaries to NICS solely because they were assigned a fiduciary, unless a judicial authority finds them dangerous.",
+        "quote": "without the order or finding of a judge, magistrate, or other judicial authority of competent jurisdiction that such beneficiary is a danger to themselves or others"
+      },
+      {
+        "description": "Requires the VA to notify the Attorney General that past fiduciary-based reports since 1993 no longer apply, triggering their removal from NICS.",
+        "quote": "notify the Attorney General that the basis for the transmittal, on or after November 30, 1993, by the Secretary"
+      },
+      {
+        "description": "Bars the VA from treating its own incompetence or fiduciary determinations as an adjudication of being a mental defective.",
+        "quote": "The Secretary shall not treat a person as having been adjudicated as a mental defective"
+      },
+      {
+        "description": "Covers VA findings of mental incompetence made under its benefits regulations.",
+        "quote": "is mentally incompetent under section 3.353 of title 38, Code of Federal Regulations (or successor regulation); or"
+      }
+    ],
+    "untouched": [
+      "integrity",
+      "health_costs",
+      "prices",
+      "housing",
+      "fiscal",
+      "addiction",
+      "environment",
+      "immigration",
+      "security",
+      "jobs",
+      "growth",
+      "democracy",
+      "education",
+      "foreign",
+      "energy",
+      "efficiency",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "retirement",
+      "infrastructure",
+      "public_health",
+      "consumers",
+      "disasters",
+      "children",
+      "small_business",
+      "rural",
+      "science",
+      "abortion_access",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "safety",
+        "direction": "worsens",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Lets some veterans with serious cognitive or mental impairments buy guns again, modestly raising risk of firearm suicide and injury.",
+        "reasoning": "Veterans assigned fiduciaries are often older people with dementia or severe mental illness. Removing them from NICS lets some buy firearms from licensed dealers. Firearm access is a well-established risk factor for suicide, and veterans already have elevated firearm suicide rates. Most affected people likely already own guns or will not buy one, so the added risk is limited, and the net effect is small.",
+        "evidence": "Research consistently links household firearm access to higher suicide risk. Studies of state reporting of mental health records to NICS suggest modest reductions in some firearm deaths, but the findings are limited and not specific to VA fiduciary cases.",
+        "quotes": [
+          "solely on the basis of a determination by the Secretary to pay benefits to a fiduciary for the use and benefit of the beneficiary"
+        ]
+      },
+      {
+        "id": "gun_rights",
+        "direction": "improves",
+        "size": "moderate",
+        "confidence": "high",
+        "headline": "Restores the ability to buy firearms to veterans barred only because the VA assigned them a benefits fiduciary.",
+        "reasoning": "Under current practice, a VA finding that a veteran needs a fiduciary has been treated as a disqualifying mental-defective adjudication, blocking firearm purchases. The bill stops new reports on that basis without a judicial danger finding. It also directs removal of past reports dating back to 1993. The VA has been among the largest federal sources of mental-health records in NICS, so this affects a large group of veterans.",
+        "evidence": "The mechanism follows directly from the bill text and federal firearms law, which bars people adjudicated as mental defectives from possessing firearms. The exact number of affected records is uncertain, but it is widely understood to be substantial.",
+        "quotes": [
+          "The Secretary shall not treat a person as having been adjudicated as a mental defective",
+          "notify the Attorney General that the basis for the transmittal, on or after November 30, 1993, by the Secretary"
+        ]
+      },
+      {
+        "id": "veterans",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Removes loss of gun rights as a consequence of accepting VA fiduciary help, possibly easing veterans' reluctance to seek assistance.",
+        "reasoning": "Some veterans and advocates say the threat of NICS reporting discourages veterans from accepting fiduciary help or disclosing mental health problems. Ending that consequence may make some veterans more willing to use VA benefits management services. This is separate from the safety risk, which is credited under violent crime and gun violence.",
+        "evidence": "The evidence that NICS reporting deters veterans from seeking help comes mostly from surveys and anecdotes rather than rigorous studies, so confidence is low.",
+        "quotes": [
+          "solely on the basis of a determination by the Secretary to pay benefits to a fiduciary for the use and benefit of the beneficiary"
+        ]
+      },
+      {
+        "id": "civil_liberties",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Requires a judicial finding of dangerousness, rather than a VA administrative decision, before a veteran is reported to NICS.",
+        "reasoning": "VA fiduciary and incompetence determinations are administrative benefits decisions, not court proceedings, and they do not assess dangerousness. The bill replaces that process with a requirement for a judicial order or finding. This strengthens procedural protections for a defined group of beneficiaries.",
+        "evidence": "The procedural change is clear from the text. Its practical scope is limited to VA beneficiaries.",
+        "quotes": [
+          "without the order or finding of a judge, magistrate, or other judicial authority of competent jurisdiction that such beneficiary is a danger to themselves or others"
+        ]
+      },
+      {
+        "id": "gun_rules",
+        "direction": "worsens",
+        "size": "moderate",
+        "confidence": "medium",
+        "headline": "Weakens a federal mechanism keeping firearms from people found unable to manage their own affairs due to mental incapacity.",
+        "reasoning": "Most Americans support keeping guns from people with serious mental illness. The bill removes a major federal source of such disqualifying records unless a court separately finds the person dangerous. Courts rarely issue such findings for these veterans, so most existing and future records would leave the system. Because the VA is a large contributor of these records, this is a noticeable step away from that policy.",
+        "evidence": "The direction follows from the text and the policy definition. The size depends on how many records are removed, which is uncertain but likely large relative to federal mental-health submissions.",
+        "quotes": [
+          "The Secretary shall not treat a person as having been adjudicated as a mental defective",
+          "notify the Attorney General that the basis for the transmittal, on or after November 30, 1993, by the Secretary"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "The bill limits an executive agency's reporting of records and adds procedural protections. It falls within Congress's authority over veterans' benefits and federal records and does not restrict any constitutional right.",
+      "quotes": []
+    },
+    "case_for": "Being assigned someone to help manage benefit payments is a financial-capacity judgment, not a finding that a person is dangerous, yet it has cost many veterans a constitutional right without a hearing before a judge. The bill keeps reporting available when a court finds a veteran dangerous, so genuine threats can still be addressed. Removing this penalty may also encourage veterans to accept help and seek care without fear of losing their firearms.",
+    "case_against": "Many veterans assigned fiduciaries have dementia, severe mental illness or other serious impairments, and veterans already die by firearm suicide at high rates. Courts rarely make dangerousness findings in these cases, so the bill would effectively remove most of these records from the background check system, including retroactively. A better fix would be a strong relief-from-disability process rather than a blanket rollback.",
+    "uncertainties": [
+      "How many existing NICS records would be removed under the retroactive notification is not stated in the bill.",
+      "Whether ATF's regulatory definition of 'adjudicated as a mental defective', which includes determinations by other lawful authorities, would still capture these veterans in some cases is unclear.",
+      "Evidence on whether NICS reporting deters veterans from seeking mental health care or fiduciary help is limited.",
+      "What share of affected veterans would actually buy firearms, and the resulting change in suicides or injuries, is uncertain."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill bars the Department of Veterans Affairs from sending a veteran's information to the national gun background check system (NICS) only because the VA has assigned the veteran a fiduciary to manage benefits. It allows such reporting only if a judge or other judicial authority finds the person is a danger to themselves or others. The bill also requires the VA, within 30 days, to tell the Attorney General that past reports made on that basis since 1993 no longer apply, which would lead to their removal. It also bars the VA from treating its own finding of mental incompetence as an adjudication that the person is a \\\"mental defective.\\\"\",\"key_provisions\":[{\"description\":\"Bars the VA from reporting beneficiaries to NICS solely because they were assigned a fiduciary, unless a judicial authority finds them dangerous.\",\"quote\":\"without the order or finding of a judge, magistrate, or other judicial authority of competent jurisdiction that such beneficiary is a danger to themselves or others\"},{\"description\":\"Requires the VA to notify the Attorney General that past fiduciary-based reports since 1993 no longer apply, triggering their removal from NICS.\",\"quote\":\"notify the Attorney General that the basis for the transmittal, on or after November 30, 1993, by the Secretary\"},{\"description\":\"Bars the VA from treating its own incompetence or fiduciary determinations as an adjudication of being a mental defective.\",\"quote\":\"The Secretary shall not treat a person as having been adjudicated as a mental defective\"},{\"description\":\"Covers VA findings of mental incompetence made under its benefits regulations.\",\"quote\":\"is mentally incompetent under section 3.353 of title 38, Code of Federal Regulations (or successor regulation); or\"}],\"untouched\":[\"integrity\",\"health_costs\",\"prices\",\"housing\",\"fiscal\",\"addiction\",\"environment\",\"immigration\",\"security\",\"jobs\",\"growth\",\"democracy\",\"education\",\"foreign\",\"energy\",\"efficiency\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"retirement\",\"infrastructure\",\"public_health\",\"consumers\",\"disasters\",\"children\",\"small_business\",\"rural\",\"science\",\"abortion_access\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"safety\",\"direction\":\"worsens\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Lets some veterans with serious cognitive or mental impairments buy guns again, modestly raising risk of firearm suicide and injury.\",\"reasoning\":\"Veterans assigned fiduciaries are often older people with dementia or severe mental illness. Removing them from NICS lets some buy firearms from licensed dealers. Firearm access is a well-established risk factor for suicide, and veterans already have elevated firearm suicide rates. Most affected people likely already own guns or will not buy one, so the added risk is limited, and the net effect is small.\",\"evidence\":\"Research consistently links household firearm access to higher suicide risk. Studies of state reporting of mental health records to NICS suggest modest reductions in some firearm deaths, but the findings are limited and not specific to VA fiduciary cases.\",\"quotes\":[\"solely on the basis of a determination by the Secretary to pay benefits to a fiduciary for the use and benefit of the beneficiary\"]},{\"id\":\"gun_rights\",\"direction\":\"improves\",\"size\":\"moderate\",\"confidence\":\"high\",\"headline\":\"Restores the ability to buy firearms to veterans barred only because the VA assigned them a benefits fiduciary.\",\"reasoning\":\"Under current practice, a VA finding that a veteran needs a fiduciary has been treated as a disqualifying mental-defective adjudication, blocking firearm purchases. The bill stops new reports on that basis without a judicial danger finding. It also directs removal of past reports dating back to 1993. The VA has been among the largest federal sources of mental-health records in NICS, so this affects a large group of veterans.\",\"evidence\":\"The mechanism follows directly from the bill text and federal firearms law, which bars people adjudicated as mental defectives from possessing firearms. The exact number of affected records is uncertain, but it is widely understood to be substantial.\",\"quotes\":[\"The Secretary shall not treat a person as having been adjudicated as a mental defective\",\"notify the Attorney General that the basis for the transmittal, on or after November 30, 1993, by the Secretary\"]},{\"id\":\"veterans\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Removes loss of gun rights as a consequence of accepting VA fiduciary help, possibly easing veterans' reluctance to seek assistance.\",\"reasoning\":\"Some veterans and advocates say the threat of NICS reporting discourages veterans from accepting fiduciary help or disclosing mental health problems. Ending that consequence may make some veterans more willing to use VA benefits management services. This is separate from the safety risk, which is credited under violent crime and gun violence.\",\"evidence\":\"The evidence that NICS reporting deters veterans from seeking help comes mostly from surveys and anecdotes rather than rigorous studies, so confidence is low.\",\"quotes\":[\"solely on the basis of a determination by the Secretary to pay benefits to a fiduciary for the use and benefit of the beneficiary\"]},{\"id\":\"civil_liberties\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Requires a judicial finding of dangerousness, rather than a VA administrative decision, before a veteran is reported to NICS.\",\"reasoning\":\"VA fiduciary and incompetence determinations are administrative benefits decisions, not court proceedings, and they do not assess dangerousness. The bill replaces that process with a requirement for a judicial order or finding. This strengthens procedural protections for a defined group of beneficiaries.\",\"evidence\":\"The procedural change is clear from the text. Its practical scope is limited to VA beneficiaries.\",\"quotes\":[\"without the order or finding of a judge, magistrate, or other judicial authority of competent jurisdiction that such beneficiary is a danger to themselves or others\"]},{\"id\":\"gun_rules\",\"direction\":\"worsens\",\"size\":\"moderate\",\"confidence\":\"medium\",\"headline\":\"Weakens a federal mechanism keeping firearms from people found unable to manage their own affairs due to mental incapacity.\",\"reasoning\":\"Most Americans support keeping guns from people with serious mental illness. The bill removes a major federal source of such disqualifying records unless a court separately finds the person dangerous. Courts rarely issue such findings for these veterans, so most existing and future records would leave the system. Because the VA is a large contributor of these records, this is a noticeable step away from that policy.\",\"evidence\":\"The direction follows from the text and the policy definition. The size depends on how many records are removed, which is uncertain but likely large relative to federal mental-health submissions.\",\"quotes\":[\"The Secretary shall not treat a person as having been adjudicated as a mental defective\",\"notify the Attorney General that the basis for the transmittal, on or after November 30, 1993, by the Secretary\"]}],\"constitutional_concerns\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"The bill limits an executive agency's reporting of records and adds procedural protections. It falls within Congress's authority over veterans' benefits and federal records and does not restrict any constitutional right.\",\"quotes\":[]},\"case_for\":\"Being assigned someone to help manage benefit payments is a financial-capacity judgment, not a finding that a person is dangerous, yet it has cost many veterans a constitutional right without a hearing before a judge. The bill keeps reporting available when a court finds a veteran dangerous, so genuine threats can still be addressed. Removing this penalty may also encourage veterans to accept help and seek care without fear of losing their firearms.\",\"case_against\":\"Many veterans assigned fiduciaries have dementia, severe mental illness or other serious impairments, and veterans already die by firearm suicide at high rates. Courts rarely make dangerousness findings in these cases, so the bill would effectively remove most of these records from the background check system, including retroactively. A better fix would be a strong relief-from-disability process rather than a blanket rollback.\",\"uncertainties\":[\"How many existing NICS records would be removed under the retroactive notification is not stated in the bill.\",\"Whether ATF's regulatory definition of 'adjudicated as a mental defective', which includes determinations by other lawful authorities, would still capture these veterans in some cases is unclear.\",\"Evidence on whether NICS reporting deters veterans from seeking mental health care or fiduciary help is limited.\",\"What share of affected veterans would actually buy firearms, and the resulting change in suicides or injuries, is uncertain.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 4846
+      },
+      "cost_usd": 0.1324,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.1324
+}

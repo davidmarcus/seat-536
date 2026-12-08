@@ -1,0 +1,223 @@
+{
+  "legis_num": "H.R. 4312",
+  "title": "SCORE Act",
+  "text_sha256": "6cef4c503e9e0c1a49c4b0d2f3f518a9f3e7ae034659c0bda9bc53c800a56e17",
+  "text_path": "texts/2026-05-18/h-r-4312.txt",
+  "source_url": "https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/rcp_h4312_02_xml.pdf",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "0938c9351dbb8b7e1778ae63e87f7130a0eea582921dcddbdf0e7528ac4c8ebd",
+  "analyzed_at": "2026-12-08T16:13:52+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "The bill sets a national framework for paying college athletes. It guarantees athletes' right to sign name, image and likeness (NIL) deals and hire agents, and caps agent fees. It also lets athletic associations set a cap on school payments to athletes and rules on transfers, eligibility and recruiting, and protects those rules from antitrust suits. It declares athletes are not employees, overrides conflicting state laws, requires high-revenue schools to provide medical care, scholarship protections and degree-completion aid, bars student fees for athletics at schools with large media revenue, and creates a study commission.",
+    "key_provisions": [
+      {
+        "description": "Bars schools, conferences and associations from restricting athletes' NIL deals, except booster pay-for-play, deals over the school pay cap, code-of-conduct violations or conflicts with school contracts.",
+        "quote": "restrict the ability of a student athlete to enter into"
+      },
+      {
+        "description": "Amends the federal sports agent law to cap agent fees on athlete endorsement contracts at 5 percent and to require written disclosures and termination rights.",
+        "quote": "that is greater than 5 percent of the amount of the"
+      },
+      {
+        "description": "Requires schools with at least $25 million in athletics revenue to cover athletic-injury medical care for at least 3 years after an athlete leaves, among other support duties.",
+        "quote": "and a period of at least 3 years following"
+      },
+      {
+        "description": "Lets associations set a cap on what each school may pay its athletes, which must be at least 22 percent of average sports revenue at the top 70 earning members.",
+        "quote": "that such pool limit is at least 22 percent of the"
+      },
+      {
+        "description": "Treats association rules adopted under the bill as lawful under federal and state antitrust law.",
+        "quote": "shall be treated as lawful under the antitrust laws and any"
+      },
+      {
+        "description": "Declares that college athletes cannot be considered employees of schools, conferences or associations under any federal or state law.",
+        "quote": "State law, no individual may be considered an employee"
+      },
+      {
+        "description": "Bars schools averaging $50 million or more in media rights revenue from using student fees to fund athletics, starting in the 2028–2029 academic year.",
+        "quote": "academic year, the institution will not, for the first"
+      },
+      {
+        "description": "Preempts state laws on athlete pay, employment status, eligibility, recruiting, transfers and playing seasons.",
+        "quote": "of a State, may maintain, enforce, prescribe, or continue"
+      }
+    ],
+    "untouched": [
+      "prices",
+      "housing",
+      "fiscal",
+      "addiction",
+      "safety",
+      "environment",
+      "immigration",
+      "security",
+      "growth",
+      "democracy",
+      "foreign",
+      "energy",
+      "efficiency",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "infrastructure",
+      "public_health",
+      "disasters",
+      "children",
+      "small_business",
+      "rural",
+      "science",
+      "civil_liberties",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "integrity",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Requires high-revenue athletic programs to report funding sources and limits paying coaches from non-athletic or taxpayer funds.",
+        "reasoning": "Covered schools must file annual reports to Congress on athletic revenue and spending, including the share drawn from taxpayer funds. Coach salaries may only come from sports revenue or donations, and coach buyouts only from donations designated for that purpose. Schools must also publish how student athletic fees are used. These rules add transparency and limit diversion of tuition or public money, but they cover a narrow slice of public spending.",
+        "evidence": "This rests on the plain operation of the reporting and funding rules. Existing federal athletics financial disclosures are known to be limited in detail, so added reporting should improve visibility, though its effect on actual spending is uncertain.",
+        "quotes": [
+          "sports revenue or a donation or contribution to the",
+          "a donation or contribution from an individual that is",
+          "sional committees a report on athletic and taxpayer-"
+        ]
+      },
+      {
+        "id": "health_costs",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Requires high-revenue schools to pay athletes' injury-related medical costs for at least three years after they leave.",
+        "reasoning": "Covered schools must pay medical care, including out-of-pocket costs, for athletic injuries during enrollment and for at least three years afterward, and must certify insurance coverage. This lowers medical costs for injured athletes. Many large programs already offer some post-eligibility coverage under association rules, so the added benefit falls on a limited group.",
+        "evidence": "This follows directly from the statutory mandate. The size estimate reflects the small number of affected athletes and existing voluntary coverage at many such schools.",
+        "quotes": [
+          "and a period of at least 3 years following"
+        ]
+      },
+      {
+        "id": "jobs",
+        "direction": "worsens",
+        "size": "moderate",
+        "confidence": "medium",
+        "headline": "Bars college athletes from employee status and shields a school pay cap from antitrust suits, limiting their pay and bargaining power.",
+        "reasoning": "The bill overrides federal and state law to declare athletes are not employees. That forecloses minimum wage, labor law and collective bargaining claims now being pursued in courts and agencies. It also gives antitrust immunity to an association-set cap on total school payments to athletes, which removes the main legal check that has raised athlete pay in recent years. NIL rights and the cap's 22 percent floor preserve substantial pay, but compared with a competitive or bargained market, athletes in revenue sports would likely earn less.",
+        "evidence": "Standard labor economics and the recent antitrust litigation over college sports both indicate that collectively set pay caps among competing employers hold compensation below competitive levels. How much pay courts or bargaining would otherwise have produced is uncertain.",
+        "quotes": [
+          "State law, no individual may be considered an employee",
+          "shall be treated as lawful under the antitrust laws and any",
+          "that such pool limit is at least 22 percent of the"
+        ]
+      },
+      {
+        "id": "education",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Protects athletes' scholarships, funds degree completion for former athletes, and bars student athletic fees at the richest sports schools.",
+        "reasoning": "Covered schools cannot cut scholarships for injury or poor performance, must offer up to seven years of degree-completion aid to former scholarship athletes, and must keep at least 16 teams. Payments to athletes can be tied to meeting academic standards. Schools with large media revenue can no longer charge general students fees to fund athletics, which modestly lowers their costs. The benefits are real but reach a limited number of students.",
+        "evidence": "This follows from the plain terms of the mandates. Research suggests scholarship security and completion aid help degree attainment, but the size of the effect for this group is not well measured, and many big programs already charge low athletic fees.",
+        "quotes": [
+          "(D), financial aid in an annual amount that is",
+          "and thereafter maintain, at least 16 varsity sports",
+          "academic year, the institution will not, for the first",
+          "if such student athlete met the academic standards"
+        ]
+      },
+      {
+        "id": "consumers",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Caps agent fees, requires written NIL contracts with key terms, and keeps athletes' deal details private without consent.",
+        "reasoning": "Agents may not charge more than 5 percent on endorsement contracts and must disclose whether they act as fiduciaries. NIL deals over $600 are void unless written with specified terms and an exit right once eligibility ends. Schools and associations may not release deal details without the athlete's written consent. These rules protect young, often inexperienced athletes from exploitative contracts, though the protected group is narrow.",
+        "evidence": "This rests on the direct effect of the contract and disclosure rules. Fee caps and written-contract rules in other agent and consumer settings generally curb overcharging, although strong direct evidence for the NIL market is limited.",
+        "quotes": [
+          "charge a student athlete a fee with respect",
+          "from the inception of such agreement if such agreement",
+          "to a name, image, and likeness agreement without the"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "Regulating interstate college athletics, exempting conduct from antitrust law, preempting state law, and attaching conditions to Higher Education Act participation all fall within Congress's commerce and spending powers. Requiring state attorneys general to exhaust an association's dispute process before suing, and granting immunity to privately set rules, could draw novel challenges, but no clear constitutional defect is apparent.",
+      "quotes": []
+    },
+    "case_for": "College sports now faces a patchwork of state laws, constant litigation and an unregulated NIL market. Supporters say one national standard with antitrust certainty is needed to keep the system stable and to preserve Olympic and women's sports that depend on revenue-sport money. The bill guarantees NIL rights, caps agent fees, and requires large programs to provide medical care, scholarship security and degree-completion aid. It also stops schools from making ordinary students subsidize big-time athletics.",
+    "case_against": "The bill grants an industry earning billions broad antitrust immunity for a cap on athlete pay. It also strips athletes of any path to employee status, overriding the courts, labor regulators and states that have been expanding athletes' rights. Opponents argue this locks in a pay ceiling set by the schools themselves and weakens athletes' bargaining power. Required athlete seats on governing boards are a poor substitute for collective bargaining or market pay.",
+    "uncertainties": [
+      "How much athlete pay would rise without the bill depends on unresolved litigation and labor rulings, which makes the pay effect hard to size.",
+      "It is unclear how many schools already provide the required medical, scholarship and degree-completion benefits, which determines how much the mandates add.",
+      "Revenue sports draw disproportionately Black athletes, and some economists argue pay caps shift money from them to athletes in other sports. The bill's racial impact is indirect and not scored here.",
+      "The breadth of preemption and antitrust immunity will depend on how courts read 'rules established pursuant to section 7' and the employment-status override."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill sets a national framework for paying college athletes. It guarantees athletes' right to sign name, image and likeness (NIL) deals and hire agents, and caps agent fees. It also lets athletic associations set a cap on school payments to athletes and rules on transfers, eligibility and recruiting, and protects those rules from antitrust suits. It declares athletes are not employees, overrides conflicting state laws, requires high-revenue schools to provide medical care, scholarship protections and degree-completion aid, bars student fees for athletics at schools with large media revenue, and creates a study commission.\",\"key_provisions\":[{\"description\":\"Bars schools, conferences and associations from restricting athletes' NIL deals, except booster pay-for-play, deals over the school pay cap, code-of-conduct violations or conflicts with school contracts.\",\"quote\":\"restrict the ability of a student athlete to enter into\"},{\"description\":\"Amends the federal sports agent law to cap agent fees on athlete endorsement contracts at 5 percent and to require written disclosures and termination rights.\",\"quote\":\"that is greater than 5 percent of the amount of the\"},{\"description\":\"Requires schools with at least $25 million in athletics revenue to cover athletic-injury medical care for at least 3 years after an athlete leaves, among other support duties.\",\"quote\":\"and a period of at least 3 years following\"},{\"description\":\"Lets associations set a cap on what each school may pay its athletes, which must be at least 22 percent of average sports revenue at the top 70 earning members.\",\"quote\":\"that such pool limit is at least 22 percent of the\"},{\"description\":\"Treats association rules adopted under the bill as lawful under federal and state antitrust law.\",\"quote\":\"shall be treated as lawful under the antitrust laws and any\"},{\"description\":\"Declares that college athletes cannot be considered employees of schools, conferences or associations under any federal or state law.\",\"quote\":\"State law, no individual may be considered an employee\"},{\"description\":\"Bars schools averaging $50 million or more in media rights revenue from using student fees to fund athletics, starting in the 2028–2029 academic year.\",\"quote\":\"academic year, the institution will not, for the first\"},{\"description\":\"Preempts state laws on athlete pay, employment status, eligibility, recruiting, transfers and playing seasons.\",\"quote\":\"of a State, may maintain, enforce, prescribe, or continue\"}],\"untouched\":[\"prices\",\"housing\",\"fiscal\",\"addiction\",\"safety\",\"environment\",\"immigration\",\"security\",\"growth\",\"democracy\",\"foreign\",\"energy\",\"efficiency\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"infrastructure\",\"public_health\",\"disasters\",\"children\",\"small_business\",\"rural\",\"science\",\"civil_liberties\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"integrity\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Requires high-revenue athletic programs to report funding sources and limits paying coaches from non-athletic or taxpayer funds.\",\"reasoning\":\"Covered schools must file annual reports to Congress on athletic revenue and spending, including the share drawn from taxpayer funds. Coach salaries may only come from sports revenue or donations, and coach buyouts only from donations designated for that purpose. Schools must also publish how student athletic fees are used. These rules add transparency and limit diversion of tuition or public money, but they cover a narrow slice of public spending.\",\"evidence\":\"This rests on the plain operation of the reporting and funding rules. Existing federal athletics financial disclosures are known to be limited in detail, so added reporting should improve visibility, though its effect on actual spending is uncertain.\",\"quotes\":[\"sports revenue or a donation or contribution to the\",\"a donation or contribution from an individual that is\",\"sional committees a report on athletic and taxpayer-\"]},{\"id\":\"health_costs\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Requires high-revenue schools to pay athletes' injury-related medical costs for at least three years after they leave.\",\"reasoning\":\"Covered schools must pay medical care, including out-of-pocket costs, for athletic injuries during enrollment and for at least three years afterward, and must certify insurance coverage. This lowers medical costs for injured athletes. Many large programs already offer some post-eligibility coverage under association rules, so the added benefit falls on a limited group.\",\"evidence\":\"This follows directly from the statutory mandate. The size estimate reflects the small number of affected athletes and existing voluntary coverage at many such schools.\",\"quotes\":[\"and a period of at least 3 years following\"]},{\"id\":\"jobs\",\"direction\":\"worsens\",\"size\":\"moderate\",\"confidence\":\"medium\",\"headline\":\"Bars college athletes from employee status and shields a school pay cap from antitrust suits, limiting their pay and bargaining power.\",\"reasoning\":\"The bill overrides federal and state law to declare athletes are not employees. That forecloses minimum wage, labor law and collective bargaining claims now being pursued in courts and agencies. It also gives antitrust immunity to an association-set cap on total school payments to athletes, which removes the main legal check that has raised athlete pay in recent years. NIL rights and the cap's 22 percent floor preserve substantial pay, but compared with a competitive or bargained market, athletes in revenue sports would likely earn less.\",\"evidence\":\"Standard labor economics and the recent antitrust litigation over college sports both indicate that collectively set pay caps among competing employers hold compensation below competitive levels. How much pay courts or bargaining would otherwise have produced is uncertain.\",\"quotes\":[\"State law, no individual may be considered an employee\",\"shall be treated as lawful under the antitrust laws and any\",\"that such pool limit is at least 22 percent of the\"]},{\"id\":\"education\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Protects athletes' scholarships, funds degree completion for former athletes, and bars student athletic fees at the richest sports schools.\",\"reasoning\":\"Covered schools cannot cut scholarships for injury or poor performance, must offer up to seven years of degree-completion aid to former scholarship athletes, and must keep at least 16 teams. Payments to athletes can be tied to meeting academic standards. Schools with large media revenue can no longer charge general students fees to fund athletics, which modestly lowers their costs. The benefits are real but reach a limited number of students.\",\"evidence\":\"This follows from the plain terms of the mandates. Research suggests scholarship security and completion aid help degree attainment, but the size of the effect for this group is not well measured, and many big programs already charge low athletic fees.\",\"quotes\":[\"(D), financial aid in an annual amount that is\",\"and thereafter maintain, at least 16 varsity sports\",\"academic year, the institution will not, for the first\",\"if such student athlete met the academic standards\"]},{\"id\":\"consumers\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Caps agent fees, requires written NIL contracts with key terms, and keeps athletes' deal details private without consent.\",\"reasoning\":\"Agents may not charge more than 5 percent on endorsement contracts and must disclose whether they act as fiduciaries. NIL deals over $600 are void unless written with specified terms and an exit right once eligibility ends. Schools and associations may not release deal details without the athlete's written consent. These rules protect young, often inexperienced athletes from exploitative contracts, though the protected group is narrow.\",\"evidence\":\"This rests on the direct effect of the contract and disclosure rules. Fee caps and written-contract rules in other agent and consumer settings generally curb overcharging, although strong direct evidence for the NIL market is limited.\",\"quotes\":[\"charge a student athlete a fee with respect\",\"from the inception of such agreement if such agreement\",\"to a name, image, and likeness agreement without the\"]}],\"constitutional_concerns\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"Regulating interstate college athletics, exempting conduct from antitrust law, preempting state law, and attaching conditions to Higher Education Act participation all fall within Congress's commerce and spending powers. Requiring state attorneys general to exhaust an association's dispute process before suing, and granting immunity to privately set rules, could draw novel challenges, but no clear constitutional defect is apparent.\",\"quotes\":[]},\"case_for\":\"College sports now faces a patchwork of state laws, constant litigation and an unregulated NIL market. Supporters say one national standard with antitrust certainty is needed to keep the system stable and to preserve Olympic and women's sports that depend on revenue-sport money. The bill guarantees NIL rights, caps agent fees, and requires large programs to provide medical care, scholarship security and degree-completion aid. It also stops schools from making ordinary students subsidize big-time athletics.\",\"case_against\":\"The bill grants an industry earning billions broad antitrust immunity for a cap on athlete pay. It also strips athletes of any path to employee status, overriding the courts, labor regulators and states that have been expanding athletes' rights. Opponents argue this locks in a pay ceiling set by the schools themselves and weakens athletes' bargaining power. Required athlete seats on governing boards are a poor substitute for collective bargaining or market pay.\",\"uncertainties\":[\"How much athlete pay would rise without the bill depends on unresolved litigation and labor rulings, which makes the pay effect hard to size.\",\"It is unclear how many schools already provide the required medical, scholarship and degree-completion benefits, which determines how much the mandates add.\",\"Revenue sports draw disproportionately Black athletes, and some economists argue pay caps shift money from them to athletes in other sports. The bill's racial impact is indirect and not scored here.\",\"The breadth of preemption and antitrust immunity will depend on how courts read 'rules established pursuant to section 7' and the employment-status override.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 13763
+      },
+      "cost_usd": 0.4394,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.4394
+}

@@ -1,0 +1,365 @@
+{
+  "legis_num": "Senate amendment to H.R. 2347",
+  "title": "Bipartisan American Affordability and Jobs Act of 2026",
+  "text_sha256": "ea0875f029f0e8dc618cf5cc5edf7810fc1e6843f53298c13a701ff56b7d11ce",
+  "text_path": "texts/2026-11-30/senate-amendment-to-h-r-2347.txt",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr2347eas/xml/BILLS-119hr2347eas.xml",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "0938c9351dbb8b7e1778ae63e87f7130a0eea582921dcddbdf0e7528ac4c8ebd",
+  "analyzed_at": "2026-12-08T15:35:49+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "The bill overhauls federal permitting for energy and infrastructure projects. It sets firm deadlines and page-light procedures under the National Environmental Policy Act, narrows Clean Water Act, Endangered Species Act and historic preservation reviews, and sharply limits lawsuits and court remedies against permits. It also expands federal power to plan, site and allocate costs for interstate transmission lines, requires data centers to pay the full cost of the power infrastructure they need, and speeds nuclear, geothermal, hydropower and offshore transmission approvals. Separately, it funds brownfield cleanup and historic preservation, lets permit holders sue for damages over bad-faith federal interference, and makes compensatory damages for sexual abuse tax-free.",
+    "key_provisions": [
+      {
+        "description": "Sets hard deadlines for environmental reviews and lets project sponsors sue agencies that miss them.",
+        "quote": "the lead agency shall publish an environmental impact statement, if applicable, not later than the date that is 2 years after the earlier of"
+      },
+      {
+        "description": "Limits court remedies for NEPA violations to remand, leaving the permit in effect.",
+        "quote": "the only remedy the court may order to redress that violation is to remand, without vacatur or issuance of an injunction"
+      },
+      {
+        "description": "Shortens the window to sue over NEPA-based permit challenges to 150 days.",
+        "quote": "is filed not later than 150 days after the date on which"
+      },
+      {
+        "description": "Narrows state water quality certifications to water quality only.",
+        "quote": "The scope of a certification provided under this section shall be limited to ensuring compliance with water quality requirements."
+      },
+      {
+        "description": "Treats wetland fills under 2 acres as minimal for nationwide permits.",
+        "quote": "shall consider any effects of a discharge of dredged or fill material into less than 2 acres of navigable waters to be a minimal adverse environmental effect."
+      },
+      {
+        "description": "Expands federal backstop siting authority for interstate transmission lines.",
+        "quote": "issue one or more permits to individual or joint applicants for the construction or modification of electric transmission facilities necessary in the national interest if the Commission finds that"
+      },
+      {
+        "description": "Requires regional and interregional transmission planning.",
+        "quote": "require neighboring transmission planning regions to jointly establish a process for planning interregional transmission facilities in accordance with this section"
+      },
+      {
+        "description": "Bars shifting data center power costs onto other customers.",
+        "quote": "No portion of the retail incremental cost may be allocated to, or recovered in the rates of, any customer other than a computational load owner or a computational load operator."
+      },
+      {
+        "description": "Bars agencies from revoking or interfering with fully permitted projects except in listed cases.",
+        "quote": "a Federal department or agency shall not take any new action that would revoke, rescind, withdraw, terminate, suspend, vacate, remand, reopen, materially amend, or materially alter a Federal authorization or permit"
+      },
+      {
+        "description": "Allows large damages, paid from the Judgment Fund, when energy project types face a bad-faith pattern of permit denial or delay.",
+        "quote": "damages in an amount equal to not less than 50 percent and not more than 100 percent of the total reasonably expected cost of construction of the project"
+      },
+      {
+        "description": "Excludes compensatory damages for sexual acts or contact from taxable income.",
+        "quote": "whether or not there are medical records or observable injuries of such act or contact"
+      }
+    ],
+    "untouched": [
+      "health_costs",
+      "prices",
+      "addiction",
+      "safety",
+      "immigration",
+      "security",
+      "democracy",
+      "education",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "consumers",
+      "children",
+      "science",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "integrity",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Creates public permitting trackers, nuclear safety disclosure rules and regular audits that make agency decisions more transparent.",
+        "reasoning": "The bill requires a public online tracker of major environmental reviews and a unified permitting portal with public data on timelines and mitigation. It requires the Energy Department to post changes to nuclear facility safety standards within 72 hours, and it adds Inspector General audits of brownfield grants. Some decisions by the Council chair are shielded from judicial review, which slightly offsets these gains.",
+        "evidence": "GAO and CRS have repeatedly found poor tracking of federal permitting timelines. Public dashboards modestly improve accountability, though their effect on outcomes is not well measured.",
+        "quotes": [
+          "an online database, to be known as the Environmental Review and Permitting Tracker, to track the status of Federal environmental documents and authorizations for each transparency project.",
+          "the Secretary of Energy shall post, on a publicly accessible website of the Department of Energy, an announcement regarding such alteration."
+        ]
+      },
+      {
+        "id": "housing",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Removes some federally assisted projects from NEPA review and boosts brownfield redevelopment, slightly easing housing construction.",
+        "reasoning": "Housing and Urban Development is a key permitting agency under the new deadlines. Grants where the agency lacks predominant control are no longer major federal actions, which could exempt some federally assisted housing from review. Larger brownfield grants can help redevelop sites. The bill does not target housing directly, so the national effect on home prices is likely small.",
+        "evidence": "Housing economics research finds that permitting delays raise development costs. Evidence specific to federal NEPA delays in housing is limited.",
+        "quotes": [
+          "grants (including capitalization grants), cost-share awards, or other forms of financial assistance where a Federal agency does not exercise predominant control and responsibility over the subsequent use of such financial assistance"
+        ]
+      },
+      {
+        "id": "fiscal",
+        "direction": "worsens",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Authorizes new spending, creates open-ended Judgment Fund liability for permit damages, and adds a new tax exclusion.",
+        "reasoning": "The bill authorizes several hundred million dollars a year for brownfields, endangered species work, historic preservation, coastal grants and permitting funds, all subject to future appropriations. Damages for bad-faith permit interference are paid from the permanent Judgment Fund without appropriation, and they could be very large in any single case. The tax exclusion for sexual abuse damages and the geothermal royalty change modestly reduce revenue. None of these is offset.",
+        "evidence": "Authorized amounts are stated in the text. The size of Judgment Fund exposure depends on future litigation and is genuinely uncertain.",
+        "quotes": [
+          "There is authorized to be appropriated to carry out this subsection $200,000,000 for each of fiscal years 2027 through 2031.",
+          "shall be paid from the fund described in section 1304 of title 31, United States Code"
+        ]
+      },
+      {
+        "id": "environment",
+        "direction": "mixed",
+        "size": "large",
+        "confidence": "low",
+        "headline": "Speeds clean-energy transmission that cuts emissions while weakening wetland, species, water and historic site protections and court review.",
+        "reasoning": "Faster transmission siting, interregional planning and reconductoring would help connect large amounts of wind, solar and storage, which modeling studies identify as key to lowering power-sector emissions. The same streamlining also applies to pipelines, oil and gas drilling, and mining, which can increase fossil fuel use. Several changes weaken local environmental safeguards: shorter Endangered Species Act consultations, a 2-acre minimal-effect presumption for wetland fills, narrower state water certifications, cutoffs for new science, and remand-only court remedies. Climate gains and local habitat and water losses are both substantial and point in opposite directions.",
+        "evidence": "Several independent energy modeling studies find transmission expansion is a binding constraint on emissions cuts. Research on how much NEPA and ESA review actually prevents environmental harm is thinner and contested.",
+        "quotes": [
+          "No Federal agency shall be required to consider any scientific or technical research that becomes publicly available after the date of publication of a notice of intent or decision to prepare an environmental document for a proposed agency action.",
+          "the consultation process under subsection (a)(2) shall be completed by not later than the date on which the applicable environmental document"
+        ]
+      },
+      {
+        "id": "jobs",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Restores collective bargaining rights and sets market-based pay for federal power marketing administration workers.",
+        "reasoning": "The bill restores bargaining rights and existing contracts for employees of the federal power marketing administrations. It lets those agencies, along with the Nuclear Regulatory Commission and FERC, pay salaries competitive with the electric industry. These changes affect a narrow federal workforce.",
+        "evidence": "The effect follows directly from the text. Its reach is limited to a few thousand federal workers.",
+        "quotes": [
+          "The provisions of chapter 71 of title 5, United States Code, shall apply to all employees of any Federal power marketing administration in the same manner that those provisions applied on March 26, 2025"
+        ]
+      },
+      {
+        "id": "growth",
+        "direction": "improves",
+        "size": "moderate",
+        "confidence": "medium",
+        "headline": "Shortens permitting timelines and protects issued permits, lowering risk and cost for private infrastructure investment.",
+        "reasoning": "Firm review deadlines, shorter litigation windows and limits on revoking issued permits reduce the time and legal uncertainty that raise financing costs for large projects. This should increase investment in energy, mining and other infrastructure. The size depends on how well agencies meet the deadlines and how courts read the new limits.",
+        "evidence": "Economic analyses and CRS reviews link long permitting and litigation timelines to higher project costs and cancellations. Estimates of the aggregate growth effect vary widely.",
+        "quotes": [
+          "a Federal department or agency shall not take any new action that would revoke, rescind, withdraw, terminate, suspend, vacate, remand, reopen, materially amend, or materially alter a Federal authorization or permit"
+        ]
+      },
+      {
+        "id": "foreign",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Lets uranium enrichment plants begin construction before licensing, helping reduce reliance on foreign nuclear fuel.",
+        "reasoning": "Allowing at-risk construction of enrichment facilities, along with faster hardrock mining approvals, could speed domestic supply of nuclear fuel and critical minerals now sourced partly from rival nations. The effect depends on private investment decisions and is modest in the near term.",
+        "evidence": "Government reviews note heavy U.S. dependence on imported enriched uranium and processed minerals. How much faster permitting would change supply is uncertain.",
+        "quotes": [
+          "Construction of a uranium enrichment facility prior to the issuance of a license under sections 53 and 63 for that facility shall be permitted"
+        ]
+      },
+      {
+        "id": "energy",
+        "direction": "improves",
+        "size": "large",
+        "confidence": "medium",
+        "headline": "Expands transmission planning and siting, speeds energy permits, and makes data centers pay their own grid costs, improving reliability and affordability.",
+        "reasoning": "Mandatory regional and interregional planning, stronger federal backstop siting, cost allocation tied to benefits, and required use of grid-enhancing technologies address the main bottlenecks in the U.S. grid. Faster interconnection and access for distributed resources add supply. Faster nuclear, geothermal and hydropower licensing does the same. Requiring data centers to bear their full incremental costs shields household ratepayers from demand-driven rate increases.",
+        "evidence": "Department of Energy grid studies and independent research find that interregional transmission and grid-enhancing technologies lower system costs and improve reliability. Evidence on the data center cost-shift risk is emerging but consistent.",
+        "quotes": [
+          "use grid-enhancing advanced transmission technologies, including transmission conductors in the best-available class of transmission conductors, whenever the benefits of doing so would exceed the costs.",
+          "No portion of the retail incremental cost may be allocated to, or recovered in the rates of, any customer other than a computational load owner or a computational load operator."
+        ]
+      },
+      {
+        "id": "efficiency",
+        "direction": "improves",
+        "size": "moderate",
+        "confidence": "medium",
+        "headline": "Consolidates multi-agency reviews into single documents with deadlines and shared digital systems, cutting duplication across permitting agencies.",
+        "reasoning": "The bill designates one lead agency, requires a single environmental document and concurrent reviews, and lets agencies adopt state reviews and each other's categorical exclusions. It also builds shared data standards and a unified permitting portal. Some enforcement tools, such as travel bans on agency heads, are unusual and untested.",
+        "evidence": "GAO and CEQ reports document duplication and inconsistent data across permitting agencies. Earlier coordination reforms showed modest timeline gains.",
+        "quotes": [
+          "evaluate the proposed agency action in a single environmental document",
+          "to reduce the need for redundant environmental reviews by creating a shared vocabulary and software systems"
+        ]
+      },
+      {
+        "id": "ai",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Gives Congress oversight access to the data and settings behind AI tools agencies use in permitting reviews.",
+        "reasoning": "The bill encourages AI-assisted comment analysis and project screening in permitting. It also requires that screening criteria be public and that Congress can review agency-specific AI fine-tuning and prompts. This adds some accountability for government AI use in a narrow area.",
+        "evidence": "This is a direct reading of the text. There is no empirical evidence yet on outcomes.",
+        "quotes": [
+          "Congress shall have access to the data, fine-tuning procedures, and prompt configurations specifically created or adapted for artificial intelligence systems used to support environmental review or authorization activities"
+        ]
+      },
+      {
+        "id": "infrastructure",
+        "direction": "improves",
+        "size": "moderate",
+        "confidence": "medium",
+        "headline": "Exempts repair of lifeline infrastructure, wireline broadband and smaller water projects from NEPA review, speeding upgrades.",
+        "reasoning": "Repairing or replacing roads, bridges, water and communications lifelines without major capacity increases is no longer a major federal action. The same applies to federally funded wireline broadband on previously analyzed rights-of-way and Army Corps water infrastructure projects under $50 million. This removes review steps for a large volume of routine work.",
+        "evidence": "Transportation and broadband agencies report that reviews for low-impact projects add months. The benefits of exempting routine work are fairly well supported.",
+        "quotes": [
+          "any proposed agency action associated with a project to repair, reconstruct, restore, retrofit, or replace lifeline infrastructure"
+        ]
+      },
+      {
+        "id": "public_health",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Authorizes grants to protect schools and community buildings from wildfire smoke.",
+        "reasoning": "The smoke-ready communities grants fund filtration and abatement of wildfire smoke in schools and other public buildings, which is a known health hazard. The program is subject to appropriations and limited in scale.",
+        "evidence": "Epidemiological research consistently links wildfire smoke to respiratory and cardiovascular harm. Indoor filtration reduces exposure.",
+        "quotes": [
+          "for the assessment, prevention, control, or abatement of wildfire smoke hazards in community buildings"
+        ]
+      },
+      {
+        "id": "disasters",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Eases air-quality penalties for prescribed burns and speeds wildfire fuel-reduction projects, supporting wildfire prevention.",
+        "reasoning": "Treating prescribed fire as an exceptional event removes a regulatory disincentive for states to conduct controlled burns. Hazardous fuel reduction projects also get faster litigation timelines. Both support wildfire risk reduction, though actual burn activity depends on funding and weather.",
+        "evidence": "Forestry research broadly supports prescribed fire and fuel treatments for reducing wildfire severity. Air-quality rules are cited as a barrier.",
+        "quotes": [
+          "the principle that prescribed fire can play an important role in reducing the magnitude and frequency of wildfires",
+          "hazardous fuel reduction and forest restoration for the protection of infrastructure or communities from wildfire"
+        ]
+      },
+      {
+        "id": "small_business",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Exempts SBA loan guarantees from NEPA and funds streamlined local permitting for rooftop solar and storage installers.",
+        "reasoning": "Removing SBA business loan guarantees from NEPA review cuts paperwork for small borrowers. The voluntary streamlined permitting program helps small solar, battery and charger installers who face varied local permit rules.",
+        "evidence": "Studies of solar soft costs find local permitting adds meaningful cost and delay. The program here is voluntary and modestly funded.",
+        "quotes": [
+          "business loan guarantees provided by the Small Business Administration pursuant to subsection (a) or (b) of section 7 of the Small Business Act",
+          "a voluntary streamlined permitting and inspection process for authorities having jurisdiction to use for the permitting of qualifying distributed energy systems"
+        ]
+      },
+      {
+        "id": "rural",
+        "direction": "mixed",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Brings energy development and Tribal leasing flexibility to rural areas but widens federal eminent domain for transmission lines.",
+        "reasoning": "Faster drilling, geothermal, mining and transmission approvals and greater Tribal control over leases and rights-of-way can raise rural incomes and royalties. At the same time, broader federal backstop siting moves condemnation cases into federal court and extends it to state land, which affects farmers and ranchers along new routes. The bill requires the Commission to consider their input, but the benefits and burdens fall on different rural landowners.",
+        "evidence": "Research finds energy development raises rural local revenues and incomes. Landowner opposition to transmission routes is well documented, but net effects are uncertain.",
+        "quotes": [
+          "shall be in accordance with rule 71.1 of the Federal Rules of Civil Procedure",
+          "In authorizing the construction or modification of an electric transmission facility under subsection (b), the Commission shall take into account landowner input."
+        ]
+      },
+      {
+        "id": "civil_liberties",
+        "direction": "worsens",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Restricts who can sue over permits, shortens filing deadlines and bars some court review, narrowing legal recourse for affected people.",
+        "reasoning": "Challengers must have filed detailed comments, must sue within 150 days, and generally cannot win vacatur or injunctions. Some decisions by the Council chair and some challenges on Tribal trust lands cannot be reviewed at all. These limits reduce affected communities' access to courts. Permit holders gain new protections against arbitrary revocation, but on net legal process for the public narrows.",
+        "evidence": "This follows from the text. Legal scholarship disagrees on whether such limits mainly curb abusive litigation or legitimate challenges.",
+        "quotes": [
+          "is filed by a party that submitted a substantive comment during a public comment period associated with that authorization",
+          "there shall be no administrative or judicial review of such final agency action based on a claim of failure to comply with the requirements of this Act"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "possible",
+      "rights_involved": [
+        "Separation of powers (Article III judicial power)",
+        "Separation of powers (executive authority, Take Care Clause)",
+        "Due process"
+      ],
+      "reasoning": "The bill bars judicial review of some executive determinations and says those determinations satisfy other legal requirements. It also requires that later motions return to the same judge and restricts the official travel of agency heads as a penalty for missed deadlines. Each could be challenged as intruding on judicial or executive functions. Congress has broad power over remedies and jurisdiction, so most provisions are likely to survive, but reasonable arguments exist.",
+      "quotes": [
+        "shall, for purposes of judicial review of the ultimate agency action and all other Federal law, constitute full compliance with",
+        "the head of the relevant key permitting agency shall not travel more than 25 miles from their official duty station",
+        "the same judge that heard the original matter, assuming that judge continues to sit in the same district"
+      ]
+    },
+    "case_for": "Building the transmission lines, clean power, nuclear plants and infrastructure the country needs is blocked less by money than by reviews and lawsuits that can take a decade. This bill sets firm deadlines, consolidates duplicate reviews and modernizes grid planning so projects of every energy type can be built and power stays reliable and affordable. It also protects households from paying for data center growth and funds brownfield cleanup.",
+    "case_against": "The bill trades away long-standing environmental and community protections for speed. It narrows wetland, endangered species, water quality and historic site reviews and largely ends courts' ability to stop unlawful projects. It accelerates fossil fuel and mining development along with clean energy, and it exposes taxpayers to open-ended damage awards from the Judgment Fund. Ordinary citizens and Tribes would find it harder to challenge projects that harm them.",
+    "uncertainties": [
+      "Whether agencies have the staff and funding to meet the new deadlines, or will deny permits to avoid missing them.",
+      "How courts will interpret the remand-only remedy limits and the no-review provisions.",
+      "The mix of fossil versus clean energy projects that would benefit most, which determines the net climate effect.",
+      "How large Judgment Fund payouts for bad-faith permit interference could become.",
+      "How FERC will implement data center cost allocation and whether it fully shields other ratepayers."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill overhauls federal permitting for energy and infrastructure projects. It sets firm deadlines and page-light procedures under the National Environmental Policy Act, narrows Clean Water Act, Endangered Species Act and historic preservation reviews, and sharply limits lawsuits and court remedies against permits. It also expands federal power to plan, site and allocate costs for interstate transmission lines, requires data centers to pay the full cost of the power infrastructure they need, and speeds nuclear, geothermal, hydropower and offshore transmission approvals. Separately, it funds brownfield cleanup and historic preservation, lets permit holders sue for damages over bad-faith federal interference, and makes compensatory damages for sexual abuse tax-free.\",\"key_provisions\":[{\"description\":\"Sets hard deadlines for environmental reviews and lets project sponsors sue agencies that miss them.\",\"quote\":\"the lead agency shall publish an environmental impact statement, if applicable, not later than the date that is 2 years after the earlier of\"},{\"description\":\"Limits court remedies for NEPA violations to remand, leaving the permit in effect.\",\"quote\":\"the only remedy the court may order to redress that violation is to remand, without vacatur or issuance of an injunction\"},{\"description\":\"Shortens the window to sue over NEPA-based permit challenges to 150 days.\",\"quote\":\"is filed not later than 150 days after the date on which\"},{\"description\":\"Narrows state water quality certifications to water quality only.\",\"quote\":\"The scope of a certification provided under this section shall be limited to ensuring compliance with water quality requirements.\"},{\"description\":\"Treats wetland fills under 2 acres as minimal for nationwide permits.\",\"quote\":\"shall consider any effects of a discharge of dredged or fill material into less than 2 acres of navigable waters to be a minimal adverse environmental effect.\"},{\"description\":\"Expands federal backstop siting authority for interstate transmission lines.\",\"quote\":\"issue one or more permits to individual or joint applicants for the construction or modification of electric transmission facilities necessary in the national interest if the Commission finds that\"},{\"description\":\"Requires regional and interregional transmission planning.\",\"quote\":\"require neighboring transmission planning regions to jointly establish a process for planning interregional transmission facilities in accordance with this section\"},{\"description\":\"Bars shifting data center power costs onto other customers.\",\"quote\":\"No portion of the retail incremental cost may be allocated to, or recovered in the rates of, any customer other than a computational load owner or a computational load operator.\"},{\"description\":\"Bars agencies from revoking or interfering with fully permitted projects except in listed cases.\",\"quote\":\"a Federal department or agency shall not take any new action that would revoke, rescind, withdraw, terminate, suspend, vacate, remand, reopen, materially amend, or materially alter a Federal authorization or permit\"},{\"description\":\"Allows large damages, paid from the Judgment Fund, when energy project types face a bad-faith pattern of permit denial or delay.\",\"quote\":\"damages in an amount equal to not less than 50 percent and not more than 100 percent of the total reasonably expected cost of construction of the project\"},{\"description\":\"Excludes compensatory damages for sexual acts or contact from taxable income.\",\"quote\":\"whether or not there are medical records or observable injuries of such act or contact\"}],\"untouched\":[\"health_costs\",\"prices\",\"addiction\",\"safety\",\"immigration\",\"security\",\"democracy\",\"education\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"consumers\",\"children\",\"science\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"integrity\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Creates public permitting trackers, nuclear safety disclosure rules and regular audits that make agency decisions more transparent.\",\"reasoning\":\"The bill requires a public online tracker of major environmental reviews and a unified permitting portal with public data on timelines and mitigation. It requires the Energy Department to post changes to nuclear facility safety standards within 72 hours, and it adds Inspector General audits of brownfield grants. Some decisions by the Council chair are shielded from judicial review, which slightly offsets these gains.\",\"evidence\":\"GAO and CRS have repeatedly found poor tracking of federal permitting timelines. Public dashboards modestly improve accountability, though their effect on outcomes is not well measured.\",\"quotes\":[\"an online database, to be known as the Environmental Review and Permitting Tracker, to track the status of Federal environmental documents and authorizations for each transparency project.\",\"the Secretary of Energy shall post, on a publicly accessible website of the Department of Energy, an announcement regarding such alteration.\"]},{\"id\":\"housing\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Removes some federally assisted projects from NEPA review and boosts brownfield redevelopment, slightly easing housing construction.\",\"reasoning\":\"Housing and Urban Development is a key permitting agency under the new deadlines. Grants where the agency lacks predominant control are no longer major federal actions, which could exempt some federally assisted housing from review. Larger brownfield grants can help redevelop sites. The bill does not target housing directly, so the national effect on home prices is likely small.\",\"evidence\":\"Housing economics research finds that permitting delays raise development costs. Evidence specific to federal NEPA delays in housing is limited.\",\"quotes\":[\"grants (including capitalization grants), cost-share awards, or other forms of financial assistance where a Federal agency does not exercise predominant control and responsibility over the subsequent use of such financial assistance\"]},{\"id\":\"fiscal\",\"direction\":\"worsens\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Authorizes new spending, creates open-ended Judgment Fund liability for permit damages, and adds a new tax exclusion.\",\"reasoning\":\"The bill authorizes several hundred million dollars a year for brownfields, endangered species work, historic preservation, coastal grants and permitting funds, all subject to future appropriations. Damages for bad-faith permit interference are paid from the permanent Judgment Fund without appropriation, and they could be very large in any single case. The tax exclusion for sexual abuse damages and the geothermal royalty change modestly reduce revenue. None of these is offset.\",\"evidence\":\"Authorized amounts are stated in the text. The size of Judgment Fund exposure depends on future litigation and is genuinely uncertain.\",\"quotes\":[\"There is authorized to be appropriated to carry out this subsection $200,000,000 for each of fiscal years 2027 through 2031.\",\"shall be paid from the fund described in section 1304 of title 31, United States Code\"]},{\"id\":\"environment\",\"direction\":\"mixed\",\"size\":\"large\",\"confidence\":\"low\",\"headline\":\"Speeds clean-energy transmission that cuts emissions while weakening wetland, species, water and historic site protections and court review.\",\"reasoning\":\"Faster transmission siting, interregional planning and reconductoring would help connect large amounts of wind, solar and storage, which modeling studies identify as key to lowering power-sector emissions. The same streamlining also applies to pipelines, oil and gas drilling, and mining, which can increase fossil fuel use. Several changes weaken local environmental safeguards: shorter Endangered Species Act consultations, a 2-acre minimal-effect presumption for wetland fills, narrower state water certifications, cutoffs for new science, and remand-only court remedies. Climate gains and local habitat and water losses are both substantial and point in opposite directions.\",\"evidence\":\"Several independent energy modeling studies find transmission expansion is a binding constraint on emissions cuts. Research on how much NEPA and ESA review actually prevents environmental harm is thinner and contested.\",\"quotes\":[\"No Federal agency shall be required to consider any scientific or technical research that becomes publicly available after the date of publication of a notice of intent or decision to prepare an environmental document for a proposed agency action.\",\"the consultation process under subsection (a)(2) shall be completed by not later than the date on which the applicable environmental document\"]},{\"id\":\"jobs\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Restores collective bargaining rights and sets market-based pay for federal power marketing administration workers.\",\"reasoning\":\"The bill restores bargaining rights and existing contracts for employees of the federal power marketing administrations. It lets those agencies, along with the Nuclear Regulatory Commission and FERC, pay salaries competitive with the electric industry. These changes affect a narrow federal workforce.\",\"evidence\":\"The effect follows directly from the text. Its reach is limited to a few thousand federal workers.\",\"quotes\":[\"The provisions of chapter 71 of title 5, United States Code, shall apply to all employees of any Federal power marketing administration in the same manner that those provisions applied on March 26, 2025\"]},{\"id\":\"growth\",\"direction\":\"improves\",\"size\":\"moderate\",\"confidence\":\"medium\",\"headline\":\"Shortens permitting timelines and protects issued permits, lowering risk and cost for private infrastructure investment.\",\"reasoning\":\"Firm review deadlines, shorter litigation windows and limits on revoking issued permits reduce the time and legal uncertainty that raise financing costs for large projects. This should increase investment in energy, mining and other infrastructure. The size depends on how well agencies meet the deadlines and how courts read the new limits.\",\"evidence\":\"Economic analyses and CRS reviews link long permitting and litigation timelines to higher project costs and cancellations. Estimates of the aggregate growth effect vary widely.\",\"quotes\":[\"a Federal department or agency shall not take any new action that would revoke, rescind, withdraw, terminate, suspend, vacate, remand, reopen, materially amend, or materially alter a Federal authorization or permit\"]},{\"id\":\"foreign\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Lets uranium enrichment plants begin construction before licensing, helping reduce reliance on foreign nuclear fuel.\",\"reasoning\":\"Allowing at-risk construction of enrichment facilities, along with faster hardrock mining approvals, could speed domestic supply of nuclear fuel and critical minerals now sourced partly from rival nations. The effect depends on private investment decisions and is modest in the near term.\",\"evidence\":\"Government reviews note heavy U.S. dependence on imported enriched uranium and processed minerals. How much faster permitting would change supply is uncertain.\",\"quotes\":[\"Construction of a uranium enrichment facility prior to the issuance of a license under sections 53 and 63 for that facility shall be permitted\"]},{\"id\":\"energy\",\"direction\":\"improves\",\"size\":\"large\",\"confidence\":\"medium\",\"headline\":\"Expands transmission planning and siting, speeds energy permits, and makes data centers pay their own grid costs, improving reliability and affordability.\",\"reasoning\":\"Mandatory regional and interregional planning, stronger federal backstop siting, cost allocation tied to benefits, and required use of grid-enhancing technologies address the main bottlenecks in the U.S. grid. Faster interconnection and access for distributed resources add supply. Faster nuclear, geothermal and hydropower licensing does the same. Requiring data centers to bear their full incremental costs shields household ratepayers from demand-driven rate increases.\",\"evidence\":\"Department of Energy grid studies and independent research find that interregional transmission and grid-enhancing technologies lower system costs and improve reliability. Evidence on the data center cost-shift risk is emerging but consistent.\",\"quotes\":[\"use grid-enhancing advanced transmission technologies, including transmission conductors in the best-available class of transmission conductors, whenever the benefits of doing so would exceed the costs.\",\"No portion of the retail incremental cost may be allocated to, or recovered in the rates of, any customer other than a computational load owner or a computational load operator.\"]},{\"id\":\"efficiency\",\"direction\":\"improves\",\"size\":\"moderate\",\"confidence\":\"medium\",\"headline\":\"Consolidates multi-agency reviews into single documents with deadlines and shared digital systems, cutting duplication across permitting agencies.\",\"reasoning\":\"The bill designates one lead agency, requires a single environmental document and concurrent reviews, and lets agencies adopt state reviews and each other's categorical exclusions. It also builds shared data standards and a unified permitting portal. Some enforcement tools, such as travel bans on agency heads, are unusual and untested.\",\"evidence\":\"GAO and CEQ reports document duplication and inconsistent data across permitting agencies. Earlier coordination reforms showed modest timeline gains.\",\"quotes\":[\"evaluate the proposed agency action in a single environmental document\",\"to reduce the need for redundant environmental reviews by creating a shared vocabulary and software systems\"]},{\"id\":\"ai\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Gives Congress oversight access to the data and settings behind AI tools agencies use in permitting reviews.\",\"reasoning\":\"The bill encourages AI-assisted comment analysis and project screening in permitting. It also requires that screening criteria be public and that Congress can review agency-specific AI fine-tuning and prompts. This adds some accountability for government AI use in a narrow area.\",\"evidence\":\"This is a direct reading of the text. There is no empirical evidence yet on outcomes.\",\"quotes\":[\"Congress shall have access to the data, fine-tuning procedures, and prompt configurations specifically created or adapted for artificial intelligence systems used to support environmental review or authorization activities\"]},{\"id\":\"infrastructure\",\"direction\":\"improves\",\"size\":\"moderate\",\"confidence\":\"medium\",\"headline\":\"Exempts repair of lifeline infrastructure, wireline broadband and smaller water projects from NEPA review, speeding upgrades.\",\"reasoning\":\"Repairing or replacing roads, bridges, water and communications lifelines without major capacity increases is no longer a major federal action. The same applies to federally funded wireline broadband on previously analyzed rights-of-way and Army Corps water infrastructure projects under $50 million. This removes review steps for a large volume of routine work.\",\"evidence\":\"Transportation and broadband agencies report that reviews for low-impact projects add months. The benefits of exempting routine work are fairly well supported.\",\"quotes\":[\"any proposed agency action associated with a project to repair, reconstruct, restore, retrofit, or replace lifeline infrastructure\"]},{\"id\":\"public_health\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Authorizes grants to protect schools and community buildings from wildfire smoke.\",\"reasoning\":\"The smoke-ready communities grants fund filtration and abatement of wildfire smoke in schools and other public buildings, which is a known health hazard. The program is subject to appropriations and limited in scale.\",\"evidence\":\"Epidemiological research consistently links wildfire smoke to respiratory and cardiovascular harm. Indoor filtration reduces exposure.\",\"quotes\":[\"for the assessment, prevention, control, or abatement of wildfire smoke hazards in community buildings\"]},{\"id\":\"disasters\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Eases air-quality penalties for prescribed burns and speeds wildfire fuel-reduction projects, supporting wildfire prevention.\",\"reasoning\":\"Treating prescribed fire as an exceptional event removes a regulatory disincentive for states to conduct controlled burns. Hazardous fuel reduction projects also get faster litigation timelines. Both support wildfire risk reduction, though actual burn activity depends on funding and weather.\",\"evidence\":\"Forestry research broadly supports prescribed fire and fuel treatments for reducing wildfire severity. Air-quality rules are cited as a barrier.\",\"quotes\":[\"the principle that prescribed fire can play an important role in reducing the magnitude and frequency of wildfires\",\"hazardous fuel reduction and forest restoration for the protection of infrastructure or communities from wildfire\"]},{\"id\":\"small_business\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Exempts SBA loan guarantees from NEPA and funds streamlined local permitting for rooftop solar and storage installers.\",\"reasoning\":\"Removing SBA business loan guarantees from NEPA review cuts paperwork for small borrowers. The voluntary streamlined permitting program helps small solar, battery and charger installers who face varied local permit rules.\",\"evidence\":\"Studies of solar soft costs find local permitting adds meaningful cost and delay. The program here is voluntary and modestly funded.\",\"quotes\":[\"business loan guarantees provided by the Small Business Administration pursuant to subsection (a) or (b) of section 7 of the Small Business Act\",\"a voluntary streamlined permitting and inspection process for authorities having jurisdiction to use for the permitting of qualifying distributed energy systems\"]},{\"id\":\"rural\",\"direction\":\"mixed\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Brings energy development and Tribal leasing flexibility to rural areas but widens federal eminent domain for transmission lines.\",\"reasoning\":\"Faster drilling, geothermal, mining and transmission approvals and greater Tribal control over leases and rights-of-way can raise rural incomes and royalties. At the same time, broader federal backstop siting moves condemnation cases into federal court and extends it to state land, which affects farmers and ranchers along new routes. The bill requires the Commission to consider their input, but the benefits and burdens fall on different rural landowners.\",\"evidence\":\"Research finds energy development raises rural local revenues and incomes. Landowner opposition to transmission routes is well documented, but net effects are uncertain.\",\"quotes\":[\"shall be in accordance with rule 71.1 of the Federal Rules of Civil Procedure\",\"In authorizing the construction or modification of an electric transmission facility under subsection (b), the Commission shall take into account landowner input.\"]},{\"id\":\"civil_liberties\",\"direction\":\"worsens\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Restricts who can sue over permits, shortens filing deadlines and bars some court review, narrowing legal recourse for affected people.\",\"reasoning\":\"Challengers must have filed detailed comments, must sue within 150 days, and generally cannot win vacatur or injunctions. Some decisions by the Council chair and some challenges on Tribal trust lands cannot be reviewed at all. These limits reduce affected communities' access to courts. Permit holders gain new protections against arbitrary revocation, but on net legal process for the public narrows.\",\"evidence\":\"This follows from the text. Legal scholarship disagrees on whether such limits mainly curb abusive litigation or legitimate challenges.\",\"quotes\":[\"is filed by a party that submitted a substantive comment during a public comment period associated with that authorization\",\"there shall be no administrative or judicial review of such final agency action based on a claim of failure to comply with the requirements of this Act\"]}],\"constitutional_concerns\":{\"concern\":\"possible\",\"rights_involved\":[\"Separation of powers (Article III judicial power)\",\"Separation of powers (executive authority, Take Care Clause)\",\"Due process\"],\"reasoning\":\"The bill bars judicial review of some executive determinations and says those determinations satisfy other legal requirements. It also requires that later motions return to the same judge and restricts the official travel of agency heads as a penalty for missed deadlines. Each could be challenged as intruding on judicial or executive functions. Congress has broad power over remedies and jurisdiction, so most provisions are likely to survive, but reasonable arguments exist.\",\"quotes\":[\"shall, for purposes of judicial review of the ultimate agency action and all other Federal law, constitute full compliance with\",\"the head of the relevant key permitting agency shall not travel more than 25 miles from their official duty station\",\"the same judge that heard the original matter, assuming that judge continues to sit in the same district\"]},\"case_for\":\"Building the transmission lines, clean power, nuclear plants and infrastructure the country needs is blocked less by money than by reviews and lawsuits that can take a decade. This bill sets firm deadlines, consolidates duplicate reviews and modernizes grid planning so projects of every energy type can be built and power stays reliable and affordable. It also protects households from paying for data center growth and funds brownfield cleanup.\",\"case_against\":\"The bill trades away long-standing environmental and community protections for speed. It narrows wetland, endangered species, water quality and historic site reviews and largely ends courts' ability to stop unlawful projects. It accelerates fossil fuel and mining development along with clean energy, and it exposes taxpayers to open-ended damage awards from the Judgment Fund. Ordinary citizens and Tribes would find it harder to challenge projects that harm them.\",\"uncertainties\":[\"Whether agencies have the staff and funding to meet the new deadlines, or will deny permits to avoid missing them.\",\"How courts will interpret the remand-only remedy limits and the no-review provisions.\",\"The mix of fossil versus clean energy projects that would benefit most, which determines the net climate effect.\",\"How large Judgment Fund payouts for bad-faith permit interference could become.\",\"How FERC will implement data center cost allocation and whether it fully shields other ratepayers.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 15133
+      },
+      "cost_usd": 1.0985,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 1.0985
+}

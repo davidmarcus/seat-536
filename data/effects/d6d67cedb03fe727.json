@@ -1,0 +1,169 @@
+{
+  "legis_num": "H.R. 3495",
+  "title": "Direct Seller and Real Estate Agent Harmonization Act",
+  "text_sha256": "d6d67cedb03fe727c4e456de3d04b0da0f4d1662860a197680540fd79e52d15b",
+  "text_path": "texts/2026-11-30/h-r-3495.txt",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr3495rh/xml/BILLS-119hr3495rh.xml",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "0938c9351dbb8b7e1778ae63e87f7130a0eea582921dcddbdf0e7528ac4c8ebd",
+  "analyzed_at": "2026-12-08T15:37:05+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "The bill amends the Fair Labor Standards Act so that direct sellers and qualified real estate agents, as defined in the federal tax code, are not counted as \"employees.\" As a result, federal minimum wage, overtime and related wage protections would not apply to these workers, matching how the tax code already treats them as non-employees when they meet its conditions. Most such workers are already generally treated as independent contractors, so the bill mainly removes the chance that a court finds them to be employees under the labor law's case-by-case test.",
+    "key_provisions": [
+      {
+        "description": "Excludes direct sellers and qualified real estate agents from the Fair Labor Standards Act definition of employee, removing minimum wage and overtime coverage.",
+        "quote": "The term employee does not include any direct seller or qualified real estate agent"
+      },
+      {
+        "description": "Ties the labor-law exclusion to the existing tax-code definitions, which generally require pay based on sales and a written contract stating the worker is not an employee.",
+        "quote": "as such terms are defined in section 3508(b) of the Internal Revenue Code of 1986"
+      }
+    ],
+    "untouched": [
+      "integrity",
+      "health_costs",
+      "prices",
+      "housing",
+      "fiscal",
+      "addiction",
+      "safety",
+      "environment",
+      "immigration",
+      "security",
+      "growth",
+      "democracy",
+      "education",
+      "foreign",
+      "energy",
+      "efficiency",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "infrastructure",
+      "public_health",
+      "consumers",
+      "disasters",
+      "children",
+      "rural",
+      "science",
+      "civil_liberties",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "jobs",
+        "direction": "worsens",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Removes the possibility of federal minimum wage and overtime protection for direct sellers and real estate agents.",
+        "reasoning": "Under current law, whether these workers are employees under the labor law depends on a case-by-case economic-reality test, so some could win minimum wage or overtime claims. The bill rules this out for anyone meeting the tax-code definitions. Because courts and agencies already usually treat these workers as independent contractors, the practical loss of protection is limited, though it falls on a large group that includes many low-earning part-time direct sellers.",
+        "evidence": "Federal consumer-protection research on multilevel marketing has found that most participants earn little or nothing, which suggests wage-floor coverage could matter to some, but FLSA suits in this area have rarely succeeded. Evidence on how much the bill would change actual pay is thin.",
+        "quotes": [
+          "The term employee does not include any direct seller or qualified real estate agent"
+        ]
+      },
+      {
+        "id": "small_business",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Gives real estate brokerages and direct-sales businesses legal certainty that their sales agents are not employees under federal wage law.",
+        "reasoning": "Brokerages, many of which are small firms, and the many independent agents and sellers who run their own small operations would face less risk of misclassification lawsuits and back-wage liability. Aligning the labor-law definition with the existing tax-code rule reduces compliance uncertainty. Since most such arrangements are already treated as contractor relationships, the change mainly reduces legal risk rather than altering how the businesses operate.",
+        "evidence": "This rests on the general logic that clearer classification rules lower litigation and compliance costs. There is little direct empirical study of this specific change, so the size is judged as modest.",
+        "quotes": [
+          "To amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "Congress has broad Commerce Clause power to define the scope of federal wage and hour law, including excluding categories of workers. The bill raises no apparent constitutional issue.",
+      "quotes": []
+    },
+    "case_for": "Real estate agents and direct sellers typically set their own hours, work on commission and run their own businesses, and the tax code already treats them as non-employees. Applying the same definition under federal wage law removes conflicting standards and protects brokerages and sales companies from costly litigation over a model that workers chose. Consistent rules make it easier for people to pursue flexible, entrepreneurial work.",
+    "case_against": "The bill writes a blanket exclusion into federal wage law, replacing the facts-based test that asks whether a worker is truly independent. Some direct-sales and real estate arrangements involve substantial company control, and many direct sellers earn very little, so removing even the possibility of minimum wage and overtime claims shifts risk onto workers. The tax-code test relies partly on a written contract the company drafts, which a firm can require as a condition of the work.",
+    "uncertainties": [
+      "How many direct sellers or real estate agents would currently qualify as employees under the economic-reality test, and therefore lose potential protections, is unclear.",
+      "Whether companies would change contracts or pay structures to fit the tax-code definitions, expanding the exclusion's reach, is uncertain.",
+      "Effects on state wage laws are not addressed; states with broader employee definitions could still provide protections."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill amends the Fair Labor Standards Act so that direct sellers and qualified real estate agents, as the tax code already defines them, are no longer counted as \\\"employees\\\" under federal wage-and-hour law. As a result, these workers would not be covered by federal minimum wage and overtime requirements, whatever the practical facts of their work. The bill lines up federal labor law with the existing federal tax treatment of these workers.\",\"key_provisions\":[{\"description\":\"Adds a new paragraph to the Fair Labor Standards Act's definition of employee that excludes direct sellers and qualified real estate agents.\",\"quote\":\"The term employee does not include any direct seller or qualified real estate agent\"},{\"description\":\"Defines who is covered by cross-referencing the Internal Revenue Code. That section already treats these workers as non-employees for tax purposes when they are paid by sales or output and have a written contract saying so.\",\"quote\":\"as such terms are defined in section 3508(b) of the Internal Revenue Code of 1986\"},{\"description\":\"States the bill's purpose as clarifying employee status for these two groups of workers.\",\"quote\":\"to clarify the definition of employee as it relates to direct sellers and real estate agents\"}],\"untouched\":[\"integrity\",\"health_costs\",\"prices\",\"housing\",\"fiscal\",\"addiction\",\"safety\",\"environment\",\"immigration\",\"security\",\"growth\",\"democracy\",\"education\",\"foreign\",\"energy\",\"efficiency\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"infrastructure\",\"public_health\",\"consumers\",\"disasters\",\"children\",\"small_business\",\"rural\",\"science\",\"civil_liberties\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"jobs\",\"direction\":\"worsens\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Removes federal minimum wage and overtime protection from direct sellers and real estate agents, closing off misclassification claims.\",\"reasoning\":\"Today, whether a direct seller or agent is an employee under federal wage law depends on the economic realities of the work, so some can win minimum wage or overtime claims. The bill categorically excludes anyone who meets the tax-code definition, and companies can meet it by paying on commission and using a written contract. Most real estate agents and direct sellers are already treated as independent contractors in practice, and successful federal wage claims by them are uncommon. The practical loss of protection therefore falls on a limited subset, though that subset includes many low-earning direct-sales participants.\",\"evidence\":\"Research on worker classification generally finds that independent-contractor status removes wage-floor and overtime protections. Government and academic reviews of direct-sales and multi-level-marketing income suggest many participants earn little, so a wage floor could matter to them. How many workers would actually lose a viable claim is not well documented.\",\"quotes\":[\"The term employee does not include any direct seller or qualified real estate agent\"]},{\"id\":\"small_business\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Reduces legal uncertainty and litigation risk for real estate brokerages and direct-selling businesses over worker classification.\",\"reasoning\":\"Brokerages and direct-selling firms already treat these workers as contractors for tax purposes but face a different, fact-based test under federal wage law. A single bright-line rule tied to the tax definition lowers compliance costs and the risk of misclassification lawsuits. Many real estate brokerages are small firms, and many direct sellers run home-based businesses. The gain is real but limited to a narrow legal risk that most of these firms rarely face.\",\"evidence\":\"Analyses of worker classification commonly note that inconsistent tests across tax and labor law create compliance costs and litigation exposure. Data on how much litigation these industries face is limited, so the size of the benefit is uncertain.\",\"quotes\":[\"as such terms are defined in section 3508(b) of the Internal Revenue Code of 1986\"]}],\"constitutional_concerns\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"Congress has clear Commerce Clause authority to define who is covered by the Fair Labor Standards Act, and narrowing that definition raises no apparent constitutional issue.\",\"quotes\":[]},\"case_for\":\"Real estate agents and direct sellers work flexible, commission-based schedules and have long been treated as independent contractors under federal tax law. Applying the same rule in federal wage law removes conflicting standards and spares small brokerages and home-based sellers from costly litigation risk. It also protects a business model that many people value for part-time or supplemental income.\",\"case_against\":\"A blanket statutory exclusion replaces a fact-based test with a label that companies can secure simply by commission pay and a contract, even where they control the work closely. That removes the minimum wage floor for direct-sales participants, many of whom earn very little. It also forecloses relief for workers who are genuinely misclassified.\",\"uncertainties\":[\"How many direct sellers and real estate agents currently have viable federal wage claims that this change would eliminate is not well measured.\",\"It is unclear whether companies would restructure contracts to bring more workers within the tax-code definition and therefore outside wage protections.\",\"State wage laws would still apply, so the practical effect varies by state.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 2588
+      },
+      "cost_usd": 0.0807,
+      "errors": [
+        "Every catalog value must appear exactly once, in untouched or effects. Missing: []. Listed twice: ['small_business']."
+      ]
+    },
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill amends the Fair Labor Standards Act so that direct sellers and qualified real estate agents, as defined in the federal tax code, are not counted as \\\"employees.\\\" As a result, federal minimum wage, overtime and related wage protections would not apply to these workers, matching how the tax code already treats them as non-employees when they meet its conditions. Most such workers are already generally treated as independent contractors, so the bill mainly removes the chance that a court finds them to be employees under the labor law's case-by-case test.\",\"key_provisions\":[{\"description\":\"Excludes direct sellers and qualified real estate agents from the Fair Labor Standards Act definition of employee, removing minimum wage and overtime coverage.\",\"quote\":\"The term employee does not include any direct seller or qualified real estate agent\"},{\"description\":\"Ties the labor-law exclusion to the existing tax-code definitions, which generally require pay based on sales and a written contract stating the worker is not an employee.\",\"quote\":\"as such terms are defined in section 3508(b) of the Internal Revenue Code of 1986\"}],\"untouched\":[\"integrity\",\"health_costs\",\"prices\",\"housing\",\"fiscal\",\"addiction\",\"safety\",\"environment\",\"immigration\",\"security\",\"growth\",\"democracy\",\"education\",\"foreign\",\"energy\",\"efficiency\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"infrastructure\",\"public_health\",\"consumers\",\"disasters\",\"children\",\"rural\",\"science\",\"civil_liberties\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"jobs\",\"direction\":\"worsens\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Removes the possibility of federal minimum wage and overtime protection for direct sellers and real estate agents.\",\"reasoning\":\"Under current law, whether these workers are employees under the labor law depends on a case-by-case economic-reality test, so some could win minimum wage or overtime claims. The bill rules this out for anyone meeting the tax-code definitions. Because courts and agencies already usually treat these workers as independent contractors, the practical loss of protection is limited, though it falls on a large group that includes many low-earning part-time direct sellers.\",\"evidence\":\"Federal consumer-protection research on multilevel marketing has found that most participants earn little or nothing, which suggests wage-floor coverage could matter to some, but FLSA suits in this area have rarely succeeded. Evidence on how much the bill would change actual pay is thin.\",\"quotes\":[\"The term employee does not include any direct seller or qualified real estate agent\"]},{\"id\":\"small_business\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Gives real estate brokerages and direct-sales businesses legal certainty that their sales agents are not employees under federal wage law.\",\"reasoning\":\"Brokerages, many of which are small firms, and the many independent agents and sellers who run their own small operations would face less risk of misclassification lawsuits and back-wage liability. Aligning the labor-law definition with the existing tax-code rule reduces compliance uncertainty. Since most such arrangements are already treated as contractor relationships, the change mainly reduces legal risk rather than altering how the businesses operate.\",\"evidence\":\"This rests on the general logic that clearer classification rules lower litigation and compliance costs. There is little direct empirical study of this specific change, so the size is judged as modest.\",\"quotes\":[\"To amend the Fair Labor Standards Act of 1938 to clarify the definition of employee as it relates to direct sellers and real estate agents\"]}],\"constitutional_concerns\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"Congress has broad Commerce Clause power to define the scope of federal wage and hour law, including excluding categories of workers. The bill raises no apparent constitutional issue.\",\"quotes\":[]},\"case_for\":\"Real estate agents and direct sellers typically set their own hours, work on commission and run their own businesses, and the tax code already treats them as non-employees. Applying the same definition under federal wage law removes conflicting standards and protects brokerages and sales companies from costly litigation over a model that workers chose. Consistent rules make it easier for people to pursue flexible, entrepreneurial work.\",\"case_against\":\"The bill writes a blanket exclusion into federal wage law, replacing the facts-based test that asks whether a worker is truly independent. Some direct-sales and real estate arrangements involve substantial company control, and many direct sellers earn very little, so removing even the possibility of minimum wage and overtime claims shifts risk onto workers. The tax-code test relies partly on a written contract the company drafts, which a firm can require as a condition of the work.\",\"uncertainties\":[\"How many direct sellers or real estate agents would currently qualify as employees under the economic-reality test, and therefore lose potential protections, is unclear.\",\"Whether companies would change contracts or pay structures to fit the tax-code definitions, expanding the exclusion's reach, is uncertain.\",\"Effects on state wage laws are not addressed; states with broader employee definitions could still provide protections.\"]}",
+      "usage": {
+        "input_tokens": 80,
+        "output_tokens": 2416
+      },
+      "cost_usd": 0.051,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.1317
+}

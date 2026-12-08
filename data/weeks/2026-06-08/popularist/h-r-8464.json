@@ -4,644 +4,463 @@
   "category": "Items that may be considered pursuant to a rule",
   "week_of": "2026-06-08",
   "slug": "h-r-8464",
-  "identity": "popularist",
-  "values_version": "2026.3",
-  "prompt_sha256": "42b70cfe455c3ddd59f880617dab087800fb3ef43bd405fa261f457e3d50751b",
   "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr8464rh/xml/BILLS-119hr8464rh.xml",
   "text_sha256": "cd36581f8ac7935dfca2d0ab322b442d93b0e65e62f9e3662dad10218dfee431",
   "text_chars": 12862,
-  "analyzed_at": "2026-12-08T12:20:24+00:00",
   "preliminary": true,
+  "analyzed_at": "2026-12-08T16:03:03+00:00",
+  "identity": "popularist",
+  "values_version": "2026.5",
+  "effects_sha256": "cd36581f8ac7935dfca2d0ab322b442d93b0e65e62f9e3662dad10218dfee431",
+  "effects_file": "effects/cd36581f8ac7935d.json",
   "status": "published",
-  "analysis": {
-    "summary": "The bill adds a new section to federal payment law that requires agencies to temporarily hold, condition, or split a federal payment before it goes out when there is documented reason to suspect fraud or an improper payment. It also lets the Treasury order a payment returned for review based on its Do Not Pay database. Payees must be told within 2 days, given a way to contest, and paid within 30 days if the payment turns out to be legitimate. Officials acting in good faith are shielded from personal liability, and Treasury must report each year on results and savings.",
-    "key_provisions": [
-      {
-        "description": "Requires agencies to pause, condition, or segment a disbursement before certification when a designated official finds an elevated fraud or improper-payment risk.",
-        "quote": "The head of an agency shall take a corrective action to temporarily delay, condition, or segment a disbursement request before the certification of a payment voucher under section 3325"
-      },
-      {
-        "description": "Treasury must order a certified payment returned and issue a corrective action order quickly after a Do Not Pay-based risk determination.",
-        "quote": "issue a corrective action order to the head of an agency not later than 2 days after the Secretary makes a determination"
-      },
-      {
-        "description": "Holds must be narrowly targeted to the risky portion of a payment and limited in time.",
-        "quote": "be narrowly applied to the portion of the payment presenting the elevated risk"
-      },
-      {
-        "description": "Payees must be told the reason for the hold and given a process to contest it.",
-        "quote": "identifies the nature of the fraud-risk indicator or improper payment relied upon by the agency to make the corrective action determination under subsection (a)"
-      },
-      {
-        "description": "Sets a deadline for releasing payments found not to be risky.",
-        "quote": "Issue such payment not later than 30 days after a determination to take a corrective action is made by the head of the agency under subsection (a)"
-      },
-      {
-        "description": "Routine payment amounts should continue while only the unusual portion is held.",
-        "quote": "allow a routine, historically consistent payment amount to proceed while temporarily holding an anomalous, unusually large, or high-risk portion of a payment"
-      },
-      {
-        "description": "Shields officials from personal liability for good-faith actions and clarifies a hold is not a finding of wrongdoing.",
-        "quote": "No officer or employee of the Federal Government shall be personally liable for an action taken in good faith under this section."
-      },
-      {
-        "description": "Requires annual reports to Congress on holds, how many were released, and savings.",
-        "quote": "The total savings to the Federal Government in payments determined to be fraudulent or result in financial loss to the Government"
-      }
-    ],
-    "criteria": [
-      {
-        "id": "integrity",
-        "affected": true,
-        "score": 1,
-        "confidence": "medium",
-        "reasoning": "The bill gives agencies and Treasury a clear, documented authority to stop suspected fraudulent or improper payments before they go out, rather than trying to recover them afterward, and adds annual public reporting on how the authority is used. This directly targets waste and fraud and adds accountability.",
-        "evidence": "Nonpartisan oversight work, including GAO's fraud risk framework, consistently finds that preventing improper payments before disbursement is more effective than recovering them later, and federal improper payments run in the hundreds of billions of dollars a year; actual effect depends on data quality and implementation.",
-        "quotes": [
-          "The head of an agency shall take a corrective action to temporarily delay, condition, or segment a disbursement request before the certification of a payment voucher under section 3325",
-          "The total savings to the Federal Government in payments determined to be fraudulent or result in financial loss to the Government"
-        ]
-      },
-      {
-        "id": "health_costs",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "Any effect on health care affordability through holds on health program payments is indirect and speculative.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "prices",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill concerns federal payment controls and has no material link to consumer prices.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "housing",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill does not affect housing supply or costs.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "fiscal",
-        "affected": true,
-        "score": 1,
-        "confidence": "low",
-        "reasoning": "Stopping even a small share of fraudulent or improper payments before they are made would reduce federal outlays, while the bill creates no new spending program; administrative costs of reviews are likely modest by comparison. The size of savings is uncertain because the bill defers the program-specific details to regulations and preserves existing program statutes.",
-        "evidence": "Improper payment estimates from GAO and agency reporting are very large, so prevention tools can yield savings, but the realized savings from pre-payment holds of this kind have not been independently estimated in the text and depend heavily on implementation.",
-        "quotes": [
-          "The total savings to the Federal Government in payments determined to be fraudulent or result in financial loss to the Government"
-        ]
-      },
-      {
-        "id": "addiction",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill has no link to drug addiction or overdoses.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "safety",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill does not affect violent crime.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "environment",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill has no environmental effect.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "immigration",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill does not address immigration.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "security",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill does not materially affect terrorism risk.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "jobs",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "Any employment effect from payment holds is remote.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "growth",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill is too narrow to affect overall economic growth.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "democracy",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill does not affect elections or checks and balances in a material way.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "education",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "Possible holds on education-related payments are speculative and not a direct effect.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "foreign",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill has no foreign policy effect.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "energy",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill does not affect energy supply or costs.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "efficiency",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The main effect, reducing wasteful and fraudulent payments, is credited to integrity and fiscal, and the added review steps are a modest administrative change.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "ai",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill references analytic signals but does not regulate or meaningfully shape artificial intelligence.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "fair_treatment",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill is race-neutral and there is no clear evidence it would change racial disparities.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "retirement",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill preserves program statutes and any effect on retirement benefits is speculative.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "veterans",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill does not specifically affect veterans' care or benefits.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "infrastructure",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill does not affect infrastructure.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "public_health",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill has no direct public health effect.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "consumers",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill protects government funds rather than consumers.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "disasters",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "Any effect on disaster aid payments is speculative.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "children",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "Possible delays in family benefits are speculative and limited by the bill's time limits and segmentation rules.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "small_business",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "Contractors could face occasional payment holds, but the effect on small businesses generally is remote.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "rural",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill has no specific effect on farms or rural communities.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "science",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill does not affect research or innovation.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "civil_liberties",
-        "affected": true,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill lets the government hold payments based on data matches and analytic signals and shields officials from personal liability, which raises false-positive risks for legitimate payees. But it also requires notice within 2 days, disclosure of the reason, a contest process, narrow targeting, a 30-day release deadline, and states a hold is not a finding of wrongdoing; these safeguards roughly offset the added power, and may compare favorably to after-the-fact clawbacks.",
-        "evidence": "Government data-matching tools such as death-record matches have known error rates, but pre-payment holds with notice and contest rights are a common, generally accepted practice; evidence on net due-process effects is thin.",
-        "quotes": [
-          "an objective data point or analytic signal that indicates an anomalous payment pattern or increase in the volume of a payment amount",
-          "An action taken under this section may not constitute a final determination of eligibility, liability, or wrongdoing on the part of a payee."
-        ]
-      },
-      {
-        "id": "abortion_access",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill does not address abortion.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "gun_rules",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill does not address firearms.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "marriage_equality",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill does not address marriage.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "sports_by_birth_sex",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The bill does not address athletics.",
-        "evidence": "",
-        "quotes": []
-      }
-    ],
-    "rights_floor": {
-      "concern": "none",
-      "rights_involved": [],
-      "reasoning": "The bill authorizes temporary, documented holds on payments with prompt notice, a stated reason, a contest process and a deadline for release, and it does not override any program statute's existing hearing rights. Temporary pre-payment holds with these safeguards are a long-accepted practice and do not plainly or reasonably violate due process.",
-      "quotes": []
-    },
-    "verdict_brief": "The bill helps clean, accountable government by letting agencies stop suspected fraudulent or improper payments before they go out, with notice, contest rights and time limits for legitimate payees and yearly reporting on results.",
-    "case_for": "Federal improper payments are enormous, and recovering money after it has been paid is slow and often fails. This bill gives agencies and Treasury a clear, limited tool to hold suspicious payments first, while requiring notice, a contest process, narrow targeting and a 30-day release deadline. Annual reporting lets Congress see whether holds are accurate and how much they save.",
-    "case_against": "Data-matching and anomaly signals produce false positives, so legitimate payees, including benefit recipients and contractors, could see payments delayed for weeks. The liability shield for officials and the open-ended standard of sufficient reason may encourage overly cautious holds. Much depends on regulations not yet written, and the bill does not estimate savings or the administrative cost of new reviews.",
-    "uncertainties": [
-      "How often the Do Not Pay system and other fraud-risk indicators produce false positives, and how many legitimate payments would be delayed.",
-      "The text sets a 30-day release deadline only when a payment is found not risky; how long holds last when the risk is not resolved is unclear.",
-      "The size of net savings after administrative costs has not been estimated in the bill.",
-      "How the new holds interact with prompt-payment rules and program statutes that the bill says it does not supersede.",
-      "Key details, such as the seniority of officials and notice contents, are left to future regulations."
-    ]
-  },
-  "attempts": [
-    {
-      "model": "claude-opus-5-5",
-      "stop_reason": "end_turn",
-      "raw_output": "{\"summary\":\"The bill adds a new section to federal payment law that requires agencies to temporarily hold, condition, or split a federal payment before it goes out when there is documented reason to suspect fraud or an improper payment. It also lets the Treasury order a payment returned for review based on its Do Not Pay database. Payees must be told within 2 days, given a way to contest, and paid within 30 days if the payment turns out to be legitimate. Officials acting in good faith are shielded from personal liability, and Treasury must report each year on results and savings.\",\"key_provisions\":[{\"description\":\"Requires agencies to pause, condition, or segment a disbursement before certification when a designated official finds an elevated fraud or improper-payment risk.\",\"quote\":\"The head of an agency shall take a corrective action to temporarily delay, condition, or segment a disbursement request before the certification of a payment voucher under section 3325\"},{\"description\":\"Treasury must order a certified payment returned and issue a corrective action order quickly after a Do Not Pay-based risk determination.\",\"quote\":\"issue a corrective action order to the head of an agency not later than 2 days after the Secretary makes a determination\"},{\"description\":\"Holds must be narrowly targeted to the risky portion of a payment and limited in time.\",\"quote\":\"be narrowly applied to the portion of the payment presenting the elevated risk\"},{\"description\":\"Payees must be told the reason for the hold and given a process to contest it.\",\"quote\":\"identifies the nature of the fraud-risk indicator or improper payment relied upon by the agency to make the corrective action determination under subsection (a)\"},{\"description\":\"Sets a deadline for releasing payments found not to be risky.\",\"quote\":\"Issue such payment not later than 30 days after a determination to take a corrective action is made by the head of the agency under subsection (a)\"},{\"description\":\"Routine payment amounts should continue while only the unusual portion is held.\",\"quote\":\"allow a routine, historically consistent payment amount to proceed while temporarily holding an anomalous, unusually large, or high-risk portion of a payment\"},{\"description\":\"Shields officials from personal liability for good-faith actions and clarifies a hold is not a finding of wrongdoing.\",\"quote\":\"No officer or employee of the Federal Government shall be personally liable for an action taken in good faith under this section.\"},{\"description\":\"Requires annual reports to Congress on holds, how many were released, and savings.\",\"quote\":\"The total savings to the Federal Government in payments determined to be fraudulent or result in financial loss to the Government\"}],\"criteria\":[{\"id\":\"integrity\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"The bill gives agencies and Treasury a clear, documented authority to stop suspected fraudulent or improper payments before they go out, rather than trying to recover them afterward, and adds annual public reporting on how the authority is used. This directly targets waste and fraud and adds accountability.\",\"evidence\":\"Nonpartisan oversight work, including GAO's fraud risk framework, consistently finds that preventing improper payments before disbursement is more effective than recovering them later, and federal improper payments run in the hundreds of billions of dollars a year; actual effect depends on data quality and implementation.\",\"quotes\":[\"The head of an agency shall take a corrective action to temporarily delay, condition, or segment a disbursement request before the certification of a payment voucher under section 3325\",\"The total savings to the Federal Government in payments determined to be fraudulent or result in financial loss to the Government\"]},{\"id\":\"health_costs\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Any effect on health care affordability through holds on health program payments is indirect and speculative.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"prices\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill concerns federal payment controls and has no material link to consumer prices.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"housing\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill does not affect housing supply or costs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fiscal\",\"affected\":true,\"score\":1,\"confidence\":\"low\",\"reasoning\":\"Stopping even a small share of fraudulent or improper payments before they are made would reduce federal outlays, while the bill creates no new spending program; administrative costs of reviews are likely modest by comparison. The size of savings is uncertain because the bill defers the program-specific details to regulations and preserves existing program statutes.\",\"evidence\":\"Improper payment estimates from GAO and agency reporting are very large, so prevention tools can yield savings, but the realized savings from pre-payment holds of this kind have not been independently estimated in the text and depend heavily on implementation.\",\"quotes\":[\"The total savings to the Federal Government in payments determined to be fraudulent or result in financial loss to the Government\"]},{\"id\":\"addiction\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill has no link to drug addiction or overdoses.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"safety\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill does not affect violent crime.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"environment\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill has no environmental effect.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"immigration\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill does not address immigration.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"security\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill does not materially affect terrorism risk.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"jobs\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Any employment effect from payment holds is remote.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"growth\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill is too narrow to affect overall economic growth.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"democracy\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill does not affect elections or checks and balances in a material way.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"education\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Possible holds on education-related payments are speculative and not a direct effect.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"foreign\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill has no foreign policy effect.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"energy\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill does not affect energy supply or costs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"efficiency\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The main effect, reducing wasteful and fraudulent payments, is credited to integrity and fiscal, and the added review steps are a modest administrative change.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"ai\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill references analytic signals but does not regulate or meaningfully shape artificial intelligence.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fair_treatment\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill is race-neutral and there is no clear evidence it would change racial disparities.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"retirement\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill preserves program statutes and any effect on retirement benefits is speculative.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"veterans\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill does not specifically affect veterans' care or benefits.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"infrastructure\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill does not affect infrastructure.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"public_health\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill has no direct public health effect.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"consumers\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill protects government funds rather than consumers.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"disasters\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Any effect on disaster aid payments is speculative.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"children\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Possible delays in family benefits are speculative and limited by the bill's time limits and segmentation rules.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"small_business\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Contractors could face occasional payment holds, but the effect on small businesses generally is remote.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"rural\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill has no specific effect on farms or rural communities.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"science\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill does not affect research or innovation.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"civil_liberties\",\"affected\":true,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill lets the government hold payments based on data matches and analytic signals and shields officials from personal liability, which raises false-positive risks for legitimate payees. But it also requires notice within 2 days, disclosure of the reason, a contest process, narrow targeting, a 30-day release deadline, and states a hold is not a finding of wrongdoing; these safeguards roughly offset the added power, and may compare favorably to after-the-fact clawbacks.\",\"evidence\":\"Government data-matching tools such as death-record matches have known error rates, but pre-payment holds with notice and contest rights are a common, generally accepted practice; evidence on net due-process effects is thin.\",\"quotes\":[\"an objective data point or analytic signal that indicates an anomalous payment pattern or increase in the volume of a payment amount\",\"An action taken under this section may not constitute a final determination of eligibility, liability, or wrongdoing on the part of a payee.\"]},{\"id\":\"abortion_access\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill does not address abortion.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"gun_rules\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill does not address firearms.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"marriage_equality\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill does not address marriage.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"sports_by_birth_sex\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The bill does not address athletics.\",\"evidence\":\"\",\"quotes\":[]}],\"rights_floor\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"The bill authorizes temporary, documented holds on payments with prompt notice, a stated reason, a contest process and a deadline for release, and it does not override any program statute's existing hearing rights. Temporary pre-payment holds with these safeguards are a long-accepted practice and do not plainly or reasonably violate due process.\",\"quotes\":[]},\"verdict_brief\":\"The bill helps clean, accountable government by letting agencies stop suspected fraudulent or improper payments before they go out, with notice, contest rights and time limits for legitimate payees and yearly reporting on results.\",\"case_for\":\"Federal improper payments are enormous, and recovering money after it has been paid is slow and often fails. This bill gives agencies and Treasury a clear, limited tool to hold suspicious payments first, while requiring notice, a contest process, narrow targeting and a 30-day release deadline. Annual reporting lets Congress see whether holds are accurate and how much they save.\",\"case_against\":\"Data-matching and anomaly signals produce false positives, so legitimate payees, including benefit recipients and contractors, could see payments delayed for weeks. The liability shield for officials and the open-ended standard of sufficient reason may encourage overly cautious holds. Much depends on regulations not yet written, and the bill does not estimate savings or the administrative cost of new reviews.\",\"uncertainties\":[\"How often the Do Not Pay system and other fraud-risk indicators produce false positives, and how many legitimate payments would be delayed.\",\"The text sets a 30-day release deadline only when a payment is found not risky; how long holds last when the risk is not resolved is unclear.\",\"The size of net savings after administrative costs has not been estimated in the bill.\",\"How the new holds interact with prompt-payment rules and program statutes that the bill says it does not supersede.\",\"Key details, such as the seniority of officials and notice contents, are left to future regulations.\"]}",
-      "usage": {
-        "input_tokens": 4,
-        "output_tokens": 7444
-      },
-      "cost_usd": 0.1923,
-      "errors": []
-    }
-  ],
-  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how an AI would vote on bills before the U.S. House of Representatives if it followed a published set of values. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, predict what it would cause using the best available evidence, then score it against each outcome in the values below. You do not decide the vote: code combines your scores with the published weights.\n\n# Values 2026.3\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less free, fair, secure and trusted, and strengthen or weaken democratic checks and balances?\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- retirement (Secure retirement) [minor]: Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans) [minor]: Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure) [minor]: Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health) [minor]: Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy) [minor]: Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness) [minor]: Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families) [minor]: Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business) [minor]: Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities) [minor]: Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation) [minor]: Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process) [minor]: Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases) [minor]: Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back) [minor]: Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized) [minor]: Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex) [minor]: Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\nRights floor: Constitutional rights are a floor that the poll-based weights cannot override. If the analysis finds a serious risk that the bill violates a right protected by the U.S. Constitution, the verdict is No, whatever the score. If it finds a possible risk, a Yes or Lean Yes becomes a Toss-up.\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the criteria in the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. For each criterion, first decide whether the bill would materially and directly affect that outcome; most bills touch only a few of these values, and a remote or speculative link does not count. Values marked [minor] count toward the vote only when your confidence is medium or high. If not, set \"affected\" to false, \"score\" to 0, \"evidence\" to an empty string, and give a one-sentence reason. If it would, score the expected net effect on the outcome: -2 strongly worsens, -1 somewhat worsens, 0 little or no net effect, +1 somewhat improves, +2 strongly improves. Support each affected criterion with at least one quote, and put a one- or two-sentence summary of the evidence you relied on, and how strong it is, in \"evidence\".\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). Before scoring, list the bill's main real-world effects, then credit each effect only to the single value it fits best. A value is affected only if some effect is credited to it. Do not raise a second value's score for an effect already credited elsewhere; if a value's only link to the bill is an effect credited to another value, mark it not affected.\n8. Commit to a net judgment. Most bills have trade-offs; that alone is not a reason to score 0. Weigh the costs and benefits for that outcome and give the direction the evidence favors. Score 0 only when the evidence points to a small or genuinely offsetting net effect, and in that case explain why.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Rights floor: say whether the bill raises a constitutional rights concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right) or \"serious\" (it plainly restricts a constitutional right in a way courts would likely strike down). Name the rights involved and quote the relevant text, or leave the lists empty for \"none\".\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. \"verdict_brief\" is one or two plain sentences, under 50 words, that tell a general reader the main reason the bill helps or hurts the outcomes that matter most here. Do not state the vote itself; code decides it.\n13. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
-  "cost_usd": 0.1923,
+  "cost_usd": 0.1347,
   "decision": {
     "vote": "Yes",
     "score": 1.0,
+    "impact": 25.2,
     "confidence": "medium",
-    "reason": "Weighted score +1.00 is at or above +0.5.",
-    "rights_override": false,
+    "reason": "Net direction +1.00 is at or above +0.5.",
+    "constitutional_concern": "possible",
+    "bottom_line": "Requires agencies to hold suspicious federal payments before they go out, aiming to cut fraud and improper payments.",
     "rows": [
       {
         "id": "integrity",
-        "weight": 74,
-        "affected": true,
+        "weight": 65,
+        "touched": true,
         "counted": true,
-        "score": 1
+        "score": 1,
+        "direction": "improves",
+        "size": "moderate",
+        "points": 3,
+        "confidence": "medium",
+        "headline": "Requires agencies to hold suspicious federal payments before they go out, aiming to cut fraud and improper payments.",
+        "pull": 195,
+        "mass": 195
       },
       {
         "id": "health_costs",
-        "weight": 73,
-        "affected": false,
+        "weight": 65,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "prices",
-        "weight": 66,
-        "affected": false,
+        "weight": 58,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "housing",
-        "weight": 64,
-        "affected": false,
+        "weight": 57,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "fiscal",
-        "weight": 64,
-        "affected": true,
+        "weight": 57,
+        "touched": true,
         "counted": true,
-        "score": 1
+        "score": 1,
+        "direction": "improves",
+        "size": "small",
+        "points": 1,
+        "confidence": "low",
+        "headline": "Likely saves some federal money by blocking fraudulent payments, though the size of the savings is uncertain.",
+        "pull": 57,
+        "mass": 57
       },
       {
         "id": "addiction",
-        "weight": 55,
-        "affected": false,
+        "weight": 49,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "safety",
-        "weight": 48,
-        "affected": false,
+        "weight": 42,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "environment",
-        "weight": 39,
-        "affected": false,
+        "weight": 34,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "immigration",
-        "weight": 38,
-        "affected": false,
+        "weight": 34,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "security",
-        "weight": 37,
-        "affected": false,
+        "weight": 33,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "jobs",
-        "weight": 36,
-        "affected": false,
+        "weight": 32,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "growth",
-        "weight": 42,
-        "affected": false,
+        "weight": 37,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "democracy",
-        "weight": 37,
-        "affected": false,
+        "weight": 33,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "education",
-        "weight": 31,
-        "affected": false,
+        "weight": 27,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "foreign",
-        "weight": 29,
-        "affected": false,
+        "weight": 26,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "energy",
-        "weight": 27,
-        "affected": false,
+        "weight": 24,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "efficiency",
-        "weight": 22,
-        "affected": false,
+        "weight": 19,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "ai",
-        "weight": 22,
-        "affected": false,
+        "weight": 19,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "fair_treatment",
-        "weight": 18,
-        "affected": false,
+        "weight": 16,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
+      },
+      {
+        "id": "free_speech",
+        "weight": 39,
+        "touched": false,
+        "counted": false,
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
+      },
+      {
+        "id": "right_to_vote",
+        "weight": 38,
+        "touched": false,
+        "counted": false,
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
+      },
+      {
+        "id": "religious_freedom",
+        "weight": 35,
+        "touched": false,
+        "counted": false,
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
+      },
+      {
+        "id": "gun_rights",
+        "weight": 26,
+        "touched": false,
+        "counted": false,
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "retirement",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "veterans",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "infrastructure",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "public_health",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "consumers",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "disasters",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "children",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "small_business",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "rural",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "science",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "civil_liberties",
-        "weight": 10,
-        "affected": true,
+        "weight": 9,
+        "touched": true,
         "counted": false,
-        "score": 0
+        "score": 0,
+        "direction": "mixed",
+        "size": "small",
+        "points": 1,
+        "confidence": "low",
+        "headline": "Lets agencies freeze payments based on data flags, while requiring notice, a contest process, and time limits.",
+        "pull": 0,
+        "mass": 9
       },
       {
         "id": "abortion_access",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "gun_rules",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "marriage_equality",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "sports_by_birth_sex",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       }
     ]
+  },
+  "migrated": {
+    "date": "2026-12-08",
+    "previous": {
+      "values_version": "2026.3",
+      "analyzed_at": "2026-12-08T12:20:24+00:00",
+      "status": "published",
+      "vote": "Yes",
+      "score": 1.0
+    }
   }
 }

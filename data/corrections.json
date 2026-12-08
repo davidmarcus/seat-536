@@ -1,6 +1,11 @@
 [
   {
     "date": "2026-12-08",
+    "bill": "35 verdicts (method change)",
+    "correction": "Seat 536 moved to a two-pass method. Before, the model scored each bill directly against the Popularist's values. Now the model scores each bill once against a shared catalog of values, including how big each effect is (pass 1), and code turns those effects into each voter's verdict and impact (pass 2). Each bill was re-analyzed once, from the same stored text, under values v2026.5, which has the same values and relative weights as before. Verdicts that changed: Senate amendment to H.R. 2347 Lean Yes to Yes; Senate amendments to H.R. 5334 Lean Yes to Lean No; H.R. 4795 Lean No to Lean Yes; H.R. 1501 Yes to Lean Yes; H.R. 6955 Toss-up to Lean Yes; H.R. 8884 Lean Yes to Toss-up; H.R. 9237 Yes to Lean Yes; H.R. 1181 Yes to Toss-up; H.R. 1041 Lean No to Lean Yes; H.R. 6047 Lean Yes to Yes; H.R. 1329 Toss-up to Yes; H.R. 4312 Yes to Lean Yes. The earlier records remain in the project's Git history."
+  },
+  {
+    "date": "2026-12-08",
     "bill": "H.R. 10326 (week of 2026-09-14)",
     "correction": "Re-analyzed under values v2026.4, which removed the rights floor: in the earlier analysis a possible constitutional concern had overridden the weighted score and lowered the vote to Toss-up. Rights now count as weighted values, and the concern is shown as a flag that does not change the vote. Only bills where the rights floor changed the verdict were re-analyzed. Before: Toss-up under values v2026.3. After: Yes under v2026.4. The earlier record remains in the project's Git history."
   },

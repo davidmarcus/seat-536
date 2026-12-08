@@ -1,0 +1,176 @@
+{
+  "legis_num": "H.R. 8884",
+  "title": "Removing Barriers to Work for Disabled Americans Act",
+  "text_sha256": "25dec0feeb11d2856cfa1dca996d5550efa72a02292777f56b2dc6b165c79da8",
+  "text_path": "texts/2026-07-20/h-r-8884.txt",
+  "source_url": "https://rules.house.gov/sites/evo-subsites/republicans-rules.house.gov/files/documents/rcp_h8884_xml.pdf",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "0938c9351dbb8b7e1778ae63e87f7130a0eea582921dcddbdf0e7528ac4c8ebd",
+  "analyzed_at": "2026-12-08T15:50:45+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "The bill revives Social Security's expired authority to run disability insurance demonstration projects, which test new ways to help disabled beneficiaries work. Projects could start through 2030 and run through 2031. The bill requires evaluation metrics in project notices, lengthens the notice period from 90 to 120 days, pays participants' benefits from the Social Security trust funds, and bars any project from lowering a participant's total income.",
+    "key_provisions": [
+      {
+        "description": "Extends the deadline to start disability insurance demonstration projects to December 31, 2030, with authority ending December 31, 2031.",
+        "quote": "and inserting ‘‘December 31, 2030, and the authority to"
+      },
+      {
+        "description": "Requires notices of planned projects to state the evaluation metrics that will be used. The bill also lengthens the advance notice period from 90 to 120 days.",
+        "quote": "total costs,’’ the following: ‘‘evaluation metrics to be"
+      },
+      {
+        "description": "Pays benefits to project participants from the retirement or disability insurance trust funds. Administrative costs come from Social Security administrative funds.",
+        "quote": "projects under section 234 shall be made from the Federal"
+      },
+      {
+        "description": "Adds a protection that no participant's total income may be reduced because of taking part in a project.",
+        "quote": "that the total income of an individual will"
+      }
+    ],
+    "untouched": [
+      "integrity",
+      "health_costs",
+      "prices",
+      "housing",
+      "addiction",
+      "safety",
+      "environment",
+      "immigration",
+      "security",
+      "growth",
+      "democracy",
+      "education",
+      "foreign",
+      "energy",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "infrastructure",
+      "public_health",
+      "consumers",
+      "disasters",
+      "children",
+      "small_business",
+      "rural",
+      "science",
+      "civil_liberties",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "fiscal",
+        "direction": "worsens",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Allows trust-fund-financed tests of more generous work rules, modestly raising benefit spending while projects run.",
+        "reasoning": "Work-incentive demonstrations usually let participants keep more benefits as their earnings rise. Those benefits are paid from the Social Security trust funds, so spending goes up while projects run. Because the projects are limited in scale and time, the cost is small relative to the federal budget.",
+        "evidence": "Earlier large disability insurance demonstrations raised benefit payments somewhat without producing offsetting savings. The bill sets no project sizes, so the actual cost is uncertain.",
+        "quotes": [
+          "projects under section 234 shall be made from the Federal",
+          "that the total income of an individual will"
+        ]
+      },
+      {
+        "id": "jobs",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Restarts federal testing of ways to help disabled beneficiaries work and earn more without losing benefits.",
+        "reasoning": "The demonstrations test changes such as gradual benefit offsets and employment supports for disability insurance beneficiaries. Participants gain directly, and they are guaranteed not to lose total income. Any broader effect depends on whether later laws adopt the successful approaches. The direct effect is limited to the people enrolled in the projects.",
+        "evidence": "Evaluations of past disability insurance work-incentive demonstrations generally found modest gains in earnings and work among participants, often smaller than hoped. The evidence base is real but shows limited effects.",
+        "quotes": [
+          "and inserting ‘‘December 31, 2030, and the authority to"
+        ]
+      },
+      {
+        "id": "efficiency",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Requires evaluation metrics and longer notice for disability program experiments, supporting evidence-based program design.",
+        "reasoning": "Reviving rigorous testing authority lets the Social Security Administration learn which rule changes work before they are adopted nationally. Requiring evaluation metrics up front improves how well results can be judged. The effect is procedural and confined to one program's research process.",
+        "evidence": "Program evaluation literature broadly supports pre-specified metrics and controlled demonstrations as ways to improve policy design. Whether that leads to better programs depends on later legislation.",
+        "quotes": [
+          "total costs,’’ the following: ‘‘evaluation metrics to be"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "The bill extends and adjusts an administrative research authority within the Social Security program. This falls well within Congress's spending power and raises no apparent rights issues.",
+      "quotes": []
+    },
+    "case_for": "Disability insurance rules can discourage beneficiaries from working, and the government has had no authority to test fixes since the old authority lapsed. This bill restores that authority with added safeguards: up-front evaluation metrics, longer notice to Congress, and a guarantee that no participant loses income. Better evidence can guide future reforms that help disabled people work.",
+    "case_against": "Past demonstrations cost trust fund money and produced only modest gains in work, so another round may yield little. The Social Security trust funds already face shortfalls, and the bill sets no cap on project spending. The bill also strikes an existing subsection of the statute without stating what replaces it.",
+    "uncertainties": [
+      "How many projects would be launched, how large they would be, and how much they would cost the trust funds.",
+      "What effect removing the existing subsection (f) of section 234 would have, since the bill does not state what that subsection required.",
+      "Whether successful demonstrations would lead to broader legislative changes."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill revives Social Security's expired authority to run disability insurance demonstration projects, which test new ways to help disabled beneficiaries work. Projects could start through 2030 and run through 2031. The bill requires evaluation metrics in project notices, lengthens the notice period from 90 to 120 days, pays participants' benefits from the Social Security trust funds, and bars any project from lowering a participant's total income.\",\"key_provisions\":[{\"description\":\"Extends the deadline to start disability insurance demonstration projects to December 31, 2030, with authority ending December 31, 2031.\",\"quote\":\"and inserting ‘‘December 31, 2030, and the authority to\"},{\"description\":\"Requires notices of planned projects to state the evaluation metrics that will be used. The bill also lengthens the advance notice period from 90 to 120 days.\",\"quote\":\"total costs,’’ the following: ‘‘evaluation metrics to be\"},{\"description\":\"Pays benefits to project participants from the retirement or disability insurance trust funds. Administrative costs come from Social Security administrative funds.\",\"quote\":\"projects under section 234 shall be made from the Federal\"},{\"description\":\"Adds a protection that no participant's total income may be reduced because of taking part in a project.\",\"quote\":\"that the total income of an individual will\"}],\"untouched\":[\"integrity\",\"health_costs\",\"prices\",\"housing\",\"addiction\",\"safety\",\"environment\",\"immigration\",\"security\",\"growth\",\"democracy\",\"education\",\"foreign\",\"energy\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"infrastructure\",\"public_health\",\"consumers\",\"disasters\",\"children\",\"small_business\",\"rural\",\"science\",\"civil_liberties\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"fiscal\",\"direction\":\"worsens\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Allows trust-fund-financed tests of more generous work rules, modestly raising benefit spending while projects run.\",\"reasoning\":\"Work-incentive demonstrations usually let participants keep more benefits as their earnings rise. Those benefits are paid from the Social Security trust funds, so spending goes up while projects run. Because the projects are limited in scale and time, the cost is small relative to the federal budget.\",\"evidence\":\"Earlier large disability insurance demonstrations raised benefit payments somewhat without producing offsetting savings. The bill sets no project sizes, so the actual cost is uncertain.\",\"quotes\":[\"projects under section 234 shall be made from the Federal\",\"that the total income of an individual will\"]},{\"id\":\"jobs\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Restarts federal testing of ways to help disabled beneficiaries work and earn more without losing benefits.\",\"reasoning\":\"The demonstrations test changes such as gradual benefit offsets and employment supports for disability insurance beneficiaries. Participants gain directly, and they are guaranteed not to lose total income. Any broader effect depends on whether later laws adopt the successful approaches. The direct effect is limited to the people enrolled in the projects.\",\"evidence\":\"Evaluations of past disability insurance work-incentive demonstrations generally found modest gains in earnings and work among participants, often smaller than hoped. The evidence base is real but shows limited effects.\",\"quotes\":[\"and inserting ‘‘December 31, 2030, and the authority to\"]},{\"id\":\"efficiency\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Requires evaluation metrics and longer notice for disability program experiments, supporting evidence-based program design.\",\"reasoning\":\"Reviving rigorous testing authority lets the Social Security Administration learn which rule changes work before they are adopted nationally. Requiring evaluation metrics up front improves how well results can be judged. The effect is procedural and confined to one program's research process.\",\"evidence\":\"Program evaluation literature broadly supports pre-specified metrics and controlled demonstrations as ways to improve policy design. Whether that leads to better programs depends on later legislation.\",\"quotes\":[\"total costs,’’ the following: ‘‘evaluation metrics to be\"]}],\"constitutional_concerns\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"The bill extends and adjusts an administrative research authority within the Social Security program. This falls well within Congress's spending power and raises no apparent rights issues.\",\"quotes\":[]},\"case_for\":\"Disability insurance rules can discourage beneficiaries from working, and the government has had no authority to test fixes since the old authority lapsed. This bill restores that authority with added safeguards: up-front evaluation metrics, longer notice to Congress, and a guarantee that no participant loses income. Better evidence can guide future reforms that help disabled people work.\",\"case_against\":\"Past demonstrations cost trust fund money and produced only modest gains in work, so another round may yield little. The Social Security trust funds already face shortfalls, and the bill sets no cap on project spending. The bill also strikes an existing subsection of the statute without stating what replaces it.\",\"uncertainties\":[\"How many projects would be launched, how large they would be, and how much they would cost the trust funds.\",\"What effect removing the existing subsection (f) of section 234 would have, since the bill does not state what that subsection required.\",\"Whether successful demonstrations would lead to broader legislative changes.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 2852
+      },
+      "cost_usd": 0.0919,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.0919
+}

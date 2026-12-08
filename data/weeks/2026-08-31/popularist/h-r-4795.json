@@ -4,962 +4,466 @@
   "category": "Items that may be considered pursuant to a rule",
   "week_of": "2026-08-31",
   "slug": "h-r-4795",
-  "identity": "popularist",
   "source_url": "http://docs.house.gov/billsthisweek/20260831/RCP_H4795_xml.pdf",
   "text_sha256": "a2c8e99a5bf7b289b62a885cdad2425863dba5b1101511d7f5ef1b04148b66d5",
   "text_chars": 4846,
   "preliminary": true,
-  "values_version": "2026.4",
-  "prompt_sha256": "e71686b9d255eddfd170ae98ea907d1fd8194a290d888a7f48d527b81fc41d8a",
-  "analyzed_at": "2026-12-08T14:48:47+00:00",
-  "rescored": {
-    "note": "Re-analyzed under values v2026.4, which removed the rights floor: in the earlier analysis a possible constitutional concern had overridden the weighted score and lowered the vote to Toss-up. Rights now count as weighted values, and the concern is shown as a flag that does not change the vote. Only bills where the rights floor changed the verdict were re-analyzed.",
-    "previous": {
-      "analyzed_at": "2026-12-08T11:57:46+00:00",
-      "values_version": "2026.3",
-      "decision": {
-        "vote": "Toss-up",
-        "score": 0.25,
-        "confidence": "low",
-        "reason": "Weighted score +0.25 is between +0.1 and +0.5: a lean toward Yes. Lowered to Toss-up by the rights floor: possible constitutional rights concern.",
-        "rights_override": true,
-        "rows": [
-          {
-            "id": "integrity",
-            "weight": 74,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "health_costs",
-            "weight": 73,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "prices",
-            "weight": 66,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "housing",
-            "weight": 64,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "fiscal",
-            "weight": 64,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "addiction",
-            "weight": 55,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "safety",
-            "weight": 48,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "environment",
-            "weight": 39,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "immigration",
-            "weight": 38,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "security",
-            "weight": 37,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "jobs",
-            "weight": 36,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "growth",
-            "weight": 42,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "democracy",
-            "weight": 37,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "education",
-            "weight": 31,
-            "affected": true,
-            "counted": true,
-            "score": 0
-          },
-          {
-            "id": "foreign",
-            "weight": 29,
-            "affected": true,
-            "counted": true,
-            "score": 1
-          },
-          {
-            "id": "energy",
-            "weight": 27,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "efficiency",
-            "weight": 22,
-            "affected": true,
-            "counted": true,
-            "score": -1
-          },
-          {
-            "id": "ai",
-            "weight": 22,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "fair_treatment",
-            "weight": 18,
-            "affected": true,
-            "counted": true,
-            "score": 1
-          },
-          {
-            "id": "retirement",
-            "weight": 10,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "veterans",
-            "weight": 10,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "infrastructure",
-            "weight": 10,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "public_health",
-            "weight": 10,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "consumers",
-            "weight": 10,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "disasters",
-            "weight": 10,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "children",
-            "weight": 10,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "small_business",
-            "weight": 10,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "rural",
-            "weight": 10,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "science",
-            "weight": 10,
-            "affected": true,
-            "counted": false,
-            "score": 1
-          },
-          {
-            "id": "civil_liberties",
-            "weight": 10,
-            "affected": true,
-            "counted": false,
-            "score": -1
-          },
-          {
-            "id": "abortion_access",
-            "weight": 10,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "gun_rules",
-            "weight": 10,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "marriage_equality",
-            "weight": 10,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          },
-          {
-            "id": "sports_by_birth_sex",
-            "weight": 10,
-            "affected": false,
-            "counted": false,
-            "score": 0
-          }
-        ]
-      }
-    }
-  },
+  "analyzed_at": "2026-12-08T15:43:49+00:00",
+  "identity": "popularist",
+  "values_version": "2026.5",
+  "effects_sha256": "a2c8e99a5bf7b289b62a885cdad2425863dba5b1101511d7f5ef1b04148b66d5",
+  "effects_file": "effects/a2c8e99a5bf7b289.json",
   "status": "published",
-  "analysis": {
-    "summary": "The bill would bar colleges that take part in federal student aid programs from engaging in 'nonexpressive commercial boycotts' of a 'major strategic partner' of the United States. That term means a country designated in a 2014 law (Israel) or businesses licensed or organized there. Separately, colleges seeking international education funds under Title VI of the Higher Education Act would have to certify each year that they let students and faculty join exchanges, conferences and joint research with that country on the same terms as with other foreign countries.",
-    "key_provisions": [
-      {
-        "description": "Adds a new condition to the program participation agreement in Section 487(a) of the Higher Education Act, which governs college eligibility for federal student aid. The condition bars institutions from nonexpressive commercial boycotts of a major strategic partner and its entities. Actions with a 'valid business reason' and the exceptions in the Anti-Boycott Act are excluded.",
-        "quote": "Section 487(a) of the Higher Education Act of 1965"
-      },
-      {
-        "description": "Colleges in Title VI international education programs must submit an annual certification by July 31.",
-        "quote": "submit to the Secretary the certification required under"
-      },
-      {
-        "description": "Colleges that fail to certify lose Title VI funds for the next fiscal year, including funds from previously awarded grants.",
-        "quote": "gible to receive any funds under this title in the first fiscal"
-      },
-      {
-        "description": "The certification requires colleges to let their students and faculty take part in academic programs in the partner country on the same terms as in other foreign countries.",
-        "quote": "to participate in academic programs in other foreign"
-      },
-      {
-        "description": "The certification also requires colleges to give students and faculty from the partner country's institutions equal access to their own academic programs.",
-        "quote": "educational institutions that are not in such a major"
-      },
-      {
-        "description": "A sense of Congress states that limits on academic cooperation with the partner country do not serve U.S. interests.",
-        "quote": "security, stability, and economic vitality of the United"
-      }
-    ],
-    "criteria": [
-      {
-        "id": "integrity",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not address money in politics, conflicts of interest, fraud or government transparency.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "health_costs",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill has no bearing on health care costs or coverage.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "prices",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect consumer prices or inflation.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "housing",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect housing supply or costs.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "fiscal",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill sets eligibility conditions but neither appropriates money nor changes spending levels in any material way.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "addiction",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not touch drug policy.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "safety",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not address violent crime.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "environment",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill has no environmental effects.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "immigration",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect illegal immigration.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "security",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "Any link between college boycott policy and terrorism risk is speculative.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "jobs",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill has no material effect on employment or wages.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "growth",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "College boycotts of a single country's firms are rare and economically small, so preventing them would not measurably change U.S. growth.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "democracy",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect elections or checks and balances.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "education",
-        "affected": true,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The equal-access certification protects students' and faculty's ability to join exchanges and research with one partner country, which is a modest benefit where academic boycotts exist. Against that, it lets federal conditions override institutions' academic and program decisions, possibly including cautious safety-based choices about study abroad. It also adds the risk, however remote, of losing funds that support students. Few U.S. colleges have adopted such boycotts, so the net effect on learning and access is small and roughly offsetting.",
-        "evidence": "There is little empirical research on how anti-boycott funding conditions affect educational outcomes. Formal academic boycotts by U.S. institutions are uncommon, so practical effects are likely limited.",
-        "quotes": [
-          "in a major strategic partner (as defined in section",
-          "students and faculty of the institution are permitted"
-        ]
-      },
-      {
-        "id": "foreign",
-        "affected": true,
-        "score": 1,
-        "confidence": "low",
-        "reasoning": "The bill puts federal leverage behind keeping commercial and academic ties with a designated strategic partner. That modestly reinforces the partnership and signals U.S. policy. The practical diplomatic effect is likely small because few institutions boycott.",
-        "evidence": "This rests on judgment rather than strong empirical evidence. Similar state and federal anti-boycott measures are generally viewed as symbolic support for the partnership, with limited measurable foreign-policy effect.",
-        "quotes": [
-          "security, stability, and economic vitality of the United"
-        ]
-      },
-      {
-        "id": "energy",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect energy supply or costs.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "efficiency",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "The added annual certification is a minor paperwork burden that does not materially change how well federal programs perform.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "ai",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not address artificial intelligence.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "fair_treatment",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "The bill targets boycotts based on country, not race or ethnicity, and any effect on racial or ethnic discrimination is indirect and uncertain.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "free_speech",
-        "affected": true,
-        "score": -1,
-        "confidence": "medium",
-        "reasoning": "The boycott ban is limited to 'nonexpressive' commercial conduct and leaves individual speech untouched. Even so, it uses the threat of losing federal student aid eligibility to deter campus divestment and boycott decisions, which are often tied to political advocacy. It also gives regulators a vague 'valid business reason' test to apply. The Title VI condition further dictates how institutions, including private ones, structure academic exchanges. That is a modest restriction on institutional and academic freedom of association.",
-        "evidence": "Courts have split on similar state anti-boycott laws: some upheld them as regulating commercial conduct, while others enjoined them as burdening boycotts that the Supreme Court has recognized as protected expression in some contexts. The legal and practical chilling effect is real but limited in scope.",
-        "quotes": [
-          "Section 487(a) of the Higher Education Act of 1965",
-          "to participate in academic programs in other foreign"
-        ]
-      },
-      {
-        "id": "right_to_vote",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect voting.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "religious_freedom",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "The bill regulates commercial and academic conduct toward a country, not religious practice.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "gun_rights",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not involve firearms.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "retirement",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect retirement programs.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "veterans",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect veterans' services.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "infrastructure",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect infrastructure.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "public_health",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect public health.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "consumers",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not address consumer protection or privacy.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "disasters",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect disaster readiness.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "children",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill concerns higher education institutions, not children or child care.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "small_business",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect small businesses.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "rural",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect farms or rural areas.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "science",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "Protecting joint research with one partner country could marginally help research collaboration, but this effect is already counted under education and is small.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "civil_liberties",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "The bill does not involve surveillance or individual legal process; its speech-related effects are scored under free speech.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "abortion_access",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not address abortion.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "gun_rules",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not address gun rules.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "marriage_equality",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not address marriage.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "sports_by_birth_sex",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not address athletics.",
-        "evidence": "",
-        "quotes": []
-      }
-    ],
-    "constitutional_concerns": {
-      "concern": "possible",
-      "rights_involved": [
-        "First Amendment freedom of speech and association",
-        "Academic freedom",
-        "Unconstitutional conditions doctrine",
-        "Fifth Amendment due process (vagueness)"
-      ],
-      "reasoning": "The bill conditions federal student aid and Title VI funds on institutions not boycotting a specific country and treating it equally in academic programs. Some courts have treated politically motivated boycotts as protected expression and have enjoined similar state anti-boycott certification laws, while others have upheld them as regulating commercial conduct. The bill's limit to 'nonexpressive' boycotts and its 'valid business reason' carve-out strengthen its defense but also raise vagueness questions. Using funding to control academic exchange decisions may also be challenged as an unconstitutional condition. The outcome would be contested rather than clearly unconstitutional.",
-      "quotes": [
-        "Section 487(a) of the Higher Education Act of 1965",
-        "to participate in academic programs in other foreign"
-      ]
-    },
-    "verdict_brief": "The bill uses federal college funding to stop campus boycotts of one strategic partner and keep academic ties open. It offers a modest foreign-policy signal but adds a contested restriction on institutional speech and academic freedom.",
-    "case_for": "Commercial and academic boycotts that single out a close U.S. partner undermine national policy and cut students and faculty off from valuable research and exchange opportunities. The bill targets only nonexpressive commercial conduct and keeps existing exceptions, so individuals remain free to speak and protest. Requiring equal treatment of the partner country in academic programs protects academic exchange rather than restricting it.",
-    "case_against": "Threatening a college's federal student aid eligibility over its investment or contracting choices is a heavy-handed way to chill campus debate over divestment, an issue courts have treated as touching protected expression. Terms like 'valid business reason' are vague and leave regulators broad discretion. Dictating which foreign academic programs private universities must offer intrudes on academic freedom and could override legitimate safety or programmatic judgments, all to address a problem that is rare at U.S. colleges.",
-    "uncertainties": [
-      "How the Education Department would interpret 'nonexpressive' and 'valid business reason' in practice.",
-      "Whether courts would uphold the conditions under the First Amendment and unconstitutional conditions doctrine, given split rulings on similar state laws.",
-      "Whether 'same terms and conditions' would bar institutions from restricting travel to the partner country for safety reasons.",
-      "How many institutions currently engage in conduct the bill would prohibit."
-    ]
-  },
-  "attempts": [
-    {
-      "model": "claude-opus-5-5",
-      "stop_reason": "end_turn",
-      "raw_output": "{\"summary\":\"The bill would bar colleges that take part in federal student aid programs from engaging in 'nonexpressive commercial boycotts' of a 'major strategic partner' of the United States. That term means a country designated in a 2014 law (Israel) or businesses licensed or organized there. Separately, colleges seeking international education funds under Title VI of the Higher Education Act would have to certify each year that they let students and faculty join exchanges, conferences and joint research with that country on the same terms as with other foreign countries.\",\"key_provisions\":[{\"description\":\"Adds a new condition to the program participation agreement in Section 487(a) of the Higher Education Act, which governs college eligibility for federal student aid. The condition bars institutions from nonexpressive commercial boycotts of a major strategic partner and its entities. Actions with a 'valid business reason' and the exceptions in the Anti-Boycott Act are excluded.\",\"quote\":\"Section 487(a) of the Higher Education Act of 1965\"},{\"description\":\"Colleges in Title VI international education programs must submit an annual certification by July 31.\",\"quote\":\"submit to the Secretary the certification required under\"},{\"description\":\"Colleges that fail to certify lose Title VI funds for the next fiscal year, including funds from previously awarded grants.\",\"quote\":\"gible to receive any funds under this title in the first fiscal\"},{\"description\":\"The certification requires colleges to let their students and faculty take part in academic programs in the partner country on the same terms as in other foreign countries.\",\"quote\":\"to participate in academic programs in other foreign\"},{\"description\":\"The certification also requires colleges to give students and faculty from the partner country's institutions equal access to their own academic programs.\",\"quote\":\"educational institutions that are not in such a major\"},{\"description\":\"A sense of Congress states that limits on academic cooperation with the partner country do not serve U.S. interests.\",\"quote\":\"security, stability, and economic vitality of the United\"}],\"criteria\":[{\"id\":\"integrity\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address money in politics, conflicts of interest, fraud or government transparency.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"health_costs\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no bearing on health care costs or coverage.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"prices\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect consumer prices or inflation.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"housing\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect housing supply or costs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fiscal\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill sets eligibility conditions but neither appropriates money nor changes spending levels in any material way.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"addiction\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not touch drug policy.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"safety\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address violent crime.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"environment\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no environmental effects.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"immigration\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect illegal immigration.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"security\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Any link between college boycott policy and terrorism risk is speculative.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"jobs\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no material effect on employment or wages.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"growth\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"College boycotts of a single country's firms are rare and economically small, so preventing them would not measurably change U.S. growth.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"democracy\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect elections or checks and balances.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"education\",\"affected\":true,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The equal-access certification protects students' and faculty's ability to join exchanges and research with one partner country, which is a modest benefit where academic boycotts exist. Against that, it lets federal conditions override institutions' academic and program decisions, possibly including cautious safety-based choices about study abroad. It also adds the risk, however remote, of losing funds that support students. Few U.S. colleges have adopted such boycotts, so the net effect on learning and access is small and roughly offsetting.\",\"evidence\":\"There is little empirical research on how anti-boycott funding conditions affect educational outcomes. Formal academic boycotts by U.S. institutions are uncommon, so practical effects are likely limited.\",\"quotes\":[\"in a major strategic partner (as defined in section\",\"students and faculty of the institution are permitted\"]},{\"id\":\"foreign\",\"affected\":true,\"score\":1,\"confidence\":\"low\",\"reasoning\":\"The bill puts federal leverage behind keeping commercial and academic ties with a designated strategic partner. That modestly reinforces the partnership and signals U.S. policy. The practical diplomatic effect is likely small because few institutions boycott.\",\"evidence\":\"This rests on judgment rather than strong empirical evidence. Similar state and federal anti-boycott measures are generally viewed as symbolic support for the partnership, with limited measurable foreign-policy effect.\",\"quotes\":[\"security, stability, and economic vitality of the United\"]},{\"id\":\"energy\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect energy supply or costs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"efficiency\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The added annual certification is a minor paperwork burden that does not materially change how well federal programs perform.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"ai\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address artificial intelligence.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fair_treatment\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill targets boycotts based on country, not race or ethnicity, and any effect on racial or ethnic discrimination is indirect and uncertain.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"free_speech\",\"affected\":true,\"score\":-1,\"confidence\":\"medium\",\"reasoning\":\"The boycott ban is limited to 'nonexpressive' commercial conduct and leaves individual speech untouched. Even so, it uses the threat of losing federal student aid eligibility to deter campus divestment and boycott decisions, which are often tied to political advocacy. It also gives regulators a vague 'valid business reason' test to apply. The Title VI condition further dictates how institutions, including private ones, structure academic exchanges. That is a modest restriction on institutional and academic freedom of association.\",\"evidence\":\"Courts have split on similar state anti-boycott laws: some upheld them as regulating commercial conduct, while others enjoined them as burdening boycotts that the Supreme Court has recognized as protected expression in some contexts. The legal and practical chilling effect is real but limited in scope.\",\"quotes\":[\"Section 487(a) of the Higher Education Act of 1965\",\"to participate in academic programs in other foreign\"]},{\"id\":\"right_to_vote\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect voting.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"religious_freedom\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill regulates commercial and academic conduct toward a country, not religious practice.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"gun_rights\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not involve firearms.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"retirement\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect retirement programs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"veterans\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect veterans' services.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"infrastructure\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect infrastructure.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"public_health\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect public health.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"consumers\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address consumer protection or privacy.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"disasters\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect disaster readiness.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"children\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill concerns higher education institutions, not children or child care.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"small_business\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect small businesses.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"rural\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect farms or rural areas.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"science\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Protecting joint research with one partner country could marginally help research collaboration, but this effect is already counted under education and is small.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"civil_liberties\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill does not involve surveillance or individual legal process; its speech-related effects are scored under free speech.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"abortion_access\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address abortion.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"gun_rules\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address gun rules.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"marriage_equality\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address marriage.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"sports_by_birth_sex\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address athletics.\",\"evidence\":\"\",\"quotes\":[]}],\"constitutional_concerns\":{\"concern\":\"possible\",\"rights_involved\":[\"First Amendment freedom of speech and association\",\"Academic freedom\",\"Unconstitutional conditions doctrine\",\"Fifth Amendment due process (vagueness)\"],\"reasoning\":\"The bill conditions federal student aid and Title VI funds on institutions not boycotting a specific country and treating it equally in academic programs. Some courts have treated politically motivated boycotts as protected expression and have enjoined similar state anti-boycott certification laws, while others have upheld them as regulating commercial conduct. The bill's limit to 'nonexpressive' boycotts and its 'valid business reason' carve-out strengthen its defense but also raise vagueness questions. Using funding to control academic exchange decisions may also be challenged as an unconstitutional condition. The outcome would be contested rather than clearly unconstitutional.\",\"quotes\":[\"Section 487(a) of the Higher Education Act of 1965\",\"to participate in academic programs in other foreign\"]},\"verdict_brief\":\"The bill uses federal college funding to stop campus boycotts of one strategic partner and keep academic ties open. It offers a modest foreign-policy signal but adds a contested restriction on institutional speech and academic freedom.\",\"case_for\":\"Commercial and academic boycotts that single out a close U.S. partner undermine national policy and cut students and faculty off from valuable research and exchange opportunities. The bill targets only nonexpressive commercial conduct and keeps existing exceptions, so individuals remain free to speak and protest. Requiring equal treatment of the partner country in academic programs protects academic exchange rather than restricting it.\",\"case_against\":\"Threatening a college's federal student aid eligibility over its investment or contracting choices is a heavy-handed way to chill campus debate over divestment, an issue courts have treated as touching protected expression. Terms like 'valid business reason' are vague and leave regulators broad discretion. Dictating which foreign academic programs private universities must offer intrudes on academic freedom and could override legitimate safety or programmatic judgments, all to address a problem that is rare at U.S. colleges.\",\"uncertainties\":[\"How the Education Department would interpret 'nonexpressive' and 'valid business reason' in practice.\",\"Whether courts would uphold the conditions under the First Amendment and unconstitutional conditions doctrine, given split rulings on similar state laws.\",\"Whether 'same terms and conditions' would bar institutions from restricting travel to the partner country for safety reasons.\",\"How many institutions currently engage in conduct the bill would prohibit.\"]}",
-      "usage": {
-        "input_tokens": 4,
-        "output_tokens": 8356
-      },
-      "cost_usd": 0.2025,
-      "errors": []
-    }
-  ],
-  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how an AI would vote on bills before the U.S. House of Representatives if it followed a published set of values. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, predict what it would cause using the best available evidence, then score it against each outcome in the values below. You do not decide the vote: code combines your scores with the published weights.\n\n# Values 2026.4\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement) [minor]: Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans) [minor]: Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure) [minor]: Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health) [minor]: Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy) [minor]: Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness) [minor]: Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families) [minor]: Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business) [minor]: Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities) [minor]: Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation) [minor]: Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process) [minor]: Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases) [minor]: Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back) [minor]: Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized) [minor]: Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex) [minor]: Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\nConstitutional rights: effects on rights count only through the rights values above, scored like any other value. There is no separate override.\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the criteria in the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. For each criterion, first decide whether the bill would materially and directly affect that outcome; most bills touch only a few of these values, and a remote or speculative link does not count. Values marked [minor] count toward the vote only when your confidence is medium or high. If not, set \"affected\" to false, \"score\" to 0, \"evidence\" to an empty string, and give a one-sentence reason. If it would, score the expected net effect on the outcome: -2 strongly worsens, -1 somewhat worsens, 0 little or no net effect, +1 somewhat improves, +2 strongly improves. Support each affected criterion with at least one quote, and put a one- or two-sentence summary of the evidence you relied on, and how strong it is, in \"evidence\".\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). Before scoring, list the bill's main real-world effects, then credit each effect only to the single value it fits best. A value is affected only if some effect is credited to it. Do not raise a second value's score for an effect already credited elsewhere; if a value's only link to the bill is an effect credited to another value, mark it not affected.\n8. Commit to a net judgment. Most bills have trade-offs; that alone is not a reason to score 0. Weigh the costs and benefits for that outcome and give the direction the evidence favors. Score 0 only when the evidence points to a small or genuinely offsetting net effect, and in that case explain why.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from scoring, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change the vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. \"verdict_brief\" is one or two plain sentences, under 50 words, that tell a general reader the main reason the bill helps or hurts the outcomes that matter most here. Do not state the vote itself; code decides it.\n13. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
-  "cost_usd": 0.2025,
+  "cost_usd": 0.2765,
   "decision": {
-    "vote": "Lean No",
-    "score": -0.144,
+    "vote": "Lean Yes",
+    "score": 0.306,
+    "impact": 3.4,
     "confidence": "low",
-    "reason": "Weighted score -0.14 is between -0.5 and -0.1: a lean toward No.",
-    "rights_override": false,
+    "reason": "Net direction +0.31 is between +0.1 and +0.5: a lean toward Yes.",
     "constitutional_concern": "possible",
+    "bottom_line": "Prevents colleges receiving Title VI funds from excluding one partner country from study abroad, exchanges and joint research. Weighing against it: Adds an annual certification filing for Title VI grantees and a new compliance condition on student aid participation.",
     "rows": [
       {
         "id": "integrity",
-        "weight": 74,
-        "affected": false,
+        "weight": 65,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "health_costs",
-        "weight": 73,
-        "affected": false,
+        "weight": 65,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "prices",
-        "weight": 66,
-        "affected": false,
+        "weight": 58,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "housing",
-        "weight": 64,
-        "affected": false,
+        "weight": 57,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "fiscal",
-        "weight": 64,
-        "affected": false,
+        "weight": 57,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "addiction",
-        "weight": 55,
-        "affected": false,
+        "weight": 49,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "safety",
-        "weight": 48,
-        "affected": false,
+        "weight": 42,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "environment",
-        "weight": 39,
-        "affected": false,
+        "weight": 34,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "immigration",
-        "weight": 38,
-        "affected": false,
+        "weight": 34,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "security",
-        "weight": 37,
-        "affected": false,
+        "weight": 33,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "jobs",
-        "weight": 36,
-        "affected": false,
+        "weight": 32,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "growth",
-        "weight": 42,
-        "affected": false,
+        "weight": 37,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "democracy",
-        "weight": 37,
-        "affected": false,
+        "weight": 33,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "education",
-        "weight": 31,
-        "affected": true,
+        "weight": 27,
+        "touched": true,
         "counted": true,
-        "score": 0
+        "score": 1,
+        "direction": "improves",
+        "size": "small",
+        "points": 1,
+        "confidence": "low",
+        "headline": "Prevents colleges receiving Title VI funds from excluding one partner country from study abroad, exchanges and joint research.",
+        "pull": 27,
+        "mass": 27
       },
       {
         "id": "foreign",
-        "weight": 29,
-        "affected": true,
+        "weight": 26,
+        "touched": true,
         "counted": true,
-        "score": 1
+        "score": 1,
+        "direction": "improves",
+        "size": "small",
+        "points": 1,
+        "confidence": "low",
+        "headline": "Discourages U.S. colleges from boycotting a designated strategic partner, modestly supporting that bilateral relationship.",
+        "pull": 26,
+        "mass": 26
       },
       {
         "id": "energy",
-        "weight": 27,
-        "affected": false,
+        "weight": 24,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "efficiency",
-        "weight": 22,
-        "affected": false,
-        "counted": false,
-        "score": 0
+        "weight": 19,
+        "touched": true,
+        "counted": true,
+        "score": -1,
+        "direction": "worsens",
+        "size": "small",
+        "points": 1,
+        "confidence": "medium",
+        "headline": "Adds an annual certification filing for Title VI grantees and a new compliance condition on student aid participation.",
+        "pull": -19,
+        "mass": 19
       },
       {
         "id": "ai",
-        "weight": 22,
-        "affected": false,
+        "weight": 19,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "fair_treatment",
-        "weight": 18,
-        "affected": false,
+        "weight": 16,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "free_speech",
-        "weight": 44,
-        "affected": true,
+        "weight": 39,
+        "touched": true,
         "counted": true,
-        "score": -1
+        "score": 0,
+        "direction": "mixed",
+        "size": "small",
+        "points": 1,
+        "confidence": "low",
+        "headline": "Restricts colleges' boycott choices under threat of losing aid while protecting students' and faculty's freedom to engage with the partner country.",
+        "pull": 0,
+        "mass": 39
       },
       {
         "id": "right_to_vote",
-        "weight": 43,
-        "affected": false,
+        "weight": 38,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "religious_freedom",
-        "weight": 40,
-        "affected": false,
+        "weight": 35,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "gun_rights",
-        "weight": 29,
-        "affected": false,
+        "weight": 26,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "retirement",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "veterans",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "infrastructure",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "public_health",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "consumers",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "disasters",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "children",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "small_business",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "rural",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "science",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "civil_liberties",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "abortion_access",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "gun_rules",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "marriage_equality",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "sports_by_birth_sex",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       }
     ]
+  },
+  "migrated": {
+    "date": "2026-12-08",
+    "previous": {
+      "values_version": "2026.4",
+      "analyzed_at": "2026-12-08T14:48:47+00:00",
+      "status": "published",
+      "vote": "Lean No",
+      "score": -0.144
+    }
   }
 }

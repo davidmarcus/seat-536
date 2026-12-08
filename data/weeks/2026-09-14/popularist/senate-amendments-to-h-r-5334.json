@@ -4,659 +4,472 @@
   "category": "Items that may be considered pursuant to a rule",
   "week_of": "2026-09-14",
   "slug": "senate-amendments-to-h-r-5334",
-  "identity": "popularist",
-  "values_version": "2026.3",
-  "prompt_sha256": "42b70cfe455c3ddd59f880617dab087800fb3ef43bd405fa261f457e3d50751b",
   "source_url": "https://www.congress.gov/119/bills/hr5334/BILLS-119hr5334eas.xml",
   "text_sha256": "bca0891d797c0a01b4c5e975ca680ca3d317175897ae126623e5d44a6860e32d",
   "text_chars": 61881,
-  "analyzed_at": "2026-12-08T11:55:39+00:00",
   "preliminary": true,
+  "analyzed_at": "2026-12-08T15:41:28+00:00",
+  "identity": "popularist",
+  "values_version": "2026.5",
+  "effects_sha256": "bca0891d797c0a01b4c5e975ca680ca3d317175897ae126623e5d44a6860e32d",
+  "effects_file": "effects/bca0891d797c0a01.json",
   "status": "published",
-  "analysis": {
-    "summary": "These Senate amendments replace the House bill's first section with a sweeping set of mandatory sanctions on Russia. They target Russian leaders, state-owned banks and companies, the 'shadow fleet' of oil tankers, and those who supply Russia's military. They ban new U.S. investment in Russia, raise tariffs on Russian goods up to 500%, and require tariffs of up to 100% on all goods from the top buyers of Russian oil and gas. They also extend the Iran Sanctions Act of 1996 to 2031, let the President waive most measures, and give Congress a chance to block any lifting of sanctions before Russia reaches a peace deal Ukraine accepts.",
-    "key_provisions": [
-      {
-        "description": "Requires full blocking sanctions on Russia's major state-owned banks and on foreign banks doing significant business with them, and cuts U.S. persons off from those banks.",
-        "quote": "impose all of the sanctions described in subsection (d) with respect to"
-      },
-      {
-        "description": "Bans new U.S. investment in Russia, with a 270-day wind-down exception.",
-        "quote": "New investment in the Russian Federation by a United States person, wherever located."
-      },
-      {
-        "description": "Requires sanctions on vessels and persons moving Russian oil and other energy outside sanctions, including ship-to-ship transfers.",
-        "quote": "engages in a ship-to-ship transfer involving crude oil, uranium, natural gas, liquefied natural gas, petroleum, petroleum products, petrochemical products, coal, or coal products that originated in the Russian Federation"
-      },
-      {
-        "description": "Raises tariffs on all Russian imports to up to 500%, on top of existing duties.",
-        "quote": "increase the rate of duty for all goods, including oil, natural gas, liquefied natural gas"
-      },
-      {
-        "description": "Imposes tariffs of up to 100% on all goods from the top five importers of Russian crude oil or natural gas, and from the top countries helping evade oil sanctions.",
-        "quote": "increase the rate of duty for all goods imported into the United States from a country described in subsection (c)"
-      },
-      {
-        "description": "Lets the President waive most sanctions and duties after certifying to Congress that the waiver serves the national interest.",
-        "quote": "waive the application of any sanctions provision with respect to a foreign person"
-      },
-      {
-        "description": "Allows Congress to block a termination of sanctions through a joint resolution of disapproval during a review period.",
-        "quote": "a joint resolution of disapproval with respect to the termination has not been enacted into law"
-      },
-      {
-        "description": "Extends the Iran Sanctions Act of 1996 from 2026 to 2031.",
-        "quote": "50 U.S.C. 1701 note) is amended by striking 2026 and inserting 2031."
-      },
-      {
-        "description": "The Russia sanctions title expires after five years.",
-        "quote": "shall terminate on the date that is 5 years after the date of the enactment of this Act"
-      }
-    ],
-    "criteria": [
-      {
-        "id": "integrity",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "The bill targets foreign corruption and sanctions evasion but does not change U.S. government ethics, money in politics, or transparency in a material way.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "health_costs",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "Medicine and medical devices are exempted, and the bill does not touch U.S. health coverage or costs.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "prices",
-        "affected": true,
-        "score": -1,
-        "confidence": "medium",
-        "reasoning": "Tariffs on Russian goods matter little, because U.S. imports from Russia are already small. But required tariffs of up to 100% on all goods from the largest buyers of Russian oil and gas could cover major U.S. trading partners. That would raise import prices for consumers and businesses. Presidential waivers and the discretionary 'up to' rate could soften the effect.",
-        "evidence": "Most empirical studies of recent U.S. tariffs find their cost was passed largely or fully through to U.S. buyers and consumers. The size of the price effect here depends heavily on which countries are hit and whether waivers are used.",
-        "quotes": [
-          "increase the rate of duty for all goods imported into the United States from a country described in subsection (c)",
-          "to a rate of up to 100 percent ad valorem"
-        ]
-      },
-      {
-        "id": "housing",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill has no direct link to housing supply or costs.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "fiscal",
-        "affected": true,
-        "score": 1,
-        "confidence": "low",
-        "reasoning": "New tariffs, layered on top of existing duties, would bring in customs revenue as long as some imports continue. That would modestly reduce deficits. Sanctions enforcement costs are small by comparison. However, imports may collapse, waivers may be used, and the text of any remaining tax provision is unclear, so the size is very uncertain.",
-        "evidence": "Nonpartisan budget scorekeepers generally treat tariff increases as raising net revenue, minus behavioral responses. How large the revenue would be here depends on presidential discretion over rates and waivers.",
-        "quotes": [
-          "shall be in addition to any other duty, fee, tax, exaction, or charge applicable with respect to the good"
-        ]
-      },
-      {
-        "id": "addiction",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not address drugs or addiction.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "safety",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not materially affect domestic violent crime.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "environment",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "Effects on global fossil fuel use and tanker safety are indirect and speculative.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "immigration",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "Visa bans on sanctioned foreign officials and businesspeople do not materially affect illegal immigration.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "security",
-        "affected": true,
-        "score": 1,
-        "confidence": "medium",
-        "reasoning": "Extending the Iran Sanctions Act for five more years keeps legal authority to penalize investment in Iran's energy sector. That helps limit the resources available to a government the U.S. designates as a state sponsor of terrorism. The extension mostly keeps existing pressure in place rather than adding new pressure, so the effect is modest.",
-        "evidence": "Research generally finds that sanctions reduced Iran's oil revenue. Evidence that they directly reduce terrorism is weaker and indirect.",
-        "quotes": [
-          "Extension of the Iran Sanctions Act of 1996",
-          "50 U.S.C. 1701 note) is amended by striking 2026 and inserting 2031."
-        ]
-      },
-      {
-        "id": "jobs",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "Any employment effects from tariffs and trade disruption are counted under growth to avoid double counting.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "growth",
-        "affected": true,
-        "score": -1,
-        "confidence": "low",
-        "reasoning": "Broad tariffs of up to 100% on large trading partners, plus possible retaliation, would disrupt supply chains and trade. They would also raise costs for U.S. producers that use imported inputs, slowing growth somewhat. Sanctions on Russia itself cost the U.S. economy little, because U.S.-Russia trade is small.",
-        "evidence": "Most economic studies of broad tariffs find small net negative effects on U.S. output and investment, especially when trading partners retaliate. The scale here depends on which countries are named and on waivers.",
-        "quotes": [
-          "increase the rate of duty for all goods imported into the United States from a country described in subsection (c)"
-        ]
-      },
-      {
-        "id": "democracy",
-        "affected": true,
-        "score": 1,
-        "confidence": "low",
-        "reasoning": "The bill writes sanctions into law and gives Congress a review period and a fast-track disapproval vote before sanctions on Russia can be lifted. It also requires written justifications to Congress before tariffs are imposed. This strengthens the legislative check on the executive in foreign policy. That check is limited, because the President keeps broad waiver power that needs only a report, and blocking a termination in the Senate requires a supermajority.",
-        "evidence": "This conclusion rests on the structure of the procedures in the text. Congressional review provisions of this type, found in earlier Russia sanctions law, have constrained executive changes to sanctions.",
-        "quotes": [
-          "During the period of 30 calendar days beginning on the date on which the President submits a report under subsection (a)",
-          "a joint resolution of disapproval with respect to the termination has not been enacted into law"
-        ]
-      },
-      {
-        "id": "education",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "The amendment strikes the House bill's first section, which dealt with the educator expense deduction. The text shown does not show any education policy change that remains or is added.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "foreign",
-        "affected": true,
-        "score": 1,
-        "confidence": "medium",
-        "reasoning": "Mandatory, broad sanctions on Russia's leaders, state banks, military suppliers and oil shipping would increase economic pressure on Russia's war effort and signal U.S. support for Ukraine and allied sanctions efforts. Required secondary tariffs on major buyers of Russian energy could strain ties with important partners and invite retaliation. Waivers and the ability to reduce tariffs ease that risk. On balance, the bill modestly strengthens the U.S. position against a major adversary.",
-        "evidence": "Research on sanctions against Russia since 2022 finds they raised Russia's costs and reduced its revenue, though evasion through third countries and shadow fleets limited the effect. Evidence on whether secondary sanctions and tariffs change partner behavior is mixed.",
-        "quotes": [
-          "impose all of the sanctions described in subsection (d) with respect to",
-          "New investment in the Russian Federation by a United States person, wherever located."
-        ]
-      },
-      {
-        "id": "energy",
-        "affected": true,
-        "score": -1,
-        "confidence": "low",
-        "reasoning": "Sanctioning shadow-fleet tankers, ports and insurers, and putting tariffs on the largest buyers of Russian oil and gas, aims to cut Russian energy exports. Doing so could tighten global oil and gas markets and raise prices that U.S. consumers pay. The bill preserves existing waivers for imports of low-enriched uranium, which limits disruption to nuclear fuel supply.",
-        "evidence": "Analysts generally expect that removing Russian barrels from world markets would push up global oil prices. The size of the effect depends on spare production capacity elsewhere and on enforcement, and is uncertain.",
-        "quotes": [
-          "engages in a ship-to-ship transfer involving crude oil, uranium, natural gas, liquefied natural gas, petroleum, petroleum products, petrochemical products, coal, or coal products that originated in the Russian Federation",
-          "was among the 5 largest importers, by total volume, of crude oil or natural gas that originated in the Russian Federation"
-        ]
-      },
-      {
-        "id": "efficiency",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "Recurring 180-day reviews and reports add some administrative work, but this does not materially change how well federal programs deliver.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "ai",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not address artificial intelligence.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "fair_treatment",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "Sanctions target Russian government-linked persons and entities based on conduct and affiliation, not race or ethnicity within the U.S.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "retirement",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect Social Security, Medicare or retirement programs.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "veterans",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect veterans' benefits or care.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "infrastructure",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect U.S. roads, water systems, transit or broadband.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "public_health",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "Exceptions for medicine and medical isotopes avoid material public health effects.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "consumers",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "The bill does not address consumer fraud, product safety or data privacy; price effects are counted under prices.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "disasters",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect disaster preparation or recovery.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "children",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "The bill sanctions those who forcibly deport Ukrainian children, but it has no material effect on American children or family costs.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "small_business",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "Costs to small importers from tariffs are counted under prices and growth.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "rural",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "Agricultural trade is exempted from sanctions, and any retaliation against U.S. farm exports is speculative and counted under growth.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "science",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "NASA activities and civil space launches are expressly exempted, leaving research largely unaffected.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "civil_liberties",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "The bill uses existing sanctions penalty frameworks and mainly targets foreign persons, with no material new surveillance or change to domestic legal process.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "abortion_access",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not address abortion.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "gun_rules",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not address domestic gun rules.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "marriage_equality",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not address marriage.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "sports_by_birth_sex",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not address athletics.",
-        "evidence": "",
-        "quotes": []
-      }
-    ],
-    "rights_floor": {
-      "concern": "none",
-      "rights_involved": [],
-      "reasoning": "The bill mainly targets foreign governments, foreign persons and foreign vessels, and uses established sanctions and penalty authorities that courts have generally upheld. Prohibitions on U.S. persons investing in or transacting with Russia are standard foreign-commerce regulation and include a wind-down period and licensing exceptions. No plain infringement of a constitutional right is apparent.",
-      "quotes": []
-    },
-    "verdict_brief": "The bill sharply increases mandatory economic pressure on Russia and extends Iran sanctions, modestly strengthening U.S. standing against adversaries. Its required tariffs on major buyers of Russian energy risk higher prices, slower growth and tighter energy markets.",
-    "case_for": "Making sanctions mandatory and putting them in law gives Russia a clear, lasting cost for its war that a future administration cannot quietly lift without Congress weighing in. Going after shadow-fleet tankers, state banks and military suppliers closes evasion routes that have blunted earlier sanctions. Extending the Iran Sanctions Act keeps pressure on a state sponsor of terrorism, and waivers and humanitarian exceptions preserve flexibility.",
-    "case_against": "Tariffs of up to 100% on all goods from the largest buyers of Russian energy could hit major U.S. trading partners, raising prices for Americans and inviting retaliation against U.S. exporters. Squeezing Russian oil exports could push up global fuel prices. Mandatory secondary measures may strain partnerships, and the broad waiver authority could make the tough-sounding mandates less binding than they appear.",
-    "uncertainties": [
-      "Which countries would be named as top importers of Russian oil or gas, and at what tariff rate up to 100%, is left largely to executive judgment.",
-      "How often the President would use the broad waiver authority, which could greatly reduce both benefits and costs.",
-      "The effect on global oil prices depends on enforcement and on spare production capacity elsewhere.",
-      "The text shown does not make clear whether the House bill's original educator expense deduction provisions remain in any form.",
-      "The evidence on how well secondary sanctions and tariffs change the behavior of third countries is mixed."
-    ]
-  },
-  "attempts": [
-    {
-      "model": "claude-opus-5-5",
-      "stop_reason": "end_turn",
-      "raw_output": "{\"summary\":\"These Senate amendments replace the House bill's first section with a sweeping set of mandatory sanctions on Russia. They target Russian leaders, state-owned banks and companies, the 'shadow fleet' of oil tankers, and those who supply Russia's military. They ban new U.S. investment in Russia, raise tariffs on Russian goods up to 500%, and require tariffs of up to 100% on all goods from the top buyers of Russian oil and gas. They also extend the Iran Sanctions Act of 1996 to 2031, let the President waive most measures, and give Congress a chance to block any lifting of sanctions before Russia reaches a peace deal Ukraine accepts.\",\"key_provisions\":[{\"description\":\"Requires full blocking sanctions on Russia's major state-owned banks and on foreign banks doing significant business with them, and cuts U.S. persons off from those banks.\",\"quote\":\"impose all of the sanctions described in subsection (d) with respect to\"},{\"description\":\"Bans new U.S. investment in Russia, with a 270-day wind-down exception.\",\"quote\":\"New investment in the Russian Federation by a United States person, wherever located.\"},{\"description\":\"Requires sanctions on vessels and persons moving Russian oil and other energy outside sanctions, including ship-to-ship transfers.\",\"quote\":\"engages in a ship-to-ship transfer involving crude oil, uranium, natural gas, liquefied natural gas, petroleum, petroleum products, petrochemical products, coal, or coal products that originated in the Russian Federation\"},{\"description\":\"Raises tariffs on all Russian imports to up to 500%, on top of existing duties.\",\"quote\":\"increase the rate of duty for all goods, including oil, natural gas, liquefied natural gas\"},{\"description\":\"Imposes tariffs of up to 100% on all goods from the top five importers of Russian crude oil or natural gas, and from the top countries helping evade oil sanctions.\",\"quote\":\"increase the rate of duty for all goods imported into the United States from a country described in subsection (c)\"},{\"description\":\"Lets the President waive most sanctions and duties after certifying to Congress that the waiver serves the national interest.\",\"quote\":\"waive the application of any sanctions provision with respect to a foreign person\"},{\"description\":\"Allows Congress to block a termination of sanctions through a joint resolution of disapproval during a review period.\",\"quote\":\"a joint resolution of disapproval with respect to the termination has not been enacted into law\"},{\"description\":\"Extends the Iran Sanctions Act of 1996 from 2026 to 2031.\",\"quote\":\"50 U.S.C. 1701 note) is amended by striking 2026 and inserting 2031.\"},{\"description\":\"The Russia sanctions title expires after five years.\",\"quote\":\"shall terminate on the date that is 5 years after the date of the enactment of this Act\"}],\"criteria\":[{\"id\":\"integrity\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill targets foreign corruption and sanctions evasion but does not change U.S. government ethics, money in politics, or transparency in a material way.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"health_costs\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"Medicine and medical devices are exempted, and the bill does not touch U.S. health coverage or costs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"prices\",\"affected\":true,\"score\":-1,\"confidence\":\"medium\",\"reasoning\":\"Tariffs on Russian goods matter little, because U.S. imports from Russia are already small. But required tariffs of up to 100% on all goods from the largest buyers of Russian oil and gas could cover major U.S. trading partners. That would raise import prices for consumers and businesses. Presidential waivers and the discretionary 'up to' rate could soften the effect.\",\"evidence\":\"Most empirical studies of recent U.S. tariffs find their cost was passed largely or fully through to U.S. buyers and consumers. The size of the price effect here depends heavily on which countries are hit and whether waivers are used.\",\"quotes\":[\"increase the rate of duty for all goods imported into the United States from a country described in subsection (c)\",\"to a rate of up to 100 percent ad valorem\"]},{\"id\":\"housing\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no direct link to housing supply or costs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fiscal\",\"affected\":true,\"score\":1,\"confidence\":\"low\",\"reasoning\":\"New tariffs, layered on top of existing duties, would bring in customs revenue as long as some imports continue. That would modestly reduce deficits. Sanctions enforcement costs are small by comparison. However, imports may collapse, waivers may be used, and the text of any remaining tax provision is unclear, so the size is very uncertain.\",\"evidence\":\"Nonpartisan budget scorekeepers generally treat tariff increases as raising net revenue, minus behavioral responses. How large the revenue would be here depends on presidential discretion over rates and waivers.\",\"quotes\":[\"shall be in addition to any other duty, fee, tax, exaction, or charge applicable with respect to the good\"]},{\"id\":\"addiction\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address drugs or addiction.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"safety\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not materially affect domestic violent crime.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"environment\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Effects on global fossil fuel use and tanker safety are indirect and speculative.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"immigration\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"Visa bans on sanctioned foreign officials and businesspeople do not materially affect illegal immigration.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"security\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"Extending the Iran Sanctions Act for five more years keeps legal authority to penalize investment in Iran's energy sector. That helps limit the resources available to a government the U.S. designates as a state sponsor of terrorism. The extension mostly keeps existing pressure in place rather than adding new pressure, so the effect is modest.\",\"evidence\":\"Research generally finds that sanctions reduced Iran's oil revenue. Evidence that they directly reduce terrorism is weaker and indirect.\",\"quotes\":[\"Extension of the Iran Sanctions Act of 1996\",\"50 U.S.C. 1701 note) is amended by striking 2026 and inserting 2031.\"]},{\"id\":\"jobs\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Any employment effects from tariffs and trade disruption are counted under growth to avoid double counting.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"growth\",\"affected\":true,\"score\":-1,\"confidence\":\"low\",\"reasoning\":\"Broad tariffs of up to 100% on large trading partners, plus possible retaliation, would disrupt supply chains and trade. They would also raise costs for U.S. producers that use imported inputs, slowing growth somewhat. Sanctions on Russia itself cost the U.S. economy little, because U.S.-Russia trade is small.\",\"evidence\":\"Most economic studies of broad tariffs find small net negative effects on U.S. output and investment, especially when trading partners retaliate. The scale here depends on which countries are named and on waivers.\",\"quotes\":[\"increase the rate of duty for all goods imported into the United States from a country described in subsection (c)\"]},{\"id\":\"democracy\",\"affected\":true,\"score\":1,\"confidence\":\"low\",\"reasoning\":\"The bill writes sanctions into law and gives Congress a review period and a fast-track disapproval vote before sanctions on Russia can be lifted. It also requires written justifications to Congress before tariffs are imposed. This strengthens the legislative check on the executive in foreign policy. That check is limited, because the President keeps broad waiver power that needs only a report, and blocking a termination in the Senate requires a supermajority.\",\"evidence\":\"This conclusion rests on the structure of the procedures in the text. Congressional review provisions of this type, found in earlier Russia sanctions law, have constrained executive changes to sanctions.\",\"quotes\":[\"During the period of 30 calendar days beginning on the date on which the President submits a report under subsection (a)\",\"a joint resolution of disapproval with respect to the termination has not been enacted into law\"]},{\"id\":\"education\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"The amendment strikes the House bill's first section, which dealt with the educator expense deduction. The text shown does not show any education policy change that remains or is added.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"foreign\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"Mandatory, broad sanctions on Russia's leaders, state banks, military suppliers and oil shipping would increase economic pressure on Russia's war effort and signal U.S. support for Ukraine and allied sanctions efforts. Required secondary tariffs on major buyers of Russian energy could strain ties with important partners and invite retaliation. Waivers and the ability to reduce tariffs ease that risk. On balance, the bill modestly strengthens the U.S. position against a major adversary.\",\"evidence\":\"Research on sanctions against Russia since 2022 finds they raised Russia's costs and reduced its revenue, though evasion through third countries and shadow fleets limited the effect. Evidence on whether secondary sanctions and tariffs change partner behavior is mixed.\",\"quotes\":[\"impose all of the sanctions described in subsection (d) with respect to\",\"New investment in the Russian Federation by a United States person, wherever located.\"]},{\"id\":\"energy\",\"affected\":true,\"score\":-1,\"confidence\":\"low\",\"reasoning\":\"Sanctioning shadow-fleet tankers, ports and insurers, and putting tariffs on the largest buyers of Russian oil and gas, aims to cut Russian energy exports. Doing so could tighten global oil and gas markets and raise prices that U.S. consumers pay. The bill preserves existing waivers for imports of low-enriched uranium, which limits disruption to nuclear fuel supply.\",\"evidence\":\"Analysts generally expect that removing Russian barrels from world markets would push up global oil prices. The size of the effect depends on spare production capacity elsewhere and on enforcement, and is uncertain.\",\"quotes\":[\"engages in a ship-to-ship transfer involving crude oil, uranium, natural gas, liquefied natural gas, petroleum, petroleum products, petrochemical products, coal, or coal products that originated in the Russian Federation\",\"was among the 5 largest importers, by total volume, of crude oil or natural gas that originated in the Russian Federation\"]},{\"id\":\"efficiency\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Recurring 180-day reviews and reports add some administrative work, but this does not materially change how well federal programs deliver.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"ai\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address artificial intelligence.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fair_treatment\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Sanctions target Russian government-linked persons and entities based on conduct and affiliation, not race or ethnicity within the U.S.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"retirement\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect Social Security, Medicare or retirement programs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"veterans\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect veterans' benefits or care.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"infrastructure\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect U.S. roads, water systems, transit or broadband.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"public_health\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Exceptions for medicine and medical isotopes avoid material public health effects.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"consumers\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill does not address consumer fraud, product safety or data privacy; price effects are counted under prices.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"disasters\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect disaster preparation or recovery.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"children\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill sanctions those who forcibly deport Ukrainian children, but it has no material effect on American children or family costs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"small_business\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Costs to small importers from tariffs are counted under prices and growth.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"rural\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Agricultural trade is exempted from sanctions, and any retaliation against U.S. farm exports is speculative and counted under growth.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"science\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"NASA activities and civil space launches are expressly exempted, leaving research largely unaffected.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"civil_liberties\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill uses existing sanctions penalty frameworks and mainly targets foreign persons, with no material new surveillance or change to domestic legal process.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"abortion_access\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address abortion.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"gun_rules\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address domestic gun rules.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"marriage_equality\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address marriage.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"sports_by_birth_sex\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address athletics.\",\"evidence\":\"\",\"quotes\":[]}],\"rights_floor\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"The bill mainly targets foreign governments, foreign persons and foreign vessels, and uses established sanctions and penalty authorities that courts have generally upheld. Prohibitions on U.S. persons investing in or transacting with Russia are standard foreign-commerce regulation and include a wind-down period and licensing exceptions. No plain infringement of a constitutional right is apparent.\",\"quotes\":[]},\"verdict_brief\":\"The bill sharply increases mandatory economic pressure on Russia and extends Iran sanctions, modestly strengthening U.S. standing against adversaries. Its required tariffs on major buyers of Russian energy risk higher prices, slower growth and tighter energy markets.\",\"case_for\":\"Making sanctions mandatory and putting them in law gives Russia a clear, lasting cost for its war that a future administration cannot quietly lift without Congress weighing in. Going after shadow-fleet tankers, state banks and military suppliers closes evasion routes that have blunted earlier sanctions. Extending the Iran Sanctions Act keeps pressure on a state sponsor of terrorism, and waivers and humanitarian exceptions preserve flexibility.\",\"case_against\":\"Tariffs of up to 100% on all goods from the largest buyers of Russian energy could hit major U.S. trading partners, raising prices for Americans and inviting retaliation against U.S. exporters. Squeezing Russian oil exports could push up global fuel prices. Mandatory secondary measures may strain partnerships, and the broad waiver authority could make the tough-sounding mandates less binding than they appear.\",\"uncertainties\":[\"Which countries would be named as top importers of Russian oil or gas, and at what tariff rate up to 100%, is left largely to executive judgment.\",\"How often the President would use the broad waiver authority, which could greatly reduce both benefits and costs.\",\"The effect on global oil prices depends on enforcement and on spare production capacity elsewhere.\",\"The text shown does not make clear whether the House bill's original educator expense deduction provisions remain in any form.\",\"The evidence on how well secondary sanctions and tariffs change the behavior of third countries is mixed.\"]}",
-      "usage": {
-        "input_tokens": 4,
-        "output_tokens": 9355
-      },
-      "cost_usd": 0.3113,
-      "errors": []
-    }
-  ],
-  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how an AI would vote on bills before the U.S. House of Representatives if it followed a published set of values. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, predict what it would cause using the best available evidence, then score it against each outcome in the values below. You do not decide the vote: code combines your scores with the published weights.\n\n# Values 2026.3\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less free, fair, secure and trusted, and strengthen or weaken democratic checks and balances?\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- retirement (Secure retirement) [minor]: Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans) [minor]: Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure) [minor]: Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health) [minor]: Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy) [minor]: Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness) [minor]: Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families) [minor]: Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business) [minor]: Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities) [minor]: Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation) [minor]: Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process) [minor]: Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases) [minor]: Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back) [minor]: Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized) [minor]: Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex) [minor]: Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\nRights floor: Constitutional rights are a floor that the poll-based weights cannot override. If the analysis finds a serious risk that the bill violates a right protected by the U.S. Constitution, the verdict is No, whatever the score. If it finds a possible risk, a Yes or Lean Yes becomes a Toss-up.\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the criteria in the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. For each criterion, first decide whether the bill would materially and directly affect that outcome; most bills touch only a few of these values, and a remote or speculative link does not count. Values marked [minor] count toward the vote only when your confidence is medium or high. If not, set \"affected\" to false, \"score\" to 0, \"evidence\" to an empty string, and give a one-sentence reason. If it would, score the expected net effect on the outcome: -2 strongly worsens, -1 somewhat worsens, 0 little or no net effect, +1 somewhat improves, +2 strongly improves. Support each affected criterion with at least one quote, and put a one- or two-sentence summary of the evidence you relied on, and how strong it is, in \"evidence\".\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). Before scoring, list the bill's main real-world effects, then credit each effect only to the single value it fits best. A value is affected only if some effect is credited to it. Do not raise a second value's score for an effect already credited elsewhere; if a value's only link to the bill is an effect credited to another value, mark it not affected.\n8. Commit to a net judgment. Most bills have trade-offs; that alone is not a reason to score 0. Weigh the costs and benefits for that outcome and give the direction the evidence favors. Score 0 only when the evidence points to a small or genuinely offsetting net effect, and in that case explain why.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Rights floor: say whether the bill raises a constitutional rights concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right) or \"serious\" (it plainly restricts a constitutional right in a way courts would likely strike down). Name the rights involved and quote the relevant text, or leave the lists empty for \"none\".\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. \"verdict_brief\" is one or two plain sentences, under 50 words, that tell a general reader the main reason the bill helps or hurts the outcomes that matter most here. Do not state the vote itself; code decides it.\n13. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
-  "cost_usd": 0.3113,
+  "cost_usd": 0.288,
   "decision": {
-    "vote": "Lean Yes",
-    "score": 0.106,
+    "vote": "Lean No",
+    "score": -0.296,
+    "impact": -14.1,
     "confidence": "low",
-    "reason": "Weighted score +0.11 is between +0.1 and +0.5: a lean toward Yes.",
-    "rights_override": false,
+    "reason": "Net direction -0.30 is between -0.5 and -0.1: a lean toward No.",
+    "constitutional_concern": "none",
+    "bottom_line": "Raises consumer prices by requiring tariffs of up to 100 percent on all goods from major buyers of Russian oil. Weighing against it: Increases economic pressure on Russia over its war on Ukraine and extends Iran sanctions, but risks friction with trading partners.",
     "rows": [
       {
         "id": "integrity",
-        "weight": 74,
-        "affected": false,
+        "weight": 65,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "health_costs",
-        "weight": 73,
-        "affected": false,
+        "weight": 65,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "prices",
-        "weight": 66,
-        "affected": true,
+        "weight": 58,
+        "touched": true,
         "counted": true,
-        "score": -1
+        "score": -1,
+        "direction": "worsens",
+        "size": "moderate",
+        "points": 3,
+        "confidence": "medium",
+        "headline": "Raises consumer prices by requiring tariffs of up to 100 percent on all goods from major buyers of Russian oil.",
+        "pull": -174,
+        "mass": 174
       },
       {
         "id": "housing",
-        "weight": 64,
-        "affected": false,
+        "weight": 57,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "fiscal",
-        "weight": 64,
-        "affected": true,
+        "weight": 57,
+        "touched": true,
         "counted": true,
-        "score": 1
+        "score": 1,
+        "direction": "improves",
+        "size": "small",
+        "points": 1,
+        "confidence": "low",
+        "headline": "Raises some tariff revenue, though the amount depends on rates and waivers the bill leaves to the President.",
+        "pull": 57,
+        "mass": 57
       },
       {
         "id": "addiction",
-        "weight": 55,
-        "affected": false,
+        "weight": 49,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "safety",
-        "weight": 48,
-        "affected": false,
+        "weight": 42,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "environment",
-        "weight": 39,
-        "affected": false,
+        "weight": 34,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "immigration",
-        "weight": 38,
-        "affected": false,
+        "weight": 34,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "security",
-        "weight": 37,
-        "affected": true,
-        "counted": true,
-        "score": 1
+        "weight": 33,
+        "touched": false,
+        "counted": false,
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "jobs",
-        "weight": 36,
-        "affected": false,
+        "weight": 32,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "growth",
-        "weight": 42,
-        "affected": true,
+        "weight": 37,
+        "touched": true,
         "counted": true,
-        "score": -1
+        "score": -1,
+        "direction": "worsens",
+        "size": "moderate",
+        "points": 3,
+        "confidence": "low",
+        "headline": "Risks slower growth through broad tariffs on major trading partners and possible retaliation.",
+        "pull": -111,
+        "mass": 111
       },
       {
         "id": "democracy",
-        "weight": 37,
-        "affected": true,
+        "weight": 33,
+        "touched": true,
         "counted": true,
-        "score": 1
+        "score": 1,
+        "direction": "improves",
+        "size": "small",
+        "points": 1,
+        "confidence": "low",
+        "headline": "Gives Congress a formal review period and fast-track disapproval vote before Russia sanctions can be lifted.",
+        "pull": 33,
+        "mass": 33
       },
       {
         "id": "education",
-        "weight": 31,
-        "affected": false,
+        "weight": 27,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "foreign",
-        "weight": 29,
-        "affected": true,
+        "weight": 26,
+        "touched": true,
         "counted": true,
-        "score": 1
+        "score": 1,
+        "direction": "improves",
+        "size": "moderate",
+        "points": 3,
+        "confidence": "low",
+        "headline": "Increases economic pressure on Russia over its war on Ukraine and extends Iran sanctions, but risks friction with trading partners.",
+        "pull": 78,
+        "mass": 78
       },
       {
         "id": "energy",
-        "weight": 27,
-        "affected": true,
+        "weight": 24,
+        "touched": true,
         "counted": true,
-        "score": -1
+        "score": -1,
+        "direction": "worsens",
+        "size": "small",
+        "points": 1,
+        "confidence": "low",
+        "headline": "Could tighten global oil and gas markets by targeting Russian shipping, tankers, ports and buyers.",
+        "pull": -24,
+        "mass": 24
       },
       {
         "id": "efficiency",
-        "weight": 22,
-        "affected": false,
+        "weight": 19,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "ai",
-        "weight": 22,
-        "affected": false,
+        "weight": 19,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "fair_treatment",
-        "weight": 18,
-        "affected": false,
+        "weight": 16,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
+      },
+      {
+        "id": "free_speech",
+        "weight": 39,
+        "touched": false,
+        "counted": false,
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
+      },
+      {
+        "id": "right_to_vote",
+        "weight": 38,
+        "touched": false,
+        "counted": false,
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
+      },
+      {
+        "id": "religious_freedom",
+        "weight": 35,
+        "touched": false,
+        "counted": false,
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
+      },
+      {
+        "id": "gun_rights",
+        "weight": 26,
+        "touched": false,
+        "counted": false,
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "retirement",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "veterans",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "infrastructure",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "public_health",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "consumers",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "disasters",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "children",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "small_business",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "rural",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "science",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "civil_liberties",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "abortion_access",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "gun_rules",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "marriage_equality",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "sports_by_birth_sex",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       }
     ]
+  },
+  "migrated": {
+    "date": "2026-12-08",
+    "previous": {
+      "values_version": "2026.3",
+      "analyzed_at": "2026-12-08T11:55:39+00:00",
+      "status": "published",
+      "vote": "Lean Yes",
+      "score": 0.106
+    }
   }
 }

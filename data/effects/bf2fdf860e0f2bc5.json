@@ -1,0 +1,216 @@
+{
+  "legis_num": "H.R. 7008",
+  "title": "Stop Insider Trading Act",
+  "text_sha256": "bf2fdf860e0f2bc5b394815faf31311e64bc47831e05f3b46a3ff36ebb2ba90d",
+  "text_path": "texts/2026-07-20/h-r-7008.txt",
+  "source_url": "http://docs.house.gov/billsthisweek/20260720/RCP2_STOPINSIDERTRADING_xml.pdf",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "0938c9351dbb8b7e1778ae63e87f7130a0eea582921dcddbdf0e7528ac4c8ebd",
+  "analyzed_at": "2026-12-08T15:47:20+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "The bill does two unrelated things. First, it bars members of Congress, their spouses and their dependent children from buying individual stocks and similar instruments, and requires public notice 7 to 14 days before any sale, with fines and forced sales for violations. Second, it amends the Help America Vote Act to require voters in federal elections to show specified photo ID to vote in person, and to include an ID copy, a Social Security number plus affidavit, or a notarization with mail and other absentee ballots.",
+    "key_provisions": [
+      {
+        "description": "Bans members of Congress, spouses and dependent children from buying individual stocks or derivatives, with exceptions for diversified funds, small businesses, qualifying blind trusts and dividend reinvestment.",
+        "quote": "as described in subsection (c), no covered individual may"
+      },
+      {
+        "description": "Requires a publicly posted notice 7 to 14 days before any sale of a covered investment.",
+        "quote": "sell a covered investment, unless a notice of intent"
+      },
+      {
+        "description": "Sets fines of at least $2,000 or 10% of the trade, plus any net gain, and forbids paying them from office or campaign funds.",
+        "quote": "$2,000 or ten percent of the value of the"
+      },
+      {
+        "description": "Allows a spouse or child to trade when it is part of their primary occupation and the investment is not their own.",
+        "quote": "is performed as a function of the primary occupation"
+      },
+      {
+        "description": "Requires in-person voters in federal elections to present a valid physical photo ID; those without it may cast a provisional ballot that counts only if they show ID within 3 days or sign a religious-objection affidavit.",
+        "quote": "presents to the official a valid physical photo"
+      },
+      {
+        "description": "Requires absentee and mail ballots to include an ID copy, the last four Social Security digits with an affidavit, or a notarization, exempting military voters and certain elderly and disabled voters.",
+        "quote": "local election official may not accept any ballot"
+      },
+      {
+        "description": "Limits acceptable ID to state driver's licenses or DMV ID cards with photo and expiration date, U.S. passports, Defense or VA photo IDs, and tribal photo IDs.",
+        "quote": "license that includes a photo of the individual and an"
+      },
+      {
+        "description": "Directs states to provide free copier access in public buildings so voters can copy their ID.",
+        "quote": "individuals to use such a device at no cost to the individual"
+      }
+    ],
+    "untouched": [
+      "health_costs",
+      "prices",
+      "housing",
+      "fiscal",
+      "addiction",
+      "safety",
+      "environment",
+      "immigration",
+      "security",
+      "jobs",
+      "growth",
+      "education",
+      "foreign",
+      "energy",
+      "efficiency",
+      "ai",
+      "free_speech",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "infrastructure",
+      "public_health",
+      "consumers",
+      "disasters",
+      "children",
+      "small_business",
+      "rural",
+      "science",
+      "civil_liberties",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "integrity",
+        "direction": "improves",
+        "size": "moderate",
+        "confidence": "medium",
+        "headline": "Bans new individual stock purchases by members of Congress and their families and requires advance public notice of sales.",
+        "reasoning": "Banning new stock purchases and requiring public notice before sales sharply reduces the chance that lawmakers or their families profit from nonpublic information or have a financial stake in the companies they regulate. Fines that claw back gains and cannot be paid from office or campaign money add real deterrence. The effect is limited because existing holdings need not be sold, enforcement rests with congressional ethics offices, and an occupational exception lets spouses trade for a living.",
+        "evidence": "Research on whether lawmakers' trades beat the market is mixed: some earlier studies found abnormal returns and later ones found little on average. Conflict-of-interest scholars broadly agree that restricting trading reduces both actual and perceived conflicts, though direct evidence on such bans is limited.",
+        "quotes": [
+          "as described in subsection (c), no covered individual may",
+          "the net gain realized, if any, from the",
+          "shall, upon receipt, be made publicly available on a"
+        ]
+      },
+      {
+        "id": "democracy",
+        "direction": "mixed",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Adds national photo ID checks that may reassure some voters but target rare fraud and override state election rules.",
+        "reasoning": "ID checks, especially for mail ballots, add a verification step that supporters say deters impersonation and raises confidence in results. In-person impersonation fraud is documented as extremely rare, though, and the bill shifts election administration from states to a uniform federal rule, a change some see as weakening a decentralized check. The net effect on how fair and trusted elections are is therefore uncertain and likely small.",
+        "evidence": "Most studies find voter ID laws have little measurable effect on detected fraud or on overall public confidence in elections. The evidence on trust is thin and divided.",
+        "quotes": [
+          "any other provision of law and except as provided in",
+          "local election official may not accept any ballot"
+        ]
+      },
+      {
+        "id": "fair_treatment",
+        "direction": "worsens",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Imposes an ID requirement that falls harder on groups less likely to hold qualifying ID, including some minority voters.",
+        "reasoning": "Surveys consistently find that Black, Hispanic and Native American citizens are somewhat less likely than white citizens to hold a current driver's license or passport. That means a facially neutral rule places a heavier burden on them. Because turnout studies disagree on whether this translates into lower minority voting, the effect is scored as small with low confidence.",
+        "evidence": "Racial gaps in ID possession are well documented. Peer-reviewed studies of turnout effects by race are divided, with several prominent recent analyses finding little or no differential turnout effect.",
+        "quotes": [
+          "license that includes a photo of the individual and an"
+        ]
+      },
+      {
+        "id": "right_to_vote",
+        "direction": "worsens",
+        "size": "moderate",
+        "confidence": "medium",
+        "headline": "Requires specific photo ID for in-person and mail voting nationwide, adding hurdles that will keep some eligible voters' ballots from counting.",
+        "reasoning": "The bill imposes a strict photo ID rule even in states that now have none. For in-person voters, a provisional ballot counts only if ID is shown within 3 days, with no exception for voters who cannot afford or obtain ID. Mail voters must add an ID copy, Social Security digits plus an affidavit, or a notarization, which will lead to more rejected ballots. The accepted ID list is narrow, excluding student IDs and expired licenses. Free copier access, the affidavit option for mail voters and exemptions for military and certain disabled voters soften the burden, so the size is moderate rather than large.",
+        "evidence": "Estimates suggest a few percent of eligible citizens lack qualifying photo ID. Large recent studies of strict state ID laws find small net turnout effects, but at least one state's new mail-ballot ID requirement produced sharply higher rejection rates in its first use. This bill is stricter than most state laws.",
+        "quotes": [
+          "presents to the official a valid physical photo",
+          "not later than 3 days after casting the",
+          "local election official may not accept any ballot"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "possible",
+      "rights_involved": [
+        "Elections Clause and state authority over voter qualifications",
+        "Congress's limited power over presidential elector selection",
+        "Fourteenth Amendment equal protection and burden on the right to vote",
+        "Twenty-Fourth Amendment poll tax prohibition"
+      ],
+      "reasoning": "Congress can regulate the manner of congressional elections, and courts have upheld photo ID laws that include free-ID or indigency accommodations. This bill, however, provides no free ID and no indigency exception for in-person voters, which invites burden-on-voting and poll-tax arguments. Applying the rule to presidential elections and overriding state rules raises questions about the limits of federal power. The stock-trading provisions raise no significant constitutional issue.",
+      "quotes": [
+        "any other provision of law and except as provided in",
+        "presents to the official a valid physical photo"
+      ]
+    },
+    "case_for": "The bill closes a long-criticized gap by stopping lawmakers and their families from buying individual stocks in companies their votes and information can affect, backed by fines that claw back profits. Advance public notice of sales makes any remaining trading transparent. Its uniform photo ID rule, with free copier access, a mail-ballot affidavit option and exemptions for military and disabled voters, sets a clear national standard that many voters support and that can bolster confidence in results.",
+    "case_against": "The stock provisions are weaker than they appear: existing holdings can be kept, spouses can trade through an occupational exception, and enforcement stays with congressional ethics offices. Attaching a strict nationwide photo ID mandate turns an ethics bill into a sweeping federal override of state election law. That mandate targets fraud that is extremely rare, offers no free ID or indigency exception for in-person voters, and will cause eligible voters' mail ballots to be rejected.",
+    "uncertainties": [
+      "How actively congressional ethics offices would enforce the trading rules and use their discretion over mitigating circumstances.",
+      "How many eligible voters lack one of the listed IDs, and how many mail ballots would be rejected under the new rules.",
+      "Whether courts would uphold applying the ID rule to presidential elections and enforcing it without a free-ID provision.",
+      "How states would fund and administer the mandate, including free copier access and the 3-day cure process."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill does two unrelated things. First, it bars members of Congress, their spouses and their dependent children from buying individual stocks and similar instruments, and requires public notice 7 to 14 days before any sale, with fines and forced sales for violations. Second, it amends the Help America Vote Act to require voters in federal elections to show specified photo ID to vote in person, and to include an ID copy, a Social Security number plus affidavit, or a notarization with mail and other absentee ballots.\",\"key_provisions\":[{\"description\":\"Bans members of Congress, spouses and dependent children from buying individual stocks or derivatives, with exceptions for diversified funds, small businesses, qualifying blind trusts and dividend reinvestment.\",\"quote\":\"as described in subsection (c), no covered individual may\"},{\"description\":\"Requires a publicly posted notice 7 to 14 days before any sale of a covered investment.\",\"quote\":\"sell a covered investment, unless a notice of intent\"},{\"description\":\"Sets fines of at least $2,000 or 10% of the trade, plus any net gain, and forbids paying them from office or campaign funds.\",\"quote\":\"$2,000 or ten percent of the value of the\"},{\"description\":\"Allows a spouse or child to trade when it is part of their primary occupation and the investment is not their own.\",\"quote\":\"is performed as a function of the primary occupation\"},{\"description\":\"Requires in-person voters in federal elections to present a valid physical photo ID; those without it may cast a provisional ballot that counts only if they show ID within 3 days or sign a religious-objection affidavit.\",\"quote\":\"presents to the official a valid physical photo\"},{\"description\":\"Requires absentee and mail ballots to include an ID copy, the last four Social Security digits with an affidavit, or a notarization, exempting military voters and certain elderly and disabled voters.\",\"quote\":\"local election official may not accept any ballot\"},{\"description\":\"Limits acceptable ID to state driver's licenses or DMV ID cards with photo and expiration date, U.S. passports, Defense or VA photo IDs, and tribal photo IDs.\",\"quote\":\"license that includes a photo of the individual and an\"},{\"description\":\"Directs states to provide free copier access in public buildings so voters can copy their ID.\",\"quote\":\"individuals to use such a device at no cost to the individual\"}],\"untouched\":[\"health_costs\",\"prices\",\"housing\",\"fiscal\",\"addiction\",\"safety\",\"environment\",\"immigration\",\"security\",\"jobs\",\"growth\",\"education\",\"foreign\",\"energy\",\"efficiency\",\"ai\",\"free_speech\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"infrastructure\",\"public_health\",\"consumers\",\"disasters\",\"children\",\"small_business\",\"rural\",\"science\",\"civil_liberties\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"integrity\",\"direction\":\"improves\",\"size\":\"moderate\",\"confidence\":\"medium\",\"headline\":\"Bans new individual stock purchases by members of Congress and their families and requires advance public notice of sales.\",\"reasoning\":\"Banning new stock purchases and requiring public notice before sales sharply reduces the chance that lawmakers or their families profit from nonpublic information or have a financial stake in the companies they regulate. Fines that claw back gains and cannot be paid from office or campaign money add real deterrence. The effect is limited because existing holdings need not be sold, enforcement rests with congressional ethics offices, and an occupational exception lets spouses trade for a living.\",\"evidence\":\"Research on whether lawmakers' trades beat the market is mixed: some earlier studies found abnormal returns and later ones found little on average. Conflict-of-interest scholars broadly agree that restricting trading reduces both actual and perceived conflicts, though direct evidence on such bans is limited.\",\"quotes\":[\"as described in subsection (c), no covered individual may\",\"the net gain realized, if any, from the\",\"shall, upon receipt, be made publicly available on a\"]},{\"id\":\"democracy\",\"direction\":\"mixed\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Adds national photo ID checks that may reassure some voters but target rare fraud and override state election rules.\",\"reasoning\":\"ID checks, especially for mail ballots, add a verification step that supporters say deters impersonation and raises confidence in results. In-person impersonation fraud is documented as extremely rare, though, and the bill shifts election administration from states to a uniform federal rule, a change some see as weakening a decentralized check. The net effect on how fair and trusted elections are is therefore uncertain and likely small.\",\"evidence\":\"Most studies find voter ID laws have little measurable effect on detected fraud or on overall public confidence in elections. The evidence on trust is thin and divided.\",\"quotes\":[\"any other provision of law and except as provided in\",\"local election official may not accept any ballot\"]},{\"id\":\"fair_treatment\",\"direction\":\"worsens\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Imposes an ID requirement that falls harder on groups less likely to hold qualifying ID, including some minority voters.\",\"reasoning\":\"Surveys consistently find that Black, Hispanic and Native American citizens are somewhat less likely than white citizens to hold a current driver's license or passport. That means a facially neutral rule places a heavier burden on them. Because turnout studies disagree on whether this translates into lower minority voting, the effect is scored as small with low confidence.\",\"evidence\":\"Racial gaps in ID possession are well documented. Peer-reviewed studies of turnout effects by race are divided, with several prominent recent analyses finding little or no differential turnout effect.\",\"quotes\":[\"license that includes a photo of the individual and an\"]},{\"id\":\"right_to_vote\",\"direction\":\"worsens\",\"size\":\"moderate\",\"confidence\":\"medium\",\"headline\":\"Requires specific photo ID for in-person and mail voting nationwide, adding hurdles that will keep some eligible voters' ballots from counting.\",\"reasoning\":\"The bill imposes a strict photo ID rule even in states that now have none. For in-person voters, a provisional ballot counts only if ID is shown within 3 days, with no exception for voters who cannot afford or obtain ID. Mail voters must add an ID copy, Social Security digits plus an affidavit, or a notarization, which will lead to more rejected ballots. The accepted ID list is narrow, excluding student IDs and expired licenses. Free copier access, the affidavit option for mail voters and exemptions for military and certain disabled voters soften the burden, so the size is moderate rather than large.\",\"evidence\":\"Estimates suggest a few percent of eligible citizens lack qualifying photo ID. Large recent studies of strict state ID laws find small net turnout effects, but at least one state's new mail-ballot ID requirement produced sharply higher rejection rates in its first use. This bill is stricter than most state laws.\",\"quotes\":[\"presents to the official a valid physical photo\",\"not later than 3 days after casting the\",\"local election official may not accept any ballot\"]}],\"constitutional_concerns\":{\"concern\":\"possible\",\"rights_involved\":[\"Elections Clause and state authority over voter qualifications\",\"Congress's limited power over presidential elector selection\",\"Fourteenth Amendment equal protection and burden on the right to vote\",\"Twenty-Fourth Amendment poll tax prohibition\"],\"reasoning\":\"Congress can regulate the manner of congressional elections, and courts have upheld photo ID laws that include free-ID or indigency accommodations. This bill, however, provides no free ID and no indigency exception for in-person voters, which invites burden-on-voting and poll-tax arguments. Applying the rule to presidential elections and overriding state rules raises questions about the limits of federal power. The stock-trading provisions raise no significant constitutional issue.\",\"quotes\":[\"any other provision of law and except as provided in\",\"presents to the official a valid physical photo\"]},\"case_for\":\"The bill closes a long-criticized gap by stopping lawmakers and their families from buying individual stocks in companies their votes and information can affect, backed by fines that claw back profits. Advance public notice of sales makes any remaining trading transparent. Its uniform photo ID rule, with free copier access, a mail-ballot affidavit option and exemptions for military and disabled voters, sets a clear national standard that many voters support and that can bolster confidence in results.\",\"case_against\":\"The stock provisions are weaker than they appear: existing holdings can be kept, spouses can trade through an occupational exception, and enforcement stays with congressional ethics offices. Attaching a strict nationwide photo ID mandate turns an ethics bill into a sweeping federal override of state election law. That mandate targets fraud that is extremely rare, offers no free ID or indigency exception for in-person voters, and will cause eligible voters' mail ballots to be rejected.\",\"uncertainties\":[\"How actively congressional ethics offices would enforce the trading rules and use their discretion over mitigating circumstances.\",\"How many eligible voters lack one of the listed IDs, and how many mail ballots would be rejected under the new rules.\",\"Whether courts would uphold applying the ID rule to presidential elections and enforcing it without a free-ID provision.\",\"How states would fund and administer the mandate, including free copier access and the 3-day cure process.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 6845
+      },
+      "cost_usd": 0.2022,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.2022
+}

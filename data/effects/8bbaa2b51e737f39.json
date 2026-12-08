@@ -1,0 +1,188 @@
+{
+  "legis_num": "H.R. 8872",
+  "title": "Preventing Waste, Fraud, and Abuse in TANF Act",
+  "text_sha256": "8bbaa2b51e737f396be34caa24ef4afaad98deeef68adb4579c1c84e76254a60",
+  "text_path": "texts/2026-06-01/h-r-8872.txt",
+  "source_url": "http://docs.house.gov/billsthisweek/20260601/h8872_rh_xml.pdf",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "0938c9351dbb8b7e1778ae63e87f7130a0eea582921dcddbdf0e7528ac4c8ebd",
+  "analyzed_at": "2026-12-08T16:09:37+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "The bill tightens rules for how states spend federal Temporary Assistance for Needy Families (TANF) block grants. It applies federal improper-payment measurement law to state TANF programs and limits grant-funded aid and services to families earning under twice the poverty line. It also sets deadlines for states to obligate and spend funds, caps reserves, and bars states from using federal TANF money to replace their own spending. The changes take effect October 1, 2027.",
+    "key_provisions": [
+      {
+        "description": "Applies the Payment Integrity Information Act of 2019 to state TANF programs as if states were federal agencies, requiring improper-payment measurement and reporting.",
+        "quote": "The Payment Integrity Information Act of 2019 shall apply"
+      },
+      {
+        "description": "Requires HHS to report to Congress within one year with a plan to reduce or eliminate state TANF improper payments within 10 years.",
+        "quote": "report that contains a plan to reduce or eliminate improper"
+      },
+      {
+        "description": "Limits use of the basic TANF block grant to assistance or services for families with income below 200 percent of the federal poverty guidelines.",
+        "quote": "403(a)(1) shall use the grant only to provide assistance or"
+      },
+      {
+        "description": "Requires states to obligate grant funds by the end of the next fiscal year and spend them by the end of the second following fiscal year.",
+        "quote": "shall expend the funds not later than the end of the"
+      },
+      {
+        "description": "Allows states to reserve up to 15 percent of a year's grant for future use, with total reserves capped at 50 percent of the prior year's grant.",
+        "quote": "may reserve not more than 15 percent of the"
+      },
+      {
+        "description": "Prohibits states from using federal TANF funds to replace state and local spending, and requires the governor to certify compliance.",
+        "quote": "under this part will not be used to supplant State or"
+      }
+    ],
+    "untouched": [
+      "health_costs",
+      "prices",
+      "housing",
+      "fiscal",
+      "addiction",
+      "safety",
+      "environment",
+      "immigration",
+      "security",
+      "jobs",
+      "growth",
+      "democracy",
+      "education",
+      "foreign",
+      "energy",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "infrastructure",
+      "public_health",
+      "consumers",
+      "disasters",
+      "small_business",
+      "rural",
+      "science",
+      "civil_liberties",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "integrity",
+        "direction": "improves",
+        "size": "moderate",
+        "confidence": "medium",
+        "headline": "Requires states to measure and report TANF improper payments and bars using federal funds to replace state spending.",
+        "reasoning": "TANF, a roughly $16.5 billion-a-year block grant, has not been subject to standard improper-payment measurement, so error and misuse are largely unmeasured. Applying the payment integrity law, requiring an HHS plan to eliminate improper payments, and requiring a governor's certification against supplanting add accountability and transparency across all state programs. Measurement alone does not stop misuse, and enforcement depends on how HHS implements it, so the effect is noticeable for the program but not national in scale.",
+        "evidence": "GAO has repeatedly reported that TANF's broad flexibility and limited reporting make it hard to track how funds are spent or to estimate improper payments. Evidence that measurement requirements cut improper payments in other programs is suggestive but mixed.",
+        "quotes": [
+          "The Payment Integrity Information Act of 2019 shall apply",
+          "report that contains a plan to reduce or eliminate improper"
+        ]
+      },
+      {
+        "id": "efficiency",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Pushes states to spend TANF funds within set deadlines and caps idle reserves, reducing unspent balances.",
+        "reasoning": "Today states can carry over unspent TANF funds indefinitely, and several billion dollars have often sat unspent. Obligation and spending deadlines, plus a reserve cap, push money toward use. Supplement-not-supplant rules aim to make federal dollars add to services rather than fill state budget gaps. New reporting and certification add some administrative burden for states, which partly offsets the gain.",
+        "evidence": "HHS data and nonpartisan analyses have documented large accumulated unspent TANF balances and widespread state use of TANF to replace state spending. How strictly supplanting can be enforced without a defined baseline is uncertain.",
+        "quotes": [
+          "403(a)(1) for a fiscal year shall obligate the funds not",
+          "may reserve not more than 15 percent of the",
+          "ment funds that, in the absence of the Federal funds, would"
+        ]
+      },
+      {
+        "id": "children",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Directs TANF block grant dollars to families under twice the poverty line, focusing aid on low-income children.",
+        "reasoning": "Limiting grant-funded aid and services to families under 200 percent of poverty, and barring substitution of state funds, should steer more federal TANF money toward needy families with children. However, the bill does not require more cash assistance. States could lose flexibility to fund some services with broad eligibility, such as child welfare or pre-K, for families above the threshold. The net effect on children depends heavily on how states respond.",
+        "evidence": "Research on TANF spending patterns shows that a minority of funds go to basic cash aid and that states often use TANF to fill other budget needs. There is little direct evidence on how an income cap combined with anti-supplanting rules would change outcomes for children.",
+        "quotes": [
+          "403(a)(1) shall use the grant only to provide assistance or",
+          "under this part will not be used to supplant State or"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "The bill sets clear, prospective conditions on federal grants to states, which is a routine use of Congress's spending power. It takes effect after a lead time, giving states notice before they accept funds.",
+      "quotes": []
+    },
+    "case_for": "TANF has drifted far from its purpose. Billions go to unclear uses, to families well above poverty, or to plugging state budget holes, and improper payments go unmeasured. Applying standard payment-integrity law, targeting funds to needy families and forcing timely spending should make the program more accountable and put more of each dollar toward low-income children.",
+    "case_against": "States use TANF flexibility for services like child welfare that do not fit a strict income test, and the new limits could disrupt them without adding any cash aid for poor families. Anti-supplanting rules are hard to enforce without a defined baseline. New measurement and certification duties add paperwork. The bill also does not say what happens to funds states fail to spend by the deadlines.",
+    "uncertainties": [
+      "The bill does not say whether funds unspent by the deadlines revert to the Treasury, so its budget effect is unclear.",
+      "Supplement-not-supplant has no defined baseline year, so it is unclear how HHS would measure or enforce it.",
+      "It is unclear whether the income cap applies to non-means-tested services such as child abuse investigations, which states currently fund with TANF.",
+      "How rigorous improper-payment measurement will be depends on HHS implementation and state capacity."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill tightens rules for how states spend federal Temporary Assistance for Needy Families (TANF) block grants. It applies federal improper-payment measurement law to state TANF programs and limits grant-funded aid and services to families earning under twice the poverty line. It also sets deadlines for states to obligate and spend funds, caps reserves, and bars states from using federal TANF money to replace their own spending. The changes take effect October 1, 2027.\",\"key_provisions\":[{\"description\":\"Applies the Payment Integrity Information Act of 2019 to state TANF programs as if states were federal agencies, requiring improper-payment measurement and reporting.\",\"quote\":\"The Payment Integrity Information Act of 2019 shall apply\"},{\"description\":\"Requires HHS to report to Congress within one year with a plan to reduce or eliminate state TANF improper payments within 10 years.\",\"quote\":\"report that contains a plan to reduce or eliminate improper\"},{\"description\":\"Limits use of the basic TANF block grant to assistance or services for families with income below 200 percent of the federal poverty guidelines.\",\"quote\":\"403(a)(1) shall use the grant only to provide assistance or\"},{\"description\":\"Requires states to obligate grant funds by the end of the next fiscal year and spend them by the end of the second following fiscal year.\",\"quote\":\"shall expend the funds not later than the end of the\"},{\"description\":\"Allows states to reserve up to 15 percent of a year's grant for future use, with total reserves capped at 50 percent of the prior year's grant.\",\"quote\":\"may reserve not more than 15 percent of the\"},{\"description\":\"Prohibits states from using federal TANF funds to replace state and local spending, and requires the governor to certify compliance.\",\"quote\":\"under this part will not be used to supplant State or\"}],\"untouched\":[\"health_costs\",\"prices\",\"housing\",\"fiscal\",\"addiction\",\"safety\",\"environment\",\"immigration\",\"security\",\"jobs\",\"growth\",\"democracy\",\"education\",\"foreign\",\"energy\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"infrastructure\",\"public_health\",\"consumers\",\"disasters\",\"small_business\",\"rural\",\"science\",\"civil_liberties\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"integrity\",\"direction\":\"improves\",\"size\":\"moderate\",\"confidence\":\"medium\",\"headline\":\"Requires states to measure and report TANF improper payments and bars using federal funds to replace state spending.\",\"reasoning\":\"TANF, a roughly $16.5 billion-a-year block grant, has not been subject to standard improper-payment measurement, so error and misuse are largely unmeasured. Applying the payment integrity law, requiring an HHS plan to eliminate improper payments, and requiring a governor's certification against supplanting add accountability and transparency across all state programs. Measurement alone does not stop misuse, and enforcement depends on how HHS implements it, so the effect is noticeable for the program but not national in scale.\",\"evidence\":\"GAO has repeatedly reported that TANF's broad flexibility and limited reporting make it hard to track how funds are spent or to estimate improper payments. Evidence that measurement requirements cut improper payments in other programs is suggestive but mixed.\",\"quotes\":[\"The Payment Integrity Information Act of 2019 shall apply\",\"report that contains a plan to reduce or eliminate improper\"]},{\"id\":\"efficiency\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Pushes states to spend TANF funds within set deadlines and caps idle reserves, reducing unspent balances.\",\"reasoning\":\"Today states can carry over unspent TANF funds indefinitely, and several billion dollars have often sat unspent. Obligation and spending deadlines, plus a reserve cap, push money toward use. Supplement-not-supplant rules aim to make federal dollars add to services rather than fill state budget gaps. New reporting and certification add some administrative burden for states, which partly offsets the gain.\",\"evidence\":\"HHS data and nonpartisan analyses have documented large accumulated unspent TANF balances and widespread state use of TANF to replace state spending. How strictly supplanting can be enforced without a defined baseline is uncertain.\",\"quotes\":[\"403(a)(1) for a fiscal year shall obligate the funds not\",\"may reserve not more than 15 percent of the\",\"ment funds that, in the absence of the Federal funds, would\"]},{\"id\":\"children\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Directs TANF block grant dollars to families under twice the poverty line, focusing aid on low-income children.\",\"reasoning\":\"Limiting grant-funded aid and services to families under 200 percent of poverty, and barring substitution of state funds, should steer more federal TANF money toward needy families with children. However, the bill does not require more cash assistance. States could lose flexibility to fund some services with broad eligibility, such as child welfare or pre-K, for families above the threshold. The net effect on children depends heavily on how states respond.\",\"evidence\":\"Research on TANF spending patterns shows that a minority of funds go to basic cash aid and that states often use TANF to fill other budget needs. There is little direct evidence on how an income cap combined with anti-supplanting rules would change outcomes for children.\",\"quotes\":[\"403(a)(1) shall use the grant only to provide assistance or\",\"under this part will not be used to supplant State or\"]}],\"constitutional_concerns\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"The bill sets clear, prospective conditions on federal grants to states, which is a routine use of Congress's spending power. It takes effect after a lead time, giving states notice before they accept funds.\",\"quotes\":[]},\"case_for\":\"TANF has drifted far from its purpose. Billions go to unclear uses, to families well above poverty, or to plugging state budget holes, and improper payments go unmeasured. Applying standard payment-integrity law, targeting funds to needy families and forcing timely spending should make the program more accountable and put more of each dollar toward low-income children.\",\"case_against\":\"States use TANF flexibility for services like child welfare that do not fit a strict income test, and the new limits could disrupt them without adding any cash aid for poor families. Anti-supplanting rules are hard to enforce without a defined baseline. New measurement and certification duties add paperwork. The bill also does not say what happens to funds states fail to spend by the deadlines.\",\"uncertainties\":[\"The bill does not say whether funds unspent by the deadlines revert to the Treasury, so its budget effect is unclear.\",\"Supplement-not-supplant has no defined baseline year, so it is unclear how HHS would measure or enforce it.\",\"It is unclear whether the income cap applies to non-means-tested services such as child abuse investigations, which states currently fund with TANF.\",\"How rigorous improper-payment measurement will be depends on HHS implementation and state capacity.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 4677
+      },
+      "cost_usd": 0.1359,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.1359
+}

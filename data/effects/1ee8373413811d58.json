@@ -1,0 +1,158 @@
+{
+  "legis_num": "H.R. 9436",
+  "title": "To amend the Consolidated Appropriations Act, 2023 to extend the time period for which certain regulation concerning the North Atlantic right whale are effective. [Northeast Lobsterman Protection Act of 2026]",
+  "text_sha256": "1ee8373413811d5889358210fa09b1f8aec7df218e47d470121c457444a42733",
+  "text_path": "texts/2026-08-31/h-r-9436.txt",
+  "source_url": "http://docs.house.gov/billsthisweek/20260831/RCP_9436_xml.pdf",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "0938c9351dbb8b7e1778ae63e87f7130a0eea582921dcddbdf0e7528ac4c8ebd",
+  "analyzed_at": "2026-12-08T15:41:57+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "The bill changes one date in existing law, replacing 2028 with 2035 in a 2023 appropriations provision about North Atlantic right whale protections in the lobster and Jonah crab fisheries. That provision treats the current federal whale-protection rule for these fisheries as legally sufficient under marine mammal and endangered species law until the stated date. The change gives the fisheries about seven more years under current rules and delays stronger gear restrictions intended to protect the critically endangered whale.",
+    "key_provisions": [
+      {
+        "description": "Amends the 2023 appropriations provision that sets how long the current right whale rules for lobster and Jonah crab fisheries are deemed legally sufficient.",
+        "quote": "Act, 2023 (16 U.S.C. 1387 note) is amended by"
+      },
+      {
+        "description": "Pushes every 2028 deadline in that provision to 2035, extending the period under current rules by about seven years.",
+        "quote": "striking ‘‘2028’’ each place it appears and inserting"
+      }
+    ],
+    "untouched": [
+      "integrity",
+      "health_costs",
+      "prices",
+      "housing",
+      "fiscal",
+      "addiction",
+      "safety",
+      "immigration",
+      "security",
+      "jobs",
+      "growth",
+      "democracy",
+      "education",
+      "foreign",
+      "energy",
+      "efficiency",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "infrastructure",
+      "public_health",
+      "consumers",
+      "disasters",
+      "children",
+      "small_business",
+      "science",
+      "civil_liberties",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "environment",
+        "direction": "worsens",
+        "size": "moderate",
+        "confidence": "medium",
+        "headline": "Delays stronger fishing-gear protections for the critically endangered North Atlantic right whale by about seven years.",
+        "reasoning": "The amended provision treats the existing rule as satisfying marine mammal and endangered species law, which blocks new, stricter rules and lawsuits seeking them until the deadline. Moving the deadline from 2028 to 2035 extends that shield. With only a few hundred right whales left and entanglement in fishing lines a leading cause of death and injury, slower risk reduction could measurably hurt the species' chances of recovery. The effect is limited to one species and one region, so the size is moderate rather than large.",
+        "evidence": "Federal scientific assessments and peer-reviewed research consistently identify fishing-gear entanglement and vessel strikes as the main human causes of right whale deaths, and find the population cannot sustain even small added mortality. How much stricter future rules would actually reduce entanglements is less certain.",
+        "quotes": [
+          "striking ‘‘2028’’ each place it appears and inserting",
+          "Act, 2023 (16 U.S.C. 1387 note) is amended by"
+        ]
+      },
+      {
+        "id": "rural",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Shields New England lobster and Jonah crab fishermen from costly new gear and closure rules until 2035.",
+        "reasoning": "Lobster fishing supports coastal communities in Maine and elsewhere in New England, and stricter whale rules could require expensive gear changes, such as weaker lines or ropeless traps, or seasonal area closures. Extending the safe-harbor period gives these mostly small, family-run operations regulatory certainty and avoids those costs for seven more years. The benefit is real but confined to one regional fishery.",
+        "evidence": "Federal regulatory impact analyses of earlier whale take-reduction rules found meaningful compliance costs for lobster fishermen. Ropeless gear is still costly and not widely deployed, though cost estimates vary.",
+        "quotes": [
+          "striking ‘‘2028’’ each place it appears and inserting"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "Congress has clear authority to amend its own statutes and set the terms of federal fishery and wildlife regulation under the Commerce Clause. Changing a statutory deadline raises no apparent constitutional issue.",
+      "quotes": []
+    },
+    "case_for": "Lobster fishermen have already made costly gear changes, and right whale deaths in recent years have been tied mainly to vessel strikes and Canadian fisheries rather than U.S. lobster gear. More time lets ropeless and other gear technology mature and become affordable, and lets regulators gather better data before imposing rules that could threaten small fishing businesses and coastal towns.",
+    "case_against": "The North Atlantic right whale is near extinction, and seven more years of rules found insufficient under normal legal standards could push it closer. The extension also blocks the usual process of science-based rulemaking and court review, and it reduces pressure on the industry to adopt safer gear that already exists.",
+    "uncertainties": [
+      "How much stricter rules regulators would have adopted after 2028 without the extension, and how much they would have cut entanglements.",
+      "The share of right whale entanglements traceable to U.S. lobster and Jonah crab gear versus other fisheries or Canadian waters.",
+      "How quickly ropeless and other whale-safe gear will become affordable and practical without regulatory pressure.",
+      "Whether shifts in whale distribution from changing ocean conditions will raise or lower overlap with the lobster fishery during the extension period."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill changes one date in existing law, replacing 2028 with 2035 in a 2023 appropriations provision about North Atlantic right whale protections in the lobster and Jonah crab fisheries. That provision treats the current federal whale-protection rule for these fisheries as legally sufficient under marine mammal and endangered species law until the stated date. The change gives the fisheries about seven more years under current rules and delays stronger gear restrictions intended to protect the critically endangered whale.\",\"key_provisions\":[{\"description\":\"Amends the 2023 appropriations provision that sets how long the current right whale rules for lobster and Jonah crab fisheries are deemed legally sufficient.\",\"quote\":\"Act, 2023 (16 U.S.C. 1387 note) is amended by\"},{\"description\":\"Pushes every 2028 deadline in that provision to 2035, extending the period under current rules by about seven years.\",\"quote\":\"striking ‘‘2028’’ each place it appears and inserting\"}],\"untouched\":[\"integrity\",\"health_costs\",\"prices\",\"housing\",\"fiscal\",\"addiction\",\"safety\",\"immigration\",\"security\",\"jobs\",\"growth\",\"democracy\",\"education\",\"foreign\",\"energy\",\"efficiency\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"infrastructure\",\"public_health\",\"consumers\",\"disasters\",\"children\",\"small_business\",\"science\",\"civil_liberties\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"environment\",\"direction\":\"worsens\",\"size\":\"moderate\",\"confidence\":\"medium\",\"headline\":\"Delays stronger fishing-gear protections for the critically endangered North Atlantic right whale by about seven years.\",\"reasoning\":\"The amended provision treats the existing rule as satisfying marine mammal and endangered species law, which blocks new, stricter rules and lawsuits seeking them until the deadline. Moving the deadline from 2028 to 2035 extends that shield. With only a few hundred right whales left and entanglement in fishing lines a leading cause of death and injury, slower risk reduction could measurably hurt the species' chances of recovery. The effect is limited to one species and one region, so the size is moderate rather than large.\",\"evidence\":\"Federal scientific assessments and peer-reviewed research consistently identify fishing-gear entanglement and vessel strikes as the main human causes of right whale deaths, and find the population cannot sustain even small added mortality. How much stricter future rules would actually reduce entanglements is less certain.\",\"quotes\":[\"striking ‘‘2028’’ each place it appears and inserting\",\"Act, 2023 (16 U.S.C. 1387 note) is amended by\"]},{\"id\":\"rural\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Shields New England lobster and Jonah crab fishermen from costly new gear and closure rules until 2035.\",\"reasoning\":\"Lobster fishing supports coastal communities in Maine and elsewhere in New England, and stricter whale rules could require expensive gear changes, such as weaker lines or ropeless traps, or seasonal area closures. Extending the safe-harbor period gives these mostly small, family-run operations regulatory certainty and avoids those costs for seven more years. The benefit is real but confined to one regional fishery.\",\"evidence\":\"Federal regulatory impact analyses of earlier whale take-reduction rules found meaningful compliance costs for lobster fishermen. Ropeless gear is still costly and not widely deployed, though cost estimates vary.\",\"quotes\":[\"striking ‘‘2028’’ each place it appears and inserting\"]}],\"constitutional_concerns\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"Congress has clear authority to amend its own statutes and set the terms of federal fishery and wildlife regulation under the Commerce Clause. Changing a statutory deadline raises no apparent constitutional issue.\",\"quotes\":[]},\"case_for\":\"Lobster fishermen have already made costly gear changes, and right whale deaths in recent years have been tied mainly to vessel strikes and Canadian fisheries rather than U.S. lobster gear. More time lets ropeless and other gear technology mature and become affordable, and lets regulators gather better data before imposing rules that could threaten small fishing businesses and coastal towns.\",\"case_against\":\"The North Atlantic right whale is near extinction, and seven more years of rules found insufficient under normal legal standards could push it closer. The extension also blocks the usual process of science-based rulemaking and court review, and it reduces pressure on the industry to adopt safer gear that already exists.\",\"uncertainties\":[\"How much stricter rules regulators would have adopted after 2028 without the extension, and how much they would have cut entanglements.\",\"The share of right whale entanglements traceable to U.S. lobster and Jonah crab gear versus other fisheries or Canadian waters.\",\"How quickly ropeless and other whale-safe gear will become affordable and practical without regulatory pressure.\",\"Whether shifts in whale distribution from changing ocean conditions will raise or lower overlap with the lobster fishery during the extension period.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 2956
+      },
+      "cost_usd": 0.089,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.089
+}

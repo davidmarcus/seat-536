@@ -1,0 +1,264 @@
+{
+  "legis_num": "S. 2",
+  "title": "Secure America Act",
+  "text_sha256": "b25631762146bd34ad6aaebbc8753e86d286ce2421a9e58851a6bffc2f0a7855",
+  "text_path": "texts/2026-06-08/s-2.txt",
+  "source_url": "http://docs.house.gov/billsthisweek/20260608/s2_es.pdf",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "0938c9351dbb8b7e1778ae63e87f7130a0eea582921dcddbdf0e7528ac4c8ebd",
+  "analyzed_at": "2026-12-08T16:04:36+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "This budget reconciliation bill appropriates about $69.5 billion in new mandatory funding to the Department of Homeland Security, available through September 2029, with no offsetting cuts or revenue. The largest pieces are $31.1 billion for ICE immigration enforcement, detention support, removals and 287(g) partnerships, and $13 billion for CBP immigration enforcement. It also funds Border Patrol and Homeland Security Investigations personnel for non-immigration work, including child exploitation investigators. Further money goes to drug-detection equipment, border surveillance technology and the biometric entry-exit system. At least $350 million is set aside to arrest certain noncitizens in jurisdictions that do not cooperate with federal immigration detainers.",
+    "key_provisions": [
+      {
+        "description": "Provides $31.075 billion to ICE for hiring, removals transportation, facilities, fleet, IT including body-worn cameras, 287(g) agreements and government immigration attorneys.",
+        "quote": "Customs Enforcement for fiscal year 2026, out of any"
+      },
+      {
+        "description": "Provides $13.02 billion to CBP to hire, pay and equip agents to carry out immigration enforcement.",
+        "quote": "2029, for hiring, paying, training, and equipping U.S."
+      },
+      {
+        "description": "Sets aside at least $350 million to arrest covered noncitizens in non-cooperating jurisdictions, and bars use of those funds to release them except as required by existing law.",
+        "quote": "this paragraph may be used, except as required"
+      },
+      {
+        "description": "Defines covered noncitizens to include people arrested or charged with any offense other than a minor traffic offense who are subject to a detainer.",
+        "quote": "than a minor traffic offense, is the subject"
+      },
+      {
+        "description": "Provides $3.45 billion for inspection equipment to detect narcotics, air and marine assets, border surveillance technology and the biometric entry-exit system.",
+        "quote": "of illicit narcotics at ports of entry and along the"
+      },
+      {
+        "description": "Limits surveillance tower funding to towers that have been tested and accepted as having autonomous AI-driven detection and tracking.",
+        "quote": "or deployment of surveillance towers along the southwest"
+      },
+      {
+        "description": "Provides $7.45 billion to Homeland Security Investigations for non-immigration functions, including $108.5 million for child exploitation investigators and forensic analysts.",
+        "quote": "the identification and rescue of victims of child sexual"
+      },
+      {
+        "description": "Provides two additional $2.5 billion appropriations to the Secretary of Homeland Security for the purposes of each title.",
+        "quote": "until September 30, 2029, for the purposes provided"
+      }
+    ],
+    "untouched": [
+      "integrity",
+      "health_costs",
+      "prices",
+      "housing",
+      "environment",
+      "jobs",
+      "democracy",
+      "education",
+      "foreign",
+      "energy",
+      "efficiency",
+      "ai",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "infrastructure",
+      "public_health",
+      "consumers",
+      "disasters",
+      "small_business",
+      "rural",
+      "science",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "fiscal",
+        "direction": "worsens",
+        "size": "moderate",
+        "confidence": "high",
+        "headline": "Adds roughly $69.5 billion in new homeland security spending with no offsets, increasing the deficit.",
+        "reasoning": "The bill's appropriations total about $69.5 billion, drawn from the Treasury as direct spending. The bill contains no revenue or spending cuts to pay for it. Spread over roughly four fiscal years, that is under $20 billion a year. This is noticeable but modest relative to the national deficit.",
+        "evidence": "This follows from simple arithmetic on the bill's appropriation amounts. Under standard budget scoring, unoffset direct spending adds dollar for dollar to deficits.",
+        "quotes": [
+          "In addition to amounts otherwise available, there is",
+          "Customs Enforcement for fiscal year 2026, out of any"
+        ]
+      },
+      {
+        "id": "addiction",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Funds drug-detection scanners and fentanyl interdiction at ports and borders, with uncertain effects on overdoses.",
+        "reasoning": "Most fentanyl is smuggled through ports of entry, so more non-intrusive inspection equipment should increase seizures. Supply-side interdiction tends to have limited and short-lived effects on drug availability and overdose deaths, because traffickers adapt. Any reduction in addiction is likely small.",
+        "evidence": "Research on drug interdiction generally finds seizures rise with inspection capacity but finds little durable effect on street prices or overdose rates. The evidence base on fentanyl specifically is limited.",
+        "quotes": [
+          "of illicit narcotics at ports of entry and along the"
+        ]
+      },
+      {
+        "id": "safety",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Funds more Homeland Security Investigations agents for non-immigration criminal cases, modestly aiding crime enforcement.",
+        "reasoning": "$7.45 billion for HSI's non-immigration functions supports investigations of trafficking, gangs, smuggling and cybercrime, which could modestly reduce some serious crime. The bill also funds arrests of noncitizens with criminal records or charges. However, studies of programs like Secure Communities found little or no measurable effect on local crime rates, so the net effect on violent crime is likely small.",
+        "evidence": "Empirical evaluations of detainer-based enforcement programs generally find no significant reduction in crime rates. Evidence on the crime effects of added federal investigators is thin.",
+        "quotes": [
+          "for functions other than those related to Homeland"
+        ]
+      },
+      {
+        "id": "immigration",
+        "direction": "improves",
+        "size": "moderate",
+        "confidence": "medium",
+        "headline": "Pours about $44 billion into ICE and CBP immigration enforcement, expanding arrests, detention support and removals.",
+        "reasoning": "The funding hires more ICE and CBP personnel, government attorneys and removal transportation, and expands 287(g) partnerships. It also targets arrests in non-cooperating jurisdictions. Together these should raise removals and somewhat reduce the unauthorized population and future unlawful entry. The effect is moderate rather than large because it builds on very large prior enforcement funding, and because deterrence effects of interior enforcement are uncertain.",
+        "evidence": "Greater enforcement capacity reliably increases arrests and removals. Research on how strongly enforcement deters new unlawful migration is mixed, since migration also responds heavily to conditions abroad and labor demand.",
+        "quotes": [
+          "2029, for hiring, paying, training, and equipping U.S.",
+          "nation with state and local authorities by expanding,"
+        ]
+      },
+      {
+        "id": "security",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Funds the biometric entry-exit system and border screening technology, modestly strengthening traveler screening.",
+        "reasoning": "Funding to deploy biometric entry and exit tracking supports a long-recommended counterterrorism measure for identifying travelers and visa overstays. Better border surveillance and inspection may also help detect threats. The marginal effect on terrorism risk is likely small.",
+        "evidence": "Nonpartisan oversight reports have long noted gaps in biometric exit tracking. Evidence directly linking such systems to prevented attacks is limited.",
+        "quotes": [
+          "ment of technology, relating to the biometric entry"
+        ]
+      },
+      {
+        "id": "growth",
+        "direction": "worsens",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Expands removals that would shrink the labor force somewhat, slightly slowing economic output.",
+        "reasoning": "More arrests and removals reduce the number of workers, particularly in construction, agriculture and services, which lowers total output. Studies of past interior enforcement found it did not raise employment for U.S.-born workers. The added scale on top of existing efforts makes the national effect small.",
+        "evidence": "Economic studies of programs such as Secure Communities found reduced labor supply and no employment gains for native workers. Magnitudes remain uncertain.",
+        "quotes": [
+          "tation costs and related costs associated with alien"
+        ]
+      },
+      {
+        "id": "fair_treatment",
+        "direction": "worsens",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Expands 287(g) local enforcement partnerships, which have sometimes been linked to racial and ethnic profiling.",
+        "reasoning": "The bill funds the expansion of agreements letting local police perform immigration enforcement. Some past 287(g) programs were found by federal investigators and courts to have engaged in profiling of Hispanic residents. Expansion raises that risk, though outcomes depend heavily on implementation and oversight.",
+        "evidence": "There are documented cases of profiling in some 287(g) jurisdictions. Systematic national evidence is limited.",
+        "quotes": [
+          "nation with state and local authorities by expanding,"
+        ]
+      },
+      {
+        "id": "children",
+        "direction": "mixed",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Funds child exploitation investigators, while expanded deportations harm children in affected mixed-status families.",
+        "reasoning": "$108.5 million for child exploitation investigators, forensic analysts and training should help identify and rescue abused children. At the same time, increased arrests and removals affect many families with U.S.-citizen children. Research links parental deportation to economic hardship and worse mental health for those children. The two effects point in opposite directions and are each modest nationally.",
+        "evidence": "Research consistently links parental detention and deportation to harms for children. Direct evidence on the marginal impact of added exploitation investigators is limited.",
+        "quotes": [
+          "the identification and rescue of victims of child sexual",
+          "of the Child Exploitation Investigations Unit of Homeland"
+        ]
+      },
+      {
+        "id": "civil_liberties",
+        "direction": "worsens",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Expands AI-driven border surveillance and detainer-based arrests, including of people charged but not convicted.",
+        "reasoning": "The bill funds autonomous surveillance towers that detect and track people without continuous human control. It also funds arrests and restricts release for noncitizens subject to detainers after a mere arrest or charge. Both expand government surveillance and detention reach. Funding for body-worn cameras offers some accountability, and actions must follow existing law, which keeps the net effect small.",
+        "evidence": "Civil liberties concerns about autonomous border surveillance and detainers based on arrests rather than convictions are well documented. Measured impacts depend on implementation.",
+        "quotes": [
+          "or deployment of surveillance towers along the southwest",
+          "in real time such that the system can make operational",
+          "than a minor traffic offense, is the subject"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "The bill only appropriates funds for existing federal functions. It requires actions to follow existing law and does not compel states or localities to act. Distinguishing cooperating from non-cooperating jurisdictions only directs where federal agents operate; it does not impose conditions on state funding. Individual enforcement actions could raise Fourth Amendment or due process issues, but the text itself does not.",
+      "quotes": []
+    },
+    "case_for": "Supporters would argue the bill gives border and immigration agencies the personnel, technology and legal staff needed to enforce existing law, remove people with criminal records and stop fentanyl at ports of entry. It also funds non-immigration investigations, including rescuing exploited children, and completes the long-delayed biometric entry-exit system. Using reconciliation provides multi-year certainty for hiring and procurement.",
+    "case_against": "Opponents would argue the bill adds about $70 billion to the deficit with no offsets, on top of very large recent enforcement funding. Detainer-based arrests and 287(g) expansion have been linked to profiling, family separation and harm to U.S.-citizen children. Studies find little crime reduction from such enforcement, and autonomous surveillance towers raise privacy concerns. Drug interdiction spending has historically done little to reduce overdoses.",
+    "uncertainties": [
+      "How much additional enforcement capacity will translate into removals, given limits in immigration courts, detention space and cooperation from other countries.",
+      "Whether interior enforcement meaningfully deters future unlawful migration, compared with conditions abroad and labor demand.",
+      "How the funds for non-cooperating jurisdictions and the release restrictions will be carried out, and how they interact with existing law.",
+      "Whether new inspection technology measurably reduces fentanyl availability rather than shifting smuggling routes.",
+      "How the funding relates to previous reconciliation enforcement funding and whether the agencies can absorb it efficiently."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"This budget reconciliation bill appropriates about $69.5 billion in new mandatory funding to the Department of Homeland Security, available through September 2029, with no offsetting cuts or revenue. The largest pieces are $31.1 billion for ICE immigration enforcement, detention support, removals and 287(g) partnerships, and $13 billion for CBP immigration enforcement. It also funds Border Patrol and Homeland Security Investigations personnel for non-immigration work, including child exploitation investigators. Further money goes to drug-detection equipment, border surveillance technology and the biometric entry-exit system. At least $350 million is set aside to arrest certain noncitizens in jurisdictions that do not cooperate with federal immigration detainers.\",\"key_provisions\":[{\"description\":\"Provides $31.075 billion to ICE for hiring, removals transportation, facilities, fleet, IT including body-worn cameras, 287(g) agreements and government immigration attorneys.\",\"quote\":\"Customs Enforcement for fiscal year 2026, out of any\"},{\"description\":\"Provides $13.02 billion to CBP to hire, pay and equip agents to carry out immigration enforcement.\",\"quote\":\"2029, for hiring, paying, training, and equipping U.S.\"},{\"description\":\"Sets aside at least $350 million to arrest covered noncitizens in non-cooperating jurisdictions, and bars use of those funds to release them except as required by existing law.\",\"quote\":\"this paragraph may be used, except as required\"},{\"description\":\"Defines covered noncitizens to include people arrested or charged with any offense other than a minor traffic offense who are subject to a detainer.\",\"quote\":\"than a minor traffic offense, is the subject\"},{\"description\":\"Provides $3.45 billion for inspection equipment to detect narcotics, air and marine assets, border surveillance technology and the biometric entry-exit system.\",\"quote\":\"of illicit narcotics at ports of entry and along the\"},{\"description\":\"Limits surveillance tower funding to towers that have been tested and accepted as having autonomous AI-driven detection and tracking.\",\"quote\":\"or deployment of surveillance towers along the southwest\"},{\"description\":\"Provides $7.45 billion to Homeland Security Investigations for non-immigration functions, including $108.5 million for child exploitation investigators and forensic analysts.\",\"quote\":\"the identification and rescue of victims of child sexual\"},{\"description\":\"Provides two additional $2.5 billion appropriations to the Secretary of Homeland Security for the purposes of each title.\",\"quote\":\"until September 30, 2029, for the purposes provided\"}],\"untouched\":[\"integrity\",\"health_costs\",\"prices\",\"housing\",\"environment\",\"jobs\",\"democracy\",\"education\",\"foreign\",\"energy\",\"efficiency\",\"ai\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"infrastructure\",\"public_health\",\"consumers\",\"disasters\",\"small_business\",\"rural\",\"science\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"fiscal\",\"direction\":\"worsens\",\"size\":\"moderate\",\"confidence\":\"high\",\"headline\":\"Adds roughly $69.5 billion in new homeland security spending with no offsets, increasing the deficit.\",\"reasoning\":\"The bill's appropriations total about $69.5 billion, drawn from the Treasury as direct spending. The bill contains no revenue or spending cuts to pay for it. Spread over roughly four fiscal years, that is under $20 billion a year. This is noticeable but modest relative to the national deficit.\",\"evidence\":\"This follows from simple arithmetic on the bill's appropriation amounts. Under standard budget scoring, unoffset direct spending adds dollar for dollar to deficits.\",\"quotes\":[\"In addition to amounts otherwise available, there is\",\"Customs Enforcement for fiscal year 2026, out of any\"]},{\"id\":\"addiction\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Funds drug-detection scanners and fentanyl interdiction at ports and borders, with uncertain effects on overdoses.\",\"reasoning\":\"Most fentanyl is smuggled through ports of entry, so more non-intrusive inspection equipment should increase seizures. Supply-side interdiction tends to have limited and short-lived effects on drug availability and overdose deaths, because traffickers adapt. Any reduction in addiction is likely small.\",\"evidence\":\"Research on drug interdiction generally finds seizures rise with inspection capacity but finds little durable effect on street prices or overdose rates. The evidence base on fentanyl specifically is limited.\",\"quotes\":[\"of illicit narcotics at ports of entry and along the\"]},{\"id\":\"safety\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Funds more Homeland Security Investigations agents for non-immigration criminal cases, modestly aiding crime enforcement.\",\"reasoning\":\"$7.45 billion for HSI's non-immigration functions supports investigations of trafficking, gangs, smuggling and cybercrime, which could modestly reduce some serious crime. The bill also funds arrests of noncitizens with criminal records or charges. However, studies of programs like Secure Communities found little or no measurable effect on local crime rates, so the net effect on violent crime is likely small.\",\"evidence\":\"Empirical evaluations of detainer-based enforcement programs generally find no significant reduction in crime rates. Evidence on the crime effects of added federal investigators is thin.\",\"quotes\":[\"for functions other than those related to Homeland\"]},{\"id\":\"immigration\",\"direction\":\"improves\",\"size\":\"moderate\",\"confidence\":\"medium\",\"headline\":\"Pours about $44 billion into ICE and CBP immigration enforcement, expanding arrests, detention support and removals.\",\"reasoning\":\"The funding hires more ICE and CBP personnel, government attorneys and removal transportation, and expands 287(g) partnerships. It also targets arrests in non-cooperating jurisdictions. Together these should raise removals and somewhat reduce the unauthorized population and future unlawful entry. The effect is moderate rather than large because it builds on very large prior enforcement funding, and because deterrence effects of interior enforcement are uncertain.\",\"evidence\":\"Greater enforcement capacity reliably increases arrests and removals. Research on how strongly enforcement deters new unlawful migration is mixed, since migration also responds heavily to conditions abroad and labor demand.\",\"quotes\":[\"2029, for hiring, paying, training, and equipping U.S.\",\"nation with state and local authorities by expanding,\"]},{\"id\":\"security\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Funds the biometric entry-exit system and border screening technology, modestly strengthening traveler screening.\",\"reasoning\":\"Funding to deploy biometric entry and exit tracking supports a long-recommended counterterrorism measure for identifying travelers and visa overstays. Better border surveillance and inspection may also help detect threats. The marginal effect on terrorism risk is likely small.\",\"evidence\":\"Nonpartisan oversight reports have long noted gaps in biometric exit tracking. Evidence directly linking such systems to prevented attacks is limited.\",\"quotes\":[\"ment of technology, relating to the biometric entry\"]},{\"id\":\"growth\",\"direction\":\"worsens\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Expands removals that would shrink the labor force somewhat, slightly slowing economic output.\",\"reasoning\":\"More arrests and removals reduce the number of workers, particularly in construction, agriculture and services, which lowers total output. Studies of past interior enforcement found it did not raise employment for U.S.-born workers. The added scale on top of existing efforts makes the national effect small.\",\"evidence\":\"Economic studies of programs such as Secure Communities found reduced labor supply and no employment gains for native workers. Magnitudes remain uncertain.\",\"quotes\":[\"tation costs and related costs associated with alien\"]},{\"id\":\"fair_treatment\",\"direction\":\"worsens\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Expands 287(g) local enforcement partnerships, which have sometimes been linked to racial and ethnic profiling.\",\"reasoning\":\"The bill funds the expansion of agreements letting local police perform immigration enforcement. Some past 287(g) programs were found by federal investigators and courts to have engaged in profiling of Hispanic residents. Expansion raises that risk, though outcomes depend heavily on implementation and oversight.\",\"evidence\":\"There are documented cases of profiling in some 287(g) jurisdictions. Systematic national evidence is limited.\",\"quotes\":[\"nation with state and local authorities by expanding,\"]},{\"id\":\"children\",\"direction\":\"mixed\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Funds child exploitation investigators, while expanded deportations harm children in affected mixed-status families.\",\"reasoning\":\"$108.5 million for child exploitation investigators, forensic analysts and training should help identify and rescue abused children. At the same time, increased arrests and removals affect many families with U.S.-citizen children. Research links parental deportation to economic hardship and worse mental health for those children. The two effects point in opposite directions and are each modest nationally.\",\"evidence\":\"Research consistently links parental detention and deportation to harms for children. Direct evidence on the marginal impact of added exploitation investigators is limited.\",\"quotes\":[\"the identification and rescue of victims of child sexual\",\"of the Child Exploitation Investigations Unit of Homeland\"]},{\"id\":\"civil_liberties\",\"direction\":\"worsens\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Expands AI-driven border surveillance and detainer-based arrests, including of people charged but not convicted.\",\"reasoning\":\"The bill funds autonomous surveillance towers that detect and track people without continuous human control. It also funds arrests and restricts release for noncitizens subject to detainers after a mere arrest or charge. Both expand government surveillance and detention reach. Funding for body-worn cameras offers some accountability, and actions must follow existing law, which keeps the net effect small.\",\"evidence\":\"Civil liberties concerns about autonomous border surveillance and detainers based on arrests rather than convictions are well documented. Measured impacts depend on implementation.\",\"quotes\":[\"or deployment of surveillance towers along the southwest\",\"in real time such that the system can make operational\",\"than a minor traffic offense, is the subject\"]}],\"constitutional_concerns\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"The bill only appropriates funds for existing federal functions. It requires actions to follow existing law and does not compel states or localities to act. Distinguishing cooperating from non-cooperating jurisdictions only directs where federal agents operate; it does not impose conditions on state funding. Individual enforcement actions could raise Fourth Amendment or due process issues, but the text itself does not.\",\"quotes\":[]},\"case_for\":\"Supporters would argue the bill gives border and immigration agencies the personnel, technology and legal staff needed to enforce existing law, remove people with criminal records and stop fentanyl at ports of entry. It also funds non-immigration investigations, including rescuing exploited children, and completes the long-delayed biometric entry-exit system. Using reconciliation provides multi-year certainty for hiring and procurement.\",\"case_against\":\"Opponents would argue the bill adds about $70 billion to the deficit with no offsets, on top of very large recent enforcement funding. Detainer-based arrests and 287(g) expansion have been linked to profiling, family separation and harm to U.S.-citizen children. Studies find little crime reduction from such enforcement, and autonomous surveillance towers raise privacy concerns. Drug interdiction spending has historically done little to reduce overdoses.\",\"uncertainties\":[\"How much additional enforcement capacity will translate into removals, given limits in immigration courts, detention space and cooperation from other countries.\",\"Whether interior enforcement meaningfully deters future unlawful migration, compared with conditions abroad and labor demand.\",\"How the funds for non-cooperating jurisdictions and the release restrictions will be carried out, and how they interact with existing law.\",\"Whether new inspection technology measurably reduces fentanyl availability rather than shifting smuggling routes.\",\"How the funding relates to previous reconciliation enforcement funding and whether the agencies can absorb it efficiently.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 10410
+      },
+      "cost_usd": 0.2615,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.2615
+}

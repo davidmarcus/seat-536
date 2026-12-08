@@ -1,0 +1,190 @@
+{
+  "legis_num": "H.R. 1501",
+  "title": "Protecting Domestic Mining Act of 2025",
+  "text_sha256": "d73771421286a4ea9629de798af121e56e0c516283f9829474f8967679ab5147",
+  "text_path": "texts/2026-08-31/h-r-1501.txt",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1501rh/xml/BILLS-119hr1501rh.xml",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "0938c9351dbb8b7e1778ae63e87f7130a0eea582921dcddbdf0e7528ac4c8ebd",
+  "analyzed_at": "2026-12-08T15:44:22+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "The bill writes mining and mineral processing into federal law as sectors whose large projects can qualify for coordinated permitting under Title 41 of the FAST Act (FAST-41). Among other things, that program offers interagency permitting schedules, public progress tracking and a shorter window for court challenges. The bill also bars the Federal Permitting Improvement Steering Council from finalizing or enforcing a 2023 proposed rule that would revise which mining projects are eligible.",
+    "key_provisions": [
+      {
+        "description": "Adds mining and mineral processing to the statutory list of sectors whose projects can be FAST-41 covered projects.",
+        "quote": "is amended by inserting mining, mineral processing, before or any other sector."
+      },
+      {
+        "description": "Blocks the Permitting Council from finalizing or enforcing its 2023 proposed rule revising the scope of the mining sector.",
+        "quote": "The Federal Permitting Improvement Steering Council may not finalize, implement, administer, or enforce the proposed rule"
+      }
+    ],
+    "untouched": [
+      "integrity",
+      "health_costs",
+      "prices",
+      "housing",
+      "fiscal",
+      "addiction",
+      "safety",
+      "immigration",
+      "security",
+      "jobs",
+      "democracy",
+      "education",
+      "energy",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "infrastructure",
+      "public_health",
+      "consumers",
+      "disasters",
+      "children",
+      "small_business",
+      "science",
+      "civil_liberties",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "environment",
+        "direction": "worsens",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Speeds federal review of large mining projects and shortens the window for legal challenges, modestly easing mine approvals.",
+        "reasoning": "FAST-41 coverage does not weaken substantive environmental standards. It does compress review schedules and shortens the period for court challenges to permits. That can modestly speed approval of mines and processing plants, which carry pollution and land-disturbance risks. Only a limited number of large projects would be affected, so the effect is small.",
+        "evidence": "There is little empirical research linking FAST-41 coverage to environmental outcomes. Government Accountability Office and Permitting Council reporting focuses on timelines rather than environmental impacts, so confidence is low.",
+        "quotes": [
+          "is amended by inserting mining, mineral processing, before or any other sector."
+        ]
+      },
+      {
+        "id": "growth",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Makes large mining and mineral processing projects eligible for faster, more predictable federal permitting, modestly encouraging investment.",
+        "reasoning": "Permitting delay and uncertainty are commonly cited barriers to domestic mine development. Coordinated schedules and dashboard tracking can reduce that uncertainty for the few large projects that qualify. Because coverage is limited to major projects and mining is a small share of the economy, the effect on overall growth is small.",
+        "evidence": "Government Accountability Office and Permitting Council reports suggest FAST-41 projects generally stay closer to their schedules. However, rigorous estimates of time saved, and of the investment that results, are limited.",
+        "quotes": [
+          "is amended by inserting mining, mineral processing, before or any other sector."
+        ]
+      },
+      {
+        "id": "foreign",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Eases permitting for domestic mineral projects, slightly reducing reliance on foreign suppliers of critical minerals.",
+        "reasoning": "The United States imports many minerals used in defense and technology supply chains, some of them from strategic rivals. Faster domestic permitting could marginally increase domestic supply over the long run. Mine development takes many years and depends heavily on markets, so the effect is small and uncertain.",
+        "evidence": "Government and nonpartisan analyses widely note U.S. import dependence for critical minerals. Evidence that permitting process changes alone meaningfully change that dependence is thin.",
+        "quotes": [
+          "is amended by inserting mining, mineral processing, before or any other sector."
+        ]
+      },
+      {
+        "id": "efficiency",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Settles mining's eligibility for coordinated federal permitting in statute, reducing regulatory uncertainty over which projects qualify.",
+        "reasoning": "Writing mining and mineral processing into the statute removes ambiguity about whether these projects can use FAST-41's interagency coordination. It also blocks a pending rule that would have changed eligibility. Coordinated timelines can cut duplicated agency effort, but the bill touches only one program's scope, so the effect is small.",
+        "evidence": "Government Accountability Office reviews of FAST-41 generally credit its coordination and transparency tools with improving process predictability, though the measured gains are modest.",
+        "quotes": [
+          "The Federal Permitting Improvement Steering Council may not finalize, implement, administer, or enforce the proposed rule"
+        ]
+      },
+      {
+        "id": "rural",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Could speed mining projects that bring jobs and tax revenue to rural communities where mines are located.",
+        "reasoning": "Most mines and many processing facilities are in rural areas. Projects that advance sooner can bring employment and local revenue earlier. Few projects qualify, and the faster timelines are only expected, so the effect is small. Some rural communities may also bear environmental or land-use costs.",
+        "evidence": "Research on resource extraction generally finds local employment and income gains during operation, with mixed long-run effects. The bill's own effect on project timing is uncertain.",
+        "quotes": [
+          "is amended by inserting mining, mineral processing, before or any other sector."
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "The bill adjusts the scope of an existing federal permitting coordination program and directs a federal council not to finalize a proposed rule. Both fall within Congress's authority over federal agencies and lands.",
+      "quotes": []
+    },
+    "case_for": "Domestic supplies of minerals needed for defense, electronics and energy technologies are held back by long and unpredictable permitting. Putting mining and mineral processing squarely in FAST-41 gives these projects the same coordinated review other infrastructure sectors get. It also prevents a regulatory change from narrowing eligibility. Substantive environmental laws remain fully in force.",
+    "case_against": "FAST-41 coverage shortens the time the public has to challenge permits in court and pressures agencies to meet fast schedules. That could reduce scrutiny of projects with lasting pollution and land impacts. Freezing the pending rule also removes the Council's flexibility to define sensibly which mining projects merit priority treatment. And the main constraints on new mines may be markets and financing rather than permitting.",
+    "uncertainties": [
+      "How many mining and mineral processing projects would newly qualify for and opt into FAST-41 coverage.",
+      "How much time FAST-41 coverage actually saves compared with standard permitting.",
+      "Exactly how the blocked 2023 proposed rule would have changed eligibility, and therefore how much the prohibition alters current practice.",
+      "Whether faster permitting would meaningfully increase domestic mineral output, given market and financing constraints."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill writes mining and mineral processing into federal law as sectors whose large projects can qualify for coordinated permitting under Title 41 of the FAST Act (FAST-41). Among other things, that program offers interagency permitting schedules, public progress tracking and a shorter window for court challenges. The bill also bars the Federal Permitting Improvement Steering Council from finalizing or enforcing a 2023 proposed rule that would revise which mining projects are eligible.\",\"key_provisions\":[{\"description\":\"Adds mining and mineral processing to the statutory list of sectors whose projects can be FAST-41 covered projects.\",\"quote\":\"is amended by inserting mining, mineral processing, before or any other sector.\"},{\"description\":\"Blocks the Permitting Council from finalizing or enforcing its 2023 proposed rule revising the scope of the mining sector.\",\"quote\":\"The Federal Permitting Improvement Steering Council may not finalize, implement, administer, or enforce the proposed rule\"}],\"untouched\":[\"integrity\",\"health_costs\",\"prices\",\"housing\",\"fiscal\",\"addiction\",\"safety\",\"immigration\",\"security\",\"jobs\",\"democracy\",\"education\",\"energy\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"infrastructure\",\"public_health\",\"consumers\",\"disasters\",\"children\",\"small_business\",\"science\",\"civil_liberties\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"environment\",\"direction\":\"worsens\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Speeds federal review of large mining projects and shortens the window for legal challenges, modestly easing mine approvals.\",\"reasoning\":\"FAST-41 coverage does not weaken substantive environmental standards. It does compress review schedules and shortens the period for court challenges to permits. That can modestly speed approval of mines and processing plants, which carry pollution and land-disturbance risks. Only a limited number of large projects would be affected, so the effect is small.\",\"evidence\":\"There is little empirical research linking FAST-41 coverage to environmental outcomes. Government Accountability Office and Permitting Council reporting focuses on timelines rather than environmental impacts, so confidence is low.\",\"quotes\":[\"is amended by inserting mining, mineral processing, before or any other sector.\"]},{\"id\":\"growth\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Makes large mining and mineral processing projects eligible for faster, more predictable federal permitting, modestly encouraging investment.\",\"reasoning\":\"Permitting delay and uncertainty are commonly cited barriers to domestic mine development. Coordinated schedules and dashboard tracking can reduce that uncertainty for the few large projects that qualify. Because coverage is limited to major projects and mining is a small share of the economy, the effect on overall growth is small.\",\"evidence\":\"Government Accountability Office and Permitting Council reports suggest FAST-41 projects generally stay closer to their schedules. However, rigorous estimates of time saved, and of the investment that results, are limited.\",\"quotes\":[\"is amended by inserting mining, mineral processing, before or any other sector.\"]},{\"id\":\"foreign\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Eases permitting for domestic mineral projects, slightly reducing reliance on foreign suppliers of critical minerals.\",\"reasoning\":\"The United States imports many minerals used in defense and technology supply chains, some of them from strategic rivals. Faster domestic permitting could marginally increase domestic supply over the long run. Mine development takes many years and depends heavily on markets, so the effect is small and uncertain.\",\"evidence\":\"Government and nonpartisan analyses widely note U.S. import dependence for critical minerals. Evidence that permitting process changes alone meaningfully change that dependence is thin.\",\"quotes\":[\"is amended by inserting mining, mineral processing, before or any other sector.\"]},{\"id\":\"efficiency\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Settles mining's eligibility for coordinated federal permitting in statute, reducing regulatory uncertainty over which projects qualify.\",\"reasoning\":\"Writing mining and mineral processing into the statute removes ambiguity about whether these projects can use FAST-41's interagency coordination. It also blocks a pending rule that would have changed eligibility. Coordinated timelines can cut duplicated agency effort, but the bill touches only one program's scope, so the effect is small.\",\"evidence\":\"Government Accountability Office reviews of FAST-41 generally credit its coordination and transparency tools with improving process predictability, though the measured gains are modest.\",\"quotes\":[\"The Federal Permitting Improvement Steering Council may not finalize, implement, administer, or enforce the proposed rule\"]},{\"id\":\"rural\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Could speed mining projects that bring jobs and tax revenue to rural communities where mines are located.\",\"reasoning\":\"Most mines and many processing facilities are in rural areas. Projects that advance sooner can bring employment and local revenue earlier. Few projects qualify, and the faster timelines are only expected, so the effect is small. Some rural communities may also bear environmental or land-use costs.\",\"evidence\":\"Research on resource extraction generally finds local employment and income gains during operation, with mixed long-run effects. The bill's own effect on project timing is uncertain.\",\"quotes\":[\"is amended by inserting mining, mineral processing, before or any other sector.\"]}],\"constitutional_concerns\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"The bill adjusts the scope of an existing federal permitting coordination program and directs a federal council not to finalize a proposed rule. Both fall within Congress's authority over federal agencies and lands.\",\"quotes\":[]},\"case_for\":\"Domestic supplies of minerals needed for defense, electronics and energy technologies are held back by long and unpredictable permitting. Putting mining and mineral processing squarely in FAST-41 gives these projects the same coordinated review other infrastructure sectors get. It also prevents a regulatory change from narrowing eligibility. Substantive environmental laws remain fully in force.\",\"case_against\":\"FAST-41 coverage shortens the time the public has to challenge permits in court and pressures agencies to meet fast schedules. That could reduce scrutiny of projects with lasting pollution and land impacts. Freezing the pending rule also removes the Council's flexibility to define sensibly which mining projects merit priority treatment. And the main constraints on new mines may be markets and financing rather than permitting.\",\"uncertainties\":[\"How many mining and mineral processing projects would newly qualify for and opt into FAST-41 coverage.\",\"How much time FAST-41 coverage actually saves compared with standard permitting.\",\"Exactly how the blocked 2023 proposed rule would have changed eligibility, and therefore how much the prohibition alters current practice.\",\"Whether faster permitting would meaningfully increase domestic mineral output, given market and financing constraints.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 3576
+      },
+      "cost_usd": 0.1009,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.1009
+}

@@ -1,0 +1,233 @@
+{
+  "legis_num": "Senate amendments to H.R. 5334",
+  "title": "Lindsey O. Graham Sanctioning Russia and Iran Act of 2026",
+  "text_sha256": "bca0891d797c0a01b4c5e975ca680ca3d317175897ae126623e5d44a6860e32d",
+  "text_path": "texts/2026-09-14/senate-amendments-to-h-r-5334.txt",
+  "source_url": "https://www.congress.gov/119/bills/hr5334/BILLS-119hr5334eas.xml",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "0938c9351dbb8b7e1778ae63e87f7130a0eea582921dcddbdf0e7528ac4c8ebd",
+  "analyzed_at": "2026-12-08T15:41:28+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "The bill replaces the House text with a broad package of mandatory sanctions on Russia. It blocks Russian leaders, state-owned banks and many companies. It bars U.S. investment, energy exports and sovereign-debt purchases. It sets tariffs of up to 500% on Russian goods and up to 100% on goods from the largest buyers of Russian oil and gas. It lets the President waive sanctions, subjects decisions to lift them to congressional review, extends the Iran Sanctions Act to 2031, and sunsets the Russia provisions after five years.",
+    "key_provisions": [
+      {
+        "description": "Requires sanctions on top Russian officials, defense suppliers, oligarchs and people who undermine Ukraine. Also targets shadow-fleet vessels, their insurers and captains, and ports that serve sanctioned vessels.",
+        "quote": "is the owner or operator of a foreign port that allows a vessel subject to sanctions imposed by the United States for supporting the Russian Federation to port or otherwise receive services"
+      },
+      {
+        "description": "Requires sanctions on Russia's central bank and state-owned banks, and secondary sanctions on foreign banks that deal with them, unless Treasury finds that contrary to U.S. interests.",
+        "quote": "any foreign financial institution that engages in significant transactions with any of the financial institutions described in clauses (i) through (v)"
+      },
+      {
+        "description": "Bans new U.S. investment in Russia, U.S. energy exports to Russia, and purchases of Russian sovereign debt.",
+        "quote": "New investment in the Russian Federation by a United States person, wherever located."
+      },
+      {
+        "description": "Raises tariffs on all Russian imports, including energy, to up to 500 percent.",
+        "quote": "imported into the United States from the Russian Federation to a rate of up to 500 percent ad valorem"
+      },
+      {
+        "description": "Imposes tariffs of up to 100 percent on all goods from the five largest importers of Russian crude oil or natural gas, and from the top five countries facilitating sanctions evasion.",
+        "quote": "was among the 5 largest importers, by total volume, of crude oil or natural gas that originated in the Russian Federation during the most recent 12-month period preceding the date of the enactment of this Act"
+      },
+      {
+        "description": "Allows presidential waivers with a certification and report to Congress.",
+        "quote": "The President may, subject to subsection (b), waive the application of any sanctions provision with respect to a foreign person, any restriction with respect to a person, or any duty under this title."
+      },
+      {
+        "description": "Allows sanctions on Russia to be lifted only after Russia signs a peace deal Ukraine accepts, followed by a congressional review period.",
+        "quote": "signed a peace agreement that is accepted by the free and independent Government of Ukraine"
+      },
+      {
+        "description": "Extends the Iran Sanctions Act of 1996 for five more years.",
+        "quote": "is amended by striking 2026 and inserting 2031"
+      },
+      {
+        "description": "Ends the Russia provisions after five years.",
+        "quote": "This division (other than section 201) shall terminate on the date that is 5 years after the date of the enactment of this Act."
+      }
+    ],
+    "untouched": [
+      "integrity",
+      "health_costs",
+      "housing",
+      "addiction",
+      "safety",
+      "environment",
+      "immigration",
+      "security",
+      "jobs",
+      "education",
+      "efficiency",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "infrastructure",
+      "public_health",
+      "consumers",
+      "disasters",
+      "children",
+      "small_business",
+      "rural",
+      "science",
+      "civil_liberties",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "prices",
+        "direction": "worsens",
+        "size": "moderate",
+        "confidence": "medium",
+        "headline": "Raises consumer prices by requiring tariffs of up to 100 percent on all goods from major buyers of Russian oil.",
+        "reasoning": "The secondary tariffs apply to all goods from the largest importers of Russian crude and gas, which likely include some of America's biggest trading partners. They stack on top of existing duties. The bill says \"up to,\" leaves the rate to the executive and allows waivers, so the actual price effect could range from slight to substantial.",
+        "evidence": "Studies of the 2018-2019 U.S. tariffs consistently found that most tariff costs were passed through to U.S. importers and consumers. How big the effect is here depends on rates the bill does not fix.",
+        "quotes": [
+          "to a rate of up to 100 percent ad valorem",
+          "shall be in addition to any other duty, fee, tax, exaction, or charge applicable with respect to the good"
+        ]
+      },
+      {
+        "id": "fiscal",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Raises some tariff revenue, though the amount depends on rates and waivers the bill leaves to the President.",
+        "reasoning": "Tariffs on Russian goods will collect little because those imports are already small and will largely stop. Tariffs on large third countries could raise meaningful revenue if imposed at high rates. However, they may be set low, waived, or avoided if those countries stop buying Russian energy. The bill has no new spending.",
+        "evidence": "Tariffs generally raise federal revenue, partly offset by lower import volumes and lower income and payroll tax receipts. No official cost estimate is available for this text.",
+        "quotes": [
+          "imported into the United States from the Russian Federation to a rate of up to 500 percent ad valorem"
+        ]
+      },
+      {
+        "id": "growth",
+        "direction": "worsens",
+        "size": "moderate",
+        "confidence": "low",
+        "headline": "Risks slower growth through broad tariffs on major trading partners and possible retaliation.",
+        "reasoning": "Across-the-board tariffs on whole countries raise input costs for U.S. firms and invite retaliation against U.S. exporters. The ban on investment in Russia and on facilitating such investment has little macroeconomic weight, since U.S. exposure to Russia is already small. The size hinges on which countries are hit and at what rate.",
+        "evidence": "Most economic research on recent broad tariffs finds small net negative effects on U.S. output and investment, driven largely by input costs and retaliation.",
+        "quotes": [
+          "increase the rate of duty for all goods imported into the United States from a country described in subsection (c) (and only from a country described in subsection (c)) to a rate of up to 100 percent ad valorem."
+        ]
+      },
+      {
+        "id": "democracy",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Gives Congress a formal review period and fast-track disapproval vote before Russia sanctions can be lifted.",
+        "reasoning": "Terminations are delayed 30 days (60 in summer), and expedited procedures are created for a joint resolution of disapproval. This modestly strengthens legislative oversight of foreign policy. The check is limited: a disapproval resolution must be enacted into law, so it can be vetoed, and waivers need only a certification and report.",
+        "evidence": "Similar review mechanisms, such as those in the 2017 Russia sanctions law, have given Congress leverage mainly through political signaling rather than actual disapprovals.",
+        "quotes": [
+          "If, after the end of that period, a joint resolution of disapproval with respect to the termination has not been enacted into law under subsection (c), the termination may take effect."
+        ]
+      },
+      {
+        "id": "foreign",
+        "direction": "improves",
+        "size": "moderate",
+        "confidence": "low",
+        "headline": "Increases economic pressure on Russia over its war on Ukraine and extends Iran sanctions, but risks friction with trading partners.",
+        "reasoning": "Many of these sanctions already exist by executive order. The bill would make them mandatory, add secondary sanctions and secondary tariffs aimed at Russia's oil revenue, and tie relief to a peace deal Ukraine accepts. This could raise pressure on Moscow and support Ukraine and allies. On the other side, tariffs on large buyers of Russian energy could strain ties with important partners, and broad waivers may limit both the gains and the costs.",
+        "evidence": "Research on sanctions finds they impose real economic costs on targets, but evidence that they change state behavior is mixed. Secondary measures tend to work better when coordinated with allies.",
+        "quotes": [
+          "impose 2 or more of the sanctions described in subsection (d) with respect to the Central Bank of the Russian Federation (Bank of Russia) and any subsidiary of, or successor entity to, that Bank",
+          "signed a peace agreement that is accepted by the free and independent Government of Ukraine",
+          "is amended by striking 2026 and inserting 2031"
+        ]
+      },
+      {
+        "id": "energy",
+        "direction": "worsens",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Could tighten global oil and gas markets by targeting Russian shipping, tankers, ports and buyers.",
+        "reasoning": "Sanctioning shadow-fleet vessels, insurers, ports and major buyers could reduce Russian oil and gas exports and raise world energy prices, which U.S. consumers pay. Exceptions for already-licensed activity, uranium covered by existing waivers, and non-Russian oil transiting Russia soften the effect. Price impacts in past rounds of Russia energy sanctions were modest because oil was rerouted.",
+        "evidence": "Analyses of the 2022 price cap and shadow-fleet sanctions found Russian volumes largely rerouted, with limited lasting global price effects. Stricter enforcement on buyers is less tested.",
+        "quotes": [
+          "Any foreign vessel the President determines, based on credible information, is used by the Government of the Russian Federation or Russian persons to move crude oil",
+          "This title shall not apply with respect to imports into the United States of low-enriched uranium"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "The bill relies on Congress's foreign commerce and foreign affairs powers and on the existing IEEPA sanctions framework, which courts have upheld. The tariff authority is granted expressly by Congress with stated criteria. The disapproval process requires enactment of a law, avoiding legislative-veto problems. The provisions on immobilized assets concern a foreign sovereign rather than persons with clear constitutional property claims.",
+      "quotes": []
+    },
+    "case_for": "Supporters would say the bill turns scattered executive actions into binding law and closes evasion routes through foreign banks, tankers and buyers. It ties relief to a genuine peace that Ukraine accepts, giving Russia a strong incentive to end the war. Its waivers, humanitarian exceptions and congressional review balance flexibility with accountability.",
+    "case_against": "Opponents would say tariffs of up to 100 percent on whole countries that buy Russian energy could raise U.S. prices, invite retaliation and damage relations with important partners. Many of the measures duplicate existing sanctions. The \"up to\" rates and broad waivers leave so much to executive discretion that the bill's real effect is unpredictable.",
+    "uncertainties": [
+      "Which countries would meet the top-five importer and sanctions-evasion tests, and what tariff rates the executive would actually set.",
+      "How much of the bill's effect is new versus codifying sanctions already in place by executive order.",
+      "Whether targeted countries would retaliate against U.S. exports, including farm goods.",
+      "The amendment strikes only section 1 of the House bill and lists a division titled for early-childhood educator deductions without showing its text. The status of that tax provision cannot be determined from the text provided."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill replaces the House text with a broad package of mandatory sanctions on Russia. It blocks Russian leaders, state-owned banks and many companies. It bars U.S. investment, energy exports and sovereign-debt purchases. It sets tariffs of up to 500% on Russian goods and up to 100% on goods from the largest buyers of Russian oil and gas. It lets the President waive sanctions, subjects decisions to lift them to congressional review, extends the Iran Sanctions Act to 2031, and sunsets the Russia provisions after five years.\",\"key_provisions\":[{\"description\":\"Requires sanctions on top Russian officials, defense suppliers, oligarchs and people who undermine Ukraine. Also targets shadow-fleet vessels, their insurers and captains, and ports that serve sanctioned vessels.\",\"quote\":\"is the owner or operator of a foreign port that allows a vessel subject to sanctions imposed by the United States for supporting the Russian Federation to port or otherwise receive services\"},{\"description\":\"Requires sanctions on Russia's central bank and state-owned banks, and secondary sanctions on foreign banks that deal with them, unless Treasury finds that contrary to U.S. interests.\",\"quote\":\"any foreign financial institution that engages in significant transactions with any of the financial institutions described in clauses (i) through (v)\"},{\"description\":\"Bans new U.S. investment in Russia, U.S. energy exports to Russia, and purchases of Russian sovereign debt.\",\"quote\":\"New investment in the Russian Federation by a United States person, wherever located.\"},{\"description\":\"Raises tariffs on all Russian imports, including energy, to up to 500 percent.\",\"quote\":\"imported into the United States from the Russian Federation to a rate of up to 500 percent ad valorem\"},{\"description\":\"Imposes tariffs of up to 100 percent on all goods from the five largest importers of Russian crude oil or natural gas, and from the top five countries facilitating sanctions evasion.\",\"quote\":\"was among the 5 largest importers, by total volume, of crude oil or natural gas that originated in the Russian Federation during the most recent 12-month period preceding the date of the enactment of this Act\"},{\"description\":\"Allows presidential waivers with a certification and report to Congress.\",\"quote\":\"The President may, subject to subsection (b), waive the application of any sanctions provision with respect to a foreign person, any restriction with respect to a person, or any duty under this title.\"},{\"description\":\"Allows sanctions on Russia to be lifted only after Russia signs a peace deal Ukraine accepts, followed by a congressional review period.\",\"quote\":\"signed a peace agreement that is accepted by the free and independent Government of Ukraine\"},{\"description\":\"Extends the Iran Sanctions Act of 1996 for five more years.\",\"quote\":\"is amended by striking 2026 and inserting 2031\"},{\"description\":\"Ends the Russia provisions after five years.\",\"quote\":\"This division (other than section 201) shall terminate on the date that is 5 years after the date of the enactment of this Act.\"}],\"untouched\":[\"integrity\",\"health_costs\",\"housing\",\"addiction\",\"safety\",\"environment\",\"immigration\",\"security\",\"jobs\",\"education\",\"efficiency\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"infrastructure\",\"public_health\",\"consumers\",\"disasters\",\"children\",\"small_business\",\"rural\",\"science\",\"civil_liberties\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"prices\",\"direction\":\"worsens\",\"size\":\"moderate\",\"confidence\":\"medium\",\"headline\":\"Raises consumer prices by requiring tariffs of up to 100 percent on all goods from major buyers of Russian oil.\",\"reasoning\":\"The secondary tariffs apply to all goods from the largest importers of Russian crude and gas, which likely include some of America's biggest trading partners. They stack on top of existing duties. The bill says \\\"up to,\\\" leaves the rate to the executive and allows waivers, so the actual price effect could range from slight to substantial.\",\"evidence\":\"Studies of the 2018-2019 U.S. tariffs consistently found that most tariff costs were passed through to U.S. importers and consumers. How big the effect is here depends on rates the bill does not fix.\",\"quotes\":[\"to a rate of up to 100 percent ad valorem\",\"shall be in addition to any other duty, fee, tax, exaction, or charge applicable with respect to the good\"]},{\"id\":\"fiscal\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Raises some tariff revenue, though the amount depends on rates and waivers the bill leaves to the President.\",\"reasoning\":\"Tariffs on Russian goods will collect little because those imports are already small and will largely stop. Tariffs on large third countries could raise meaningful revenue if imposed at high rates. However, they may be set low, waived, or avoided if those countries stop buying Russian energy. The bill has no new spending.\",\"evidence\":\"Tariffs generally raise federal revenue, partly offset by lower import volumes and lower income and payroll tax receipts. No official cost estimate is available for this text.\",\"quotes\":[\"imported into the United States from the Russian Federation to a rate of up to 500 percent ad valorem\"]},{\"id\":\"growth\",\"direction\":\"worsens\",\"size\":\"moderate\",\"confidence\":\"low\",\"headline\":\"Risks slower growth through broad tariffs on major trading partners and possible retaliation.\",\"reasoning\":\"Across-the-board tariffs on whole countries raise input costs for U.S. firms and invite retaliation against U.S. exporters. The ban on investment in Russia and on facilitating such investment has little macroeconomic weight, since U.S. exposure to Russia is already small. The size hinges on which countries are hit and at what rate.\",\"evidence\":\"Most economic research on recent broad tariffs finds small net negative effects on U.S. output and investment, driven largely by input costs and retaliation.\",\"quotes\":[\"increase the rate of duty for all goods imported into the United States from a country described in subsection (c) (and only from a country described in subsection (c)) to a rate of up to 100 percent ad valorem.\"]},{\"id\":\"democracy\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Gives Congress a formal review period and fast-track disapproval vote before Russia sanctions can be lifted.\",\"reasoning\":\"Terminations are delayed 30 days (60 in summer), and expedited procedures are created for a joint resolution of disapproval. This modestly strengthens legislative oversight of foreign policy. The check is limited: a disapproval resolution must be enacted into law, so it can be vetoed, and waivers need only a certification and report.\",\"evidence\":\"Similar review mechanisms, such as those in the 2017 Russia sanctions law, have given Congress leverage mainly through political signaling rather than actual disapprovals.\",\"quotes\":[\"If, after the end of that period, a joint resolution of disapproval with respect to the termination has not been enacted into law under subsection (c), the termination may take effect.\"]},{\"id\":\"foreign\",\"direction\":\"improves\",\"size\":\"moderate\",\"confidence\":\"low\",\"headline\":\"Increases economic pressure on Russia over its war on Ukraine and extends Iran sanctions, but risks friction with trading partners.\",\"reasoning\":\"Many of these sanctions already exist by executive order. The bill would make them mandatory, add secondary sanctions and secondary tariffs aimed at Russia's oil revenue, and tie relief to a peace deal Ukraine accepts. This could raise pressure on Moscow and support Ukraine and allies. On the other side, tariffs on large buyers of Russian energy could strain ties with important partners, and broad waivers may limit both the gains and the costs.\",\"evidence\":\"Research on sanctions finds they impose real economic costs on targets, but evidence that they change state behavior is mixed. Secondary measures tend to work better when coordinated with allies.\",\"quotes\":[\"impose 2 or more of the sanctions described in subsection (d) with respect to the Central Bank of the Russian Federation (Bank of Russia) and any subsidiary of, or successor entity to, that Bank\",\"signed a peace agreement that is accepted by the free and independent Government of Ukraine\",\"is amended by striking 2026 and inserting 2031\"]},{\"id\":\"energy\",\"direction\":\"worsens\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Could tighten global oil and gas markets by targeting Russian shipping, tankers, ports and buyers.\",\"reasoning\":\"Sanctioning shadow-fleet vessels, insurers, ports and major buyers could reduce Russian oil and gas exports and raise world energy prices, which U.S. consumers pay. Exceptions for already-licensed activity, uranium covered by existing waivers, and non-Russian oil transiting Russia soften the effect. Price impacts in past rounds of Russia energy sanctions were modest because oil was rerouted.\",\"evidence\":\"Analyses of the 2022 price cap and shadow-fleet sanctions found Russian volumes largely rerouted, with limited lasting global price effects. Stricter enforcement on buyers is less tested.\",\"quotes\":[\"Any foreign vessel the President determines, based on credible information, is used by the Government of the Russian Federation or Russian persons to move crude oil\",\"This title shall not apply with respect to imports into the United States of low-enriched uranium\"]}],\"constitutional_concerns\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"The bill relies on Congress's foreign commerce and foreign affairs powers and on the existing IEEPA sanctions framework, which courts have upheld. The tariff authority is granted expressly by Congress with stated criteria. The disapproval process requires enactment of a law, avoiding legislative-veto problems. The provisions on immobilized assets concern a foreign sovereign rather than persons with clear constitutional property claims.\",\"quotes\":[]},\"case_for\":\"Supporters would say the bill turns scattered executive actions into binding law and closes evasion routes through foreign banks, tankers and buyers. It ties relief to a genuine peace that Ukraine accepts, giving Russia a strong incentive to end the war. Its waivers, humanitarian exceptions and congressional review balance flexibility with accountability.\",\"case_against\":\"Opponents would say tariffs of up to 100 percent on whole countries that buy Russian energy could raise U.S. prices, invite retaliation and damage relations with important partners. Many of the measures duplicate existing sanctions. The \\\"up to\\\" rates and broad waivers leave so much to executive discretion that the bill's real effect is unpredictable.\",\"uncertainties\":[\"Which countries would meet the top-five importer and sanctions-evasion tests, and what tariff rates the executive would actually set.\",\"How much of the bill's effect is new versus codifying sanctions already in place by executive order.\",\"Whether targeted countries would retaliate against U.S. exports, including farm goods.\",\"The amendment strikes only section 1 of the House bill and lists a division titled for early-childhood educator deductions without showing its text. The status of that tax provision cannot be determined from the text provided.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 7995
+      },
+      "cost_usd": 0.288,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.288
+}

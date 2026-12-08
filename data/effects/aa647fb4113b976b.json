@@ -1,0 +1,147 @@
+{
+  "legis_num": "H.J. Res. 210",
+  "title": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Environmental Protection Agency relating to \"California State Nonroad Engine Pollution Control Standards; Ocean-Going Vessels At-Berth; Notice of Decision\".",
+  "text_sha256": "aa647fb4113b976b62b544f5286f2aeee88f59ed4f6a2d3537742c5d0a82809e",
+  "text_path": "texts/2026-09-14/h-j-res-210.txt",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hjres210ih/xml/BILLS-119hjres210ih.xml",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "0938c9351dbb8b7e1778ae63e87f7130a0eea582921dcddbdf0e7528ac4c8ebd",
+  "analyzed_at": "2026-12-08T15:38:31+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "This joint resolution uses the Congressional Review Act to cancel a 2023 EPA decision that authorized California to enforce its rule limiting pollution from ocean-going ships docked at California ports. That state rule generally requires docked vessels to shut off their diesel auxiliary engines and plug into shore power or use emissions-capture systems. If enacted, California could not enforce the authorized standards, and ships could keep running diesel engines at berth more often.",
+    "key_provisions": [
+      {
+        "description": "Disapproves EPA's notice authorizing California's at-berth emission standards for ocean-going vessels.",
+        "quote": "That Congress disapproves the rule submitted by the Environmental Protection Agency relating to California State Nonroad Engine Pollution Control Standards"
+      },
+      {
+        "description": "Strips the EPA authorization of legal effect.",
+        "quote": "and such rule shall have no force or effect."
+      }
+    ],
+    "untouched": [
+      "integrity",
+      "health_costs",
+      "prices",
+      "housing",
+      "fiscal",
+      "addiction",
+      "safety",
+      "immigration",
+      "security",
+      "jobs",
+      "growth",
+      "democracy",
+      "education",
+      "foreign",
+      "energy",
+      "efficiency",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "infrastructure",
+      "public_health",
+      "consumers",
+      "disasters",
+      "children",
+      "small_business",
+      "rural",
+      "science",
+      "civil_liberties",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "environment",
+        "direction": "worsens",
+        "size": "moderate",
+        "confidence": "medium",
+        "headline": "Blocks California's limits on diesel exhaust from docked ships, increasing port air pollution.",
+        "reasoning": "The EPA authorization let California enforce rules requiring docked ocean-going vessels to cut auxiliary engine emissions through shore power or capture systems. Voiding it removes the federal approval needed to enforce those standards, so more ships would run diesel engines at berth. That raises emissions of nitrogen oxides, diesel particulate matter and greenhouse gases near major ports such as Los Angeles and Long Beach. Those ports are among the largest pollution sources in their regions and sit near dense neighborhoods. The effect is concentrated in one state's ports, so it is moderate nationally. This score also covers the related health effects of breathing that pollution.",
+        "evidence": "Regulatory analyses and emissions inventories consistently find that auxiliary engines on docked ships are a major source of port-area diesel particulate and NOx, and that shore power sharply cuts those emissions. Health research links diesel particulate exposure to respiratory disease and premature death. Exact magnitudes depend on how much California could still enforce without the authorization.",
+        "quotes": [
+          "That Congress disapproves the rule submitted by the Environmental Protection Agency relating to California State Nonroad Engine Pollution Control Standards",
+          "and such rule shall have no force or effect."
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "Congress may preempt state emission standards and may disapprove agency actions through legislation passed by both chambers and presented to the President. There is a statutory question about whether an EPA authorization notice counts as a 'rule' under the Congressional Review Act. That question is not a constitutional one.",
+      "quotes": []
+    },
+    "case_for": "Supporters would argue that California's at-berth mandate imposes costly retrofits and shore-power requirements on international shipping and terminals. They would say these costs raise shipping costs and could push cargo to other ports. In their view, standards for globally trading vessels are better set nationally or through international agreements than by a single state. They would add that Congress should be able to review EPA decisions that let one state regulate interstate and foreign commerce.",
+    "case_against": "Opponents would argue that diesel exhaust from docked ships is a well-documented health hazard for port communities. They note that shore power is a proven technology many ports have already invested in. In their view, canceling the authorization would raise air pollution and the illnesses tied to it, and would undercut investments already made to comply. They also question whether the Congressional Review Act properly applies to a waiver or authorization decision.",
+    "uncertainties": [
+      "Whether an EPA authorization notice qualifies as a 'rule' under the Congressional Review Act, which could lead to legal challenges over the resolution's effect.",
+      "How much of California's at-berth program could still be enforced through other state authority, such as requirements on terminals, without the federal authorization.",
+      "How many vessel operators would keep using shore power voluntarily, given infrastructure already built and other ports' policies.",
+      "Whether a disapproval would bar EPA from approving a substantially similar authorization in the future."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"This joint resolution uses the Congressional Review Act to cancel a 2023 EPA decision that authorized California to enforce its rule limiting pollution from ocean-going ships docked at California ports. That state rule generally requires docked vessels to shut off their diesel auxiliary engines and plug into shore power or use emissions-capture systems. If enacted, California could not enforce the authorized standards, and ships could keep running diesel engines at berth more often.\",\"key_provisions\":[{\"description\":\"Disapproves EPA's notice authorizing California's at-berth emission standards for ocean-going vessels.\",\"quote\":\"That Congress disapproves the rule submitted by the Environmental Protection Agency relating to California State Nonroad Engine Pollution Control Standards\"},{\"description\":\"Strips the EPA authorization of legal effect.\",\"quote\":\"and such rule shall have no force or effect.\"}],\"untouched\":[\"integrity\",\"health_costs\",\"prices\",\"housing\",\"fiscal\",\"addiction\",\"safety\",\"immigration\",\"security\",\"jobs\",\"growth\",\"democracy\",\"education\",\"foreign\",\"energy\",\"efficiency\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"infrastructure\",\"public_health\",\"consumers\",\"disasters\",\"children\",\"small_business\",\"rural\",\"science\",\"civil_liberties\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"environment\",\"direction\":\"worsens\",\"size\":\"moderate\",\"confidence\":\"medium\",\"headline\":\"Blocks California's limits on diesel exhaust from docked ships, increasing port air pollution.\",\"reasoning\":\"The EPA authorization let California enforce rules requiring docked ocean-going vessels to cut auxiliary engine emissions through shore power or capture systems. Voiding it removes the federal approval needed to enforce those standards, so more ships would run diesel engines at berth. That raises emissions of nitrogen oxides, diesel particulate matter and greenhouse gases near major ports such as Los Angeles and Long Beach. Those ports are among the largest pollution sources in their regions and sit near dense neighborhoods. The effect is concentrated in one state's ports, so it is moderate nationally. This score also covers the related health effects of breathing that pollution.\",\"evidence\":\"Regulatory analyses and emissions inventories consistently find that auxiliary engines on docked ships are a major source of port-area diesel particulate and NOx, and that shore power sharply cuts those emissions. Health research links diesel particulate exposure to respiratory disease and premature death. Exact magnitudes depend on how much California could still enforce without the authorization.\",\"quotes\":[\"That Congress disapproves the rule submitted by the Environmental Protection Agency relating to California State Nonroad Engine Pollution Control Standards\",\"and such rule shall have no force or effect.\"]}],\"constitutional_concerns\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"Congress may preempt state emission standards and may disapprove agency actions through legislation passed by both chambers and presented to the President. There is a statutory question about whether an EPA authorization notice counts as a 'rule' under the Congressional Review Act. That question is not a constitutional one.\",\"quotes\":[]},\"case_for\":\"Supporters would argue that California's at-berth mandate imposes costly retrofits and shore-power requirements on international shipping and terminals. They would say these costs raise shipping costs and could push cargo to other ports. In their view, standards for globally trading vessels are better set nationally or through international agreements than by a single state. They would add that Congress should be able to review EPA decisions that let one state regulate interstate and foreign commerce.\",\"case_against\":\"Opponents would argue that diesel exhaust from docked ships is a well-documented health hazard for port communities. They note that shore power is a proven technology many ports have already invested in. In their view, canceling the authorization would raise air pollution and the illnesses tied to it, and would undercut investments already made to comply. They also question whether the Congressional Review Act properly applies to a waiver or authorization decision.\",\"uncertainties\":[\"Whether an EPA authorization notice qualifies as a 'rule' under the Congressional Review Act, which could lead to legal challenges over the resolution's effect.\",\"How much of California's at-berth program could still be enforced through other state authority, such as requirements on terminals, without the federal authorization.\",\"How many vessel operators would keep using shore power voluntarily, given infrastructure already built and other ports' policies.\",\"Whether a disapproval would bar EPA from approving a substantially similar authorization in the future.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 2712
+      },
+      "cost_usd": 0.0835,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.0835
+}

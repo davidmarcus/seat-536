@@ -4,621 +4,463 @@
   "category": "Items that may be considered pursuant to a rule",
   "week_of": "2026-07-13",
   "slug": "h-r-139",
-  "identity": "popularist",
-  "values_version": "2026.3",
-  "prompt_sha256": "42b70cfe455c3ddd59f880617dab087800fb3ef43bd405fa261f457e3d50751b",
   "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr139ih/xml/BILLS-119hr139ih.xml",
   "text_sha256": "9308081fc344ac66f2977aa4bed08f8d1317d10aad0eafd9fcf2b5726348672e",
   "text_chars": 2198,
-  "analyzed_at": "2026-12-08T12:11:42+00:00",
   "preliminary": true,
+  "analyzed_at": "2026-12-08T15:51:23+00:00",
+  "identity": "popularist",
+  "values_version": "2026.5",
+  "effects_sha256": "9308081fc344ac66f2977aa4bed08f8d1317d10aad0eafd9fcf2b5726348672e",
+  "effects_file": "effects/9308081fc344ac66.json",
   "status": "published",
-  "analysis": {
-    "summary": "The bill makes daylight saving time permanent nationwide. It repeals the federal rule that sets the twice-yearly clock change and moves each U.S. time zone's standard time one hour later. States and areas that now opt out of daylight saving time, such as places that stay on standard time all year, may choose either the new advanced time or their current time.",
-    "key_provisions": [
-      {
-        "description": "Repeals the section of federal law that sets the seasonal daylight saving time period, ending the twice-yearly clock change.",
-        "quote": "Section 3 of the Uniform Time Act of 1966 (15 U.S.C. 260a) is hereby repealed."
-      },
-      {
-        "description": "Moves standard time in each zone one hour later, for example from 5 hours behind UTC to 4 hours behind, which makes daylight saving time permanent.",
-        "quote": "by striking 5 hours and inserting 4 hours;"
-      },
-      {
-        "description": "Lets states or areas that currently exempt themselves from daylight saving time keep their existing time or adopt the new advanced time.",
-        "quote": "The standard time for a State that has exempted itself from the provisions of section 3(a) of the Uniform Time Act of 1966"
-      }
-    ],
-    "criteria": [
-      {
-        "id": "integrity",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill changes clock time and has no bearing on money in politics, conflicts of interest or government transparency.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "health_costs",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not change health insurance or the cost of care.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "prices",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "Any effect on everyday prices from shifting clock time would be negligible.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "housing",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect housing supply or costs.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "fiscal",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill sets no spending or revenue and would have no meaningful budget effect.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "addiction",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "There is no direct link between clock time and drug addiction or overdoses.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "safety",
-        "affected": true,
-        "score": 1,
-        "confidence": "low",
-        "reasoning": "Year-round daylight saving time adds an hour of evening daylight in winter, when more people are out after work. Some research finds that extra evening light reduces street crime such as robbery. The effect is likely modest, and darker winter mornings may partly offset it.",
-        "evidence": "A limited body of research, mainly studies of past daylight saving time changes, finds fewer robberies when evening daylight increases. The evidence is suggestive but thin, and permanent year-round effects have not been well studied.",
-        "quotes": [
-          "Section 3 of the Uniform Time Act of 1966 (15 U.S.C. 260a) is hereby repealed.",
-          "by striking 5 hours and inserting 4 hours;"
-        ]
-      },
-      {
-        "id": "environment",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "Studies of daylight saving time find very small and mixed effects on energy use, so any effect on emissions would be negligible.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "immigration",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect immigration.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "security",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect terrorism threats.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "jobs",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "Any effect on employment or pay would be speculative and small.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "growth",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "Claims that more evening light boosts retail and leisure spending, or that ending clock changes raises productivity, are speculative and not well established.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "democracy",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect elections or checks and balances.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "education",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "Darker winter mornings could affect student sleep, but any direct effect on learning is speculative and is counted under public health.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "foreign",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "Shifting U.S. time offsets has only trivial effects on foreign relations.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "energy",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "Research on daylight saving time generally finds energy effects that are close to zero and vary by region, so energy reliability and cost would not change materially.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "efficiency",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "The bill does not change how federal programs perform or what they cost.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "ai",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not involve artificial intelligence.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "fair_treatment",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect treatment based on race or ethnicity.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "retirement",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect Social Security, Medicare or other retirement support.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "veterans",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect veterans' services.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "infrastructure",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect roads, transit, water systems or broadband.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "public_health",
-        "affected": true,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "Ending the twice-yearly clock change would remove the short-term rise in heart problems, accidents and sleep loss seen after the spring shift. But permanent daylight saving time puts clocks further from the sun in winter, with darker mornings. Sleep scientists warn this chronically misaligns body clocks and favor permanent standard time instead. These effects roughly offset, so the net effect compared with today's system is uncertain.",
-        "evidence": "Studies link the spring clock change to short-term increases in heart attacks and crashes, and sleep medicine groups warn about the long-term health costs of permanent daylight saving time. Evidence on the net effect of permanent daylight saving time compared with switching is limited and divided.",
-        "quotes": [
-          "Section 3 of the Uniform Time Act of 1966 (15 U.S.C. 260a) is hereby repealed.",
-          "by striking 5 hours and inserting 4 hours;"
-        ]
-      },
-      {
-        "id": "consumers",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect consumer protection or privacy.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "disasters",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect disaster preparation or recovery.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "children",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "Children would walk to school in darker winter mornings, but the health and safety effects of that are counted under public health and are uncertain.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "small_business",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "Possible gains for businesses from more evening light are speculative.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "rural",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "Farm schedules follow the sun rather than the clock, so effects on farms are minor and speculative.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "science",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect research or innovation.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "civil_liberties",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect surveillance or legal process.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "abortion_access",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not address abortion.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "gun_rules",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not address gun rules.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "marriage_equality",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not address marriage.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "sports_by_birth_sex",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not address athletics.",
-        "evidence": "",
-        "quotes": []
-      }
-    ],
-    "rights_floor": {
-      "concern": "none",
-      "rights_involved": [],
-      "reasoning": "Setting national time standards is a routine exercise of federal power and does not restrict any constitutional right.",
-      "quotes": []
-    },
-    "verdict_brief": "The bill ends the disruptive twice-yearly clock change and adds winter evening daylight, which may modestly reduce street crime. But it brings darker winter mornings that sleep experts warn harm health, so the net effects are small and uncertain.",
-    "case_for": "Changing the clocks twice a year disrupts sleep and is linked to short-term spikes in heart problems and crashes, and the bill ends that for good. Year-round evening daylight gives people more light after work and school, which some research ties to fewer robberies and more activity. The bill also lets states that already skip daylight saving time keep their current time.",
-    "case_against": "Sleep scientists generally say permanent standard time, not permanent daylight saving time, best matches the body's natural clock. In many places the bill would mean winter sunrises well after 8 a.m., putting children and commuters on dark roads and chronically shifting people's sleep. The country tried year-round daylight saving time in the 1970s and quickly reversed it after the winter-morning darkness proved unpopular.",
-    "uncertainties": [
-      "How permanent daylight saving time affects health over the long run, compared with the current switching system, is not well established.",
-      "The crime-reduction evidence comes mostly from short-term studies of clock changes and may not hold for permanent year-round effects.",
-      "It is unclear whether the effects of darker winter mornings and lighter evenings on traffic deaths would net out to more or fewer fatalities.",
-      "Effects on energy use are small and vary by region and climate."
-    ]
-  },
-  "attempts": [
-    {
-      "model": "claude-opus-5-5",
-      "stop_reason": "end_turn",
-      "raw_output": "{\"summary\":\"The bill makes daylight saving time permanent nationwide. It repeals the federal rule that sets the twice-yearly clock change and moves each U.S. time zone's standard time one hour later. States and areas that now opt out of daylight saving time, such as places that stay on standard time all year, may choose either the new advanced time or their current time.\",\"key_provisions\":[{\"description\":\"Repeals the section of federal law that sets the seasonal daylight saving time period, ending the twice-yearly clock change.\",\"quote\":\"Section 3 of the Uniform Time Act of 1966 (15 U.S.C. 260a) is hereby repealed.\"},{\"description\":\"Moves standard time in each zone one hour later, for example from 5 hours behind UTC to 4 hours behind, which makes daylight saving time permanent.\",\"quote\":\"by striking 5 hours and inserting 4 hours;\"},{\"description\":\"Lets states or areas that currently exempt themselves from daylight saving time keep their existing time or adopt the new advanced time.\",\"quote\":\"The standard time for a State that has exempted itself from the provisions of section 3(a) of the Uniform Time Act of 1966\"}],\"criteria\":[{\"id\":\"integrity\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill changes clock time and has no bearing on money in politics, conflicts of interest or government transparency.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"health_costs\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not change health insurance or the cost of care.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"prices\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Any effect on everyday prices from shifting clock time would be negligible.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"housing\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect housing supply or costs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fiscal\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill sets no spending or revenue and would have no meaningful budget effect.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"addiction\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"There is no direct link between clock time and drug addiction or overdoses.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"safety\",\"affected\":true,\"score\":1,\"confidence\":\"low\",\"reasoning\":\"Year-round daylight saving time adds an hour of evening daylight in winter, when more people are out after work. Some research finds that extra evening light reduces street crime such as robbery. The effect is likely modest, and darker winter mornings may partly offset it.\",\"evidence\":\"A limited body of research, mainly studies of past daylight saving time changes, finds fewer robberies when evening daylight increases. The evidence is suggestive but thin, and permanent year-round effects have not been well studied.\",\"quotes\":[\"Section 3 of the Uniform Time Act of 1966 (15 U.S.C. 260a) is hereby repealed.\",\"by striking 5 hours and inserting 4 hours;\"]},{\"id\":\"environment\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Studies of daylight saving time find very small and mixed effects on energy use, so any effect on emissions would be negligible.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"immigration\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect immigration.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"security\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect terrorism threats.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"jobs\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Any effect on employment or pay would be speculative and small.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"growth\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Claims that more evening light boosts retail and leisure spending, or that ending clock changes raises productivity, are speculative and not well established.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"democracy\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect elections or checks and balances.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"education\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Darker winter mornings could affect student sleep, but any direct effect on learning is speculative and is counted under public health.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"foreign\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Shifting U.S. time offsets has only trivial effects on foreign relations.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"energy\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Research on daylight saving time generally finds energy effects that are close to zero and vary by region, so energy reliability and cost would not change materially.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"efficiency\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill does not change how federal programs perform or what they cost.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"ai\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not involve artificial intelligence.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fair_treatment\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect treatment based on race or ethnicity.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"retirement\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect Social Security, Medicare or other retirement support.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"veterans\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect veterans' services.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"infrastructure\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect roads, transit, water systems or broadband.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"public_health\",\"affected\":true,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Ending the twice-yearly clock change would remove the short-term rise in heart problems, accidents and sleep loss seen after the spring shift. But permanent daylight saving time puts clocks further from the sun in winter, with darker mornings. Sleep scientists warn this chronically misaligns body clocks and favor permanent standard time instead. These effects roughly offset, so the net effect compared with today's system is uncertain.\",\"evidence\":\"Studies link the spring clock change to short-term increases in heart attacks and crashes, and sleep medicine groups warn about the long-term health costs of permanent daylight saving time. Evidence on the net effect of permanent daylight saving time compared with switching is limited and divided.\",\"quotes\":[\"Section 3 of the Uniform Time Act of 1966 (15 U.S.C. 260a) is hereby repealed.\",\"by striking 5 hours and inserting 4 hours;\"]},{\"id\":\"consumers\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect consumer protection or privacy.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"disasters\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect disaster preparation or recovery.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"children\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Children would walk to school in darker winter mornings, but the health and safety effects of that are counted under public health and are uncertain.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"small_business\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Possible gains for businesses from more evening light are speculative.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"rural\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Farm schedules follow the sun rather than the clock, so effects on farms are minor and speculative.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"science\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect research or innovation.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"civil_liberties\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect surveillance or legal process.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"abortion_access\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address abortion.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"gun_rules\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address gun rules.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"marriage_equality\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address marriage.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"sports_by_birth_sex\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not address athletics.\",\"evidence\":\"\",\"quotes\":[]}],\"rights_floor\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"Setting national time standards is a routine exercise of federal power and does not restrict any constitutional right.\",\"quotes\":[]},\"verdict_brief\":\"The bill ends the disruptive twice-yearly clock change and adds winter evening daylight, which may modestly reduce street crime. But it brings darker winter mornings that sleep experts warn harm health, so the net effects are small and uncertain.\",\"case_for\":\"Changing the clocks twice a year disrupts sleep and is linked to short-term spikes in heart problems and crashes, and the bill ends that for good. Year-round evening daylight gives people more light after work and school, which some research ties to fewer robberies and more activity. The bill also lets states that already skip daylight saving time keep their current time.\",\"case_against\":\"Sleep scientists generally say permanent standard time, not permanent daylight saving time, best matches the body's natural clock. In many places the bill would mean winter sunrises well after 8 a.m., putting children and commuters on dark roads and chronically shifting people's sleep. The country tried year-round daylight saving time in the 1970s and quickly reversed it after the winter-morning darkness proved unpopular.\",\"uncertainties\":[\"How permanent daylight saving time affects health over the long run, compared with the current switching system, is not well established.\",\"The crime-reduction evidence comes mostly from short-term studies of clock changes and may not hold for permanent year-round effects.\",\"It is unclear whether the effects of darker winter mornings and lighter evenings on traffic deaths would net out to more or fewer fatalities.\",\"Effects on energy use are small and vary by region and climate.\"]}",
-      "usage": {
-        "input_tokens": 4,
-        "output_tokens": 5165
-      },
-      "cost_usd": 0.1313,
-      "errors": []
-    }
-  ],
-  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how an AI would vote on bills before the U.S. House of Representatives if it followed a published set of values. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, predict what it would cause using the best available evidence, then score it against each outcome in the values below. You do not decide the vote: code combines your scores with the published weights.\n\n# Values 2026.3\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less free, fair, secure and trusted, and strengthen or weaken democratic checks and balances?\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- retirement (Secure retirement) [minor]: Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans) [minor]: Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure) [minor]: Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health) [minor]: Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy) [minor]: Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness) [minor]: Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families) [minor]: Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business) [minor]: Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities) [minor]: Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation) [minor]: Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process) [minor]: Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases) [minor]: Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back) [minor]: Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized) [minor]: Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex) [minor]: Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\nRights floor: Constitutional rights are a floor that the poll-based weights cannot override. If the analysis finds a serious risk that the bill violates a right protected by the U.S. Constitution, the verdict is No, whatever the score. If it finds a possible risk, a Yes or Lean Yes becomes a Toss-up.\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the criteria in the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. For each criterion, first decide whether the bill would materially and directly affect that outcome; most bills touch only a few of these values, and a remote or speculative link does not count. Values marked [minor] count toward the vote only when your confidence is medium or high. If not, set \"affected\" to false, \"score\" to 0, \"evidence\" to an empty string, and give a one-sentence reason. If it would, score the expected net effect on the outcome: -2 strongly worsens, -1 somewhat worsens, 0 little or no net effect, +1 somewhat improves, +2 strongly improves. Support each affected criterion with at least one quote, and put a one- or two-sentence summary of the evidence you relied on, and how strong it is, in \"evidence\".\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). Before scoring, list the bill's main real-world effects, then credit each effect only to the single value it fits best. A value is affected only if some effect is credited to it. Do not raise a second value's score for an effect already credited elsewhere; if a value's only link to the bill is an effect credited to another value, mark it not affected.\n8. Commit to a net judgment. Most bills have trade-offs; that alone is not a reason to score 0. Weigh the costs and benefits for that outcome and give the direction the evidence favors. Score 0 only when the evidence points to a small or genuinely offsetting net effect, and in that case explain why.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Rights floor: say whether the bill raises a constitutional rights concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right) or \"serious\" (it plainly restricts a constitutional right in a way courts would likely strike down). Name the rights involved and quote the relevant text, or leave the lists empty for \"none\".\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. \"verdict_brief\" is one or two plain sentences, under 50 words, that tell a general reader the main reason the bill helps or hurts the outcomes that matter most here. Do not state the vote itself; code decides it.\n13. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
-  "cost_usd": 0.1313,
+  "cost_usd": 0.1055,
   "decision": {
     "vote": "Yes",
     "score": 1.0,
+    "impact": 4.2,
     "confidence": "low",
-    "reason": "Weighted score +1.00 is at or above +0.5.",
-    "rights_override": false,
+    "reason": "Net direction +1.00 is at or above +0.5.",
+    "constitutional_concern": "none",
+    "bottom_line": "Adds an hour of evening daylight in winter, which may modestly reduce evening robberies and street crime.",
     "rows": [
       {
         "id": "integrity",
-        "weight": 74,
-        "affected": false,
+        "weight": 65,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "health_costs",
-        "weight": 73,
-        "affected": false,
+        "weight": 65,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "prices",
-        "weight": 66,
-        "affected": false,
+        "weight": 58,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "housing",
-        "weight": 64,
-        "affected": false,
+        "weight": 57,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "fiscal",
-        "weight": 64,
-        "affected": false,
+        "weight": 57,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "addiction",
-        "weight": 55,
-        "affected": false,
+        "weight": 49,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "safety",
-        "weight": 48,
-        "affected": true,
+        "weight": 42,
+        "touched": true,
         "counted": true,
-        "score": 1
+        "score": 1,
+        "direction": "improves",
+        "size": "small",
+        "points": 1,
+        "confidence": "low",
+        "headline": "Adds an hour of evening daylight in winter, which may modestly reduce evening robberies and street crime.",
+        "pull": 42,
+        "mass": 42
       },
       {
         "id": "environment",
-        "weight": 39,
-        "affected": false,
+        "weight": 34,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "immigration",
-        "weight": 38,
-        "affected": false,
+        "weight": 34,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "security",
-        "weight": 37,
-        "affected": false,
+        "weight": 33,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "jobs",
-        "weight": 36,
-        "affected": false,
+        "weight": 32,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "growth",
-        "weight": 42,
-        "affected": false,
+        "weight": 37,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "democracy",
-        "weight": 37,
-        "affected": false,
+        "weight": 33,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "education",
-        "weight": 31,
-        "affected": false,
+        "weight": 27,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "foreign",
-        "weight": 29,
-        "affected": false,
+        "weight": 26,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "energy",
-        "weight": 27,
-        "affected": false,
+        "weight": 24,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "efficiency",
-        "weight": 22,
-        "affected": false,
+        "weight": 19,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "ai",
-        "weight": 22,
-        "affected": false,
+        "weight": 19,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "fair_treatment",
-        "weight": 18,
-        "affected": false,
+        "weight": 16,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
+      },
+      {
+        "id": "free_speech",
+        "weight": 39,
+        "touched": false,
+        "counted": false,
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
+      },
+      {
+        "id": "right_to_vote",
+        "weight": 38,
+        "touched": false,
+        "counted": false,
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
+      },
+      {
+        "id": "religious_freedom",
+        "weight": 35,
+        "touched": false,
+        "counted": false,
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
+      },
+      {
+        "id": "gun_rights",
+        "weight": 26,
+        "touched": false,
+        "counted": false,
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "retirement",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "veterans",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "infrastructure",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "public_health",
-        "weight": 10,
-        "affected": true,
+        "weight": 9,
+        "touched": true,
         "counted": false,
-        "score": 0
+        "score": 0,
+        "direction": "mixed",
+        "size": "moderate",
+        "points": 3,
+        "confidence": "low",
+        "headline": "Ends health risks from twice-yearly clock changes but extends darker winter mornings that sleep researchers link to body-clock misalignment.",
+        "pull": 0,
+        "mass": 27
       },
       {
         "id": "consumers",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "disasters",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "children",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": true,
         "counted": false,
-        "score": 0
+        "score": -1,
+        "direction": "worsens",
+        "size": "small",
+        "points": 1,
+        "confidence": "low",
+        "headline": "Sends many children to school in winter-morning darkness, raising concerns about commute safety and sleep for students.",
+        "pull": -9,
+        "mass": 9
       },
       {
         "id": "small_business",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "rural",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "science",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "civil_liberties",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "abortion_access",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "gun_rules",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "marriage_equality",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "sports_by_birth_sex",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       }
     ]
+  },
+  "migrated": {
+    "date": "2026-12-08",
+    "previous": {
+      "values_version": "2026.3",
+      "analyzed_at": "2026-12-08T12:11:42+00:00",
+      "status": "published",
+      "vote": "Yes",
+      "score": 1.0
+    }
   }
 }

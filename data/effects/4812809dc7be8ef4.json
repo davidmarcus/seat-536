@@ -1,0 +1,330 @@
+{
+  "legis_num": "H.R. 9022",
+  "title": "Energy and Water Development and Related Agencies Appropriations Act, 2027",
+  "text_sha256": "4812809dc7be8ef425c869d552eef34b8d4bb04f0243ab5a1be705ab070011ec",
+  "text_path": "texts/2026-06-22/h-r-9022.txt",
+  "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr9022rh/xml/BILLS-119hr9022rh.xml",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "0938c9351dbb8b7e1778ae63e87f7130a0eea582921dcddbdf0e7528ac4c8ebd",
+  "analyzed_at": "2026-12-08T16:01:29+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "This bill funds the Army Corps of Engineers' civil works, the Bureau of Reclamation, the Department of Energy (including nuclear weapons, nonproliferation, science and energy programs) and several regional commissions and nuclear oversight bodies for fiscal year 2027. It also moves about $2.8 billion in unspent infrastructure-law money from carbon capture, efficiency, renewables and clean energy demonstration accounts to small modular and advanced nuclear reactors. Other policy riders block a rule phasing fossil fuels out of new federal buildings, allow state-legal gun possession at Corps sites, protect university research overhead rates, and tighten congressional notification and oversight of grants.",
+    "key_provisions": [
+      {
+        "description": "Funds Corps of Engineers operation and maintenance of harbors, waterways and flood projects, largely from the Harbor Maintenance Trust Fund.",
+        "quote": "removing obstructions to navigation, $6,255,000,000, to remain available until expended"
+      },
+      {
+        "description": "Repurposes $2.675 billion in unobligated balances to small modular reactor deployment and advanced reactor demonstrations.",
+        "quote": "$2,675,000,000 shall be transferred to, and merged with, amounts provided in this Act under the heading Nuclear Energy"
+      },
+      {
+        "description": "Takes part of the repurposed money from prior energy efficiency and renewable energy funding.",
+        "quote": "$590,900,593 of the amounts provided under the heading Energy Programs—Energy Efficiency and Renewable Energy"
+      },
+      {
+        "description": "Blocks the rule requiring clean energy in new and renovated federal buildings.",
+        "quote": "None of the funds made available by this Act may be used to finalize, administer, implement, or enforce the final rule entitled Clean Energy for New Federal Buildings and Major Renovations of Federal Buildings"
+      },
+      {
+        "description": "Bars the Army from banning firearms at Corps water projects when possession is legal under state law.",
+        "quote": "the Secretary of the Army shall not promulgate or enforce any regulation that prohibits an individual from possessing a firearm"
+      },
+      {
+        "description": "Freezes DOE's handling of negotiated indirect cost rates for research grants at fiscal 2024 practice.",
+        "quote": "none of the funds appropriated in this or prior Acts or otherwise made available to the Department of Energy may be used to develop, modify, or implement changes to such negotiated indirect cost rates"
+      },
+      {
+        "description": "Funds the DOE Office of Science.",
+        "quote": "and purchase of not more than 35 passenger motor vehicles, $8,525,000,000, to remain available until expended"
+      },
+      {
+        "description": "Funds nuclear weapons activities at the National Nuclear Security Administration.",
+        "quote": "other incidental expenses necessary for atomic energy defense weapons activities"
+      },
+      {
+        "description": "Bars Strategic Petroleum Reserve sales to entities controlled by the Chinese Communist Party.",
+        "quote": "to any entity that is under the ownership, control, or influence of the Chinese Communist Party"
+      },
+      {
+        "description": "Requires advance notice to Congress before large DOE grants, contracts or terminations.",
+        "quote": "issue a letter to terminate an allocation, award, or Agreement in excess of the limits"
+      },
+      {
+        "description": "Conditions federal support for private interim spent fuel storage on state, local and tribal consent.",
+        "quote": "until such time that host state and local governments and any affected Indian tribes have formalized their consent"
+      }
+    ],
+    "untouched": [
+      "health_costs",
+      "prices",
+      "housing",
+      "fiscal",
+      "addiction",
+      "safety",
+      "immigration",
+      "jobs",
+      "growth",
+      "education",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "retirement",
+      "veterans",
+      "consumers",
+      "children",
+      "small_business",
+      "civil_liberties",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "integrity",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Funds the Energy Department's inspector general and requires public-facing reporting of every DOE grant to Congress.",
+        "reasoning": "The bill funds the DOE and NRC inspectors general and requires quarterly reports on all smaller DOE grants, including recipient, amount and purpose. It also bars using funds to lobby Congress. These are modest accountability tools that mostly continue existing practice.",
+        "evidence": "GAO and inspector general work generally finds that grant transparency and independent auditing help detect waste and fraud, though the marginal effect of these specific provisions is limited.",
+        "quotes": [
+          "For expenses necessary for the Office of the Inspector General in carrying out the provisions of the Inspector General Act of 1978, $80,000,000",
+          "a report detailing each grant allocation or discretionary grant award totaling less than $1,000,000 provided during the previous quarter"
+        ]
+      },
+      {
+        "id": "environment",
+        "direction": "mixed",
+        "size": "moderate",
+        "confidence": "low",
+        "headline": "Funds nuclear-site cleanup while blocking a federal clean-buildings rule and shifting clean-energy balances to nuclear reactors.",
+        "reasoning": "About $7.7 billion goes to defense and non-defense nuclear cleanup and uranium enrichment decommissioning, which reduces contamination risk at federal sites, and Lake Erie dredging must meet state water quality certification. On the other side, the bill blocks the rule phasing fossil fuel use out of new federal buildings and redirects unspent carbon capture, efficiency, renewable and clean demonstration funds to nuclear reactors. Because nuclear power is also low-carbon, the climate effect of the repurposing is uncertain, leaving offsetting effects of broadly similar size.",
+        "evidence": "Evidence that federal cleanup spending reduces local contamination is solid; the net climate effect of swapping carbon capture and efficiency funds for reactor deployment depends on project outcomes and is genuinely uncertain.",
+        "quotes": [
+          "other expenses necessary for atomic energy defense environmental cleanup activities",
+          "None of the funds made available by this Act may be used to finalize, administer, implement, or enforce the final rule entitled Clean Energy for New Federal Buildings and Major Renovations of Federal Buildings",
+          "$590,900,593 of the amounts provided under the heading Energy Programs—Energy Efficiency and Renewable Energy"
+        ]
+      },
+      {
+        "id": "security",
+        "direction": "improves",
+        "size": "moderate",
+        "confidence": "medium",
+        "headline": "Funds nuclear nonproliferation programs that secure dangerous materials and adds checks on Russian and Chinese visitors to weapons sites.",
+        "reasoning": "The roughly $2.1 billion for defense nuclear nonproliferation supports securing and removing nuclear and radiological materials that terrorists could seek. The bill also requires advance notice to Congress before Russian or Chinese nationals enter nuclear weapons production facilities. These continue the main U.S. effort against nuclear terrorism.",
+        "evidence": "Nonpartisan reviews by GAO and CRS describe NNSA nonproliferation programs as central to reducing nuclear terrorism risk, though their marginal effect is hard to measure.",
+        "quotes": [
+          "other incidental expenses necessary for defense nuclear nonproliferation activities",
+          "None of the funds appropriated or otherwise made available by this Act may be used to admit any non-U.S. citizen from Russia or China to any nuclear weapons production facility"
+        ]
+      },
+      {
+        "id": "democracy",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Strengthens Congress's control over spending by limiting agency deviations from work plans and requiring notice before award terminations.",
+        "reasoning": "The bill bars the Corps from deviating from submitted work plans, forbids DOE from starting unfunded programs, requires advance notice before large awards or terminations, and protects Congress's access to project information. These reinforce the legislative power of the purse as a check on the executive. The effect is procedural and limited to these agencies.",
+        "evidence": "CRS and GAO analyses describe reprogramming limits and notification requirements as standard tools for preserving congressional spending control; their effect is real but narrow.",
+        "quotes": [
+          "the Secretary shall not deviate from the work plan, once the plan has been submitted to the Committees on Appropriations of both Houses of Congress",
+          "None of the funds made available by this Act may be used to prevent the access of Congress to basic, factual information"
+        ]
+      },
+      {
+        "id": "foreign",
+        "direction": "improves",
+        "size": "moderate",
+        "confidence": "medium",
+        "headline": "Funds nuclear weapons and naval reactor programs and keeps petroleum reserve sales and large DOE awards away from Chinese-controlled entities.",
+        "reasoning": "About $22 billion for nuclear weapons activities and $2.4 billion for naval reactors sustain the nuclear deterrent and submarine and carrier propulsion. The bill also bars Strategic Petroleum Reserve sales to entities controlled by the Chinese Communist Party and DOE awards of $10 million or more to entities of concern. These mainly continue existing defense posture, with some new safeguards.",
+        "evidence": "There is broad agreement in nonpartisan defense analysis that maintaining the stockpile and naval propulsion supports deterrence; the size of benefit from the China restrictions is less certain.",
+        "quotes": [
+          "other incidental expenses necessary for atomic energy defense weapons activities",
+          "to any entity that is under the ownership, control, or influence of the Chinese Communist Party",
+          "award any grant, contract, cooperative agreement, or loan of $10,000,000 or greater to an entity of concern"
+        ]
+      },
+      {
+        "id": "energy",
+        "direction": "improves",
+        "size": "moderate",
+        "confidence": "medium",
+        "headline": "Directs billions toward small modular and advanced reactor deployment and funds grid security and power agencies.",
+        "reasoning": "The bill funds nuclear energy programs and moves $2.675 billion plus $100 million in loan guarantee subsidy toward new reactor deployment, which could add firm, reliable generation over the next decade. It also funds energy sector cybersecurity, electricity programs, the Strategic Petroleum Reserve and the federal power marketing administrations. Benefits for affordability depend on whether first-of-a-kind reactors are built on budget, and some clean energy funds are redirected, so the effect is moderate.",
+        "evidence": "Studies of first-of-a-kind nuclear projects show frequent cost overruns, but federal cost-sharing is widely seen as necessary for deployment; evidence on reliability benefits is reasonable but long-term.",
+        "quotes": [
+          "shall only be available for the not more than two competitive awards for Generation 3+ small modular reactor deployment projects",
+          "for the cost of loan guarantees for the construction of small modular reactors or advanced nuclear reactors",
+          "other expenses necessary for energy sector cybersecurity, energy security, and emergency response activities"
+        ]
+      },
+      {
+        "id": "efficiency",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Requires independent cost estimates and project management for big DOE projects to curb overruns.",
+        "reasoning": "DOE may not approve key decisions for projects over $100 million without a separate independent cost estimate, and large grants must use independent project management. GAO has long listed DOE project management as high-risk, so these controls target a known weakness. Added notification requirements create some extra paperwork, keeping the net effect small.",
+        "evidence": "GAO's long-running high-risk designation of DOE contract and project management supports independent cost estimating as a best practice.",
+        "quotes": [
+          "until a separate independent cost estimate has been developed for the project for that critical decision",
+          "unless the project is carried out through internal independent project management procedures"
+        ]
+      },
+      {
+        "id": "gun_rights",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "high",
+        "headline": "Lets law-abiding people carry state-legal firearms at Army Corps lakes and water projects.",
+        "reasoning": "The bill bars the Army from enforcing regulations that ban firearm possession at Corps water resources projects when the person may legally possess a gun and complies with state law. Corps sites are widely used recreation areas, but the change affects only these federal lands.",
+        "evidence": "The effect follows directly from the text; it removes a federal regulatory restriction at a specific category of sites.",
+        "quotes": [
+          "the Secretary of the Army shall not promulgate or enforce any regulation that prohibits an individual from possessing a firearm",
+          "the possession of the firearm is in compliance with the law of the State in which the water resources development project is located"
+        ]
+      },
+      {
+        "id": "infrastructure",
+        "direction": "improves",
+        "size": "moderate",
+        "confidence": "medium",
+        "headline": "Funds Corps harbor and waterway upkeep and Western water projects and raises caps for water recycling and rural water systems.",
+        "reasoning": "The bill provides about $6.3 billion for Corps operation and maintenance, $2.4 billion for construction, and $1.7 billion for Reclamation water projects. It raises authorization caps for water recycling and desalination and for the Northwestern New Mexico rural water projects. These are the core federal investments in navigation and Western water supply.",
+        "evidence": "CBO and CRS describe Corps and Reclamation appropriations as the main federal source for navigation and water supply infrastructure; benefit-cost analyses of maintenance dredging are generally favorable.",
+        "quotes": [
+          "removing obstructions to navigation, $6,255,000,000, to remain available until expended",
+          "is amended by striking $50,000,000 and inserting $177,500,000",
+          "is amended by striking $1,815,000,000 and inserting $1,970,000,000"
+        ]
+      },
+      {
+        "id": "public_health",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "low",
+        "headline": "Requires independent safety oversight before DOE builds high-hazard nuclear facilities and funds nuclear safety regulators.",
+        "reasoning": "The bill conditions construction of high-hazard nuclear facilities on independent oversight for nuclear safety compliance and funds the Defense Nuclear Facilities Safety Board and the Nuclear Regulatory Commission. These reduce radiation risks to workers and nearby communities, but the incremental effect is limited.",
+        "evidence": "Independent safety oversight is a recognized best practice in nuclear safety; the evidence on the marginal benefit of this specific requirement is thin.",
+        "quotes": [
+          "None of the funds made available in this title shall be used for the construction of facilities classified as high-hazard nuclear facilities under 10 CFR Part 830 unless independent oversight is conducted"
+        ]
+      },
+      {
+        "id": "disasters",
+        "direction": "improves",
+        "size": "moderate",
+        "confidence": "medium",
+        "headline": "Funds Corps flood and storm protection projects, Mississippi River levees, and emergency disaster response.",
+        "reasoning": "Corps construction and maintenance funds cover flood and storm damage reduction, the bill funds Mississippi River flood control, and it provides emergency response money plus unlimited reprogramming for emergencies. These sustain the main federal flood protection system. Effects are spread across many communities.",
+        "evidence": "Research and Corps benefit-cost analyses generally find flood control investments avoid substantial damages, though returns vary by project.",
+        "quotes": [
+          "For expenses necessary for flood damage reduction projects and related efforts in the Mississippi River alluvial valley below Cape Girardeau, Missouri",
+          "Unlimited reprogramming authority is granted for the Corps to be able to respond to emergencies"
+        ]
+      },
+      {
+        "id": "rural",
+        "direction": "improves",
+        "size": "small",
+        "confidence": "medium",
+        "headline": "Funds the Appalachian, Delta, Denali and other regional commissions that invest in distressed rural areas.",
+        "reasoning": "The bill provides $200 million for the Appalachian Regional Commission and smaller amounts for the Delta Regional Authority, Denali Commission and other regional bodies, plus rural and tribal water projects. These target economic development in largely rural regions. The dollar amounts are modest relative to the regions served.",
+        "evidence": "Studies of regional commission investments find some local economic benefits, but the evidence on their size is mixed.",
+        "quotes": [
+          "For expenses necessary to carry out the programs authorized by the Appalachian Regional Development Act of 1965, as amended",
+          "For expenses necessary for the Delta Regional Authority and to carry out its activities"
+        ]
+      },
+      {
+        "id": "science",
+        "direction": "improves",
+        "size": "moderate",
+        "confidence": "medium",
+        "headline": "Funds $8.5 billion for DOE science and blocks changes to research overhead rates that support university labs.",
+        "reasoning": "The Office of Science is the largest federal funder of physical sciences research and runs the national laboratories, and ARPA-E funds high-risk energy research. The bill also bars DOE from changing negotiated indirect cost rates, protecting universities and labs from a cut in overhead reimbursement. Together these sustain a major part of U.S. basic research capacity.",
+        "evidence": "Research on publicly funded science consistently finds long-run returns to innovation; the indirect cost protection's value depends on what changes DOE would otherwise have made.",
+        "quotes": [
+          "and purchase of not more than 35 passenger motor vehicles, $8,525,000,000, to remain available until expended",
+          "none of the funds appropriated in this or prior Acts or otherwise made available to the Department of Energy may be used to develop, modify, or implement changes to such negotiated indirect cost rates"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "The bill is a spending measure with funding conditions of a type routinely enacted. The firearm provision expands rather than restricts possession, the spent fuel consent condition attaches to federal funds, and the network content filter applies to federally funded networks and has appeared in prior appropriations without successful challenge.",
+      "quotes": []
+    },
+    "case_for": "The bill keeps essential water, flood control, nuclear deterrence, nonproliferation and science programs running for a full year while steering money toward reliable nuclear power that could add firm, carbon-free electricity. It adds cost controls, independent estimates and congressional notification to curb overruns and executive overreach. It also protects research institutions' overhead funding and keeps strategic oil and federal awards away from foreign adversaries.",
+    "case_against": "The bill pulls nearly $2.8 billion from efficiency, renewable, carbon capture and clean demonstration programs and blocks a rule reducing fossil fuel use in federal buildings, weakening climate efforts. It bets heavily on first-of-a-kind reactors that have a history of cost overruns. Opponents may also object to allowing firearms at crowded recreation sites and to policy riders unrelated to spending levels.",
+    "uncertainties": [
+      "The bill text does not show prior-year funding levels, so it is unclear which accounts are increases or cuts relative to current funding, including how the new Critical Minerals and Energy Innovation account compares with past efficiency and renewable energy funding.",
+      "The fiscal effect depends on the baseline; the bill spends tens of billions in discretionary funds, contains no explicit offsets (the spending reduction account is $0), and repurposes rather than cancels prior balances.",
+      "Whether the funded small modular and advanced reactor projects are completed on time and budget will determine much of the energy and climate effect.",
+      "The consent requirement for private interim spent fuel storage could slow consolidated storage, with uncertain effects on nuclear waste management."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"This bill funds the Army Corps of Engineers' civil works, the Bureau of Reclamation, the Department of Energy (including nuclear weapons, nonproliferation, science and energy programs) and several regional commissions and nuclear oversight bodies for fiscal year 2027. It also moves about $2.8 billion in unspent infrastructure-law money from carbon capture, efficiency, renewables and clean energy demonstration accounts to small modular and advanced nuclear reactors. Other policy riders block a rule phasing fossil fuels out of new federal buildings, allow state-legal gun possession at Corps sites, protect university research overhead rates, and tighten congressional notification and oversight of grants.\",\"key_provisions\":[{\"description\":\"Funds Corps of Engineers operation and maintenance of harbors, waterways and flood projects, largely from the Harbor Maintenance Trust Fund.\",\"quote\":\"removing obstructions to navigation, $6,255,000,000, to remain available until expended\"},{\"description\":\"Repurposes $2.675 billion in unobligated balances to small modular reactor deployment and advanced reactor demonstrations.\",\"quote\":\"$2,675,000,000 shall be transferred to, and merged with, amounts provided in this Act under the heading Nuclear Energy\"},{\"description\":\"Takes part of the repurposed money from prior energy efficiency and renewable energy funding.\",\"quote\":\"$590,900,593 of the amounts provided under the heading Energy Programs—Energy Efficiency and Renewable Energy\"},{\"description\":\"Blocks the rule requiring clean energy in new and renovated federal buildings.\",\"quote\":\"None of the funds made available by this Act may be used to finalize, administer, implement, or enforce the final rule entitled Clean Energy for New Federal Buildings and Major Renovations of Federal Buildings\"},{\"description\":\"Bars the Army from banning firearms at Corps water projects when possession is legal under state law.\",\"quote\":\"the Secretary of the Army shall not promulgate or enforce any regulation that prohibits an individual from possessing a firearm\"},{\"description\":\"Freezes DOE's handling of negotiated indirect cost rates for research grants at fiscal 2024 practice.\",\"quote\":\"none of the funds appropriated in this or prior Acts or otherwise made available to the Department of Energy may be used to develop, modify, or implement changes to such negotiated indirect cost rates\"},{\"description\":\"Funds the DOE Office of Science.\",\"quote\":\"and purchase of not more than 35 passenger motor vehicles, $8,525,000,000, to remain available until expended\"},{\"description\":\"Funds nuclear weapons activities at the National Nuclear Security Administration.\",\"quote\":\"other incidental expenses necessary for atomic energy defense weapons activities\"},{\"description\":\"Bars Strategic Petroleum Reserve sales to entities controlled by the Chinese Communist Party.\",\"quote\":\"to any entity that is under the ownership, control, or influence of the Chinese Communist Party\"},{\"description\":\"Requires advance notice to Congress before large DOE grants, contracts or terminations.\",\"quote\":\"issue a letter to terminate an allocation, award, or Agreement in excess of the limits\"},{\"description\":\"Conditions federal support for private interim spent fuel storage on state, local and tribal consent.\",\"quote\":\"until such time that host state and local governments and any affected Indian tribes have formalized their consent\"}],\"untouched\":[\"health_costs\",\"prices\",\"housing\",\"fiscal\",\"addiction\",\"safety\",\"immigration\",\"jobs\",\"growth\",\"education\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"retirement\",\"veterans\",\"consumers\",\"children\",\"small_business\",\"civil_liberties\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"integrity\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Funds the Energy Department's inspector general and requires public-facing reporting of every DOE grant to Congress.\",\"reasoning\":\"The bill funds the DOE and NRC inspectors general and requires quarterly reports on all smaller DOE grants, including recipient, amount and purpose. It also bars using funds to lobby Congress. These are modest accountability tools that mostly continue existing practice.\",\"evidence\":\"GAO and inspector general work generally finds that grant transparency and independent auditing help detect waste and fraud, though the marginal effect of these specific provisions is limited.\",\"quotes\":[\"For expenses necessary for the Office of the Inspector General in carrying out the provisions of the Inspector General Act of 1978, $80,000,000\",\"a report detailing each grant allocation or discretionary grant award totaling less than $1,000,000 provided during the previous quarter\"]},{\"id\":\"environment\",\"direction\":\"mixed\",\"size\":\"moderate\",\"confidence\":\"low\",\"headline\":\"Funds nuclear-site cleanup while blocking a federal clean-buildings rule and shifting clean-energy balances to nuclear reactors.\",\"reasoning\":\"About $7.7 billion goes to defense and non-defense nuclear cleanup and uranium enrichment decommissioning, which reduces contamination risk at federal sites, and Lake Erie dredging must meet state water quality certification. On the other side, the bill blocks the rule phasing fossil fuel use out of new federal buildings and redirects unspent carbon capture, efficiency, renewable and clean demonstration funds to nuclear reactors. Because nuclear power is also low-carbon, the climate effect of the repurposing is uncertain, leaving offsetting effects of broadly similar size.\",\"evidence\":\"Evidence that federal cleanup spending reduces local contamination is solid; the net climate effect of swapping carbon capture and efficiency funds for reactor deployment depends on project outcomes and is genuinely uncertain.\",\"quotes\":[\"other expenses necessary for atomic energy defense environmental cleanup activities\",\"None of the funds made available by this Act may be used to finalize, administer, implement, or enforce the final rule entitled Clean Energy for New Federal Buildings and Major Renovations of Federal Buildings\",\"$590,900,593 of the amounts provided under the heading Energy Programs—Energy Efficiency and Renewable Energy\"]},{\"id\":\"security\",\"direction\":\"improves\",\"size\":\"moderate\",\"confidence\":\"medium\",\"headline\":\"Funds nuclear nonproliferation programs that secure dangerous materials and adds checks on Russian and Chinese visitors to weapons sites.\",\"reasoning\":\"The roughly $2.1 billion for defense nuclear nonproliferation supports securing and removing nuclear and radiological materials that terrorists could seek. The bill also requires advance notice to Congress before Russian or Chinese nationals enter nuclear weapons production facilities. These continue the main U.S. effort against nuclear terrorism.\",\"evidence\":\"Nonpartisan reviews by GAO and CRS describe NNSA nonproliferation programs as central to reducing nuclear terrorism risk, though their marginal effect is hard to measure.\",\"quotes\":[\"other incidental expenses necessary for defense nuclear nonproliferation activities\",\"None of the funds appropriated or otherwise made available by this Act may be used to admit any non-U.S. citizen from Russia or China to any nuclear weapons production facility\"]},{\"id\":\"democracy\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Strengthens Congress's control over spending by limiting agency deviations from work plans and requiring notice before award terminations.\",\"reasoning\":\"The bill bars the Corps from deviating from submitted work plans, forbids DOE from starting unfunded programs, requires advance notice before large awards or terminations, and protects Congress's access to project information. These reinforce the legislative power of the purse as a check on the executive. The effect is procedural and limited to these agencies.\",\"evidence\":\"CRS and GAO analyses describe reprogramming limits and notification requirements as standard tools for preserving congressional spending control; their effect is real but narrow.\",\"quotes\":[\"the Secretary shall not deviate from the work plan, once the plan has been submitted to the Committees on Appropriations of both Houses of Congress\",\"None of the funds made available by this Act may be used to prevent the access of Congress to basic, factual information\"]},{\"id\":\"foreign\",\"direction\":\"improves\",\"size\":\"moderate\",\"confidence\":\"medium\",\"headline\":\"Funds nuclear weapons and naval reactor programs and keeps petroleum reserve sales and large DOE awards away from Chinese-controlled entities.\",\"reasoning\":\"About $22 billion for nuclear weapons activities and $2.4 billion for naval reactors sustain the nuclear deterrent and submarine and carrier propulsion. The bill also bars Strategic Petroleum Reserve sales to entities controlled by the Chinese Communist Party and DOE awards of $10 million or more to entities of concern. These mainly continue existing defense posture, with some new safeguards.\",\"evidence\":\"There is broad agreement in nonpartisan defense analysis that maintaining the stockpile and naval propulsion supports deterrence; the size of benefit from the China restrictions is less certain.\",\"quotes\":[\"other incidental expenses necessary for atomic energy defense weapons activities\",\"to any entity that is under the ownership, control, or influence of the Chinese Communist Party\",\"award any grant, contract, cooperative agreement, or loan of $10,000,000 or greater to an entity of concern\"]},{\"id\":\"energy\",\"direction\":\"improves\",\"size\":\"moderate\",\"confidence\":\"medium\",\"headline\":\"Directs billions toward small modular and advanced reactor deployment and funds grid security and power agencies.\",\"reasoning\":\"The bill funds nuclear energy programs and moves $2.675 billion plus $100 million in loan guarantee subsidy toward new reactor deployment, which could add firm, reliable generation over the next decade. It also funds energy sector cybersecurity, electricity programs, the Strategic Petroleum Reserve and the federal power marketing administrations. Benefits for affordability depend on whether first-of-a-kind reactors are built on budget, and some clean energy funds are redirected, so the effect is moderate.\",\"evidence\":\"Studies of first-of-a-kind nuclear projects show frequent cost overruns, but federal cost-sharing is widely seen as necessary for deployment; evidence on reliability benefits is reasonable but long-term.\",\"quotes\":[\"shall only be available for the not more than two competitive awards for Generation 3+ small modular reactor deployment projects\",\"for the cost of loan guarantees for the construction of small modular reactors or advanced nuclear reactors\",\"other expenses necessary for energy sector cybersecurity, energy security, and emergency response activities\"]},{\"id\":\"efficiency\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Requires independent cost estimates and project management for big DOE projects to curb overruns.\",\"reasoning\":\"DOE may not approve key decisions for projects over $100 million without a separate independent cost estimate, and large grants must use independent project management. GAO has long listed DOE project management as high-risk, so these controls target a known weakness. Added notification requirements create some extra paperwork, keeping the net effect small.\",\"evidence\":\"GAO's long-running high-risk designation of DOE contract and project management supports independent cost estimating as a best practice.\",\"quotes\":[\"until a separate independent cost estimate has been developed for the project for that critical decision\",\"unless the project is carried out through internal independent project management procedures\"]},{\"id\":\"gun_rights\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"high\",\"headline\":\"Lets law-abiding people carry state-legal firearms at Army Corps lakes and water projects.\",\"reasoning\":\"The bill bars the Army from enforcing regulations that ban firearm possession at Corps water resources projects when the person may legally possess a gun and complies with state law. Corps sites are widely used recreation areas, but the change affects only these federal lands.\",\"evidence\":\"The effect follows directly from the text; it removes a federal regulatory restriction at a specific category of sites.\",\"quotes\":[\"the Secretary of the Army shall not promulgate or enforce any regulation that prohibits an individual from possessing a firearm\",\"the possession of the firearm is in compliance with the law of the State in which the water resources development project is located\"]},{\"id\":\"infrastructure\",\"direction\":\"improves\",\"size\":\"moderate\",\"confidence\":\"medium\",\"headline\":\"Funds Corps harbor and waterway upkeep and Western water projects and raises caps for water recycling and rural water systems.\",\"reasoning\":\"The bill provides about $6.3 billion for Corps operation and maintenance, $2.4 billion for construction, and $1.7 billion for Reclamation water projects. It raises authorization caps for water recycling and desalination and for the Northwestern New Mexico rural water projects. These are the core federal investments in navigation and Western water supply.\",\"evidence\":\"CBO and CRS describe Corps and Reclamation appropriations as the main federal source for navigation and water supply infrastructure; benefit-cost analyses of maintenance dredging are generally favorable.\",\"quotes\":[\"removing obstructions to navigation, $6,255,000,000, to remain available until expended\",\"is amended by striking $50,000,000 and inserting $177,500,000\",\"is amended by striking $1,815,000,000 and inserting $1,970,000,000\"]},{\"id\":\"public_health\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"low\",\"headline\":\"Requires independent safety oversight before DOE builds high-hazard nuclear facilities and funds nuclear safety regulators.\",\"reasoning\":\"The bill conditions construction of high-hazard nuclear facilities on independent oversight for nuclear safety compliance and funds the Defense Nuclear Facilities Safety Board and the Nuclear Regulatory Commission. These reduce radiation risks to workers and nearby communities, but the incremental effect is limited.\",\"evidence\":\"Independent safety oversight is a recognized best practice in nuclear safety; the evidence on the marginal benefit of this specific requirement is thin.\",\"quotes\":[\"None of the funds made available in this title shall be used for the construction of facilities classified as high-hazard nuclear facilities under 10 CFR Part 830 unless independent oversight is conducted\"]},{\"id\":\"disasters\",\"direction\":\"improves\",\"size\":\"moderate\",\"confidence\":\"medium\",\"headline\":\"Funds Corps flood and storm protection projects, Mississippi River levees, and emergency disaster response.\",\"reasoning\":\"Corps construction and maintenance funds cover flood and storm damage reduction, the bill funds Mississippi River flood control, and it provides emergency response money plus unlimited reprogramming for emergencies. These sustain the main federal flood protection system. Effects are spread across many communities.\",\"evidence\":\"Research and Corps benefit-cost analyses generally find flood control investments avoid substantial damages, though returns vary by project.\",\"quotes\":[\"For expenses necessary for flood damage reduction projects and related efforts in the Mississippi River alluvial valley below Cape Girardeau, Missouri\",\"Unlimited reprogramming authority is granted for the Corps to be able to respond to emergencies\"]},{\"id\":\"rural\",\"direction\":\"improves\",\"size\":\"small\",\"confidence\":\"medium\",\"headline\":\"Funds the Appalachian, Delta, Denali and other regional commissions that invest in distressed rural areas.\",\"reasoning\":\"The bill provides $200 million for the Appalachian Regional Commission and smaller amounts for the Delta Regional Authority, Denali Commission and other regional bodies, plus rural and tribal water projects. These target economic development in largely rural regions. The dollar amounts are modest relative to the regions served.\",\"evidence\":\"Studies of regional commission investments find some local economic benefits, but the evidence on their size is mixed.\",\"quotes\":[\"For expenses necessary to carry out the programs authorized by the Appalachian Regional Development Act of 1965, as amended\",\"For expenses necessary for the Delta Regional Authority and to carry out its activities\"]},{\"id\":\"science\",\"direction\":\"improves\",\"size\":\"moderate\",\"confidence\":\"medium\",\"headline\":\"Funds $8.5 billion for DOE science and blocks changes to research overhead rates that support university labs.\",\"reasoning\":\"The Office of Science is the largest federal funder of physical sciences research and runs the national laboratories, and ARPA-E funds high-risk energy research. The bill also bars DOE from changing negotiated indirect cost rates, protecting universities and labs from a cut in overhead reimbursement. Together these sustain a major part of U.S. basic research capacity.\",\"evidence\":\"Research on publicly funded science consistently finds long-run returns to innovation; the indirect cost protection's value depends on what changes DOE would otherwise have made.\",\"quotes\":[\"and purchase of not more than 35 passenger motor vehicles, $8,525,000,000, to remain available until expended\",\"none of the funds appropriated in this or prior Acts or otherwise made available to the Department of Energy may be used to develop, modify, or implement changes to such negotiated indirect cost rates\"]}],\"constitutional_concerns\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"The bill is a spending measure with funding conditions of a type routinely enacted. The firearm provision expands rather than restricts possession, the spent fuel consent condition attaches to federal funds, and the network content filter applies to federally funded networks and has appeared in prior appropriations without successful challenge.\",\"quotes\":[]},\"case_for\":\"The bill keeps essential water, flood control, nuclear deterrence, nonproliferation and science programs running for a full year while steering money toward reliable nuclear power that could add firm, carbon-free electricity. It adds cost controls, independent estimates and congressional notification to curb overruns and executive overreach. It also protects research institutions' overhead funding and keeps strategic oil and federal awards away from foreign adversaries.\",\"case_against\":\"The bill pulls nearly $2.8 billion from efficiency, renewable, carbon capture and clean demonstration programs and blocks a rule reducing fossil fuel use in federal buildings, weakening climate efforts. It bets heavily on first-of-a-kind reactors that have a history of cost overruns. Opponents may also object to allowing firearms at crowded recreation sites and to policy riders unrelated to spending levels.\",\"uncertainties\":[\"The bill text does not show prior-year funding levels, so it is unclear which accounts are increases or cuts relative to current funding, including how the new Critical Minerals and Energy Innovation account compares with past efficiency and renewable energy funding.\",\"The fiscal effect depends on the baseline; the bill spends tens of billions in discretionary funds, contains no explicit offsets (the spending reduction account is $0), and repurposes rather than cancels prior balances.\",\"Whether the funded small modular and advanced reactor projects are completed on time and budget will determine much of the energy and climate effect.\",\"The consent requirement for private interim spent fuel storage could slow consolidated storage, with uncertain effects on nuclear waste management.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 14252
+      },
+      "cost_usd": 0.4457,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.4457
+}

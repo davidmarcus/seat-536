@@ -4,625 +4,463 @@
   "category": "Items that may be considered pursuant to a rule",
   "week_of": "2026-07-13",
   "slug": "h-r-1181",
-  "identity": "popularist",
-  "values_version": "2026.3",
-  "prompt_sha256": "42b70cfe455c3ddd59f880617dab087800fb3ef43bd405fa261f457e3d50751b",
   "source_url": "https://www.govinfo.gov/content/pkg/BILLS-119hr1181rh/xml/BILLS-119hr1181rh.xml",
   "text_sha256": "2a6e546d4acfc4f8b5852c09e3234c9e92e03231ec4180279536cf48ac10262c",
   "text_chars": 5918,
-  "analyzed_at": "2026-12-08T12:16:43+00:00",
   "preliminary": true,
+  "analyzed_at": "2026-12-08T15:59:26+00:00",
+  "identity": "popularist",
+  "values_version": "2026.5",
+  "effects_sha256": "2a6e546d4acfc4f8b5852c09e3234c9e92e03231ec4180279536cf48ac10262c",
+  "effects_file": "effects/2a6e546d4acfc4f8.json",
   "status": "published",
-  "analysis": {
-    "summary": "The bill bars payment card networks and card-processing companies from requiring or assigning a merchant category code that singles out stores selling firearms, ammunition, accessories or parts, rather than classifying them as general-merchandise or sporting-goods sellers. It preempts state and local laws regulating such firearm-specific codes, while still allowing companies to follow fraud and compliance rules. The Attorney General would take complaints, investigate them, issue 30-day notices to fix violations, seek court orders if needed, and report yearly to Congress. Individuals could not sue under the bill.",
-    "key_provisions": [
-      {
-        "description": "Bars processors and other covered entities from assigning firearm-specific merchant category codes to firearms retailers.",
-        "quote": "A covered entity may not assign to a firearms retailer any merchant category code that is used only or primarily for firearms retailers"
-      },
-      {
-        "description": "Preempts state and local laws that regulate firearm-specific merchant category codes.",
-        "quote": "Any law of a State or local government regulating the assignment, use, or disclosure of merchant category codes that are used only or primarily for firearms retailers"
-      },
-      {
-        "description": "Keeps companies able to follow fraud, dispute and compliance laws.",
-        "quote": "nothing in this Act may be construed to prevent a payment card network or a covered entity from complying with any Federal, State, or local law or regulations related to dispute processing, fraud"
-      },
-      {
-        "description": "The Attorney General enforces the ban through complaints, notices and court orders. Individuals cannot sue.",
-        "quote": "the Attorney General may bring an action in Federal court to enjoin the violating behavior."
-      },
-      {
-        "description": "Creates no private lawsuits.",
-        "quote": "This Act does not create a private right of action."
-      }
-    ],
-    "criteria": [
-      {
-        "id": "integrity",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "The annual enforcement report is minor and does not materially affect money in politics, conflicts of interest or government transparency.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "health_costs",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not touch health care or insurance.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "prices",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "Merchant code rules for one retail category have no material effect on consumer prices or inflation.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "housing",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect housing.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "fiscal",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "Enforcement costs for a complaint process and annual report would be negligible relative to the federal budget.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "addiction",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not touch drug addiction or overdoses.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "safety",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "A firearm-specific code shows only the type of store, not which items were bought, and has seen little use. Any link between banning it and violent crime is speculative and not backed by evidence.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "environment",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect the environment.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "immigration",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect immigration.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "security",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "Claims that firearm merchant codes would help detect attack planning are speculative, and the bill preserves compliance with suspicious-activity rules, so there is no material terrorism effect.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "jobs",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill has no material effect on employment or wages.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "growth",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill has no material effect on overall economic growth.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "democracy",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "Preempting state laws on merchant codes is a federalism question with no direct effect on elections or democratic checks.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "education",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect education.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "foreign",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect foreign affairs.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "energy",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect energy.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "efficiency",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "The small new enforcement process does not materially change how federal programs perform.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "ai",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect artificial intelligence.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "fair_treatment",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not involve race or ethnicity.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "retirement",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect retirement programs.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "veterans",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect veterans' services.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "infrastructure",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect physical infrastructure.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "public_health",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "There is no direct effect on disease prevention, mental health care or food and drug safety.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "consumers",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "The main privacy effect, less transaction data flagging gun purchases, is credited to civil liberties. The bill also preserves fraud-compliance activities, so consumer fraud protection is unaffected.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "disasters",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect disaster readiness.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "children",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "There is no direct effect on children or family finances.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "small_business",
-        "affected": false,
-        "score": 0,
-        "confidence": "low",
-        "reasoning": "Possible effects on firearms retailers' access to payment services are speculative and not well documented.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "rural",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "The bill has no material, direct effect on farms or rural communities.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "science",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not affect research or innovation.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "civil_liberties",
-        "affected": true,
-        "score": 1,
-        "confidence": "medium",
-        "reasoning": "Barring firearm-specific merchant codes keeps card data from routinely tagging lawful purchases at gun stores. That data can be reached by government through subpoenas or bank reports. The effect is modest, because the code reveals only the store type, not the items bought, and existing fraud and suspicious-activity reporting stays in place.",
-        "evidence": "This reasoning rests on how merchant codes work, recording store type but not item-level detail, and on the fact that financial records are accessible to government under existing law. There is little empirical research on surveillance or privacy outcomes from such codes.",
-        "quotes": [
-          "A covered entity may not assign to a firearms retailer any merchant category code that is used only or primarily for firearms retailers",
-          "Any law of a State or local government regulating the assignment, use, or disclosure of merchant category codes that are used only or primarily for firearms retailers"
-        ]
-      },
-      {
-        "id": "abortion_access",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not involve abortion.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "gun_rules",
-        "affected": false,
-        "score": 0,
-        "confidence": "medium",
-        "reasoning": "The bill does not change mental-illness restrictions, purchase ages, or magazine or assault-weapon rules. It addresses only payment classification of retailers.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "marriage_equality",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not involve marriage.",
-        "evidence": "",
-        "quotes": []
-      },
-      {
-        "id": "sports_by_birth_sex",
-        "affected": false,
-        "score": 0,
-        "confidence": "high",
-        "reasoning": "The bill does not involve athletics.",
-        "evidence": "",
-        "quotes": []
-      }
-    ],
-    "rights_floor": {
-      "concern": "none",
-      "rights_involved": [],
-      "reasoning": "The bill regulates how private payment companies classify merchants and preempts state laws on that commercial practice, which falls within ordinary federal commerce power. It restricts no individual constitutional right, and enforcement runs through notice and federal court action.",
-      "quotes": []
-    },
-    "verdict_brief": "The bill modestly limits financial data that could flag lawful gun-store purchases, adding a small privacy protection. It has little measurable effect on crime, prices or other major outcomes.",
-    "case_for": "Lawful buyers should not have their purchases routinely categorized in a way that could feed financial surveillance or service denials. A single national rule avoids conflicting state mandates on payment networks. The bill keeps fraud and suspicious-activity compliance intact, so legitimate monitoring continues.",
-    "case_against": "A firearm-specific merchant code is ordinary business data that could help banks spot unusual purchase patterns before violent incidents. The bill overrides state laws that chose to require the code and blocks private standard-setting bodies from using their own classification. Because it uses federal power to restrict a private industry's data practices for one product category, it is heavy-handed.",
-    "uncertainties": [
-      "There is little evidence on whether firearm-specific merchant codes would help detect or prevent violent crime in practice.",
-      "Retailers that sell many kinds of goods may be classified differently in practice, which limits the code's precision either way.",
-      "Courts may need to settle how broadly the preemption clause reaches state laws that address related disclosures."
-    ]
-  },
-  "attempts": [
-    {
-      "model": "claude-opus-5-5",
-      "stop_reason": "end_turn",
-      "raw_output": "{\"summary\":\"The bill bars payment card networks and card-processing companies from requiring or assigning a merchant category code that singles out stores selling firearms, ammunition, accessories or parts, rather than classifying them as general-merchandise or sporting-goods sellers. It preempts state and local laws regulating such firearm-specific codes, while still allowing companies to follow fraud and compliance rules. The Attorney General would take complaints, investigate them, issue 30-day notices to fix violations, seek court orders if needed, and report yearly to Congress. Individuals could not sue under the bill.\",\"key_provisions\":[{\"description\":\"Bars processors and other covered entities from assigning firearm-specific merchant category codes to firearms retailers.\",\"quote\":\"A covered entity may not assign to a firearms retailer any merchant category code that is used only or primarily for firearms retailers\"},{\"description\":\"Preempts state and local laws that regulate firearm-specific merchant category codes.\",\"quote\":\"Any law of a State or local government regulating the assignment, use, or disclosure of merchant category codes that are used only or primarily for firearms retailers\"},{\"description\":\"Keeps companies able to follow fraud, dispute and compliance laws.\",\"quote\":\"nothing in this Act may be construed to prevent a payment card network or a covered entity from complying with any Federal, State, or local law or regulations related to dispute processing, fraud\"},{\"description\":\"The Attorney General enforces the ban through complaints, notices and court orders. Individuals cannot sue.\",\"quote\":\"the Attorney General may bring an action in Federal court to enjoin the violating behavior.\"},{\"description\":\"Creates no private lawsuits.\",\"quote\":\"This Act does not create a private right of action.\"}],\"criteria\":[{\"id\":\"integrity\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The annual enforcement report is minor and does not materially affect money in politics, conflicts of interest or government transparency.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"health_costs\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not touch health care or insurance.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"prices\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"Merchant code rules for one retail category have no material effect on consumer prices or inflation.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"housing\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect housing.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fiscal\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Enforcement costs for a complaint process and annual report would be negligible relative to the federal budget.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"addiction\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not touch drug addiction or overdoses.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"safety\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"A firearm-specific code shows only the type of store, not which items were bought, and has seen little use. Any link between banning it and violent crime is speculative and not backed by evidence.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"environment\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect the environment.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"immigration\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect immigration.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"security\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Claims that firearm merchant codes would help detect attack planning are speculative, and the bill preserves compliance with suspicious-activity rules, so there is no material terrorism effect.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"jobs\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no material effect on employment or wages.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"growth\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill has no material effect on overall economic growth.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"democracy\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"Preempting state laws on merchant codes is a federalism question with no direct effect on elections or democratic checks.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"education\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect education.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"foreign\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect foreign affairs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"energy\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect energy.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"efficiency\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The small new enforcement process does not materially change how federal programs perform.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"ai\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect artificial intelligence.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"fair_treatment\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not involve race or ethnicity.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"retirement\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect retirement programs.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"veterans\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect veterans' services.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"infrastructure\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect physical infrastructure.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"public_health\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"There is no direct effect on disease prevention, mental health care or food and drug safety.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"consumers\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The main privacy effect, less transaction data flagging gun purchases, is credited to civil liberties. The bill also preserves fraud-compliance activities, so consumer fraud protection is unaffected.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"disasters\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect disaster readiness.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"children\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"There is no direct effect on children or family finances.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"small_business\",\"affected\":false,\"score\":0,\"confidence\":\"low\",\"reasoning\":\"Possible effects on firearms retailers' access to payment services are speculative and not well documented.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"rural\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill has no material, direct effect on farms or rural communities.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"science\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not affect research or innovation.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"civil_liberties\",\"affected\":true,\"score\":1,\"confidence\":\"medium\",\"reasoning\":\"Barring firearm-specific merchant codes keeps card data from routinely tagging lawful purchases at gun stores. That data can be reached by government through subpoenas or bank reports. The effect is modest, because the code reveals only the store type, not the items bought, and existing fraud and suspicious-activity reporting stays in place.\",\"evidence\":\"This reasoning rests on how merchant codes work, recording store type but not item-level detail, and on the fact that financial records are accessible to government under existing law. There is little empirical research on surveillance or privacy outcomes from such codes.\",\"quotes\":[\"A covered entity may not assign to a firearms retailer any merchant category code that is used only or primarily for firearms retailers\",\"Any law of a State or local government regulating the assignment, use, or disclosure of merchant category codes that are used only or primarily for firearms retailers\"]},{\"id\":\"abortion_access\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not involve abortion.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"gun_rules\",\"affected\":false,\"score\":0,\"confidence\":\"medium\",\"reasoning\":\"The bill does not change mental-illness restrictions, purchase ages, or magazine or assault-weapon rules. It addresses only payment classification of retailers.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"marriage_equality\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not involve marriage.\",\"evidence\":\"\",\"quotes\":[]},{\"id\":\"sports_by_birth_sex\",\"affected\":false,\"score\":0,\"confidence\":\"high\",\"reasoning\":\"The bill does not involve athletics.\",\"evidence\":\"\",\"quotes\":[]}],\"rights_floor\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"The bill regulates how private payment companies classify merchants and preempts state laws on that commercial practice, which falls within ordinary federal commerce power. It restricts no individual constitutional right, and enforcement runs through notice and federal court action.\",\"quotes\":[]},\"verdict_brief\":\"The bill modestly limits financial data that could flag lawful gun-store purchases, adding a small privacy protection. It has little measurable effect on crime, prices or other major outcomes.\",\"case_for\":\"Lawful buyers should not have their purchases routinely categorized in a way that could feed financial surveillance or service denials. A single national rule avoids conflicting state mandates on payment networks. The bill keeps fraud and suspicious-activity compliance intact, so legitimate monitoring continues.\",\"case_against\":\"A firearm-specific merchant code is ordinary business data that could help banks spot unusual purchase patterns before violent incidents. The bill overrides state laws that chose to require the code and blocks private standard-setting bodies from using their own classification. Because it uses federal power to restrict a private industry's data practices for one product category, it is heavy-handed.\",\"uncertainties\":[\"There is little evidence on whether firearm-specific merchant codes would help detect or prevent violent crime in practice.\",\"Retailers that sell many kinds of goods may be classified differently in practice, which limits the code's precision either way.\",\"Courts may need to settle how broadly the preemption clause reaches state laws that address related disclosures.\"]}",
-      "usage": {
-        "input_tokens": 4,
-        "output_tokens": 5157
-      },
-      "cost_usd": 0.1363,
-      "errors": []
-    }
-  ],
-  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how an AI would vote on bills before the U.S. House of Representatives if it followed a published set of values. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, predict what it would cause using the best available evidence, then score it against each outcome in the values below. You do not decide the vote: code combines your scores with the published weights.\n\n# Values 2026.3\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less free, fair, secure and trusted, and strengthen or weaken democratic checks and balances?\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- retirement (Secure retirement) [minor]: Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans) [minor]: Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure) [minor]: Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health) [minor]: Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy) [minor]: Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness) [minor]: Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families) [minor]: Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business) [minor]: Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities) [minor]: Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation) [minor]: Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process) [minor]: Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases) [minor]: Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back) [minor]: Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized) [minor]: Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex) [minor]: Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\nRights floor: Constitutional rights are a floor that the poll-based weights cannot override. If the analysis finds a serious risk that the bill violates a right protected by the U.S. Constitution, the verdict is No, whatever the score. If it finds a possible risk, a Yes or Lean Yes becomes a Toss-up.\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the criteria in the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. For each criterion, first decide whether the bill would materially and directly affect that outcome; most bills touch only a few of these values, and a remote or speculative link does not count. Values marked [minor] count toward the vote only when your confidence is medium or high. If not, set \"affected\" to false, \"score\" to 0, \"evidence\" to an empty string, and give a one-sentence reason. If it would, score the expected net effect on the outcome: -2 strongly worsens, -1 somewhat worsens, 0 little or no net effect, +1 somewhat improves, +2 strongly improves. Support each affected criterion with at least one quote, and put a one- or two-sentence summary of the evidence you relied on, and how strong it is, in \"evidence\".\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). Before scoring, list the bill's main real-world effects, then credit each effect only to the single value it fits best. A value is affected only if some effect is credited to it. Do not raise a second value's score for an effect already credited elsewhere; if a value's only link to the bill is an effect credited to another value, mark it not affected.\n8. Commit to a net judgment. Most bills have trade-offs; that alone is not a reason to score 0. Weigh the costs and benefits for that outcome and give the direction the evidence favors. Score 0 only when the evidence points to a small or genuinely offsetting net effect, and in that case explain why.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Rights floor: say whether the bill raises a constitutional rights concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right) or \"serious\" (it plainly restricts a constitutional right in a way courts would likely strike down). Name the rights involved and quote the relevant text, or leave the lists empty for \"none\".\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. \"verdict_brief\" is one or two plain sentences, under 50 words, that tell a general reader the main reason the bill helps or hurts the outcomes that matter most here. Do not state the vote itself; code decides it.\n13. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
-  "cost_usd": 0.1363,
+  "cost_usd": 0.1347,
   "decision": {
-    "vote": "Yes",
-    "score": 1.0,
-    "confidence": "medium",
-    "reason": "Weighted score +1.00 is at or above +0.5.",
-    "rights_override": false,
+    "vote": "Toss-up",
+    "score": -0.091,
+    "impact": -0.7,
+    "confidence": "low",
+    "reason": "Net direction -0.09 is between -0.1 and +0.1: the effects roughly cancel out.",
+    "constitutional_concern": "possible",
+    "bottom_line": "Removes a possible tool for flagging suspicious gun purchase patterns, though its crime-prevention value is unproven. Weighing against it: Prevents payment companies from singling out gun retailers, shielding lawful buyers and sellers from card-based scrutiny.",
     "rows": [
       {
         "id": "integrity",
-        "weight": 74,
-        "affected": false,
+        "weight": 65,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "health_costs",
-        "weight": 73,
-        "affected": false,
+        "weight": 65,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "prices",
-        "weight": 66,
-        "affected": false,
+        "weight": 58,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "housing",
-        "weight": 64,
-        "affected": false,
+        "weight": 57,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "fiscal",
-        "weight": 64,
-        "affected": false,
+        "weight": 57,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "addiction",
-        "weight": 55,
-        "affected": false,
+        "weight": 49,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "safety",
-        "weight": 48,
-        "affected": false,
-        "counted": false,
-        "score": 0
+        "weight": 42,
+        "touched": true,
+        "counted": true,
+        "score": -1,
+        "direction": "worsens",
+        "size": "small",
+        "points": 1,
+        "confidence": "low",
+        "headline": "Removes a possible tool for flagging suspicious gun purchase patterns, though its crime-prevention value is unproven.",
+        "pull": -42,
+        "mass": 42
       },
       {
         "id": "environment",
-        "weight": 39,
-        "affected": false,
+        "weight": 34,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "immigration",
-        "weight": 38,
-        "affected": false,
+        "weight": 34,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "security",
-        "weight": 37,
-        "affected": false,
+        "weight": 33,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "jobs",
-        "weight": 36,
-        "affected": false,
+        "weight": 32,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "growth",
-        "weight": 42,
-        "affected": false,
+        "weight": 37,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "democracy",
-        "weight": 37,
-        "affected": false,
+        "weight": 33,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "education",
-        "weight": 31,
-        "affected": false,
+        "weight": 27,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "foreign",
-        "weight": 29,
-        "affected": false,
+        "weight": 26,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "energy",
-        "weight": 27,
-        "affected": false,
+        "weight": 24,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "efficiency",
-        "weight": 22,
-        "affected": false,
+        "weight": 19,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "ai",
-        "weight": 22,
-        "affected": false,
+        "weight": 19,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "fair_treatment",
-        "weight": 18,
-        "affected": false,
+        "weight": 16,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
+      },
+      {
+        "id": "free_speech",
+        "weight": 39,
+        "touched": false,
+        "counted": false,
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
+      },
+      {
+        "id": "right_to_vote",
+        "weight": 38,
+        "touched": false,
+        "counted": false,
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
+      },
+      {
+        "id": "religious_freedom",
+        "weight": 35,
+        "touched": false,
+        "counted": false,
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
+      },
+      {
+        "id": "gun_rights",
+        "weight": 26,
+        "touched": true,
+        "counted": true,
+        "score": 1,
+        "direction": "improves",
+        "size": "small",
+        "points": 1,
+        "confidence": "medium",
+        "headline": "Prevents payment companies from singling out gun retailers, shielding lawful buyers and sellers from card-based scrutiny.",
+        "pull": 26,
+        "mass": 26
       },
       {
         "id": "retirement",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "veterans",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "infrastructure",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "public_health",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "consumers",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "disasters",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "children",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "small_business",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "rural",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "science",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "civil_liberties",
-        "weight": 10,
-        "affected": true,
+        "weight": 9,
+        "touched": true,
         "counted": true,
-        "score": 1
+        "score": 1,
+        "direction": "improves",
+        "size": "small",
+        "points": 1,
+        "confidence": "medium",
+        "headline": "Keeps gun store purchases from being labeled in card data, limiting a record that government or companies could later examine.",
+        "pull": 9,
+        "mass": 9
       },
       {
         "id": "abortion_access",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "gun_rules",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "marriage_equality",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       },
       {
         "id": "sports_by_birth_sex",
-        "weight": 10,
-        "affected": false,
+        "weight": 9,
+        "touched": false,
         "counted": false,
-        "score": 0
+        "unscored": false,
+        "score": 0,
+        "points": 0,
+        "pull": 0,
+        "mass": 0
       }
     ]
+  },
+  "migrated": {
+    "date": "2026-12-08",
+    "previous": {
+      "values_version": "2026.3",
+      "analyzed_at": "2026-12-08T12:16:43+00:00",
+      "status": "published",
+      "vote": "Yes",
+      "score": 1.0
+    }
   }
 }
