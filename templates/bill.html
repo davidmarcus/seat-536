@@ -45,10 +45,10 @@
     <tbody>
     {% for r in c.top %}
       <tr><th scope="row">{{ r.name }}</th><td class="muted">{{ r.effect }}{% if r.horizon %}, {{ r.horizon }} term{% endif %}</td>
-      {% for cell in r.cells %}<td class="num {{ 'up' if cell.contribution > 0 else ('down' if cell.contribution < 0 else '') }}">{{ cell.label }} <span class="muted">({{ cell.weight }})</span></td>{% endfor %}</tr>
+      {% for cell in r.cells %}<td class="num {{ 'up' if cell.contribution > 0 else ('down' if cell.contribution < 0 else '') }}"><span class="val">{{ cell.label }}</span> <span class="muted">({{ cell.weight }})</span></td>{% endfor %}</tr>
     {% endfor %}
     {% if c.rows|length > c.top|length %}<tr><th scope="row" class="muted">{{ c.rows|length - c.top|length }} other values</th><td></td>{% for vt in c.voters %}<td class="muted num">small</td>{% endfor %}</tr>{% endif %}
-      <tr class="total"><th scope="row">Net direction</th><td></td>{% for vt in c.voters %}{% set v = bill.by[vt.id] %}<td class="num"><b>{{ v.brief.score|signed }}</b> {{ v.vote }}</td>{% endfor %}</tr>
+      <tr class="total"><th scope="row">Net direction</th><td></td>{% for vt in c.voters %}{% set v = bill.by[vt.id] %}<td class="num {{ 'up' if v.brief.score > 0 else ('down' if v.brief.score < 0 else '') }}"><b class="val">{{ v.brief.score|signed }}</b> {{ v.vote }}</td>{% endfor %}</tr>
     </tbody>
   </table>
   </div>
