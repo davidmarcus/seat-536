@@ -49,7 +49,7 @@
 <p class="house-line">
   <span class="hl-label">House vote</span>
   <span><b class="{{ 'passed' if o.passed else 'failed' }}">{{ 'Passed' if o.passed else 'Failed' }}</b> {{ o.yea }}–{{ o.nay }}{% if o.present %}, {{ o.present }} present{% endif %} on {{ o.date_label }} (<a href="{{ o.url }}">roll call {{ o.roll }}</a>).
-  {% for v in b.votes if v.vote %}<span class="pv-{{ v.voter.id }}">{{ v.voter.name }} {% if v.agree == 'agrees' %}would have voted the same way{% elif v.agree == 'disagrees' %}would have voted the other way{% else %}called it a toss-up{% endif %}. </span>{% endfor %}</span>
+  {% for v in b.votes if v.vote %}<span class="pv-{{ v.voter.id }}">{{ v.voter.name }} {% if v.agree == 'agrees' %}would have voted the same way{% elif v.agree == 'disagrees' %}would have voted the other way{% else %}would have been undecided{% endif %}. </span>{% endfor %}</span>
 </p>
 {% endif %}
 {%- endmacro %}
