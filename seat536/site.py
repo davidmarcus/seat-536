@@ -8,7 +8,8 @@ from jinja2 import Environment, FileSystemLoader, select_autoescape
 
 from . import analyze, config, house, identities, scoring
 
-VOTE_CLASS = {"Yes": "yes", "No": "no", "Abstain": "abstain"}
+VOTE_CLASS = {"Yes": "yes", "Lean Yes": "lean-yes", "Toss-up": "tossup", "Lean No": "lean-no", "No": "no",
+              "Abstain": "tossup"}  # Abstain: verdicts made before values 2026.3
 
 
 def _names(rows: list[dict]) -> str:
@@ -26,7 +27,7 @@ def brief(bill: dict, criteria_by_id: dict) -> dict:
     decision = bill["decision"]
     rows = []
     for r in decision["rows"]:
-        if not r["affected"]:
+        if not r["affected"] or not r.get("counted", True):
             continue
         crit = criteria_by_id.get(r["id"], {"name": r["id"]})
         rows.append({**r, "name": crit["name"], "pull": r["weight"] * r["score"]})
@@ -48,28 +49,20 @@ def brief(bill: dict, criteria_by_id: dict) -> dict:
             parts.append(f"Mixed effect on {_names(mixed)}.")
     score = decision.get("score")
     vote = decision["vote"]
-    if score is None:
-        why = "With nothing to weigh, Seat 536 abstains."
-    elif vote == "Yes":
-        why = f"Weighted together, the score is {score:+.2f}, above the +{scoring.YES_THRESHOLD} bar for Yes."
-    elif vote == "No" and score <= scoring.NO_THRESHOLD:
-        why = f"Weighted together, the score is {score:+.2f}, below the {scoring.NO_THRESHOLD} bar for No."
-    else:
-        why = (f"Weighted together, the score is {score:+.2f}, between {scoring.NO_THRESHOLD} and "
-               f"+{scoring.YES_THRESHOLD}: too close to call.")
     rights = (bill.get("analysis") or {}).get("rights_floor", {}).get("concern", "none")
+    if score is None:
+        why = "With nothing to weigh, Seat 536 calls it a Toss-up."
+        short = "Nothing to weigh."
+    else:
+        why = scoring.explain(score)
+        short = f"Score {score:+.2f}."
     if decision.get("rights_override"):
         why += (" A serious constitutional rights concern makes it a No regardless."
                 if rights == "serious" else
-                " A possible constitutional rights concern lowers it to Abstain.")
-    if score is None:
-        short = "Nothing to weigh."
-    else:
-        short = f"Score {score:+.2f}" + {"Yes": f", above the +{scoring.YES_THRESHOLD} bar for Yes.",
-                                         "No": f", below the {scoring.NO_THRESHOLD} bar for No.",
-                                         "Abstain": ": too close to call."}[vote]
-    if decision.get("rights_override"):
+                " A possible constitutional rights concern lowers it to a Toss-up.")
         short += " Rights floor applied."
+    if vote.startswith("Lean") and decision.get("confidence") == "low":
+        short += " Low confidence."
     gauge = None if score is None else max(0.0, min(100.0, (score + 2) / 4 * 100))
     return {"effects": " ".join(parts), "why": why, "short": short, "helps": helps, "hurts": hurts,
             "mixed": mixed, "gauge": gauge,
@@ -97,11 +90,12 @@ def load_weeks(identity: str) -> list[dict]:
 
 
 def tally(weeks: list[dict]) -> dict:
-    t = {"Yes": 0, "No": 0, "Abstain": 0}
+    t = {v: 0 for v in scoring.VOTES}
     for w in weeks:
         for b in w["bills"]:
             if b.get("status") == "published":
-                t[b["decision"]["vote"]] += 1
+                v = b["decision"]["vote"]
+                t["Toss-up" if v == "Abstain" else v] += 1
     return t
 
 
@@ -157,6 +151,7 @@ def build() -> None:
         "model": config.MODEL, "effort": config.EFFORT, "criteria_by_id": criteria_by_id,
         "curation_rule": house.CURATION_RULE,
         "yes_threshold": scoring.YES_THRESHOLD, "no_threshold": scoring.NO_THRESHOLD,
+        "lean_threshold": scoring.LEAN_THRESHOLD,
     }
 
     out = config.SITE_DIR

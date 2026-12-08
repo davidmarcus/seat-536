@@ -10,7 +10,8 @@ def render_system_prompt(values: dict) -> str:
     template = config.PROMPT_PATH.read_text()
     lines = []
     for c in values["criteria"]:
-        lines.append(f'- {c["id"]} ({c["name"]}): {c["question"]}')
+        tier = " [minor]" if c.get("tier") in {"minor", "majority"} else ""
+        lines.append(f'- {c["id"]} ({c["name"]}){tier}: {c["question"]}')
     return template.format(
         version=values["version"],
         criteria="\n".join(lines),

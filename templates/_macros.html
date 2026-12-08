@@ -12,16 +12,18 @@
 </ul>
 {%- endmacro %}
 
-{% macro gauge(b, yes_threshold, no_threshold) -%}
+{% macro gauge(b, yes_threshold, no_threshold, lean_threshold=0.1) -%}
 {% if b.gauge is not none %}
 <div class="gauge" role="img" aria-label="Weighted score {{ '%+.2f'|format((b.gauge / 100 * 4) - 2) }} on a scale from -2 to +2">
   <div class="track">
     <span class="zone no" style="width:{{ (no_threshold + 2) / 4 * 100 }}%"></span>
-    <span class="zone abstain" style="width:{{ (yes_threshold - no_threshold) / 4 * 100 }}%"></span>
+    <span class="zone lean-no" style="width:{{ (no_threshold|abs - lean_threshold) / 4 * 100 }}%"></span>
+    <span class="zone tossup" style="width:{{ (2 * lean_threshold) / 4 * 100 }}%"></span>
+    <span class="zone lean-yes" style="width:{{ (yes_threshold - lean_threshold) / 4 * 100 }}%"></span>
     <span class="zone yes"></span>
     <span class="marker" style="left:{{ '%.1f'|format(b.gauge) }}%"></span>
   </div>
-  <div class="scale"><span>−2 No</span><span>Abstain</span><span>Yes +2</span></div>
+  <div class="scale"><span>−2 No</span><span>Lean No</span><span>Toss-up</span><span>Lean Yes</span><span>Yes +2</span></div>
 </div>
 {% endif %}
 {%- endmacro %}

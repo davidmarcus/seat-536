@@ -1,7 +1,7 @@
 :root {
   --bg:#f6f7f9; --surface:#ffffff; --surface-2:#f0f2f5; --ink:#0f172a; --ink-2:#334155; --muted:#64748b;
   --line:#e2e8f0; --accent:#1d4ed8; --accent-soft:#e0e7ff;
-  --yes:#15803d; --yes-soft:#dcfce7; --no:#b91c1c; --no-soft:#fee2e2; --abstain:#a16207; --abstain-soft:#fef3c7;
+  --yes:#15803d; --yes-soft:#dcfce7; --no:#b91c1c; --no-soft:#fee2e2; --abstain:#a16207; --abstain-soft:#fef3c7; --lean-yes:#4d7c0f; --lean-yes-soft:#ecfccb; --lean-no:#c2410c; --lean-no-soft:#ffedd5;
   --held:#64748b; --held-soft:#e2e8f0;
   --radius:14px; --shadow:0 1px 2px rgba(15,23,42,.04), 0 4px 16px rgba(15,23,42,.06);
   --sans:ui-sans-serif, -apple-system, BlinkMacSystemFont, "Segoe UI", "Inter", Roboto, "Helvetica Neue", Arial, sans-serif;
@@ -11,7 +11,7 @@
   :root {
     --bg:#0b1020; --surface:#121a2e; --surface-2:#18223a; --ink:#e7ecf5; --ink-2:#c3cbdb; --muted:#8b97ad;
     --line:#24304a; --accent:#8fb0ff; --accent-soft:#1e2a4d;
-    --yes:#34d399; --yes-soft:#0f3a2c; --no:#f87171; --no-soft:#45191b; --abstain:#fbbf24; --abstain-soft:#3d2f0d;
+    --yes:#34d399; --yes-soft:#0f3a2c; --no:#f87171; --no-soft:#45191b; --abstain:#fbbf24; --abstain-soft:#3d2f0d; --lean-yes:#a3e635; --lean-yes-soft:#25330f; --lean-no:#fb923c; --lean-no-soft:#3f2210;
     --held:#94a3b8; --held-soft:#243047; --shadow:0 1px 2px rgba(0,0,0,.3), 0 8px 24px rgba(0,0,0,.25);
   }
 }
@@ -44,7 +44,7 @@ nav a:hover { background:var(--surface-2); color:var(--ink); }
 .avatar { display:inline-grid; place-items:center; flex:none; width:36px; height:36px; border-radius:50%; background:var(--accent); color:#fff; font-weight:700; }
 .avatar.sm { width:22px; height:22px; font-size:.72rem; margin-right:8px; }
 .who { display:flex; align-items:center; margin:0 0 -4px; font-weight:600; font-size:.9rem; }
-.tally { display:grid; grid-template-columns:repeat(4, minmax(0,1fr)); gap:12px; margin-top:28px; }
+.tally { display:grid; grid-template-columns:repeat(auto-fit, minmax(96px,1fr)); gap:12px; margin-top:28px; }
 .tally div { background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:14px 16px; }
 .tally b { display:block; font-size:1.6rem; line-height:1.1; }
 .tally span { font-size:.82rem; color:var(--muted); font-weight:600; }
@@ -161,3 +161,11 @@ footer { margin-top:64px; padding-top:24px; padding-bottom:48px; border-top:1px 
   nav a { padding:8px; font-size:.9rem; }
   .brand span:last-child { display:none; }
 }
+
+/* Five-level verdicts (values 2026.3). Toss-up reuses the old Abstain colors. */
+.tally .t-tossup { color:var(--abstain); } .tally .t-lean-yes { color:var(--lean-yes); } .tally .t-lean-no { color:var(--lean-no); }
+.card.tossup::before { background:var(--abstain); } .card.lean-yes::before { background:var(--lean-yes); } .card.lean-no::before { background:var(--lean-no); }
+.vote.tossup { color:var(--abstain); background:var(--abstain-soft); }
+.vote.lean-yes { color:var(--lean-yes); background:var(--lean-yes-soft); } .vote.lean-no { color:var(--lean-no); background:var(--lean-no-soft); }
+.zone.tossup { background:var(--abstain-soft); } .zone.lean-yes { background:var(--lean-yes-soft); } .zone.lean-no { background:var(--lean-no-soft); }
+.verdict.tossup::before { background:var(--abstain); } .verdict.lean-yes::before { background:var(--lean-yes); } .verdict.lean-no::before { background:var(--lean-no); }
