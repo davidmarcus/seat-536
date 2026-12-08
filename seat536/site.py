@@ -103,6 +103,8 @@ def load_weeks(identity: str) -> list[dict]:
             if p.exists():
                 bills.append(json.loads(p.read_text()))
         meta["bills"] = bills
+        if not bills and meta.get("moved_to_later_week") and not meta.get("not_analyzed"):
+            continue  # every bill moved to a later week, where it shows instead
         weeks.append(meta)
     return weeks
 
