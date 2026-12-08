@@ -287,6 +287,58 @@ def recheck_held(identity_list: list[dict], member_names) -> None:
             break
 
 
+def rescore(spec: str, ident: dict, client, member_names, usage, note: str) -> None:
+    """Re-analyze one published bill (WEEK/SLUG) under the current values, from the stored
+    text. Only for a correction the project has decided on and logs; never routine. The
+    old verdict stays in place unless the new analysis passes every check."""
+    week, slug = spec.strip("/").split("/")
+    path = config.DATA_DIR / "weeks" / week / ident["id"] / f"{slug}.json"
+    old = load_json(path, None)
+    text_path = config.DATA_DIR / "texts" / week / f"{slug}.txt"
+    if not old or old.get("status") != "published" or not text_path.exists():
+        print(f"Re-score {spec}: no published verdict with stored text, skipping")
+        return
+    text = text_path.read_text()
+    if hashlib.sha256(text.encode()).hexdigest() != old.get("text_sha256"):
+        print(f"Re-score {spec}: stored text doesn't match the verdict, skipping")
+        return
+    values = ident["values"]
+    if old.get("values_version") == values["version"]:
+        print(f"Re-score {spec}: already under values {values['version']}, skipping")
+        return
+    month = date.today().strftime("%Y-%m")
+    if month_spend(usage, month) >= config.MONTHLY_BUDGET_USD:
+        print(f"Re-score {spec}: monthly budget reached, skipping")
+        return
+    from .analyze import analyze_bill
+    record = analyze_bill(client, values, old["legis_num"], old["title"], text, member_names)
+    usage[month] = round(month_spend(usage, month) + record["cost_usd"], 4)
+    write_json(config.DATA_DIR / "usage.json", usage)
+    if record["status"] != "published":
+        print(f"Re-score {spec}: new analysis held by checks (${record['cost_usd']:.2f}); old verdict kept")
+        return
+    record["decision"] = scoring.decide(record["analysis"], values)
+    keep = {k: old[k] for k in ("legis_num", "title", "category", "week_of", "slug", "identity",
+                                "source_url", "text_sha256", "text_chars", "preliminary") if k in old}
+    new = {**keep, "values_version": values["version"],
+           "prompt_sha256": hashlib.sha256(config.PROMPT_PATH.read_bytes()).hexdigest(),
+           "analyzed_at": datetime.now(timezone.utc).isoformat(timespec="seconds"),
+           "rescored": {"note": note, "previous": {k: old.get(k) for k in
+                        ("analyzed_at", "values_version", "decision")}},
+           **record}
+    write_json(path, new)
+    log = load_json(config.DATA_DIR / "corrections.json", [])
+    log.insert(0, {"date": date.today().isoformat(),
+                   "bill": f"{old['legis_num']} (week of {week})",
+                   "correction": f"{note} Before: {old['decision']['vote']} under values "
+                                 f"v{old['values_version']}. After: {record['decision']['vote']} "
+                                 f"under v{values['version']}. The earlier record remains in the "
+                                 "project's Git history."})
+    write_json(config.DATA_DIR / "corrections.json", log)
+    print(f"Re-score {spec}: {old['decision']['vote']} -> {record['decision']['vote']}, "
+          f"${record['cost_usd']:.2f}")
+
+
 def main(argv=None):
     ap = argparse.ArgumentParser()
     ap.add_argument("--week", action="append", help="Monday of a week, YYYY-MM-DD (repeatable)")
@@ -294,6 +346,10 @@ def main(argv=None):
                     "or a range START..END. Processed newest first.")
     ap.add_argument("--max-new", type=int, help="Stop after this many new analyses")
     ap.add_argument("--run-budget", type=float, help="Stop once this run has spent this many USD")
+    ap.add_argument("--rescore", action="append", default=[],
+                    help="WEEK/SLUG of a published verdict to re-analyze under the current "
+                    "values (a logged correction; repeatable). Runs only these, no weeks.")
+    ap.add_argument("--rescore-note", default="", help="Why, for the corrections log")
     ap.add_argument("--dry-run", action="store_true")
     args = ap.parse_args(argv)
 
@@ -313,6 +369,13 @@ def main(argv=None):
         client = auth.make_client()
         member_names = checks.load_member_names()  # fail closed: no list, no run
         recheck_held(all_identities, member_names)
+    if args.rescore:
+        if args.dry_run or not args.rescore_note:
+            raise SystemExit("--rescore needs --rescore-note and can't be a dry run")
+        for spec in args.rescore:
+            for ident in all_identities:
+                rescore(spec, ident, client, member_names, usage, args.rescore_note)
+        return
     for monday in weeks:
         run_week(monday, client, all_identities, member_names, usage, args.dry_run, limits)
     if limits.new:

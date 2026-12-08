@@ -71,9 +71,11 @@ def decide(analysis: dict, values: dict) -> dict:
     reason = explain(score)
     confidence = CONFIDENCE_NAME[max(1, min(3, round(conf_w / total_w)))]
 
-    rights = analysis.get("rights_floor", {}).get("concern", "none")
+    rights = (analysis.get("constitutional_concerns") or analysis.get("rights_floor") or {}).get("concern", "none")
     override = False
-    if rights == "serious":
+    if "rights_floor" not in values:
+        pass  # from values 2026.4 on, a concern is a flag only; it never changes the vote
+    elif rights == "serious":
         if vote != "No":
             override = True
         vote = "No"
@@ -82,7 +84,7 @@ def decide(analysis: dict, values: dict) -> dict:
         vote = "Toss-up"
         override = True
         reason += " Lowered to Toss-up by the rights floor: possible constitutional rights concern."
-    if rights != "none":
+    if rights != "none" and "rights_floor" in values:
         confidence = "low" if rights == "possible" else confidence
 
     return {
@@ -91,5 +93,6 @@ def decide(analysis: dict, values: dict) -> dict:
         "confidence": confidence,
         "reason": reason,
         "rights_override": override,
+        "constitutional_concern": rights,
         "rows": rows,
     }

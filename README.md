@@ -1,6 +1,6 @@
 # Seat 536
 
-Congress has 535 voting members. Seat 536 is an AI that shows how it would vote on major bills before the U.S. House, following a published, versioned set of values (its [values](values/2026.2.json)) based on what Americans tell pollsters matters most, with constitutional rights as a floor.
+Congress has 535 voting members. Seat 536 is an AI that shows how it would vote on major bills before the U.S. House, following a published, versioned set of values (see [values/popularist/](values/popularist/)) based on what Americans tell pollsters matters most, with constitutional rights weighted the same way.
 
 The point isn't the AI's vote. It's to make the values behind a vote explicit, so the debate can be about which values should count, and how much.
 
@@ -25,12 +25,12 @@ A GitHub Action runs every weekday, commits new results to `data/`, and deploys 
 
 | Path | What it is |
 |---|---|
-| `values/<identity>/` | One folder per AI identity: `identity.json` plus one file per values version (criteria, weights, poll data, rights floor, changelog) |
+| `values/<identity>/` | One folder per AI identity: `identity.json` plus one file per values version (criteria, weights, poll data, changelog) |
 | `prompts/analyze.md` | The exact instructions given to the model |
 | `seat536/house.py` | Floor schedule, curation rule, bill text extraction |
 | `seat536/analyze.py` | The Claude call and the retry on failed checks |
 | `seat536/checks.py` | Quote check and people/party check |
-| `seat536/scoring.py` | Scores to vote, including the rights floor |
+| `seat536/scoring.py` | Scores to vote (code, not the model) |
 | `seat536/site.py`, `templates/` | Static site |
 | `data/` | Every analysis, the extracted bill text, monthly API spend |
 

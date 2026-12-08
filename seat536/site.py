@@ -7,7 +7,7 @@ import shutil
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import analyze, config, house, identities, scoring
+from . import analyze, checks, config, house, identities, scoring
 
 VOTE_CLASS = {"Yes": "yes", "Lean Yes": "lean-yes", "Toss-up": "tossup", "Lean No": "lean-no", "No": "no",
               "Abstain": "tossup"}  # Abstain: verdicts made before values 2026.3
@@ -68,7 +68,7 @@ def brief(bill: dict, criteria_by_id: dict) -> dict:
             parts.append(f"Mixed effect on {_names(mixed)}.")
     score = decision.get("score")
     vote = decision["vote"]
-    rights = (bill.get("analysis") or {}).get("rights_floor", {}).get("concern", "none")
+    rights = checks.concerns(bill.get("analysis") or {}).get("concern", "none")
     if score is None:
         why = "With nothing to weigh, Seat 536 calls it a Toss-up."
         short = "Nothing to weigh."
@@ -86,7 +86,8 @@ def brief(bill: dict, criteria_by_id: dict) -> dict:
     return {"effects": " ".join(parts), "why": why, "short": short, "helps": helps, "hurts": hurts,
             "mixed": mixed, "gauge": gauge, "score": score, "top": rows[:3],
             "value_ids": [r["id"] for r in rows],
-            "bottom_line": (bill.get("analysis") or {}).get("verdict_brief")}
+            "bottom_line": (bill.get("analysis") or {}).get("verdict_brief"),
+            "concern": rights if rights != "none" and not decision.get("rights_override") else None}
 
 
 def load_weeks(identity: str) -> list[dict]:

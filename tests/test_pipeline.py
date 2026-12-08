@@ -20,7 +20,7 @@ def make_analysis(**over):
              "reasoning": "Not affected.", "evidence": "", "quotes": []}
             for c in VALUES["criteria"]
         ],
-        "rights_floor": {"concern": "none", "rights_involved": [], "reasoning": "None.", "quotes": []},
+        "constitutional_concerns": {"concern": "none", "rights_involved": [], "reasoning": "None.", "quotes": []},
         "verdict_brief": "It widens access to research tools at modest cost.",
         "case_for": "It widens access.", "case_against": "It costs money.", "uncertainties": [],
     }
@@ -119,13 +119,28 @@ def test_weighted_vote():
     assert scoring.decide(a, VALUES)["vote"] == "No"
 
 
-def test_rights_floor_overrides():
+def test_rights_floor_overrides_only_under_old_values():
+    old_values = identities.load("popularist")["versions"]["2026.3"]
     a = set_crit(make_analysis(), "safety", 2)
-    a["rights_floor"]["concern"] = "serious"
-    d = scoring.decide(a, VALUES)
+    del a["constitutional_concerns"]
+    old_ids = {c["id"] for c in old_values["criteria"]}
+    a["criteria"] = [c for c in a["criteria"] if c["id"] in old_ids]
+    a["rights_floor"] = {"concern": "serious", "rights_involved": [], "reasoning": "", "quotes": []}
+    d = scoring.decide(a, old_values)
     assert d["vote"] == "No" and d["rights_override"]
     a["rights_floor"]["concern"] = "possible"
-    assert scoring.decide(a, VALUES)["vote"] == "Toss-up"
+    assert scoring.decide(a, old_values)["vote"] == "Toss-up"
+
+
+def test_constitutional_concern_is_a_flag_not_an_override():
+    assert "rights_floor" not in VALUES
+    a = set_crit(make_analysis(), "safety", 2)
+    a["constitutional_concerns"]["concern"] = "serious"
+    d = scoring.decide(a, VALUES)
+    assert d["vote"] == "Yes" and not d["rights_override"] and d["constitutional_concern"] == "serious"
+    assert "constitutional_concerns" in analyze.output_schema(VALUES)["properties"]
+    prompt = analyze.render_system_prompt(VALUES)
+    assert "Rights floor" not in prompt and "does not change the vote" in prompt
 
 
 def test_vote_levels():
@@ -354,3 +369,32 @@ def test_recheck_publishes_held_verdict_without_new_call(tmp_path, monkeypatch):
     assert got["status"] == "published" and got["decision"]["vote"] == "Toss-up"
     assert got["rechecked"]["old_errors"]
     assert json.loads((tmp_path / "corrections.json").read_text())[0]["bill"].startswith("H.R. 1")
+
+
+def test_rescore_replaces_only_on_success_and_logs(tmp_path, monkeypatch):
+    import hashlib
+    from seat536 import run
+    import seat536.analyze as an
+    monkeypatch.setattr(config, "DATA_DIR", tmp_path)
+    ident = identities.load("popularist")
+    (tmp_path / "texts" / "2026-09-14").mkdir(parents=True)
+    (tmp_path / "texts" / "2026-09-14" / "h-r-1.txt").write_text(BILL_TEXT)
+    old = {"legis_num": "H.R. 1", "title": "T", "slug": "h-r-1", "week_of": "2026-09-14",
+           "identity": "popularist", "values_version": "2026.3", "status": "published",
+           "text_sha256": hashlib.sha256(BILL_TEXT.encode()).hexdigest(),
+           "decision": {"vote": "Toss-up"}}
+    p = tmp_path / "weeks" / "2026-09-14" / "popularist" / "h-r-1.json"
+    p.parent.mkdir(parents=True)
+    p.write_text(json.dumps(old))
+    monkeypatch.setattr(an, "analyze_bill", lambda *a, **k: {"status": "held", "cost_usd": 0.5})
+    run.rescore("2026-09-14/h-r-1", ident, None, [], {}, "Why.")
+    assert json.loads(p.read_text()) == old  # held: old verdict kept
+    analysis = set_crit(make_analysis(), "safety", 2)
+    monkeypatch.setattr(an, "analyze_bill", lambda *a, **k: {"status": "published", "analysis": analysis,
+                                                             "cost_usd": 0.5})
+    run.rescore("2026-09-14/h-r-1", ident, None, [], {}, "Why.")
+    new = json.loads(p.read_text())
+    assert new["values_version"] == ident["values"]["version"] and new["decision"]["vote"] == "Yes"
+    assert new["rescored"]["previous"]["decision"]["vote"] == "Toss-up"
+    log = json.loads((tmp_path / "corrections.json").read_text())
+    assert "Before: Toss-up" in log[0]["correction"] and "After: Yes" in log[0]["correction"]

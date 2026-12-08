@@ -23,12 +23,18 @@ def normalize(s: str) -> str:
     return re.sub(r"[^a-z0-9]", "", s.lower())
 
 
+def concerns(analysis: dict) -> dict:
+    """The constitutional-concern block: "constitutional_concerns" from values 2026.4 on,
+    "rights_floor" before."""
+    return analysis.get("constitutional_concerns") or analysis.get("rights_floor") or {}
+
+
 def iter_quotes(analysis: dict):
     for p in analysis.get("key_provisions", []):
         yield p.get("quote", "")
     for c in analysis.get("criteria", []):
         yield from c.get("quotes", [])
-    yield from analysis.get("rights_floor", {}).get("quotes", [])
+    yield from concerns(analysis).get("quotes", [])
 
 
 def iter_prose(analysis: dict):
@@ -39,7 +45,7 @@ def iter_prose(analysis: dict):
     for c in analysis.get("criteria", []):
         yield c.get("reasoning", "")
         yield c.get("evidence", "")
-    rf = analysis.get("rights_floor", {})
+    rf = concerns(analysis)
     yield rf.get("reasoning", "")
     yield from rf.get("rights_involved", [])
     yield analysis.get("verdict_brief", "")

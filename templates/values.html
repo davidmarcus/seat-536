@@ -21,10 +21,15 @@
 <h2>How the vote is decided</h2>
 <p>{{ values.scoring_rule }}</p>
 
+{% if values.rights_floor %}
 <h2>Rights floor</h2>
 <p>{{ values.rights_floor.rule }}</p>
 <p>{{ values.rights_floor.why }}</p>
 <ul>{% for e in values.rights_floor.evidence %}<li>{{ e.item }}: {{ e.value }}</li>{% endfor %}</ul>
+{% else %}
+<h2>Constitutional rights</h2>
+<p>{{ values.constitutional_flag }}</p>
+{% endif %}
 
 <h2>Left out, and why</h2>
 <ul>{% for l in values.left_out %}<li>{{ l.item }}. {{ l.why }}</li>{% endfor %}</ul>
