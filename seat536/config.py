@@ -50,6 +50,6 @@ HOUSE_SCHEDULE_URL = "https://docs.house.gov/billsthisweek/{d}/{d}.xml"
 LEGISLATORS_URL = "https://unitedstates.github.io/congress-legislators/legislators-current.json"
 
 SITE_NAME = "Seat 536"
-SITE_URL = os.environ.get("SEAT536_SITE_URL", "https://davidmarcus.github.io/seat-536/")
+SITE_URL = os.environ.get("SEAT536_SITE_URL", "https://seat536.com/")
 REPO_URL = "https://github.com/davidmarcus/seat-536"
 AUTHOR_NAME = os.environ.get("SEAT536_AUTHOR", "David Marcus")
