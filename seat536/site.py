@@ -509,7 +509,9 @@ def build() -> None:
     this_week = current_monday()
     for b in bills:
         b["upcoming"] = b["week"] >= this_week
-    upcoming = [b for b in bills if b["week"] >= this_week]
+    # Newest first: a bill added this week goes to the top of "This week in the House".
+    upcoming = sorted((b for b in bills if b["week"] >= this_week),
+                      key=lambda b: str(b.get("analyzed_at") or ""), reverse=True)
     past = [b for b in bills if b["week"] < this_week]
     not_analyzed = sum(len(w.get("not_analyzed") or []) for w in weeks)
     split_counts = {k: sum(1 for b in past if b["split"] == k) for k in ("same", "differ", "opposite")}
