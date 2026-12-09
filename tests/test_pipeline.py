@@ -626,3 +626,11 @@ def test_giant_bill_resumes_after_outage_without_paying_twice(tmp_path):
                                cap_usd=15, log=lambda *_: None, checkpoint=ck)
     assert second["status"] == "published" and len(client.calls) == 1
     assert second["cost_usd"] > second["run_cost_usd"] and not ck.exists()
+
+
+def test_xml_text_handles_html_named_entities():
+    xml = (b'<?xml version="1.0"?><!DOCTYPE bill PUBLIC "-//US Congress//DTDs/bill.dtd//EN" "bill.dtd">'
+           b'<bill><legis-body><section><text>Defense&mdash;authorizations &amp; more&nbsp;here '
+           b'&bogus; end</text></section></legis-body></bill>')
+    text = house.xml_to_text(xml)
+    assert "Defense\u2014authorizations & more here end" in text
