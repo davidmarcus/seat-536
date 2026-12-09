@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-08T20:57:27",
- "last": 339,
+ "checked": "2026-12-09T00:37:19",
+ "last": 341,
  "rolls": {
   "1": {
    "date": "2026-01-06",
@@ -2949,6 +2949,28 @@
    "question": "On Ordering the Previous Question",
    "result": "Passed",
    "yea": 212
+  },
+  "340": {
+   "date": "2026-12-08",
+   "desc": "Officer John Barnes and Chief Michael Ansbro Public Safety Officers\u2019 Benefit Program Expansion Act",
+   "legis": "S 3897",
+   "nay": 8,
+   "not_voting": 32,
+   "present": 0,
+   "question": "On Motion to Suspend the Rules and Pass",
+   "result": "Passed",
+   "yea": 392
+  },
+  "341": {
+   "date": "2026-12-08",
+   "desc": "Terrorism Risk Insurance Program Reauthorization Act",
+   "legis": "S 4395",
+   "nay": 23,
+   "not_voting": 30,
+   "present": 0,
+   "question": "On Motion to Suspend the Rules and Pass",
+   "result": "Passed",
+   "yea": 379
   },
   "35": {
    "date": "2026-01-21",
