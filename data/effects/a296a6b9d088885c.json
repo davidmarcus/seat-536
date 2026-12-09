@@ -1,0 +1,271 @@
+{
+  "legis_num": "H.R. 11245",
+  "title": "Foreign Intelligence Accountability Act",
+  "text_sha256": "a296a6b9d088885ce17ec12789f3ef360963d87041479221466c6f40fddb9b66",
+  "text_path": "texts/2026-12-07/h-r-11245.txt",
+  "source_url": "http://docs.house.gov/billsthisweek/20261207/PIH-FIAA-4_xml - 702.pdf",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "cabc544c702dea5310051b606807a3077bddb893b4611b692ec4d63d5eee9012",
+  "analyzed_at": "2026-12-09T14:58:54+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "The bill extends Section 702 of the Foreign Intelligence Surveillance Act, the program for warrantless collection of foreign targets' communications, through December 31, 2029, retroactive to June 11, 2026. It adds new limits and oversight. FBI searches of the collected data using Americans' identifiers would need attorney approval and civil liberties review. Most 702 information about Americans could not be used against them in criminal cases. FBI staff who willfully break query rules could face up to five years in prison. The bill also narrows a 2024 expansion of which companies can be compelled to help, and it expands reporting to Congress, the surveillance court and the public.",
+    "key_provisions": [
+      {
+        "description": "Extends the Section 702 authorities to December 31, 2029, effective as if enacted June 11, 2026.",
+        "quote": "Extension of authorities of title VII of the Foreign Intelligence"
+      },
+      {
+        "description": "Requires the FBI to send monthly written statements on each U.S. person query to the ODNI Civil Liberties Protection Officer and the surveillance court. The officer reviews them and refers possible violations to the Intelligence Community Inspector General.",
+        "quote": "Civil liberties review of FBI queries by Civil Liberties Protection Officer"
+      },
+      {
+        "description": "Bars using 702 information about a U.S. person as evidence against that person in a criminal prosecution, unless the person is or was subject to an individual FISA order.",
+        "quote": "Restriction on use of United States person information acquired under"
+      },
+      {
+        "description": "Requires the FBI to keep records of sensitive query approvals. The Justice Department Inspector General must review them twice a year and issue unclassified reports.",
+        "quote": "Requirement to maintain records of sensitive queries under the Foreign"
+      },
+      {
+        "description": "Makes it a crime, punishable by up to 5 years in prison, for FBI personnel to knowingly and willfully violate U.S. person query procedures or falsify compliance.",
+        "quote": "Criminal penalties for violation of prohibition on queries."
+      },
+      {
+        "description": "Restates the ban on intentionally targeting U.S. persons under 702 and lists the individual orders or warrants the government must use instead.",
+        "quote": "Requirement for targeting United States persons under the Foreign"
+      },
+      {
+        "description": "Removes the option for a supervisor to approve FBI U.S. person queries, leaving attorney approval.",
+        "quote": "Requirement for attorney approval of FBI queries using United States"
+      },
+      {
+        "description": "Requires the Attorney General to replace existing procedures and ensure that specified Members of Congress and staff can attend surveillance court proceedings.",
+        "quote": "Attendance procedures for Member access to the Foreign Intelligence"
+      },
+      {
+        "description": "Prohibits queries designed solely to gather intelligence on First Amendment-protected activities or to affect U.S. political processes. Whistleblower complaints about such queries are treated as urgent.",
+        "quote": "Safeguards for constitutionally protected activities and United States"
+      },
+      {
+        "description": "Exempts houses of worship, schools, transit facilities and entertainment venues from the definition of electronic communication service provider. Limits directives to other newly covered providers to the service type at issue in 2023 court opinions, with court and congressional notice.",
+        "quote": "Limitation on directives under Foreign Intelligence Surveillance Act of"
+      },
+      {
+        "description": "Removes the requirement that 702 petitions be filed under seal.",
+        "quote": "Repeal of sealing requirement to enhance transparency and oversight"
+      },
+      {
+        "description": "Orders a GAO audit of 702 targeting procedures. Gives congressional committees and the surveillance courts access to related information and reports.",
+        "quote": "Comptroller General of the United States audit of targeting procedures"
+      }
+    ],
+    "untouched": [
+      "health_costs",
+      "prices",
+      "housing",
+      "fiscal",
+      "addiction",
+      "safety",
+      "environment",
+      "immigration",
+      "jobs",
+      "growth",
+      "education",
+      "energy",
+      "efficiency",
+      "ai",
+      "fair_treatment",
+      "right_to_vote",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "infrastructure",
+      "public_health",
+      "consumers",
+      "disasters",
+      "children",
+      "small_business",
+      "rural",
+      "science",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "integrity",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Adds inspector general reviews, a GAO audit, unsealing and new reporting that make surveillance practices more transparent and accountable.",
+        "reasoning": "The bill requires recurring Inspector General reviews of FBI query records and a GAO audit of targeting. It also unseals 702 petitions and requires unclassified reports and sharing of documents with committees. These steps raise the odds that misuse is detected and reported. The effect is confined to one intelligence program, so it is small nationally.",
+        "evidence": "Past inspector general and court compliance reviews of 702 have surfaced query violations, which suggests added review finds problems. Evidence on how much reporting changes agency behavior is limited.",
+        "quotes": [
+          "Requirement to maintain records of sensitive queries under the Foreign",
+          "Repeal of sealing requirement to enhance transparency and oversight"
+        ]
+      },
+      {
+        "id": "security",
+        "direction": "improves",
+        "size": "moderate",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Keeps Section 702 counterterrorism collection authorized through 2029, partly offset by new limits on queries and prosecutions.",
+        "reasoning": "Section 702 is a major source of intelligence on foreign terrorist targets, and the bill restores and extends it after a lapse. That preserves the government's ability to renew collection certifications. Requiring attorney approval for FBI queries and restricting evidentiary use of 702 information against Americans could slow some domestic investigations. These limits appear narrower than the value of keeping the program.",
+        "evidence": "Government and independent oversight reviews have described 702 as valuable for counterterrorism. Public, quantified evidence of its marginal value, and of the cost of added query friction, is limited.",
+        "quotes": [
+          "Extension of authorities of title VII of the Foreign Intelligence",
+          "Requirement for attorney approval of FBI queries using United States"
+        ]
+      },
+      {
+        "id": "democracy",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Bars political-purpose queries, tracks queries on officials and candidates, and strengthens congressional oversight of surveillance.",
+        "reasoning": "The bill prohibits queries designed solely to affect the U.S. political process. It requires annual counts of queries on elected officials, candidates, political groups and media. It also guarantees designated lawmakers access to surveillance court proceedings and expands committee access to information. Together these strengthen checks on a powerful executive tool, though the change is limited to one program.",
+        "evidence": "Declassified court opinions have reported improper FBI queries involving political figures and protesters, which supports the relevance of these safeguards. How much the safeguards would deter misuse is uncertain.",
+        "quotes": [
+          "Safeguards for constitutionally protected activities and United States",
+          "Attendance procedures for Member access to the Foreign Intelligence"
+        ]
+      },
+      {
+        "id": "foreign",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Extends authority to collect intelligence on foreign governments and adversaries through Section 702 until 2029.",
+        "reasoning": "Apart from terrorism, 702 supports intelligence on foreign states, cyber threats and weapons proliferation. Reauthorization avoids the gradual loss of this collection as existing certifications expire. The new limits mostly concern Americans' data and leave foreign targeting largely intact.",
+        "evidence": "Official descriptions emphasize the program's foreign intelligence value. Independent, public measures of that value are scarce.",
+        "quotes": [
+          "To reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978,"
+        ]
+      },
+      {
+        "id": "free_speech",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Prohibits surveillance queries aimed solely at First Amendment activity and requires reporting on queries of media organizations.",
+        "reasoning": "The querying procedures must ban searches designed solely to gather intelligence on protected speech, assembly or association. Whistleblower complaints about such searches get priority handling. This reduces the risk that protected expression draws government scrutiny. The scope is narrow because the ban covers only searches designed solely for that purpose.",
+        "evidence": "Past compliance reports have documented queries tied to protest activity. The deterrent effect of a sole-purpose ban is untested.",
+        "quotes": [
+          "Safeguards for constitutionally protected activities and United States"
+        ]
+      },
+      {
+        "id": "religious_freedom",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "low",
+        "headline": "Exempts houses of worship from compelled surveillance assistance and requires reporting on queries of religious organizations.",
+        "reasoning": "The bill removes synagogues, mosques, temples and churches from the expanded definition of providers that can be ordered to assist 702 collection. It also requires annual counts of queries on religious organizations and their prominent members. This lowers the chance of surveillance touching religious communities. The practical scope is likely small.",
+        "evidence": "There is little public evidence on how often houses of worship were compelled under the expanded definition, so confidence is low.",
+        "quotes": [
+          "Limitation on directives under Foreign Intelligence Surveillance Act of"
+        ]
+      },
+      {
+        "id": "civil_liberties",
+        "direction": "improves",
+        "size": "moderate",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Adds attorney approval, review and criminal penalties for FBI searches of Americans' data, and limits its use in prosecutions.",
+        "reasoning": "The bill tightens who may approve FBI U.S. person queries and requires monthly civil liberties review with inspector general referrals. It criminalizes willful violations and bars most evidentiary use of 702 information against Americans in criminal cases. It also narrows the 2024 expansion of compelled providers, adds court review of those directives, and reshapes the pool of court advisers. It does not require a warrant for queries and it extends the program, so the gain is noticeable but not sweeping.",
+        "evidence": "Declassified court opinions and inspector general reports documented large numbers of improper FBI queries, and earlier procedural reforms were followed by reported declines in violations. The added effect of these specific measures is uncertain.",
+        "quotes": [
+          "Requirement for attorney approval of FBI queries using United States",
+          "Restriction on use of United States person information acquired under",
+          "Criminal penalties for violation of prohibition on queries."
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "possible",
+      "rights_involved": [
+        "Fourth Amendment protection against unreasonable searches",
+        "Separation of powers"
+      ],
+      "reasoning": "The bill extends a program that critics argue violates the Fourth Amendment because Americans' communications can still be searched without a warrant. Courts have not definitively resolved that question. Letting congressional leaders propose amicus candidates who receive highest preference, and requiring Member access to surveillance court proceedings, could raise separation-of-powers questions about legislative involvement in judicial functions. The judges keep final authority, which weakens that argument.",
+      "quotes": [
+        "Extension of authorities of title VII of the Foreign Intelligence",
+        "Attendance procedures for Member access to the Foreign Intelligence"
+      ]
+    },
+    "case_for": "Supporters would argue the bill keeps a vital foreign intelligence tool while adding the strongest accountability measures yet for FBI searches of Americans' data. These include attorney approval, independent review, criminal penalties and limits on using the data in prosecutions. It also rolls back an overly broad 2024 definition of providers that can be compelled to help. And it gives Congress and the courts far more visibility into how the program works.",
+    "case_against": "Opponents favoring privacy would argue the bill still allows warrantless searches of Americans' communications and extends the program for several more years. On this view, review processes and penalties are weaker than a warrant requirement. Opponents focused on security would argue that attorney approvals, monthly reporting, evidentiary bans and congressional involvement in court adviser selection add delay and red tape. They would say this could hamper time-sensitive investigations and blur the separation of powers.",
+    "uncertainties": [
+      "How much the program's operations depended on reauthorization, given that existing certifications can continue for a time after a lapse.",
+      "Whether attorney-only approval and monthly reviews will meaningfully reduce improper queries or mainly slow legitimate ones.",
+      "How often the prosecution-use restriction would block evidence in serious criminal or terrorism cases.",
+      "How the surveillance court will apply its new review power over directives to newly covered providers.",
+      "Whether the amicus designation changes and Member access requirements would be challenged on separation-of-powers grounds."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill extends Section 702 of the Foreign Intelligence Surveillance Act, the program for warrantless collection of foreign targets' communications, through December 31, 2029, retroactive to June 11, 2026. It adds new limits and oversight. FBI searches of the collected data using Americans' identifiers would need attorney approval and civil liberties review. Most 702 information about Americans could not be used against them in criminal cases. FBI staff who willfully break query rules could face up to five years in prison. The bill also narrows a 2024 expansion of which companies can be compelled to help, and it expands reporting to Congress, the surveillance court and the public.\",\"key_provisions\":[{\"description\":\"Extends the Section 702 authorities to December 31, 2029, effective as if enacted June 11, 2026.\",\"quote\":\"Extension of authorities of title VII of the Foreign Intelligence\"},{\"description\":\"Requires the FBI to send monthly written statements on each U.S. person query to the ODNI Civil Liberties Protection Officer and the surveillance court. The officer reviews them and refers possible violations to the Intelligence Community Inspector General.\",\"quote\":\"Civil liberties review of FBI queries by Civil Liberties Protection Officer\"},{\"description\":\"Bars using 702 information about a U.S. person as evidence against that person in a criminal prosecution, unless the person is or was subject to an individual FISA order.\",\"quote\":\"Restriction on use of United States person information acquired under\"},{\"description\":\"Requires the FBI to keep records of sensitive query approvals. The Justice Department Inspector General must review them twice a year and issue unclassified reports.\",\"quote\":\"Requirement to maintain records of sensitive queries under the Foreign\"},{\"description\":\"Makes it a crime, punishable by up to 5 years in prison, for FBI personnel to knowingly and willfully violate U.S. person query procedures or falsify compliance.\",\"quote\":\"Criminal penalties for violation of prohibition on queries.\"},{\"description\":\"Restates the ban on intentionally targeting U.S. persons under 702 and lists the individual orders or warrants the government must use instead.\",\"quote\":\"Requirement for targeting United States persons under the Foreign\"},{\"description\":\"Removes the option for a supervisor to approve FBI U.S. person queries, leaving attorney approval.\",\"quote\":\"Requirement for attorney approval of FBI queries using United States\"},{\"description\":\"Requires the Attorney General to replace existing procedures and ensure that specified Members of Congress and staff can attend surveillance court proceedings.\",\"quote\":\"Attendance procedures for Member access to the Foreign Intelligence\"},{\"description\":\"Prohibits queries designed solely to gather intelligence on First Amendment-protected activities or to affect U.S. political processes. Whistleblower complaints about such queries are treated as urgent.\",\"quote\":\"Safeguards for constitutionally protected activities and United States\"},{\"description\":\"Exempts houses of worship, schools, transit facilities and entertainment venues from the definition of electronic communication service provider. Limits directives to other newly covered providers to the service type at issue in 2023 court opinions, with court and congressional notice.\",\"quote\":\"Limitation on directives under Foreign Intelligence Surveillance Act of\"},{\"description\":\"Removes the requirement that 702 petitions be filed under seal.\",\"quote\":\"Repeal of sealing requirement to enhance transparency and oversight\"},{\"description\":\"Orders a GAO audit of 702 targeting procedures. Gives congressional committees and the surveillance courts access to related information and reports.\",\"quote\":\"Comptroller General of the United States audit of targeting procedures\"}],\"untouched\":[\"health_costs\",\"prices\",\"housing\",\"fiscal\",\"addiction\",\"safety\",\"environment\",\"immigration\",\"jobs\",\"growth\",\"education\",\"energy\",\"efficiency\",\"ai\",\"fair_treatment\",\"right_to_vote\",\"gun_rights\",\"retirement\",\"veterans\",\"infrastructure\",\"public_health\",\"consumers\",\"disasters\",\"children\",\"small_business\",\"rural\",\"science\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"integrity\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Adds inspector general reviews, a GAO audit, unsealing and new reporting that make surveillance practices more transparent and accountable.\",\"reasoning\":\"The bill requires recurring Inspector General reviews of FBI query records and a GAO audit of targeting. It also unseals 702 petitions and requires unclassified reports and sharing of documents with committees. These steps raise the odds that misuse is detected and reported. The effect is confined to one intelligence program, so it is small nationally.\",\"evidence\":\"Past inspector general and court compliance reviews of 702 have surfaced query violations, which suggests added review finds problems. Evidence on how much reporting changes agency behavior is limited.\",\"quotes\":[\"Requirement to maintain records of sensitive queries under the Foreign\",\"Repeal of sealing requirement to enhance transparency and oversight\"]},{\"id\":\"security\",\"direction\":\"improves\",\"size\":\"moderate\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Keeps Section 702 counterterrorism collection authorized through 2029, partly offset by new limits on queries and prosecutions.\",\"reasoning\":\"Section 702 is a major source of intelligence on foreign terrorist targets, and the bill restores and extends it after a lapse. That preserves the government's ability to renew collection certifications. Requiring attorney approval for FBI queries and restricting evidentiary use of 702 information against Americans could slow some domestic investigations. These limits appear narrower than the value of keeping the program.\",\"evidence\":\"Government and independent oversight reviews have described 702 as valuable for counterterrorism. Public, quantified evidence of its marginal value, and of the cost of added query friction, is limited.\",\"quotes\":[\"Extension of authorities of title VII of the Foreign Intelligence\",\"Requirement for attorney approval of FBI queries using United States\"]},{\"id\":\"democracy\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Bars political-purpose queries, tracks queries on officials and candidates, and strengthens congressional oversight of surveillance.\",\"reasoning\":\"The bill prohibits queries designed solely to affect the U.S. political process. It requires annual counts of queries on elected officials, candidates, political groups and media. It also guarantees designated lawmakers access to surveillance court proceedings and expands committee access to information. Together these strengthen checks on a powerful executive tool, though the change is limited to one program.\",\"evidence\":\"Declassified court opinions have reported improper FBI queries involving political figures and protesters, which supports the relevance of these safeguards. How much the safeguards would deter misuse is uncertain.\",\"quotes\":[\"Safeguards for constitutionally protected activities and United States\",\"Attendance procedures for Member access to the Foreign Intelligence\"]},{\"id\":\"foreign\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Extends authority to collect intelligence on foreign governments and adversaries through Section 702 until 2029.\",\"reasoning\":\"Apart from terrorism, 702 supports intelligence on foreign states, cyber threats and weapons proliferation. Reauthorization avoids the gradual loss of this collection as existing certifications expire. The new limits mostly concern Americans' data and leave foreign targeting largely intact.\",\"evidence\":\"Official descriptions emphasize the program's foreign intelligence value. Independent, public measures of that value are scarce.\",\"quotes\":[\"To reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978,\"]},{\"id\":\"free_speech\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Prohibits surveillance queries aimed solely at First Amendment activity and requires reporting on queries of media organizations.\",\"reasoning\":\"The querying procedures must ban searches designed solely to gather intelligence on protected speech, assembly or association. Whistleblower complaints about such searches get priority handling. This reduces the risk that protected expression draws government scrutiny. The scope is narrow because the ban covers only searches designed solely for that purpose.\",\"evidence\":\"Past compliance reports have documented queries tied to protest activity. The deterrent effect of a sole-purpose ban is untested.\",\"quotes\":[\"Safeguards for constitutionally protected activities and United States\"]},{\"id\":\"religious_freedom\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"low\",\"headline\":\"Exempts houses of worship from compelled surveillance assistance and requires reporting on queries of religious organizations.\",\"reasoning\":\"The bill removes synagogues, mosques, temples and churches from the expanded definition of providers that can be ordered to assist 702 collection. It also requires annual counts of queries on religious organizations and their prominent members. This lowers the chance of surveillance touching religious communities. The practical scope is likely small.\",\"evidence\":\"There is little public evidence on how often houses of worship were compelled under the expanded definition, so confidence is low.\",\"quotes\":[\"Limitation on directives under Foreign Intelligence Surveillance Act of\"]},{\"id\":\"civil_liberties\",\"direction\":\"improves\",\"size\":\"moderate\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Adds attorney approval, review and criminal penalties for FBI searches of Americans' data, and limits its use in prosecutions.\",\"reasoning\":\"The bill tightens who may approve FBI U.S. person queries and requires monthly civil liberties review with inspector general referrals. It criminalizes willful violations and bars most evidentiary use of 702 information against Americans in criminal cases. It also narrows the 2024 expansion of compelled providers, adds court review of those directives, and reshapes the pool of court advisers. It does not require a warrant for queries and it extends the program, so the gain is noticeable but not sweeping.\",\"evidence\":\"Declassified court opinions and inspector general reports documented large numbers of improper FBI queries, and earlier procedural reforms were followed by reported declines in violations. The added effect of these specific measures is uncertain.\",\"quotes\":[\"Requirement for attorney approval of FBI queries using United States\",\"Restriction on use of United States person information acquired under\",\"Criminal penalties for violation of prohibition on queries.\"]}],\"constitutional_concerns\":{\"concern\":\"possible\",\"rights_involved\":[\"Fourth Amendment protection against unreasonable searches\",\"Separation of powers\"],\"reasoning\":\"The bill extends a program that critics argue violates the Fourth Amendment because Americans' communications can still be searched without a warrant. Courts have not definitively resolved that question. Letting congressional leaders propose amicus candidates who receive highest preference, and requiring Member access to surveillance court proceedings, could raise separation-of-powers questions about legislative involvement in judicial functions. The judges keep final authority, which weakens that argument.\",\"quotes\":[\"Extension of authorities of title VII of the Foreign Intelligence\",\"Attendance procedures for Member access to the Foreign Intelligence\"]},\"case_for\":\"Supporters would argue the bill keeps a vital foreign intelligence tool while adding the strongest accountability measures yet for FBI searches of Americans' data. These include attorney approval, independent review, criminal penalties and limits on using the data in prosecutions. It also rolls back an overly broad 2024 definition of providers that can be compelled to help. And it gives Congress and the courts far more visibility into how the program works.\",\"case_against\":\"Opponents favoring privacy would argue the bill still allows warrantless searches of Americans' communications and extends the program for several more years. On this view, review processes and penalties are weaker than a warrant requirement. Opponents focused on security would argue that attorney approvals, monthly reporting, evidentiary bans and congressional involvement in court adviser selection add delay and red tape. They would say this could hamper time-sensitive investigations and blur the separation of powers.\",\"uncertainties\":[\"How much the program's operations depended on reauthorization, given that existing certifications can continue for a time after a lapse.\",\"Whether attorney-only approval and monthly reviews will meaningfully reduce improper queries or mainly slow legitimate ones.\",\"How often the prosecution-use restriction would block evidence in serious criminal or terrorism cases.\",\"How the surveillance court will apply its new review power over directives to newly covered providers.\",\"Whether the amicus designation changes and Member access requirements would be challenged on separation-of-powers grounds.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 9888
+      },
+      "cost_usd": 0.3446,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"horizon\": when most of the effect would be felt: \"near\" (within about 2 years of enactment), \"medium\" (2 to 10 years) or \"long\" (more than 10 years). Judge by when the outcome changes, not when the law takes effect: a research program's benefits are usually long, a price cap's near.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.3446
+}

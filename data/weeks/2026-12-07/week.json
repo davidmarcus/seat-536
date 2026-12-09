@@ -352,8 +352,8 @@
       "picked": false
     },
     {
-      "legis_num": "House Amendment to Senate Amendment to H.R. 1520",
-      "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act, as amended",
+      "legis_num": "H. Res. ___",
+      "title": "Further Continuing Appropriations, Legislative Branch, Military Construction and Veterans Affairs, and Extensions Act, 2027",
       "category": "Items that may be considered under suspension of the rules",
       "picked": false
     },
@@ -370,6 +370,12 @@
       "picked": true
     },
     {
+      "legis_num": "H.R. 11245",
+      "title": "Foreign Intelligence Accountability Act",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
       "legis_num": "H.Res. 1684",
       "title": "Impeaching President Donald J. Trump for high crimes and misdemeanors.",
       "category": "Items that may be considered",
@@ -378,7 +384,8 @@
   ],
   "picked": [
     "s-4668",
-    "h-r-11244"
+    "h-r-11244",
+    "h-r-11245"
   ],
-  "updated": "2026-12-09T00:36:56+00:00"
+  "updated": "2026-12-09T14:58:54+00:00"
 }
