@@ -2,6 +2,7 @@
 from __future__ import annotations
 
 import io
+import html.entities
 import re
 import urllib.request
 import xml.etree.ElementTree as ET
@@ -135,9 +136,25 @@ _BLOCK_TAGS = {"section", "subsection", "paragraph", "subparagraph", "clause", "
                "congress", "session", "current-chamber", "legis-type", "enacting-formula"}
 
 
+_NAMED_ENTITY = re.compile(rb"&([A-Za-z][A-Za-z0-9]*);")
+_XML_ENTITIES = {b"amp", b"lt", b"gt", b"quot", b"apos"}
+
+
+def _entity_to_ref(m: re.Match) -> bytes:
+    name = m.group(1)
+    if name in _XML_ENTITIES:
+        return m.group(0)
+    cp = html.entities.name2codepoint.get(name.decode())
+    # An entity nobody knows becomes a space rather than failing the whole bill.
+    return f"&#{cp};".encode() if cp else b" "
+
+
 def xml_to_text(xml_bytes: bytes) -> str:
     # Bill XML declares a DTD; strip it so the parser doesn't try to load it.
     xml_bytes = re.sub(rb"<!DOCTYPE[^>]*>", b"", xml_bytes, count=1)
+    # Without the DTD, named entities such as &mdash; are undefined to the parser (the FY2027
+    # NDAA's XML failed on one). Turn every non-XML named entity into a character reference.
+    xml_bytes = _NAMED_ENTITY.sub(_entity_to_ref, xml_bytes)
     root = ET.fromstring(xml_bytes)
     parent = {c: p for p in root.iter() for c in p}
     for el in list(root.iter()):
@@ -176,16 +193,23 @@ def pdf_to_text(pdf_bytes: bytes) -> str:
 
 
 def get_bill_text(item: FloorItem) -> tuple[str, str] | None:
-    """Return (text, source_url) or None if no usable text."""
-    f = choose_text_file(item)
-    if not f:
+    """Return (text, source_url) or None if no usable text. Tries the preferred file first,
+    then every other listed file, so one unreadable file doesn't leave a bill unanalyzed."""
+    first = choose_text_file(item)
+    if not first:
         return None
-    raw = fetch(f["url"], timeout=120)
-    if raw[:5] == b"%PDF-":
-        text = pdf_to_text(raw)
-    else:
-        text = xml_to_text(raw)
-    text = text.strip()
-    if len(text) < 200:
-        return None
-    return text, f["url"]
+    others = [f for f in item.files if f["url"] and f is not first
+              and "BILL-TO-BILL" not in f["url"].upper()]
+    errors = []
+    for f in [first] + others:
+        try:
+            raw = fetch(f["url"], timeout=120)
+            text = (pdf_to_text(raw) if raw[:5] == b"%PDF-" else xml_to_text(raw)).strip()
+        except Exception as e:
+            errors.append(f"{f['url']}: {e}")
+            continue
+        if len(text) >= 200:
+            return text, f["url"]
+    if errors:
+        raise RuntimeError("; ".join(errors))
+    return None
