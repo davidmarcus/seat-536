@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% from "_macros.html" import house_line, house_tag, badge, chips, gauge, avatar, picker %}
-{% block title %}{{ bill.legis_num }}: {{ bill.title }} · {{ site_name }}{% endblock %}
+{% block title %}{{ page_title }} · {{ site_name }}{% endblock %}
 {% block main %}
 <p class="crumbs"><a href="{{ root }}index.html#{{ bill.slug }}">← All votes</a><span>Week of {{ bill.week }}</span></p>
 <p class="eyebrow bill-eyebrow">{{ bill.legis_num }}<span class="bill-outcome">{{ house_tag(bill, bill.upcoming) }}</span></p>
