@@ -4,6 +4,7 @@ from __future__ import annotations
 import json
 import re
 import shutil
+from urllib.parse import urlparse
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
@@ -546,6 +547,9 @@ def build() -> None:
     shutil.copytree(config.DATA_DIR, out / "data")
     shutil.copytree(config.VALUES_DIR, out / "values")
     (out / ".nojekyll").write_text("")
+    # Custom domain. With Actions deploys GitHub reads the domain from the Pages
+    # setting, not this file; it is kept so the build records where the site lives.
+    (out / "CNAME").write_text(urlparse(config.SITE_URL).hostname + "\n")
     print(f"Built site with {len(bills)} bills and {len(voters)} voter(s) in {out}")
 
 
