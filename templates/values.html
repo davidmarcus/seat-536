@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% from "_macros.html" import avatar %}
-{% block title %}Values · {{ site_name }}{% endblock %}
+{% block title %}Values: what the AI personas weigh · {{ site_name }}{% endblock %}
 {% block main %}
 <h1>Values</h1>
 <p class="lede">Seat 536's personas share one <a href="#catalog">catalog of values</a>: outcome goals such as affordable housing or safe communities. Each persona spends the same {{ "{:,}".format(default_voter.current.budget or 1000) }}-point budget across that catalog. The weights are the only thing that differs between personas.</p>

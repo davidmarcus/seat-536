@@ -4,12 +4,32 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>{% block title %}{{ site_name }}{% endblock %}</title>
-<meta name="description" content="Seat 536 shows how AI personas, each following a published set of values, would vote on bills before the U.S. House. AI-generated, not human-reviewed.">
+<meta name="description" content="{{ description }}">
+<link rel="canonical" href="{{ canonical }}">
 <meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#f6f7f9" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0b1020" media="(prefers-color-scheme: dark)">
+<meta name="author" content="{{ author }}">
+{% if noindex %}<meta name="robots" content="noindex">
+{% endif %}{% if google_verification %}<meta name="google-site-verification" content="{{ google_verification }}">
+{% endif %}{% if bing_verification %}<meta name="msvalidate.01" content="{{ bing_verification }}">
+{% endif %}<meta property="og:site_name" content="{{ site_name }}">
 <meta property="og:title" content="{{ self.title() }}">
-<meta property="og:description" content="How AI personas, each following a published set of values, would vote on bills before the U.S. House.">
-<meta property="og:type" content="website">
-<link rel="icon" href="{{ root }}favicon.svg" type="image/svg+xml">
+<meta property="og:description" content="{{ description }}">
+<meta property="og:type" content="{{ og_type|default('website') }}">
+<meta property="og:url" content="{{ canonical }}">
+<meta property="og:image" content="{{ og_image }}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="{{ og_image_alt|default(site_name ~ ': How would an AI vote?') }}">
+<meta property="og:locale" content="en_US">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:title" content="{{ self.title() }}">
+<meta name="twitter:description" content="{{ description }}">
+<meta name="twitter:image" content="{{ og_image }}">
+{% if jsonld %}<script type="application/ld+json">{{ jsonld|safe }}</script>
+{% endif %}<link rel="icon" href="{{ root }}favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="{{ root }}apple-touch-icon.png">
 <link rel="stylesheet" href="{{ root }}style.css">
 <style>{# Per-voter views: .only-X shows only for voter X; .pv-X for voter X or side by side. #}
 {% for v in voters %}body:not([data-voter="{{ v.id }}"]) .only-{{ v.id }},
@@ -42,17 +62,18 @@ body:not([data-voter="{{ v.id }}"]):not([data-voter="compare"]) .pv-{{ v.id }},
   });
 })();
 </script>
+<a class="skip" href="#main">Skip to content</a>
 <header class="site">
   <div class="wrap bar">
     <a class="brand" href="{{ root }}index.html"><span class="mark">536</span><span>Seat&nbsp;536</span></a>
-    <nav>
+    <nav aria-label="Main">
       <a href="{{ root }}index.html">Votes</a>
       <a href="{{ root }}values.html">Values</a>
       <a href="{{ root }}about.html">About</a>
     </nav>
   </div>
 </header>
-<main class="wrap">
+<main class="wrap" id="main">
 {% block main %}{% endblock %}
 </main>
 <footer class="wrap">

@@ -52,4 +52,7 @@ LEGISLATORS_URL = "https://unitedstates.github.io/congress-legislators/legislato
 SITE_NAME = "Seat 536"
 SITE_URL = os.environ.get("SEAT536_SITE_URL", "https://seat536.com/")
 REPO_URL = "https://github.com/davidmarcus/seat-536"
+# Search engine ownership checks (meta-tag method). Leave blank when verified by DNS instead.
+GOOGLE_SITE_VERIFICATION = os.environ.get("SEAT536_GOOGLE_VERIFICATION", "")
+BING_SITE_VERIFICATION = os.environ.get("SEAT536_BING_VERIFICATION", "")
 AUTHOR_NAME = os.environ.get("SEAT536_AUTHOR", "David Marcus")

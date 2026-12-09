@@ -466,3 +466,7 @@ body[data-voter="compare"] .bill-row > summary { grid-template-columns:minmax(0,
 
 .hero .voters-title { margin:28px 0 0; font-size:1.15rem; }
 .hero .voters-title + .voters { margin-top:12px; }
+
+/* Skip link: hidden until focused with the keyboard */
+.skip { position:absolute; left:12px; top:-48px; z-index:20; padding:8px 14px; border-radius:8px; background:var(--ink); color:var(--bg); font-weight:600; text-decoration:none; }
+.skip:focus { top:12px; }

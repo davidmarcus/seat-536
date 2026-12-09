@@ -1,6 +1,6 @@
 {% extends "base.html" %}
 {% from "_macros.html" import avatar %}
-{% block title %}{{ voter.name }}: values v{{ values.version }} · {{ site_name }}{% endblock %}
+{% block title %}{{ voter.name }}: an AI persona's values (v{{ values.version }}) · {{ site_name }}{% endblock %}
 {% block main %}
 <p class="crumbs"><a href="{{ root }}values.html">← All personas</a></p>
 <h1 class="voter-h1">{{ avatar(voter) }}{{ voter.name }}</h1>

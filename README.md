@@ -1,6 +1,8 @@
 # Seat 536
 
-Congress has 535 voting members. Seat 536 is an AI that shows how it would vote on major bills before the U.S. House, following a published, versioned set of values (see [values/popularist/](values/popularist/)) based on what Americans tell pollsters matters most, with constitutional rights weighted the same way.
+**Live site: [seat536.com](https://seat536.com/)**
+
+Congress has 535 voting members. Seat 536 shows how AI personas would vote on major bills before the U.S. House. Each persona follows its own published, versioned set of values (see [values/](values/)), and every persona works from the same analysis of each bill.
 
 The point isn't the AI's vote. It's to make the values behind a vote explicit, so the debate can be about which values should count, and how much.
 

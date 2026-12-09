@@ -8,7 +8,7 @@ from urllib.parse import urlparse
 
 from jinja2 import Environment, FileSystemLoader, select_autoescape
 
-from . import checks, config, effects, house, identities, outcomes, scoring
+from . import checks, config, effects, house, identities, outcomes, scoring, seo
 
 VOTE_CLASS = {"Yes": "yes", "Lean Yes": "lean-yes", "Toss-up": "tossup", "Lean No": "lean-no", "No": "no",
               "Abstain": "tossup"}  # Abstain: verdicts made before values 2026.3
@@ -490,6 +490,8 @@ def build() -> None:
         "curation_rule": house.CURATION_RULE,
         "yes_threshold": scoring.YES_THRESHOLD, "no_threshold": scoring.NO_THRESHOLD,
         "lean_threshold": scoring.LEAN_THRESHOLD,
+        "google_verification": config.GOOGLE_SITE_VERIFICATION,
+        "bing_verification": config.BING_SITE_VERIFICATION,
     }
 
     out = config.SITE_DIR
@@ -498,9 +500,21 @@ def build() -> None:
     out.mkdir(parents=True)
     for asset in ("style.css", "favicon.svg"):
         shutil.copy(config.ROOT / "templates" / asset, out / asset)
+    (out / "og").mkdir()
+    seo.site_image(out / "og" / "site.png")
+    seo.icons(out)
 
-    def render(name: str, dest: str, depth: int = 0, **ctx):
-        html = env.get_template(name).render({**common, **ctx, "root": "../" * depth})
+    sitemap_pages: list[tuple[str, str | None]] = []
+    site_image = seo.page_url("og/site.png")
+
+    def render(name: str, dest: str, depth: int = 0, lastmod: str | None = None, **ctx):
+        ctx.setdefault("description", seo.SITE_DESCRIPTION)
+        ctx.setdefault("og_image", site_image)
+        root = ctx.pop("root", "../" * depth)
+        html = env.get_template(name).render({**common, **ctx, "root": root,
+                                              "canonical": seo.page_url(dest)})
+        if not ctx.get("noindex"):
+            sitemap_pages.append((dest, lastmod))
         path = out / dest
         path.parent.mkdir(parents=True, exist_ok=True)
         path.write_text(html)
@@ -519,11 +533,13 @@ def build() -> None:
                              for label in VOTE_CLASS} for v in voters}
     disagreements = sorted((b for b in bills if b["split"] != "same"),
                            key=lambda b: (b["split"] != "opposite", -b["compare"]["gap"]))
+    newest = max((str(b.get("analyzed_at") or "")[:10] for b in bills), default="") or None
     render("index.html", "index.html", bills=past, upcoming=upcoming, this_week=this_week,
            all_bills=bills, value_options=value_options,
            charts={v["id"]: impact_chart(bills, v["id"]) for v in voters},
            chart_rows=CHART_ROWS, key_votes=KEY_VOTES, split_counts=split_counts, vote_counts=vote_counts,
-           disagreements=disagreements, not_analyzed=not_analyzed, page_size=PAGE_SIZE)
+           disagreements=disagreements, not_analyzed=not_analyzed, page_size=PAGE_SIZE,
+           jsonld=seo.site_jsonld(), lastmod=newest)
     cat = identities.catalog()
     weights = []
     for c in cat["values"]:
@@ -534,16 +550,33 @@ def build() -> None:
     render("values.html", "values.html", catalog=cat, weights=weights,
            system_prompt=effects.render_system_prompt(
                cat, identities.scored_value_ids([identities.load(v["id"]) for v in voters])),
-           impact_divisor=scoring.IMPACT_DIVISOR, size_points=scoring.SIZE_POINTS)
+           impact_divisor=scoring.IMPACT_DIVISOR, size_points=scoring.SIZE_POINTS,
+           description=("The values each Seat 536 AI persona weighs, how much, and where the weights "
+                        "come from, plus exactly how a bill's effects become a vote."))
     for v in voters:
         vers = list(v["versions"])
         diffs = [values_diff(v["versions"][a], v["versions"][b]) for a, b in zip(vers, vers[1:])][::-1]
         render("voter.html", f'voters/{v["id"]}.html', depth=1, voter=v, values=v["current"],
-               diffs=diffs, versions=vers[::-1], catalog=cat)
-    render("about.html", "about.html", corrections=corrections)
+               diffs=diffs, versions=vers[::-1], catalog=cat,
+               description=seo.clip(f'{v["name"]} is an AI persona on Seat 536. {v["tagline"]} '
+                                    f'See its values, weights and how they change.'))
+    render("about.html", "about.html", corrections=corrections,
+           description=("How Seat 536 picks House bills, analyzes them with AI and turns published "
+                        "values into votes, what it doesn't do, and its corrections log."))
     for b in bills:
-        render("bill.html", f'weeks/{b["week"]}/{b["slug"]}.html', depth=2, bill=b,
-               catalog_by_id=cat["by_id"])
+        dest = f'weeks/{b["week"]}/{b["slug"]}.html'
+        img = f'og/{b["week"]}/{b["slug"]}.png'
+        (out / img).parent.mkdir(parents=True, exist_ok=True)
+        seo.bill_image(b, out / img)
+        desc = seo.bill_description(b)
+        render("bill.html", dest, depth=2, bill=b, catalog_by_id=cat["by_id"],
+               page_title=seo.bill_title(b), description=desc, og_type="article",
+               og_image=seo.page_url(img), og_image_alt=f'How AI personas would vote on {b["legis_num"]}',
+               jsonld=seo.bill_jsonld(b, seo.page_url(dest), desc, seo.page_url(img)),
+               lastmod=str(b.get("analyzed_at") or b["week"])[:10])
+    render("404.html", "404.html", root="/", noindex=True, description="This page doesn't exist on Seat 536.")
+    (out / "sitemap.xml").write_text(seo.sitemap(sitemap_pages))
+    (out / "robots.txt").write_text(seo.robots())
 
     # Raw data, so anyone can check the work.
     shutil.copytree(config.DATA_DIR, out / "data")
