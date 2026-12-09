@@ -352,14 +352,33 @@
       "picked": false
     },
     {
+      "legis_num": "House Amendment to Senate Amendment to H.R. 1520",
+      "title": "Charlotte Woodward Organ Transplant Discrimination Prevention Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
       "legis_num": "S. 4668",
       "title": "Protect College Sports Act of 2026",
       "category": "Items that may be considered pursuant to a rule",
       "picked": true
+    },
+    {
+      "legis_num": "H.R. 11244",
+      "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
+      "legis_num": "H.Res. 1684",
+      "title": "Impeaching President Donald J. Trump for high crimes and misdemeanors.",
+      "category": "Items that may be considered",
+      "picked": false
     }
   ],
   "picked": [
-    "s-4668"
+    "s-4668",
+    "h-r-11244"
   ],
-  "updated": "2026-12-08T16:28:19+00:00"
+  "updated": "2026-12-09T00:36:56+00:00"
 }
