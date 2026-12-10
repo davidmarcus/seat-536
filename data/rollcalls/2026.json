@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-09T14:59:15",
- "last": 341,
+ "checked": "2026-12-10T05:21:21",
+ "last": 346,
  "rolls": {
   "1": {
    "date": "2026-01-06",
@@ -2971,6 +2971,61 @@
    "question": "On Motion to Suspend the Rules and Pass",
    "result": "Passed",
    "yea": 379
+  },
+  "342": {
+   "date": "2026-12-09",
+   "desc": "Theodore Roosevelt Presidential Library Act",
+   "legis": "S 675",
+   "nay": 31,
+   "not_voting": 11,
+   "present": 0,
+   "question": "On Motion to Suspend the Rules and Pass",
+   "result": "Passed",
+   "yea": 390
+  },
+  "343": {
+   "date": "2026-12-09",
+   "desc": "Providing for the concurrence by the House in the Senate amendment to H.R. 1520, with an amendment",
+   "legis": "H RES 1689",
+   "nay": 74,
+   "not_voting": 14,
+   "present": 0,
+   "question": "On Motion to Suspend the Rules and Agree",
+   "result": "Passed",
+   "yea": 344
+  },
+  "344": {
+   "date": "2026-12-09",
+   "desc": "Impeaching President Donald J. Trump for high crimes and misdemeanors",
+   "legis": "H RES 1690",
+   "nay": 149,
+   "not_voting": 7,
+   "present": 44,
+   "question": "On Motion to Table",
+   "result": "Passed",
+   "yea": 232
+  },
+  "345": {
+   "date": "2026-12-09",
+   "desc": "Banning Congressional, Presidential and Judicial Stock Trading Act",
+   "legis": "H R 11236",
+   "nay": 177,
+   "not_voting": 11,
+   "present": 1,
+   "question": "On Motion to Suspend the Rules and Pass",
+   "result": "Failed",
+   "yea": 242
+  },
+  "346": {
+   "date": "2026-12-09",
+   "desc": "Stop Insider Trading Act",
+   "legis": "H R 11235",
+   "nay": 126,
+   "not_voting": 10,
+   "present": 0,
+   "question": "On Motion to Suspend the Rules and Pass",
+   "result": "Passed",
+   "yea": 296
   },
   "35": {
    "date": "2026-01-21",
