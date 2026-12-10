@@ -358,6 +358,12 @@
       "picked": false
     },
     {
+      "legis_num": "H.R. 11235",
+      "title": "Stop Insider Trading Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
       "legis_num": "S. 4668",
       "title": "Protect College Sports Act of 2026",
       "category": "Items that may be considered pursuant to a rule",
@@ -376,8 +382,38 @@
       "picked": true
     },
     {
+      "legis_num": "H.R. 11270",
+      "title": "Farm, Food, and National Security Act of 2026",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
       "legis_num": "H.Res. 1684",
       "title": "Impeaching President Donald J. Trump for high crimes and misdemeanors.",
+      "category": "Items that may be considered",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Res. 1691",
+      "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes; providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+      "category": "Items that may be considered",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Res. 1692",
+      "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+      "category": "Items that may be considered",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Res. 1693",
+      "title": "Providing for consideration of the bill (H.R. 11270) to provide for the reform and continuation of agricultural and other programs of the Department of Agriculture through fiscal year 2031, and for other purposes.",
+      "category": "Items that may be considered",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Con. Res. 126",
+      "title": "Directing the President, pursuant to section 5(c) of the War Powers Resolution, to remove United States Armed Forces from hostilities with Iran.",
       "category": "Items that may be considered",
       "picked": false
     }
@@ -385,7 +421,8 @@
   "picked": [
     "s-4668",
     "h-r-11244",
-    "h-r-11245"
+    "h-r-11245",
+    "h-r-11270"
   ],
-  "updated": "2026-12-09T14:58:54+00:00"
+  "updated": "2026-12-10T05:20:56+00:00"
 }
