@@ -179,7 +179,9 @@ jobs:
         uses: actions/deploy-pages@v4
 
   # Each persona posts its new votes to its own X account, once the pages they link to are
-  # live. Off until the X secrets exist in the x-api environment (see seat536/social.py).
+  # live. Posting goes through the Cloudflare Worker in worker/x-poster.js, which holds the X
+  # logins and only accepts this job's GitHub OIDC token: no X key is stored in GitHub.
+  # Off until the repository variable X_POSTER_URL is set (see seat536/social.py).
   social:
     needs: deploy
     if: always() && needs.deploy.result == 'success' && github.ref == 'refs/heads/main'
@@ -188,13 +190,9 @@ jobs:
     environment: x-api
     permissions:
       contents: write   # commit data/social/posted.json
+      id-token: write   # prove to the X poster Worker that this is the social job on main
     env:
-      X_API_KEY: ${{ secrets.X_API_KEY }}
-      X_API_SECRET: ${{ secrets.X_API_SECRET }}
-      X_POPULARIST_ACCESS_TOKEN: ${{ secrets.X_POPULARIST_ACCESS_TOKEN }}
-      X_POPULARIST_ACCESS_SECRET: ${{ secrets.X_POPULARIST_ACCESS_SECRET }}
-      X_PRAGMATIST_ACCESS_TOKEN: ${{ secrets.X_PRAGMATIST_ACCESS_TOKEN }}
-      X_PRAGMATIST_ACCESS_SECRET: ${{ secrets.X_PRAGMATIST_ACCESS_SECRET }}
+      X_POSTER_URL: ${{ vars.X_POSTER_URL }}
     steps:
       - uses: actions/checkout@v5
         with:
