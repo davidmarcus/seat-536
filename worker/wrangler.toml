@@ -1,0 +1,10 @@
+# Deployed by .github/workflows/worker.yml on every change to worker/ on main.
+name = "seat536-x-poster"
+main = "x-poster.js"
+compatibility_date = "2026-12-01"
+account_id = "7cf479a9b3446f93ea3c9ab2abdfb720"
+workers_dev = true
+
+[[kv_namespaces]]
+binding = "TOKENS"
+id = "c22d17de9eda44368efbf54f234a25e3"

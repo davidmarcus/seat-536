@@ -1,0 +1,47 @@
+name: Deploy X poster Worker
+
+# Deploys worker/x-poster.js to Cloudflare whenever it changes on main. The X client ID and
+# secret are pushed as Worker secrets; after deploy they live only in Cloudflare and here.
+on:
+  push:
+    branches: [main]
+    paths: ["worker/**", ".github/workflows/worker.yml"]
+  workflow_dispatch:
+
+permissions: {}
+
+concurrency:
+  group: x-poster-worker
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    environment: cloudflare
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v5
+      - name: Check secrets
+        env:
+          CF: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          ID: ${{ secrets.X_CLIENT_ID }}
+          SECRET: ${{ secrets.X_CLIENT_SECRET }}
+        run: |
+          if [ -z "$CF" ] || [ -z "$ID" ] || [ -z "$SECRET" ]; then
+            echo "::notice::Worker not deployed: add CLOUDFLARE_API_TOKEN, X_CLIENT_ID and X_CLIENT_SECRET to the cloudflare environment."
+            echo "skip=true" >> "$GITHUB_ENV"
+          fi
+      - uses: cloudflare/wrangler-action@v3
+        if: env.skip != 'true'
+        with:
+          apiToken: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          workingDirectory: worker
+          secrets: |
+            X_CLIENT_ID
+            X_CLIENT_SECRET
+        env:
+          X_CLIENT_ID: ${{ secrets.X_CLIENT_ID }}
+          X_CLIENT_SECRET: ${{ secrets.X_CLIENT_SECRET }}
