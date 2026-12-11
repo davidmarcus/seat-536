@@ -175,6 +175,14 @@ def test_bottom_line_uses_top_effect_and_strongest_counter():
     assert scoring.decide(a, VALUES)["bottom_line"] == "Caps insulin copays. Weighing against it: Adds to the deficit."
 
 
+def test_bottom_line_leads_with_the_winning_side():
+    # The biggest single effect is a cost, but the benefits add up to more: lead with a benefit.
+    rows = [{"counted": True, "pull": -171.0, "mass": 171.0, "headline": "Raises spending."},
+            {"counted": True, "pull": 102.0, "mass": 102.0, "headline": "Funds conservation."},
+            {"counted": True, "pull": 90.0, "mass": 90.0, "headline": "Expands farm credit."}]
+    assert scoring.bottom_line(rows) == "Funds conservation. Weighing against it: Raises spending."
+
+
 def test_unscored_value_is_marked():
     a = make_analysis()
     d = scoring.decide(a, VALUES, considered=[i for i in VALUE_IDS if i != "jobs"])

@@ -59,7 +59,7 @@ def counts(effect: dict, crit: dict) -> bool:
 
 def bottom_line(rows: list[dict]) -> str:
     """A one- or two-sentence reason for this voter, built from the model's effect headlines:
-    the effect that weighs most for this voter, and the strongest one pulling the other way."""
+    the strongest effect on the winning side, and the strongest one pulling the other way."""
     counted = [r for r in rows if r["counted"]]
     if not counted:
         return "The bill doesn't materially affect any of the values this voter weighs."
@@ -67,7 +67,11 @@ def bottom_line(rows: list[dict]) -> str:
     if not moving:
         top = max(counted, key=lambda r: r["mass"])
         return f'{top["headline"]} The evidence points both ways.'
-    top = moving[0]
+    # Lead with the strongest effect on the side the net direction lands on, so a Yes is
+    # never explained by its biggest cost; the strongest effect the other way comes second.
+    net = sum(r["pull"] for r in moving)
+    side = [r for r in moving if (r["pull"] > 0) == (net > 0)] if net else moving
+    top = side[0]
     against = [r for r in moving if (r["pull"] > 0) != (top["pull"] > 0)]
     text = top["headline"].strip()
     if against:
