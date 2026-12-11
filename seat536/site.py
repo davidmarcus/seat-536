@@ -520,13 +520,15 @@ def build() -> tuple[list[dict], list[dict]]:
     sitemap_pages: list[tuple[str, str | None]] = []
     site_image = seo.page_url("og/site.png")
 
-    def render(name: str, dest: str, depth: int = 0, lastmod: str | None = None, **ctx):
+    def render(name: str, dest: str, depth: int = 0, lastmod: str | None = None,
+               canonical: str | None = None, **ctx):
         ctx.setdefault("description", seo.SITE_DESCRIPTION)
         ctx.setdefault("og_image", site_image)
         root = ctx.pop("root", "../" * depth)
         html = env.get_template(name).render({**common, **ctx, "root": root,
-                                              "canonical": seo.page_url(dest)})
-        if not ctx.get("noindex"):
+                                              "canonical": canonical or seo.page_url(dest),
+                                              "og_url": seo.page_url(dest)})
+        if not ctx.get("noindex") and not canonical:
             sitemap_pages.append((dest, lastmod))
         path = out / dest
         path.parent.mkdir(parents=True, exist_ok=True)
@@ -587,6 +589,20 @@ def build() -> tuple[list[dict], list[dict]]:
                og_image=seo.page_url(img), og_image_alt=f'How AI personas would vote on {b["legis_num"]}',
                jsonld=seo.bill_jsonld(b, seo.page_url(dest), desc, seo.page_url(img)),
                lastmod=str(b.get("analyzed_at") or b["week"])[:10])
+        # One page per persona vote, for that persona's X posts: the same bill page opened on
+        # that persona, with a share card of its own. Canonical is the bill page.
+        for v in b["votes"]:
+            if b.get("status") != "published" or not v.get("vote") or not v.get("brief"):
+                continue
+            pdest = seo.persona_page(b, v["voter"]["id"])
+            pimg = f'og/{b["week"]}/{b["slug"]}-{v["voter"]["id"]}.png'
+            seo.persona_image(b, v, out / pimg)
+            render("bill.html", pdest, depth=2, bill=b, catalog_by_id=cat["by_id"],
+                   page_title=seo.persona_title(b, v),
+                   description=seo.persona_description(b, v), og_type="article",
+                   og_image=seo.page_url(pimg),
+                   og_image_alt=f'How {v["voter"]["name"]} would vote on {b["legis_num"]}, and why',
+                   canonical=seo.page_url(dest), force_voter=v["voter"]["id"])
     render("404.html", "404.html", root="/", noindex=True, description="This page doesn't exist on Seat 536.")
     (out / "sitemap.xml").write_text(seo.sitemap(sitemap_pages))
     (out / "robots.txt").write_text(seo.robots())

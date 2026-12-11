@@ -228,6 +228,95 @@ def bill_image(bill: dict, path: Path) -> None:
     img.save(path, optimize=True)
 
 
+def persona_page(bill: dict, voter_id: str) -> str:
+    """One persona's view of a bill: the page its X posts link to, with its own share card."""
+    return f'weeks/{bill["week"]}/{bill["slug"]}-{voter_id}.html'
+
+
+def persona_image(bill: dict, vote: dict, path: Path) -> None:
+    """Share card for one persona's vote: the verdict, its net direction, and the values that
+    moved it most, each with its weight and what it added. Same numbers as the bill page."""
+    img, d = _canvas()
+    voter = vote["voter"]
+    color = VOTER_COLORS[voter["idx"] % 2]
+    cx, cy = 96, 84
+    d.ellipse((cx - 28, cy - 28, cx + 28, cy + 28), fill=color)
+    d.text((cx, cy), voter["avatar"], font=_font(26, True), fill="#ffffff", anchor="mm")
+    d.text((142, cy), voter["name"], font=_font(34, True), fill=INK, anchor="lm")
+    d.text((1128, cy), bill["legis_num"], font=_font(30, True), fill=ACCENT, anchor="rm")
+
+    title_font = _font(46, True)
+    y = 140
+    for line in _wrap(d, bill["short_title"], title_font, 1056, 2):
+        d.text((72, y), line, font=title_font, fill=INK)
+        y += 56
+
+    brief = vote.get("brief") or {}
+    fg, bg = VERDICT_COLORS.get(vote["cls"], VERDICT_COLORS["held"])
+    label = verdict_phrase(vote["vote"])
+    label = label[0].upper() + label[1:]
+    f = _font(36, True)
+    y += 20
+    w = d.textlength(label, font=f)
+    d.rounded_rectangle((72, y, 72 + w + 48, y + 64), radius=32, fill=bg)
+    d.text((96, y + 32), label, font=f, fill=fg, anchor="lm")
+    score = brief.get("score")
+    impact = brief.get("impact")
+    if impact is not None and brief.get("impact_label"):
+        tone = "#34d399" if impact > 0 else ("#f87171" if impact < 0 else INK_2)
+        d.text((72 + w + 76, y + 32), f'Impact {brief["impact_label"]}', font=_font(44, True),
+               fill=tone, anchor="lm")
+    if score is not None:
+        d.text((1128, y + 32), f"Net direction {score:+.2f}", font=_font(26, True),
+               fill=MUTED, anchor="rm")
+    y += 84
+
+    rows = [r for r in (brief.get("rows") or []) if r.get("contribution")][:4]
+    if rows:
+        d.text((72, y), "WHAT MOVED THE VOTE", font=_font(22, True), fill=MUTED)
+        y += 34
+        top = max(abs(r["contribution"]) for r in brief["rows"] if r.get("contribution"))
+        rest_sum = abs((score or 0) - sum(r["contribution"] for r in rows))
+        top = max(top, rest_sum)
+        name_font, num_font = _font(28, True), _font(26, True)
+        for r in rows:
+            c = r["contribution"]
+            up = c > 0
+            name = _wrap(d, r["name"], name_font, 470, 1)[0]
+            d.text((72, y + 20), name, font=name_font, fill=INK, anchor="lm")
+            d.text((560, y + 20), f'weight {r["weight"]}', font=_font(22), fill=MUTED, anchor="lm")
+            bar_x, bar_w = 700, 300
+            length = max(6, int(bar_w * abs(c) / top))
+            d.rounded_rectangle((bar_x, y + 8, bar_x + length, y + 32), radius=8,
+                                fill="#34d399" if up else "#f87171")
+            d.text((1128, y + 20), f"{c:+.2f}", font=num_font,
+                   fill="#34d399" if up else "#f87171", anchor="rm")
+            y += 46
+        rest = [r for r in (brief.get("rows") or []) if r.get("contribution")][len(rows):]
+        if rest and score is not None:
+            c = score - sum(r["contribution"] for r in rows)
+            d.text((72, y + 20), f'{len(rest)} other value{"s" if len(rest) > 1 else ""}',
+                   font=_font(26), fill=MUTED, anchor="lm")
+            d.rounded_rectangle((700, y + 8, 700 + max(6, int(300 * abs(c) / top)), y + 32),
+                                radius=8, fill=LINE)
+            d.text((1128, y + 20), f"{c:+.2f}", font=_font(26, True), fill=MUTED, anchor="rm")
+    d.text((72, 608), "AI-generated analysis, not human-reviewed · "
+           + config.SITE_URL.split("//", 1)[-1].rstrip("/"), font=_font(22), fill=MUTED, anchor="ls")
+    img.save(path, optimize=True)
+
+
+def persona_title(bill: dict, vote: dict) -> str:
+    name = bill["short_title"]
+    if bill["legis_num"] not in name:
+        name = f'{name} ({bill["legis_num"]})'
+    return f'{name}: {vote["voter"]["name"]} {verdict_phrase(vote["vote"])}'
+
+
+def persona_description(bill: dict, vote: dict) -> str:
+    line = (vote.get("brief") or {}).get("bottom_line") or ""
+    return clip(f'{vote["voter"]["name"]} {verdict_phrase(vote["vote"])} on {bill["legis_num"]}. {line}', 200)
+
+
 def icons(out: Path) -> None:
     """PNG icons for platforms that don't take the SVG favicon (iOS home screen, some crawlers)."""
     from PIL import Image, ImageDraw

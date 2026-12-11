@@ -51,17 +51,33 @@ def hashtag(legis_num: str) -> str:
     return "#" + re.sub(r"[^a-z]", "", kind.lower()) + num
 
 
-def bill_url(bill: dict) -> str:
+def bill_url(bill: dict, persona: str | None = None) -> str:
+    """The bill page, or with a persona, that persona's page: same content, its own share card."""
+    if persona:
+        return seo.page_url(seo.persona_page(bill, persona))
     return seo.page_url(f'weeks/{bill["week"]}/{bill["slug"]}.html')
 
 
+# X has no bold, so the vote stands out with a marker and capitals instead. (Unicode "bold"
+# letters would be read out letter by letter by screen readers and miss X search.)
+MARKS = {"Yes": "✅", "Lean Yes": "✅", "No": "❌", "Lean No": "❌", "Toss-up": "⚖️", "Abstain": "⚖️"}
+
+
 def _first_person(vote: str) -> str:
-    return "I " + seo.verdict_phrase(vote)     # "I would vote Yes", "I would be undecided"
+    """ "✅ I would vote YES", "❌ I would lean NO", "⚖️ I would be undecided"."""
+    phrase = seo.verdict_phrase(vote)
+    for word in ("Yes", "No"):
+        if phrase.endswith(" " + word):
+            phrase = phrase[: -len(word)] + word.upper()
+    mark = MARKS.get(vote)
+    return f"{mark} I {phrase}" if mark else f"I {phrase}"
 
 
 def _x_len(text: str) -> int:
-    """Length as X counts it: each link is 23 characters."""
-    return len(re.sub(r"https?://\S+", "x" * URL_CHARS, text))
+    """Length as X counts it: each link is 23 characters, and emoji and most non-Latin
+    characters count double (X's weighted length; slightly over-counts, never under)."""
+    text = re.sub(r"https?://\S+", "x" * URL_CHARS, text)
+    return sum(1 if ord(c) <= 4351 or 8192 <= ord(c) <= 8247 else 2 for c in text)
 
 
 def _clip(text: str, room: int) -> str:
@@ -85,16 +101,20 @@ def compose(bill: dict, vote: dict, update_from: str | None = None) -> str:
     title = short_title(bill.get("title", ""))
     head = f'{_first_person(vote["vote"])} on {bill["legis_num"]}'
     if update_from:
-        head = f'Update: {head} (was {update_from}, after a new analysis)'
+        mark, _, rest = head.partition(" I ")
+        head = (f'{mark} Update: I {rest}' if rest else f'Update: {head}') + \
+            f' (was {update_from}, after a new analysis)'
     brief = vote.get("brief") or {}
     drivers = [r["name"] for r in (brief.get("rows") or [])[:2]]
     why = (brief.get("bottom_line") or "").strip()
-    tail = f'{hashtag(bill["legis_num"])} {bill_url(bill)}'
+    tail = f'{hashtag(bill["legis_num"])} {bill_url(bill, (vote.get("voter") or {}).get("id"))}'
     moved = f'Weighed most: {", ".join(drivers)}.' if drivers else ""
+
+    impact = f' Impact {brief["impact_label"]}.' if brief.get("impact_label") else ""
 
     def build(t: str, w: str, m: str) -> str:
         first = f"{head}, {t}" if t else head
-        first += "" if first.endswith(("…", ".", "?", "!")) else "."
+        first += ("" if first.endswith(("…", ".", "?", "!")) else ".") + impact
         return "\n\n".join(p for p in (first, w, m, tail) if p)
 
     # The vote, link and reason matter most; drop the drivers, then shorten or drop the
@@ -243,7 +263,7 @@ def main(argv: list[str] | None = None) -> int:
             if dry:
                 print(f'--- @{HANDLES.get(p["id"], p["id"])} ({_x_len(text)} chars)\n{text}\n')
                 continue
-            url = bill_url(b)
+            url = bill_url(b, p["id"])
             if not _live(url):
                 print(f"{url} isn't live yet; will post next run.")
                 continue
