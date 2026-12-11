@@ -10,26 +10,18 @@ bill is never posted twice. Verdicts older than MAX_AGE_DAYS are not posted, and
 posts at most MAX_PER_RUN per account, so turning posting on can't flood the timeline with
 the backlog.
 
-Credentials (GitHub Actions secrets, environment `x-api`):
-  X_API_KEY, X_API_SECRET                    the X developer app (consumer key and secret)
-  X_<PERSONA>_ACCESS_TOKEN, X_<PERSONA>_ACCESS_SECRET
-                                             each account's OAuth 1.0a user token, e.g.
-                                             X_POPULARIST_ACCESS_TOKEN (see seat536/x_auth.py)
-A persona without its own token is skipped.
+Posting goes through a small Cloudflare Worker (worker/x-poster.js) that holds each account's
+X login. This job proves who it is with a GitHub OIDC token, so no X key or token is stored
+in GitHub. It is off until the repository variable X_POSTER_URL (the Worker's address) is
+set, and a persona is skipped until its account is connected at <X_POSTER_URL>/connect/<id>.
 """
 from __future__ import annotations
 
-import base64
-import hashlib
-import hmac
 import json
 import os
 import re
-import secrets
 import sys
-import time
 import urllib.error
-import urllib.parse
 import urllib.request
 from datetime import datetime, timedelta, timezone
 
@@ -176,44 +168,41 @@ def seed(bills: list[dict], ledger: dict) -> int:
     return n
 
 
-# ---- Talking to X (OAuth 1.0a user context, standard library only) ------------------------
+# ---- Talking to X (through the Worker) ---------------------------------------------------
 
-def _pct(s: str) -> str:
-    return urllib.parse.quote(s, safe="~-._")
+AUDIENCE = "seat536-x-poster"   # must match AUDIENCE in worker/x-poster.js
 
 
-def oauth_header(method: str, url: str, consumer: tuple[str, str], token: tuple[str, str] | None,
-                 extra: dict | None = None, nonce: str | None = None, ts: str | None = None) -> str:
-    """The Authorization header for one request. A JSON body is not signed (OAuth 1.0a
-    signs only form and query parameters)."""
-    params = {"oauth_consumer_key": consumer[0], "oauth_nonce": nonce or secrets.token_hex(16),
-              "oauth_signature_method": "HMAC-SHA1", "oauth_timestamp": ts or str(int(time.time())),
-              "oauth_version": "1.0", **(extra or {})}
+def _request(url: str, data: dict | None = None, token: str | None = None, timeout: int = 30) -> dict:
+    headers = {"Content-Type": "application/json", "User-Agent": "seat536-pipeline"}
     if token:
-        params["oauth_token"] = token[0]
-    parsed = urllib.parse.urlsplit(url)
-    signed = dict(params)
-    signed.update(dict(urllib.parse.parse_qsl(parsed.query)))
-    base_url = urllib.parse.urlunsplit((parsed.scheme, parsed.netloc, parsed.path, "", ""))
-    pstr = "&".join(f"{_pct(k)}={_pct(v)}" for k, v in sorted(signed.items()))
-    base = "&".join((method.upper(), _pct(base_url), _pct(pstr)))
-    key = f"{_pct(consumer[1])}&{_pct(token[1] if token else '')}"
-    params["oauth_signature"] = base64.b64encode(
-        hmac.new(key.encode(), base.encode(), hashlib.sha1).digest()).decode()
-    return "OAuth " + ", ".join(f'{_pct(k)}="{_pct(v)}"' for k, v in sorted(params.items()))
-
-
-def post(text: str, consumer: tuple[str, str], token: tuple[str, str]) -> str:
-    """Create a post; returns its id."""
-    req = urllib.request.Request(
-        POST_URL, data=json.dumps({"text": text}).encode(), method="POST",
-        headers={"Authorization": oauth_header("POST", POST_URL, consumer, token),
-                 "Content-Type": "application/json"})
+        headers["Authorization"] = f"Bearer {token}"
+    req = urllib.request.Request(url, data=json.dumps(data).encode() if data is not None else None,
+                                 method="POST" if data is not None else "GET", headers=headers)
     try:
-        with urllib.request.urlopen(req, timeout=30) as r:
-            return json.load(r)["data"]["id"]
+        with urllib.request.urlopen(req, timeout=timeout) as r:
+            return json.load(r)
     except urllib.error.HTTPError as e:
-        raise RuntimeError(f"X API {e.code}: {e.read().decode(errors='replace')[:500]}") from None
+        raise RuntimeError(f"{url} {e.code}: {e.read().decode(errors='replace')[:500]}") from None
+
+
+def github_oidc_token() -> str:
+    """A short-lived token from GitHub that proves this is the social job on main."""
+    url = os.environ.get("ACTIONS_ID_TOKEN_REQUEST_URL")
+    req_token = os.environ.get("ACTIONS_ID_TOKEN_REQUEST_TOKEN")
+    if not url or not req_token:
+        raise RuntimeError("No GitHub OIDC token available (needs id-token: write in the workflow).")
+    sep = "&" if "?" in url else "?"
+    return _request(f"{url}{sep}audience={AUDIENCE}", token=req_token)["value"]
+
+
+def connected(poster: str) -> dict:
+    return _request(poster.rstrip("/") + "/status")
+
+
+def post(poster: str, persona: str, text: str, oidc: str) -> str:
+    """Create a post from the persona's account; returns its id."""
+    return _request(poster.rstrip("/") + "/post", {"persona": persona, "text": text}, token=oidc)["id"]
 
 
 def _live(url: str) -> bool:
@@ -222,12 +211,6 @@ def _live(url: str) -> bool:
             return r.status == 200
     except Exception:
         return False
-
-
-def credentials(persona: str) -> tuple[str, str] | None:
-    tok = os.environ.get(f"X_{persona.upper()}_ACCESS_TOKEN")
-    sec = os.environ.get(f"X_{persona.upper()}_ACCESS_SECRET")
-    return (tok, sec) if tok and sec else None
 
 
 def main(argv: list[str] | None = None) -> int:
@@ -243,28 +226,30 @@ def main(argv: list[str] | None = None) -> int:
         return 0
 
     dry = "--dry-run" in argv
-    consumer = (os.environ.get("X_API_KEY"), os.environ.get("X_API_SECRET"))
-    if not dry and not all(consumer):
-        print("X posting is off: no X_API_KEY / X_API_SECRET. Nothing posted.")
+    poster = os.environ.get("X_POSTER_URL", "").strip()
+    if not dry and not poster:
+        print("X posting is off: no X_POSTER_URL. Nothing posted.")
         return 0
+    ready = {} if dry else connected(poster)
+    oidc = None
 
     failures = 0
     for p in personas:
-        token = credentials(p["id"])
-        if not dry and not token:
-            print(f'{p["name"]}: no X access token, skipped.')
+        if not dry and not ready.get(p["id"]):
+            print(f'{p["name"]}: X account not connected yet, skipped.')
             continue
         for b, v, prev in pending(bills, p["id"], ledger):
             text = compose(b, v, update_from=prev)
-            url = bill_url(b)
             if dry:
                 print(f'--- @{HANDLES.get(p["id"], p["id"])} ({_x_len(text)} chars)\n{text}\n')
                 continue
+            url = bill_url(b)
             if not _live(url):
                 print(f"{url} isn't live yet; will post next run.")
                 continue
             try:
-                pid = post(text, consumer, token)
+                oidc = oidc or github_oidc_token()
+                pid = post(poster, p["id"], text, oidc)
             except RuntimeError as e:
                 print(f'{p["name"]} on {b["legis_num"]}: {e}', file=sys.stderr)
                 failures += 1

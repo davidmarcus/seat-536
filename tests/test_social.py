@@ -58,19 +58,25 @@ def test_seed_marks_without_posting():
     assert social.pending([_bill()], "popularist", ledger) == []
 
 
-def test_oauth_signature_matches_x_docs_example():
-    # Example from X's "Creating a signature" docs (POST statuses/update).
-    url = "https://api.twitter.com/1.1/statuses/update.json?include_entities=true"
-    h = social.oauth_header(
-        "POST", url, ("xvz1evFS4wEEPTGEFPHBog", "kAcSOqF21Fu85e7zjz7ZN2U4ZRhfV3WpwPAoE3Z7kBw"),
-        ("370773112-GmHxMAgYyLbNEtIKZeRNFsMKPR9EyMZeS9weJAEb", "LswwdoUaIvS8ltyTt5jkRh4J50vUPVVHtR2YPi5kE"),
-        extra={"status": "Hello Ladies + Gentlemen, a signed OAuth request!"},
-        nonce="kYjzVBB8Y0ZFabxSWbWovY3uYSQ2pTgmZeNu2VS4cg", ts="1318622958")
-    assert 'oauth_signature="hCtSmYh%2BiHYCEqBWrE7C7hYmtUk%3D"' in h
-
-
 def test_off_without_credentials(monkeypatch, capsys):
-    for k in ("X_API_KEY", "X_API_SECRET"):
-        monkeypatch.delenv(k, raising=False)
+    monkeypatch.delenv("X_POSTER_URL", raising=False)
     assert social.main([]) == 0
     assert "X posting is off" in capsys.readouterr().out
+
+
+def test_posts_through_worker_and_logs(monkeypatch, tmp_path):
+    from seat536 import site
+    b = _bill()
+    b["votes"][0]["voter"] = {"id": "popularist", "name": "The Popularist"}
+    monkeypatch.setattr(site, "build", lambda: ([b], [{"id": "popularist", "name": "The Popularist"}]))
+    monkeypatch.setattr(social, "LEDGER", tmp_path / "posted.json")
+    monkeypatch.setenv("X_POSTER_URL", "https://poster.example")
+    monkeypatch.setattr(social, "connected", lambda url: {"popularist": True})
+    monkeypatch.setattr(social, "_live", lambda url: True)
+    monkeypatch.setattr(social, "github_oidc_token", lambda: "oidc")
+    sent = []
+    monkeypatch.setattr(social, "post", lambda url, persona, text, oidc: sent.append((persona, text)) or "123")
+    assert social.main([]) == 0
+    assert sent and sent[0][0] == "popularist" and "#hr1234" in sent[0][1]
+    assert social.load_ledger()["popularist"]["2026-12-07/h-r-1234"]["post_id"] == "123"
+    assert social.main([]) == 0 and len(sent) == 1   # never twice
