@@ -1,0 +1,302 @@
+{
+ "popularist": {
+  "2026-05-11/h-r-5625": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-05-18/h-r-1041": {
+   "seeded": true,
+   "vote": "Lean Yes"
+  },
+  "2026-05-18/h-r-1329": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-05-18/h-r-4312": {
+   "seeded": true,
+   "vote": "Lean Yes"
+  },
+  "2026-05-18/h-r-6047": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-06-01/h-r-7726": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-06-01/h-r-7892": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-06-01/h-r-8646": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-06-01/h-r-8872": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-06-08/h-r-8312": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-06-08/h-r-8464": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-06-08/s-2": {
+   "seeded": true,
+   "vote": "Toss-up"
+  },
+  "2026-06-22/h-r-9022": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-07-13/h-r-1181": {
+   "seeded": true,
+   "vote": "Toss-up"
+  },
+  "2026-07-13/h-r-139": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-07-13/h-r-8595": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-07-13/h-r-9237": {
+   "seeded": true,
+   "vote": "Lean Yes"
+  },
+  "2026-07-20/h-r-6955": {
+   "seeded": true,
+   "vote": "Lean Yes"
+  },
+  "2026-07-20/h-r-7008": {
+   "seeded": true,
+   "vote": "Lean Yes"
+  },
+  "2026-07-20/h-r-8800": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-07-20/h-r-8884": {
+   "seeded": true,
+   "vote": "Toss-up"
+  },
+  "2026-07-20/h-r-9770": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-08-31/h-r-1501": {
+   "seeded": true,
+   "vote": "Lean Yes"
+  },
+  "2026-08-31/h-r-4795": {
+   "seeded": true,
+   "vote": "Lean Yes"
+  },
+  "2026-08-31/h-r-9436": {
+   "seeded": true,
+   "vote": "No"
+  },
+  "2026-09-14/h-j-res-210": {
+   "seeded": true,
+   "vote": "No"
+  },
+  "2026-09-14/h-j-res-213": {
+   "seeded": true,
+   "vote": "No"
+  },
+  "2026-09-14/h-r-10326": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-09-14/h-r-9576": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-09-14/senate-amendments-to-h-r-5334": {
+   "seeded": true,
+   "vote": "Lean No"
+  },
+  "2026-11-09/h-r-1013": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-11-30/h-r-11142": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-11-30/h-r-3495": {
+   "seeded": true,
+   "vote": "No"
+  },
+  "2026-11-30/h-r-5267": {
+   "seeded": true,
+   "vote": "No"
+  },
+  "2026-11-30/senate-amendment-to-h-r-2347": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-12-07/h-r-11270": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-12-14/s-4668": {
+   "seeded": true,
+   "vote": "Lean Yes"
+  }
+ },
+ "pragmatist": {
+  "2026-05-11/h-r-5625": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-05-18/h-r-1041": {
+   "seeded": true,
+   "vote": "No"
+  },
+  "2026-05-18/h-r-1329": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-05-18/h-r-4312": {
+   "seeded": true,
+   "vote": "Lean No"
+  },
+  "2026-05-18/h-r-6047": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-06-01/h-r-7726": {
+   "seeded": true,
+   "vote": "Lean Yes"
+  },
+  "2026-06-01/h-r-7892": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-06-01/h-r-8646": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-06-01/h-r-8872": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-06-08/h-r-8312": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-06-08/h-r-8464": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-06-08/s-2": {
+   "seeded": true,
+   "vote": "Lean No"
+  },
+  "2026-06-22/h-r-9022": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-07-13/h-r-1181": {
+   "seeded": true,
+   "vote": "No"
+  },
+  "2026-07-13/h-r-139": {
+   "seeded": true,
+   "vote": "Toss-up"
+  },
+  "2026-07-13/h-r-8595": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-07-13/h-r-9237": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-07-20/h-r-6955": {
+   "seeded": true,
+   "vote": "Toss-up"
+  },
+  "2026-07-20/h-r-7008": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-07-20/h-r-8800": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-07-20/h-r-8884": {
+   "seeded": true,
+   "vote": "Lean Yes"
+  },
+  "2026-07-20/h-r-9770": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-08-31/h-r-1501": {
+   "seeded": true,
+   "vote": "Lean Yes"
+  },
+  "2026-08-31/h-r-4795": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-08-31/h-r-9436": {
+   "seeded": true,
+   "vote": "No"
+  },
+  "2026-09-14/h-j-res-210": {
+   "seeded": true,
+   "vote": "No"
+  },
+  "2026-09-14/h-j-res-213": {
+   "seeded": true,
+   "vote": "No"
+  },
+  "2026-09-14/h-r-10326": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-09-14/h-r-9576": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-09-14/senate-amendments-to-h-r-5334": {
+   "seeded": true,
+   "vote": "No"
+  },
+  "2026-11-09/h-r-1013": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-11-30/h-r-11142": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-11-30/h-r-3495": {
+   "seeded": true,
+   "vote": "No"
+  },
+  "2026-11-30/h-r-5267": {
+   "seeded": true,
+   "vote": "No"
+  },
+  "2026-11-30/senate-amendment-to-h-r-2347": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-12-07/h-r-11270": {
+   "seeded": true,
+   "vote": "Yes"
+  },
+  "2026-12-14/s-4668": {
+   "seeded": true,
+   "vote": "Yes"
+  }
+ }
+}

@@ -411,7 +411,8 @@ def current_monday() -> str:
     return house.week_monday(datetime.now(ZoneInfo("America/New_York")).date()).isoformat()
 
 
-def build() -> None:
+def build() -> tuple[list[dict], list[dict]]:
+    """Write the site to _site/ and return every bill (with each persona's vote) and the personas."""
     voters_all = [voter_meta(identities.load(i)) for i in identities.ids()]
     corrections = json.loads((config.DATA_DIR / "corrections.json").read_text())
     weeks = load_weeks([v["id"] for v in voters_all])
@@ -586,6 +587,7 @@ def build() -> None:
     # setting, not this file; it is kept so the build records where the site lives.
     (out / "CNAME").write_text(urlparse(config.SITE_URL).hostname + "\n")
     print(f"Built site with {len(bills)} bills and {len(voters)} voter(s) in {out}")
+    return bills, voters
 
 
 if __name__ == "__main__":
