@@ -21,9 +21,10 @@ def test_hashtag():
 
 def test_compose_has_vote_reason_hashtag_link():
     text = social.compose(_bill(), _bill()["by"]["popularist"])
-    assert text.startswith("I would vote Yes on H.R. 1234, Good Name Act.")
+    assert text.startswith("✅ I would vote YES on H.R. 1234, Good Name Act.")
     assert "Does a thing." in text and "#hr1234" in text
-    assert text.endswith("https://seat536.com/weeks/2026-12-07/h-r-1234.html") or "/weeks/2026-12-07/h-r-1234.html" in text
+    # Links to the persona's own page, which has that persona's share card.
+    assert text.endswith("/weeks/2026-12-07/h-r-1234-popularist.html")
     assert social._x_len(text) <= social.LIMIT
 
 
@@ -37,7 +38,13 @@ def test_compose_fits_with_long_reason_and_title():
 def test_undecided_and_update_wording():
     b = _bill(vote="Toss-up")
     text = social.compose(b, b["by"]["popularist"], update_from="Lean Yes")
-    assert text.startswith("Update: I would be undecided on H.R. 1234 (was Lean Yes")
+    assert text.startswith("⚖️ Update: I would be undecided on H.R. 1234 (was Lean Yes")
+    b = _bill(vote="Lean No")
+    assert social.compose(b, b["by"]["popularist"]).startswith("❌ I would lean NO on H.R. 1234")
+
+
+def test_x_len_counts_emoji_double():
+    assert social._x_len("✅ a") == 4 and social._x_len("https://example.com/x") == 23
 
 
 def test_pending_skips_posted_old_and_unpublished():
