@@ -92,8 +92,20 @@ def brief_two_pass(bill: dict, criteria_by_id: dict) -> dict:
             "gauge": None if score is None else gauge_position(score, 1.0), "score": score,
             "top": rows[:3], "rows": rows, "impact": decision.get("impact", 0),
             "impact_label": impact_label(decision.get("impact", 0)),
-            "value_ids": [r["id"] for r in rows], "bottom_line": decision.get("bottom_line"),
+            "value_ids": [r["id"] for r in rows], "bottom_line": _bottom_line(decision),
             "concern": rights if rights != "none" else None, "two_pass": True}
+
+
+def _bottom_line(decision: dict) -> str | None:
+    """Rebuilt from the stored rows so older verdicts get the current wording. Display only:
+    the vote and score are never recomputed here."""
+    rows = decision.get("rows") or []
+    if rows and all("counted" in r and "pull" in r for r in rows):
+        try:
+            return scoring.bottom_line(rows)
+        except KeyError:
+            pass
+    return decision.get("bottom_line")
 
 
 def brief(bill: dict, criteria_by_id: dict) -> dict:
