@@ -261,9 +261,14 @@ def persona_image(bill: dict, vote: dict, path: Path) -> None:
     d.rounded_rectangle((72, y, 72 + w + 48, y + 64), radius=32, fill=bg)
     d.text((96, y + 32), label, font=f, fill=fg, anchor="lm")
     score = brief.get("score")
+    impact = brief.get("impact")
+    if impact is not None and brief.get("impact_label"):
+        tone = "#34d399" if impact > 0 else ("#f87171" if impact < 0 else INK_2)
+        d.text((72 + w + 76, y + 32), f'Impact {brief["impact_label"]}', font=_font(44, True),
+               fill=tone, anchor="lm")
     if score is not None:
-        d.text((72 + w + 76, y + 32), f"Net direction {score:+.2f}", font=_font(30, True),
-               fill=INK_2, anchor="lm")
+        d.text((1128, y + 32), f"Net direction {score:+.2f}", font=_font(26, True),
+               fill=MUTED, anchor="rm")
     y += 84
 
     rows = [r for r in (brief.get("rows") or []) if r.get("contribution")][:4]

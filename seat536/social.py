@@ -110,9 +110,11 @@ def compose(bill: dict, vote: dict, update_from: str | None = None) -> str:
     tail = f'{hashtag(bill["legis_num"])} {bill_url(bill, (vote.get("voter") or {}).get("id"))}'
     moved = f'Weighed most: {", ".join(drivers)}.' if drivers else ""
 
+    impact = f' Impact {brief["impact_label"]}.' if brief.get("impact_label") else ""
+
     def build(t: str, w: str, m: str) -> str:
         first = f"{head}, {t}" if t else head
-        first += "" if first.endswith(("…", ".", "?", "!")) else "."
+        first += ("" if first.endswith(("…", ".", "?", "!")) else ".") + impact
         return "\n\n".join(p for p in (first, w, m, tail) if p)
 
     # The vote, link and reason matter most; drop the drivers, then shorten or drop the

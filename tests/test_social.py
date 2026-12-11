@@ -43,6 +43,12 @@ def test_undecided_and_update_wording():
     assert social.compose(b, b["by"]["popularist"]).startswith("❌ I would lean NO on H.R. 1234")
 
 
+def test_impact_called_out():
+    b = _bill()
+    b["by"]["popularist"]["brief"]["impact_label"] = "+44"
+    assert "Good Name Act. Impact +44." in social.compose(b, b["by"]["popularist"])
+
+
 def test_x_len_counts_emoji_double():
     assert social._x_len("✅ a") == 4 and social._x_len("https://example.com/x") == 23
 
