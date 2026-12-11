@@ -177,3 +177,44 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # Each persona posts its new votes to its own X account, once the pages they link to are
+  # live. Off until the X secrets exist in the x-api environment (see seat536/social.py).
+  social:
+    needs: deploy
+    if: always() && needs.deploy.result == 'success' && github.ref == 'refs/heads/main'
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    environment: x-api
+    permissions:
+      contents: write   # commit data/social/posted.json
+    env:
+      X_API_KEY: ${{ secrets.X_API_KEY }}
+      X_API_SECRET: ${{ secrets.X_API_SECRET }}
+      X_POPULARIST_ACCESS_TOKEN: ${{ secrets.X_POPULARIST_ACCESS_TOKEN }}
+      X_POPULARIST_ACCESS_SECRET: ${{ secrets.X_POPULARIST_ACCESS_SECRET }}
+      X_PRAGMATIST_ACCESS_TOKEN: ${{ secrets.X_PRAGMATIST_ACCESS_TOKEN }}
+      X_PRAGMATIST_ACCESS_SECRET: ${{ secrets.X_PRAGMATIST_ACCESS_SECRET }}
+    steps:
+      - uses: actions/checkout@v5
+        with:
+          ref: main
+      - uses: actions/setup-python@v6
+        with:
+          python-version: "3.12"
+      - run: pip install -r requirements.txt
+      - run: python -m seat536.social
+      - name: Commit post log
+        if: always()
+        run: |
+          git config user.name "seat-536-bot"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/social
+          git diff --cached --quiet && exit 0
+          git commit -m "Log X posts $(date -u +%F)"
+          for i in 1 2 3 4 5; do
+            git push && exit 0
+            git pull --rebase origin main || { git rebase --abort; exit 1; }
+            sleep $((i * 5))
+          done
+          exit 1

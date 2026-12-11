@@ -105,6 +105,12 @@ Local runs use `ant auth login` instead; no key needed there either.
 
 The model is pinned to `claude-opus-5-5` ($4 / $20 per million input/output tokens). A typical bill costs roughly $0.10–$0.50 to analyze, a very long one up to about $1.50. A giant bill analyzed in parts (the NDAA, an omnibus) costs roughly $5–10 and is capped at $15. At 3–5 bills a week that's about $5–25 a month. The pipeline also stops itself once `SEAT536_MONTHLY_BUDGET_USD` (default $100) is reached.
 
+## Posting to X
+
+Each persona has its own X account, [@popularist536](https://x.com/popularist536) and [@pragmatist536](https://x.com/pragmatist536). After each deploy, the `social` job posts every new verdict from that persona's account: its vote, its one-line reason, the bill hashtag (e.g. `#hr1234`) and a link to the bill page. A later analysis that changes a vote gets an "Update" post. `data/social/posted.json` logs every post, so nothing is posted twice; verdicts older than 10 days are never posted, and each run posts at most 5 per account.
+
+The job does nothing until these secrets exist in the `x-api` environment: `X_API_KEY` and `X_API_SECRET` (the X developer app), plus `X_POPULARIST_ACCESS_TOKEN` / `X_POPULARIST_ACCESS_SECRET` and the same for `PRAGMATIST` (each account's token, from `python -m seat536.x_auth`). Preview the posts with `python -m seat536.social --dry-run`. X charges per post (about $0.20 for a post with a link), roughly $5–10 a month at 3–5 bills a week; set a spending limit in the X Developer Console.
+
 ## License
 
 Code: MIT (`LICENSE`). Values, prompts and analyses: CC BY 4.0 (`LICENSE-CONTENT.md`). Bill text: public domain.
