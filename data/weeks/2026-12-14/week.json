@@ -1,0 +1,151 @@
+{
+  "week_of": "2026-12-14",
+  "schedule_url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
+  "curation_rule": "Each week Seat 536 takes the House floor schedule published at docs.house.gov and keeps every bill or joint resolution that is not listed under suspension of the rules. Bills under suspension are usually uncontroversial and often pass by voice vote; the rest are the ones that get debated and get recorded votes. Simple House resolutions (H. Res.) are left out, because they are mostly procedural rules or concern individual members, and so are concurrent resolutions (H. Con. Res., S. Con. Res.), which don't become law. Items are taken in schedule order, up to 5 a week. Items later removed from the schedule are dropped.",
+  "considered": [
+    {
+      "legis_num": "S. 4009",
+      "title": "Falun Gong and Victims of Forced Organ Harvesting Protection Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 3307",
+      "title": "Eastern Mediterranean Gateway Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 1744",
+      "title": "PORCUPINE Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 1144",
+      "title": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 11158",
+      "title": "Unaccompanied Children Protection and Accountability Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 255",
+      "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"General Bernie Mittemeyer VA Clinic\".",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.J. Res. 152",
+      "title": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections.",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "Senate Amendment to H.R. 4931",
+      "title": "National Park System Long-Term Lease Investment Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "Senate Amendment to H.R. 2317",
+      "title": "Northern Nevada Economic Development and Conservation Act of 2026",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 3219",
+      "title": "Albuquerque Indian School Act of 2026",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 2273",
+      "title": "Wyoming Education Trust Modernization Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 2805",
+      "title": "PLAN for Broadband Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 2666",
+      "title": "Foreign Robocall Elimination Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 1092",
+      "title": "WIPPES Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 6207",
+      "title": "Chip EQUIP Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 5584",
+      "title": "LIFT AI Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 2437",
+      "title": "Snow Water Supply Forecasting Program Reauthorization Act of 2026",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 2933",
+      "title": "A bill to redesignate a playground in the New River Gorge National Park and Preserve in the State of West Virginia as the \"Hearts of Gold Playground: In Honor of West Virginia Children and Families Impacted by Childhood Cancer.\"",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 1939",
+      "title": "BARK Act of 2025",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 11321",
+      "title": "Health Care Extenders and Improvement Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 4668",
+      "title": "Protect College Sports Act of 2026",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
+      "legis_num": "H.R. 11244",
+      "title": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
+      "legis_num": "H.R. 11245",
+      "title": "Foreign Intelligence Accountability Act",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    }
+  ],
+  "picked": [
+    "s-4668",
+    "h-r-11244",
+    "h-r-11245"
+  ],
+  "updated": "2026-12-11T07:03:41+00:00"
+}
