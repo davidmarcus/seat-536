@@ -69,6 +69,16 @@ def fetch_schedule(monday: date) -> tuple[bytes, str] | None:
     return None
 
 
+# The schedule XML sometimes links files on the Clerk's internal staging host
+# (docsadmin-clerk.house.gov), which doesn't resolve outside the House network. The same
+# files are public on docs.house.gov under the same path.
+_INTERNAL_HOSTS = re.compile(r"^(https?://)docsadmin[\w-]*\.house\.gov/", re.I)
+
+
+def public_url(url: str) -> str:
+    return _INTERNAL_HOSTS.sub(r"\1docs.house.gov/", url or "")
+
+
 def clean(s: str | None) -> str:
     return " ".join((s or "").split())
 
@@ -82,7 +92,7 @@ def parse_schedule(xml_bytes: bytes) -> list[FloorItem]:
             if clean(it.get("remove-date")):
                 continue
             files = [
-                {"url": f.get("doc-url", ""), "type": (f.get("doc-type") or "").upper()}
+                {"url": public_url(f.get("doc-url", "")), "type": (f.get("doc-type") or "").upper()}
                 for f in it.iter("file")
             ]
             items.append(
