@@ -35,7 +35,7 @@
     },
     {
       "legis_num": "H.R. 255",
-      "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"General Bernie Mittemeyer VA Clinic\".",
+      "title": "To name the Department of Veterans Affairs community-based outpatient clinic in Lubbock, Texas, as the \"General Bernie Mittemeyer VA Clinic\"., as amended",
       "category": "Items that may be considered under suspension of the rules",
       "picked": false
     },
@@ -124,6 +124,102 @@
       "picked": false
     },
     {
+      "legis_num": "S. 1759",
+      "title": "Supersonic Aviation Modernization Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Res. 1696",
+      "title": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes.",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 3334",
+      "title": "USCP Empowerment Act of 2025, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 380",
+      "title": "Rural Obstetrics Readiness Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 11115",
+      "title": "Fuel Freedom Act of 2026",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. ____",
+      "title": "To amend the Toxic Substances Control Act to extend the fee authority, and for other purposes.",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 3798",
+      "title": "Safe Access to Cash Act of 2026",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "Senate Amendment to H.R. 2306",
+      "title": "Adams Memorial-Great American Heroes Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 1135",
+      "title": "A bill to amend the National Trails System Act to direct the Secretary of Agriculture to conduct a study on the feasibility of designating the Bonneville Shoreline Trail.",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 252",
+      "title": "GOOD Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 3175",
+      "title": "CIPZIP Act of 2025",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 1510",
+      "title": "Civil Rights Cold Case Records Collection Reauthorization Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 11373",
+      "title": "SECURE 2.0 Technical Corrections Act of 2026",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 3321",
+      "title": "FAIR Leave Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 11333",
+      "title": "Registration Review of Glyphosate Act of 2026",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 2385",
+      "title": "CREATE AI Act of 2025, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
       "legis_num": "S. 4668",
       "title": "Protect College Sports Act of 2026",
       "category": "Items that may be considered pursuant to a rule",
@@ -147,5 +243,5 @@
     "h-r-11244",
     "h-r-11245"
   ],
-  "updated": "2026-12-11T07:03:41+00:00"
+  "updated": "2026-12-12T07:00:05+00:00"
 }
