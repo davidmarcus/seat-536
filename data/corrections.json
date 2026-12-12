@@ -1,5 +1,10 @@
 [
   {
+    "date": "2026-12-12",
+    "bill": "H.R. 11244 (week of 2026-12-14)",
+    "correction": "For a few minutes on 2026-12-12 both voters showed Toss-up on the FY2027 NDAA. The House site returned an error page instead of the bill file, and that page was analyzed as if it were the bill. The verdicts from the actual bill text (week of 2026-12-07: Popularist Yes, Pragmatist Yes) are restored, and the pipeline now rejects web pages that aren't bill text."
+  },
+  {
     "date": "2026-12-08",
     "bill": "35 verdicts (method change)",
     "correction": "Seat 536 moved to a two-pass method. Before, the model scored each bill directly against the Popularist's values. Now the model scores each bill once against a shared catalog of values, including how big each effect is (pass 1), and code turns those effects into each voter's verdict and impact (pass 2). Each bill was re-analyzed once, from the same stored text, under values v2026.5, which has the same values and relative weights as before. Verdicts that changed: Senate amendment to H.R. 2347 Lean Yes to Yes; Senate amendments to H.R. 5334 Lean Yes to Lean No; H.R. 4795 Lean No to Lean Yes; H.R. 1501 Yes to Lean Yes; H.R. 6955 Toss-up to Lean Yes; H.R. 8884 Lean Yes to Toss-up; H.R. 9237 Yes to Lean Yes; H.R. 1181 Yes to Toss-up; H.R. 1041 Lean No to Lean Yes; H.R. 6047 Lean Yes to Yes; H.R. 1329 Toss-up to Yes; H.R. 4312 Yes to Lean Yes. The earlier records remain in the project's Git history."
