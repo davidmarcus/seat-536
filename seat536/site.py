@@ -586,7 +586,7 @@ def build() -> tuple[list[dict], list[dict]]:
         desc = seo.bill_description(b)
         render("bill.html", dest, depth=2, bill=b, catalog_by_id=cat["by_id"],
                page_title=seo.bill_title(b), description=desc, og_type="article",
-               og_image=seo.page_url(img), og_image_alt=f'How AI personas would vote on {b["legis_num"]}',
+               og_image=seo.page_url(img) + "?v=" + seo.card_token(b), og_image_alt=f'How AI personas would vote on {b["legis_num"]}',
                jsonld=seo.bill_jsonld(b, seo.page_url(dest), desc, seo.page_url(img)),
                lastmod=str(b.get("analyzed_at") or b["week"])[:10])
         # One page per persona vote, for that persona's X posts: the same bill page opened on
@@ -600,7 +600,7 @@ def build() -> tuple[list[dict], list[dict]]:
             render("bill.html", pdest, depth=2, bill=b, catalog_by_id=cat["by_id"],
                    page_title=seo.persona_title(b, v),
                    description=seo.persona_description(b, v), og_type="article",
-                   og_image=seo.page_url(pimg),
+                   og_image=seo.page_url(pimg) + "?v=" + seo.card_token(b, v),
                    og_image_alt=f'How {v["voter"]["name"]} would vote on {b["legis_num"]}, and why',
                    canonical=seo.page_url(dest), force_voter=v["voter"]["id"])
     render("404.html", "404.html", root="/", noindex=True, description="This page doesn't exist on Seat 536.")
