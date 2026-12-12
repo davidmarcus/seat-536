@@ -273,7 +273,7 @@ def run_bill(monday: date, item, got, all_identities: list[dict], client, member
         if old and old.get("text_sha256") == sha and old.get("status") in {"published", "held"}:
             print(f"    {ident['id']}: unchanged, skipping")
             continue
-        if not old:
+        if not old or old.get("status") == "skipped":
             prior = earlier_verdict(item.slug, ident["id"], monday, sha)
             if prior:
                 # Same text, scheduled again in a later week: carry the verdict over as is.

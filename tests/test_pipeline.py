@@ -642,3 +642,38 @@ def test_xml_text_handles_html_named_entities():
            b'&bogus; end</text></section></legis-body></bill>')
     text = house.xml_to_text(xml)
     assert "Defense\u2014authorizations & more here end" in text
+
+
+def test_internal_clerk_host_rewritten_to_public():
+    assert house.public_url("https://docsadmin-clerk.house.gov/billsthisweek/20261207/NDAA27_HR_xml.pdf") \
+        == "https://docs.house.gov/billsthisweek/20261207/NDAA27_HR_xml.pdf"
+    assert house.public_url("http://docs.house.gov/billsthisweek/x.pdf") == "http://docs.house.gov/billsthisweek/x.pdf"
+    assert house.public_url("https://www.govinfo.gov/a.xml") == "https://www.govinfo.gov/a.xml"
+
+
+def test_skipped_rerun_carries_earlier_verdict(tmp_path, monkeypatch):
+    """A re-listed bill whose text fetch failed once gets the earlier verdict, not a new analysis."""
+    from datetime import date
+    from seat536 import run
+    item = house.curate(house.parse_schedule((FIX / "floor_20260914.xml").read_bytes()))[0]
+    monkeypatch.setattr(config, "DATA_DIR", tmp_path)
+    monkeypatch.setattr(run.house, "fetch_schedule", lambda m: (b"<schedule/>", "https://example.test/s"))
+    monkeypatch.setattr(run.house, "parse_schedule", lambda xml: [item])
+    monkeypatch.setattr(run.house, "curate", lambda its: its)
+    calls = []
+    monkeypatch.setattr(effects, "score_bill", lambda *a, **k: calls.append(1) or {"status": "held", "cost_usd": 1.0, "attempts": []})
+    ident = identities.load("popularist")
+    early, late = date(2026, 9, 7), date(2026, 9, 14)
+    monkeypatch.setattr(run.house, "get_bill_text", lambda it: (BILL_TEXT, "https://example.test/b"))
+    run.run_week(early, None, [ident], [], {}, False)
+
+    def fail(it):
+        raise RuntimeError("Name or service not known")
+    monkeypatch.setattr(run.house, "get_bill_text", fail)
+    run.run_week(late, None, [ident], [], {}, False)
+    path = tmp_path / "weeks" / late.isoformat() / "popularist" / f"{item.slug}.json"
+    assert json.loads(path.read_text())["status"] == "skipped"
+    monkeypatch.setattr(run.house, "get_bill_text", lambda it: (BILL_TEXT, "https://example.test/b"))
+    run.run_week(late, None, [ident], [], {}, False)
+    rec = json.loads(path.read_text())
+    assert len(calls) == 1 and rec["status"] == "held" and rec["carried_from_week"] == early.isoformat()
