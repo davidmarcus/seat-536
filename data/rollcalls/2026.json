@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-11T07:04:12",
- "last": 354,
+ "checked": "2026-12-12T07:00:21",
+ "last": 355,
  "rolls": {
   "1": {
    "date": "2026-01-06",
@@ -3125,6 +3125,17 @@
    "question": "On Agreeing to the Resolution",
    "result": "Passed",
    "yea": 213
+  },
+  "355": {
+   "date": "2026-12-11",
+   "desc": "Farm, Food, and National Security Act",
+   "legis": "H R 11270",
+   "nay": 43,
+   "not_voting": 12,
+   "present": 0,
+   "question": "On Passage",
+   "result": "Passed",
+   "yea": 376
   },
   "36": {
    "date": "2026-01-21",
