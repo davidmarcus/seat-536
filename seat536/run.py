@@ -165,6 +165,18 @@ def earlier_verdict(slug: str, identity: str, monday: date, sha: str) -> tuple[s
     return None
 
 
+def earlier_verdict_same_file(item, identity: str, monday: date) -> tuple[str, dict] | None:
+    names = {house.file_name(f["url"]) for f in item.files if f.get("url")}
+    for wdir in reversed(_week_dirs()):
+        if wdir.name >= monday.isoformat():
+            continue
+        rec = load_json(wdir / identity / f"{item.slug}.json", None)
+        if (rec and is_two_pass(rec) and rec.get("status") in {"published", "held"}
+                and house.file_name(rec.get("source_url", "")) in names):
+            return wdir.name, rec
+    return None
+
+
 def move_from_earlier_weeks(slug: str, monday: date) -> None:
     """Once this week has the bill, take it off earlier weeks' lists. Their verdict files
     stay on disk as history; the bill just shows once, in the week it came up."""
@@ -262,6 +274,15 @@ def run_bill(monday: date, item, got, all_identities: list[dict], client, member
         path = week_dir / ident["id"] / f"{item.slug}.json"
         old = load_json(path, None)
         if got is None:
+            prior = None if (old and old.get("status") != "skipped") else \
+                earlier_verdict_same_file(item, ident["id"], monday)
+            if prior:
+                # The text couldn't be fetched this time, but an earlier week analyzed the
+                # same listed file: show that verdict rather than Skipped.
+                write_json(path, {**prior[1], "week_of": monday.isoformat(),
+                                  "carried_from_week": prior[0]})
+                print(f"    {ident['id']}: text unavailable; same file as week of {prior[0]}, carried over")
+                continue
             if not old:
                 write_json(path, {**base, "identity": ident["id"],
                                   "values_version": ident["values"]["version"], "status": "skipped",

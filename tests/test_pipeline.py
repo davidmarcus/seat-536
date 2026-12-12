@@ -677,3 +677,35 @@ def test_skipped_rerun_carries_earlier_verdict(tmp_path, monkeypatch):
     run.run_week(late, None, [ident], [], {}, False)
     rec = json.loads(path.read_text())
     assert len(calls) == 1 and rec["status"] == "held" and rec["carried_from_week"] == early.isoformat()
+
+
+def test_html_error_page_is_not_bill_text(monkeypatch):
+    item = house.FloorItem("1", "H.R. 1", "X", "rule",
+                           [{"url": "https://docs.house.gov/billsthisweek/20261207/A_xml.pdf", "type": "PDF"}])
+    monkeypatch.setattr(house, "fetch", lambda url, timeout=60: b"<!DOCTYPE html><html><body>" + b"An error has occurred. " * 20 + b"</body></html>")
+    import pytest
+    with pytest.raises(RuntimeError, match="HTML"):
+        house.get_bill_text(item)
+
+
+def test_unfetchable_text_carries_verdict_for_same_file(tmp_path, monkeypatch):
+    from datetime import date
+    from seat536 import run
+    url = "https://docs.house.gov/billsthisweek/20260907/BILL_xml.pdf"
+    item = house.FloorItem("1", "H.R. 9", "Some Act", "rule", [{"url": url, "type": "PDF"}])
+    monkeypatch.setattr(config, "DATA_DIR", tmp_path)
+    monkeypatch.setattr(run.house, "fetch_schedule", lambda m: (b"<schedule/>", "https://example.test/s"))
+    monkeypatch.setattr(run.house, "parse_schedule", lambda xml: [item])
+    monkeypatch.setattr(run.house, "curate", lambda its: its)
+    monkeypatch.setattr(run.house, "get_bill_text", lambda it: (BILL_TEXT, url))
+    monkeypatch.setattr(effects, "score_bill", lambda *a, **k: {"status": "held", "cost_usd": 1.0, "attempts": []})
+    ident = identities.load("popularist")
+    early, late = date(2026, 9, 7), date(2026, 9, 14)
+    run.run_week(early, None, [ident], [], {}, False)
+
+    def fail(it):
+        raise RuntimeError("got an HTML page, not bill text")
+    monkeypatch.setattr(run.house, "get_bill_text", fail)
+    run.run_week(late, None, [ident], [], {}, False)
+    rec = json.loads((tmp_path / "weeks" / late.isoformat() / "popularist" / "h-r-9.json").read_text())
+    assert rec["status"] == "held" and rec["carried_from_week"] == early.isoformat()

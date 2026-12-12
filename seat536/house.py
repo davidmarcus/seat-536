@@ -202,6 +202,15 @@ def pdf_to_text(pdf_bytes: bytes) -> str:
     return _LINE_NUMBER.sub("", text)
 
 
+def _looks_like_html(raw: bytes) -> bool:
+    head = raw[:512].lstrip().lower()
+    return head.startswith((b"<!doctype html", b"<html")) or b"<html" in head
+
+
+def file_name(url: str) -> str:
+    return (url or "").replace("%20", " ").rsplit("/", 1)[-1].lower()
+
+
 def get_bill_text(item: FloorItem) -> tuple[str, str] | None:
     """Return (text, source_url) or None if no usable text. Tries the preferred file first,
     then every other listed file, so one unreadable file doesn't leave a bill unanalyzed."""
@@ -214,6 +223,9 @@ def get_bill_text(item: FloorItem) -> tuple[str, str] | None:
     for f in [first] + others:
         try:
             raw = fetch(f["url"], timeout=120)
+            if _looks_like_html(raw):
+                # docs.house.gov answers a missing file with an HTML error page (status 200).
+                raise ValueError("got an HTML page, not bill text")
             text = (pdf_to_text(raw) if raw[:5] == b"%PDF-" else xml_to_text(raw)).strip()
         except Exception as e:
             errors.append(f"{f['url']}: {e}")
