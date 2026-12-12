@@ -228,6 +228,18 @@ def bill_image(bill: dict, path: Path) -> None:
     img.save(path, optimize=True)
 
 
+def card_token(bill: dict, vote: dict | None = None) -> str:
+    """A short fingerprint of what a share card shows. It goes in the card's image URL and in
+    the link an X post uses, so X (which caches cards by URL) fetches a fresh card whenever
+    the verdict on it changes."""
+    import hashlib, json
+    votes = [vote] if vote else bill.get("votes", [])
+    shown = [bill.get("legis_num"), bill.get("title")] + [
+        [(v.get("voter") or {}).get("id"), v.get("vote"), (v.get("brief") or {}).get("impact_label"),
+         (v.get("brief") or {}).get("bottom_line")] for v in votes]
+    return hashlib.sha256(json.dumps(shown, sort_keys=True, default=str).encode()).hexdigest()[:10]
+
+
 def persona_page(bill: dict, voter_id: str) -> str:
     """One persona's view of a bill: the page its X posts link to, with its own share card."""
     return f'weeks/{bill["week"]}/{bill["slug"]}-{voter_id}.html'

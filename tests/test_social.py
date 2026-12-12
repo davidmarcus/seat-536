@@ -24,7 +24,7 @@ def test_compose_has_vote_reason_hashtag_link():
     assert text.startswith("✅ I would vote YES on H.R. 1234, Good Name Act.")
     assert "Does a thing." in text and "#hr1234" in text
     # Links to the persona's own page, which has that persona's share card.
-    assert text.endswith("/weeks/2026-12-07/h-r-1234-popularist.html")
+    assert "/weeks/2026-12-07/h-r-1234-popularist.html?v=" in text.split()[-1]
     assert social._x_len(text) <= social.LIMIT
 
 
@@ -93,3 +93,33 @@ def test_posts_through_worker_and_logs(monkeypatch, tmp_path):
     assert sent and sent[0][0] == "popularist" and "#hr1234" in sent[0][1]
     assert social.load_ledger()["popularist"]["2026-12-07/h-r-1234"]["post_id"] == "123"
     assert social.main([]) == 0 and len(sent) == 1   # never twice
+
+
+def test_title_clip_keeps_initials():
+    b = _bill(title="Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+              why="Funds things. " * 18)
+    text = social.compose(b, b["by"]["popularist"])
+    assert ", Michael D.\n" not in text and ", Michael D. " not in text.split("\n")[0][-14:]
+    first = text.split("\n")[0]
+    assert "Michael D. Rogers" in first
+
+
+def test_post_link_changes_with_verdict():
+    a, b = _bill(vote="Yes"), _bill(vote="Toss-up")
+    ua, ub = social.post_url(a, a["by"]["popularist"]), social.post_url(b, b["by"]["popularist"])
+    assert ua != ub and ua.split("?")[0] == ub.split("?")[0]
+    assert social.compose(a, a["by"]["popularist"]).endswith(ua)
+
+
+def test_correction_wording():
+    b = _bill(days_ago=3)
+    v = b["by"]["popularist"]
+    done = {"2026-12-07/h-r-1234": {"vote": "Toss-up",
+                                    "posted_at": datetime.now(timezone.utc).isoformat()}}
+    assert social.is_correction(b, v, done)
+    text = social.compose(b, v, update_from="Toss-up", correction=True)
+    assert "corrects my earlier post, which said Toss-up in error" in text
+    assert "new analysis" not in text
+    fresh = _bill(days_ago=0)
+    old = {"2026-12-07/h-r-1234": {"vote": "Toss-up", "posted_at": "2026-01-01T00:00:00+00:00"}}
+    assert not social.is_correction(fresh, fresh["by"]["popularist"], old)

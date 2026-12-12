@@ -38,7 +38,7 @@ def test_built_site_has_seo_basics():
         html = (out / rel).read_text()
         assert f'<link rel="canonical" href="{u}">' in html
         img = re.search(r'<meta property="og:image" content="([^"]+)"', html).group(1)
-        assert (out / img[len(config.SITE_URL):]).exists()
+        assert "?v=" in img and (out / img[len(config.SITE_URL):].split("?")[0]).exists()
         ld = re.search(r'<script type="application/ld\+json">(.*?)</script>', html, re.S).group(1)
         assert json.loads(ld)[0]["@type"] == "Article"
         assert "github.io" not in html

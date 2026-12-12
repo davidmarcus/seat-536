@@ -58,6 +58,12 @@ def bill_url(bill: dict, persona: str | None = None) -> str:
     return seo.page_url(f'weeks/{bill["week"]}/{bill["slug"]}.html')
 
 
+def post_url(bill: dict, vote: dict) -> str:
+    """The link a post carries: the persona's page, tagged with its card's fingerprint. X caches
+    a card by link, so a post about a changed verdict must not reuse an old link."""
+    return bill_url(bill, (vote.get("voter") or {}).get("id")) + "?v=" + seo.card_token(bill, vote)
+
+
 # X has no bold, so the vote stands out with a marker and capitals instead. (Unicode "bold"
 # letters would be read out letter by letter by screen readers and miss X search.)
 MARKS = {"Yes": "✅", "Lean Yes": "✅", "No": "❌", "Lean No": "❌", "Toss-up": "⚖️", "Abstain": "⚖️"}
@@ -80,11 +86,17 @@ def _x_len(text: str) -> int:
     return sum(1 if ord(c) <= 4351 or 8192 <= ord(c) <= 8247 else 2 for c in text)
 
 
-def _clip(text: str, room: int) -> str:
-    """Shorten to room characters: whole sentences if any fit, else at a word."""
+def _clip(text: str, room: int, sentences: bool = True) -> str:
+    """Shorten to room characters: whole sentences if any fit, else at a word. Titles use
+    sentences=False: a name like "Michael D. Rogers ..." is not two sentences."""
     if len(text) <= room:
         return text
     kept = ""
+    if not sentences:
+        cut = text[: max(0, room - 1)].rsplit(" ", 1)[0].rstrip(",;:—- ")
+        # Don't end on a dangling "for", "of", "the": "...Authorization Act…", not "...Act for…".
+        cut = re.sub(r"(?:\s+(?:for|of|the|and|to|on|in|a|an))+$", "", cut, flags=re.I)
+        return cut + "…" if cut else ""
     for sentence in re.split(r"(?<=[.!?])\s+", text):
         if len(kept) + len(sentence) + 1 > room:
             break
@@ -95,7 +107,8 @@ def _clip(text: str, room: int) -> str:
     return cut + "…" if cut else ""
 
 
-def compose(bill: dict, vote: dict, update_from: str | None = None) -> str:
+def compose(bill: dict, vote: dict, update_from: str | None = None,
+            correction: bool = False) -> str:
     """One persona's post on one bill: its vote, why, the bill hashtag and a link."""
     from .site import short_title
     title = short_title(bill.get("title", ""))
@@ -103,11 +116,12 @@ def compose(bill: dict, vote: dict, update_from: str | None = None) -> str:
     if update_from:
         mark, _, rest = head.partition(" I ")
         head = (f'{mark} Update: I {rest}' if rest else f'Update: {head}') + \
-            f' (was {update_from}, after a new analysis)'
+            (f' (corrects my earlier post, which said {update_from} in error)' if correction
+             else f' (was {update_from}, after analyzing new bill text)')
     brief = vote.get("brief") or {}
     drivers = [r["name"] for r in (brief.get("rows") or [])[:2]]
     why = (brief.get("bottom_line") or "").strip()
-    tail = f'{hashtag(bill["legis_num"])} {bill_url(bill, (vote.get("voter") or {}).get("id"))}'
+    tail = f'{hashtag(bill["legis_num"])} {post_url(bill, vote)}'
     moved = f'Weighed most: {", ".join(drivers)}.' if drivers else ""
 
     impact = f' Impact {brief["impact_label"]}.' if brief.get("impact_label") else ""
@@ -119,8 +133,8 @@ def compose(bill: dict, vote: dict, update_from: str | None = None) -> str:
 
     # The vote, link and reason matter most; drop the drivers, then shorten or drop the
     # title, and only then clip the reason.
-    short = _clip(title, 60)
-    for t, m in ((title, moved), (short, moved), (title, ""), (short, ""), ("", "")):
+    short = _clip(title, 60, sentences=False)
+    for t, m in ((title, moved), (title, ""), (short, moved), (short, ""), ("", "")):
         text = build(t, why, m)
         if _x_len(text) <= LIMIT:
             return text
@@ -173,6 +187,16 @@ def pending(bills: list[dict], persona: str, ledger: dict, now: datetime | None 
         out.append((when, b, v, prev["vote"] if prev else None))
     out.sort(key=lambda x: x[0])
     return [(b, v, p) for _, b, v, p in out[:MAX_PER_RUN]]
+
+
+def is_correction(bill: dict, vote: dict, done: dict) -> bool:
+    """A changed verdict whose analysis is older than the post it replaces: the earlier post
+    was wrong (say, an error page analyzed as the bill), not overtaken by new bill text."""
+    posted = (done.get(_key(bill)) or {}).get("posted_at")
+    when = _analyzed(bill, vote)
+    if not posted or not when:
+        return False
+    return when < datetime.fromisoformat(posted)
 
 
 def seed(bills: list[dict], ledger: dict) -> int:
@@ -259,11 +283,11 @@ def main(argv: list[str] | None = None) -> int:
             print(f'{p["name"]}: X account not connected yet, skipped.')
             continue
         for b, v, prev in pending(bills, p["id"], ledger):
-            text = compose(b, v, update_from=prev)
+            text = compose(b, v, update_from=prev, correction=is_correction(b, v, ledger.get(p["id"], {})))
             if dry:
                 print(f'--- @{HANDLES.get(p["id"], p["id"])} ({_x_len(text)} chars)\n{text}\n')
                 continue
-            url = bill_url(b, p["id"])
+            url = post_url(b, v)
             if not _live(url):
                 print(f"{url} isn't live yet; will post next run.")
                 continue
