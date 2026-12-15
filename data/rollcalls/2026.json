@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-12T13:18:33",
- "last": 355,
+ "checked": "2026-12-15T11:18:12",
+ "last": 357,
  "rolls": {
   "1": {
    "date": "2026-01-06",
@@ -3136,6 +3136,28 @@
    "question": "On Passage",
    "result": "Passed",
    "yea": 376
+  },
+  "356": {
+   "date": "2026-12-14",
+   "desc": "Providing for the concurrence by the House in the Senate amendments to H.R. 2290, with amendments",
+   "legis": "H RES 1697",
+   "nay": 6,
+   "not_voting": 67,
+   "present": 0,
+   "question": "On Motion to Suspend the Rules and Agree",
+   "result": "Passed",
+   "yea": 358
+  },
+  "357": {
+   "date": "2026-12-14",
+   "desc": "SECURE 2.0 Technical Corrections Act",
+   "legis": "H R 11373",
+   "nay": 9,
+   "not_voting": 67,
+   "present": 0,
+   "question": "On Motion to Suspend the Rules and Pass, as Amended",
+   "result": "Passed",
+   "yea": 355
   },
   "36": {
    "date": "2026-01-21",
