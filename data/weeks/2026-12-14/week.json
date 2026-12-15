@@ -52,7 +52,7 @@
       "picked": false
     },
     {
-      "legis_num": "Senate Amendment to H.R. 2317",
+      "legis_num": "House Amendment to Senate Amendment to H.R. 2317",
       "title": "Northern Nevada Economic Development and Conservation Act of 2026",
       "category": "Items that may be considered under suspension of the rules",
       "picked": false
@@ -89,7 +89,7 @@
     },
     {
       "legis_num": "H.R. 6207",
-      "title": "Chip EQUIP Act",
+      "title": "Chip EQUIP Act, as amended",
       "category": "Items that may be considered under suspension of the rules",
       "picked": false
     },
@@ -131,7 +131,7 @@
     },
     {
       "legis_num": "H. Res. 1696",
-      "title": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes.",
+      "title": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes., as amended",
       "category": "Items that may be considered under suspension of the rules",
       "picked": false
     },
@@ -149,12 +149,12 @@
     },
     {
       "legis_num": "H.R. 11115",
-      "title": "Fuel Freedom Act of 2026",
+      "title": "Corn Ethanol Mandate Elimination Act of 2026, as amended",
       "category": "Items that may be considered under suspension of the rules",
       "picked": false
     },
     {
-      "legis_num": "H.R. ____",
+      "legis_num": "S. ____",
       "title": "To amend the Toxic Substances Control Act to extend the fee authority, and for other purposes.",
       "category": "Items that may be considered under suspension of the rules",
       "picked": false
@@ -197,7 +197,7 @@
     },
     {
       "legis_num": "H.R. 11373",
-      "title": "SECURE 2.0 Technical Corrections Act of 2026",
+      "title": "SECURE 2.0 Technical Corrections Act of 2026, as amended",
       "category": "Items that may be considered under suspension of the rules",
       "picked": false
     },
@@ -220,6 +220,18 @@
       "picked": false
     },
     {
+      "legis_num": "Senate Amendment to H.R. 2290",
+      "title": "World War II Women's Memorial Location Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Res. ___",
+      "title": "Providing for the concurrence by the House in the Senate amendments to H.R. 2290, with amendments. (Health Care Extenders and Improvement Act)",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
       "legis_num": "S. 4668",
       "title": "Protect College Sports Act of 2026",
       "category": "Items that may be considered pursuant to a rule",
@@ -236,6 +248,24 @@
       "title": "Foreign Intelligence Accountability Act",
       "category": "Items that may be considered pursuant to a rule",
       "picked": true
+    },
+    {
+      "legis_num": "H. Res. 1698",
+      "title": "Providing for consideration of the bill (S. 4668) to protect the name, image, and likeness rights of, and provide protections for, student athletes and to promote fair competition among intercollegiate athletics, and for other purposes.",
+      "category": "Items that may be considered",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Res. 1699",
+      "title": "Providing for consideration of the bill (H.R. 11244) to authorize appropriations for fiscal year 2027 for military activities of the Department of Defense, for military construction, and for defense activities of the Department of Energy, to prescribe military personnel strengths for such fiscal year, and for other purposes, and providing for disposition of the Senate amendment to the bill (H.R. 2306) to reauthorize the Adams Memorial Commission, and for other purposes.",
+      "category": "Items that may be considered",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Res. 1700",
+      "title": "Providing for consideration of the bill (H.R. 11245) to reauthorize title VII of the Foreign Intelligence Surveillance Act of 1978, and for other purposes; and for other purposes.",
+      "category": "Items that may be considered",
+      "picked": false
     }
   ],
   "picked": [
@@ -243,5 +273,5 @@
     "h-r-11244",
     "h-r-11245"
   ],
-  "updated": "2026-12-12T13:18:08+00:00"
+  "updated": "2026-12-15T11:17:46+00:00"
 }
