@@ -2,9 +2,12 @@ name: Analyze and publish
 
 on:
   schedule:
-    # Weekdays at 14:00 UTC (9 or 10 a.m. Eastern). Unchanged bills are skipped, so
-    # extra runs cost nothing; they catch schedule and text updates before votes.
-    - cron: "0 14 * * 1-5"
+    # Weekdays, twice: 13:17 and 21:17 UTC (morning and afternoon Eastern). Unchanged bills
+    # are skipped, so extra runs cost nothing; they catch schedule and text updates before
+    # votes. Off the hour on purpose: GitHub delays top-of-the-hour schedules most (the old
+    # 14:00 run often started 10-21 hours late), and the second run covers a slow first one.
+    - cron: "17 13 * * 1-5"
+    - cron: "17 21 * * 1-5"
   workflow_dispatch:
     inputs:
       week:
