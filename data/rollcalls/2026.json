@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-15T11:18:12",
- "last": 357,
+ "checked": "2026-12-16T06:40:14",
+ "last": 364,
  "rolls": {
   "1": {
    "date": "2026-01-06",
@@ -3159,6 +3159,28 @@
    "result": "Passed",
    "yea": 355
   },
+  "358": {
+   "date": "2026-12-15",
+   "desc": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
+   "legis": "H RES 1699",
+   "nay": 210,
+   "not_voting": 9,
+   "present": 0,
+   "question": "On Ordering the Previous Question",
+   "result": "Passed",
+   "yea": 213
+  },
+  "359": {
+   "date": "2026-12-15",
+   "desc": "Providing for consideration of the bill (H.R. 11244) Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027, and providing for disposition of the Senate amendment to the bill (H.R. 2306) The Adams Memorial-Great American Heroes Act",
+   "legis": "H RES 1699",
+   "nay": 216,
+   "not_voting": 4,
+   "present": 0,
+   "question": "On Agreeing to the Resolution",
+   "result": "Failed",
+   "yea": 212
+  },
   "36": {
    "date": "2026-01-21",
    "desc": "Supporting Pregnant and Parenting Women and Families Act",
@@ -3169,6 +3191,61 @@
    "question": "On Motion to Recommit",
    "result": "Failed",
    "yea": 209
+  },
+  "360": {
+   "date": "2026-12-15",
+   "desc": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
+   "legis": "H RES 1698",
+   "nay": 211,
+   "not_voting": 9,
+   "present": 0,
+   "question": "On Ordering the Previous Question",
+   "result": "Passed",
+   "yea": 212
+  },
+  "361": {
+   "date": "2026-12-15",
+   "desc": "Providing for consideration of the bill (S. 4668) Protect College Sports Act",
+   "legis": "H RES 1698",
+   "nay": 211,
+   "not_voting": 8,
+   "present": 0,
+   "question": "On Agreeing to the Resolution",
+   "result": "Passed",
+   "yea": 213
+  },
+  "362": {
+   "date": "2026-12-15",
+   "desc": "Amending the Rules of the House of Representatives to provide for criminal background checks of certain employees of the House, and for other purposes",
+   "legis": "H RES 1696",
+   "nay": 202,
+   "not_voting": 9,
+   "present": 0,
+   "question": "On Motion to Suspend the Rules and Agree, as Amended",
+   "result": "Failed",
+   "yea": 220
+  },
+  "363": {
+   "date": "2026-12-15",
+   "desc": "Protect College Sports Act",
+   "legis": "S 4668",
+   "nay": 209,
+   "not_voting": 14,
+   "present": 0,
+   "question": "On Motion to Commit",
+   "result": "Failed",
+   "yea": 208
+  },
+  "364": {
+   "date": "2026-12-15",
+   "desc": "Protect College Sports Act",
+   "legis": "S 4668",
+   "nay": 205,
+   "not_voting": 9,
+   "present": 0,
+   "question": "On Passage",
+   "result": "Passed",
+   "yea": 218
   },
   "37": {
    "date": "2026-01-21",
