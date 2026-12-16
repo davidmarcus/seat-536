@@ -11,7 +11,7 @@
     },
     {
       "legis_num": "H.R. 3307",
-      "title": "Eastern Mediterranean Gateway Act",
+      "title": "Eastern Mediterranean Gateway Act, as amended",
       "category": "Items that may be considered under suspension of the rules",
       "picked": false
     },
@@ -280,6 +280,12 @@
       "picked": false
     },
     {
+      "legis_num": "S. 5985",
+      "title": "Export Import Bank Reauthorization of 2027",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
       "legis_num": "S. 4668",
       "title": "Protect College Sports Act of 2026",
       "category": "Items that may be considered pursuant to a rule",
@@ -321,5 +327,5 @@
     "h-r-11244",
     "h-r-11245"
   ],
-  "updated": "2026-12-16T09:31:47+00:00"
+  "updated": "2026-12-16T21:49:24+00:00"
 }
