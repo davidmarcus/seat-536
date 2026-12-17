@@ -238,8 +238,8 @@
       "picked": false
     },
     {
-      "legis_num": "Senate Amendment to H.R. 6703",
-      "title": "America the Beautiful Act",
+      "legis_num": "H. Res. ___",
+      "title": "Providing for the concurrence by the House in the Senate amendment to H.R. 6703, with amendments. (America the Beautiful Act)",
       "category": "Items that may be considered under suspension of the rules",
       "picked": false
     },
@@ -274,14 +274,26 @@
       "picked": false
     },
     {
-      "legis_num": "H.R. 11245",
-      "title": "Foreign Intelligence Accountability Act, as amended",
+      "legis_num": "S. 1353",
+      "title": "Foreign Intelligence Accountability Act",
       "category": "Items that may be considered under suspension of the rules",
       "picked": false
     },
     {
       "legis_num": "S. 5985",
       "title": "Export Import Bank Reauthorization of 2027",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 6019",
+      "title": "James T. Woods Community Safety Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "Senate Amendment to H.R. 8730",
+      "title": "Connected Vehicle Security Act of 2026",
       "category": "Items that may be considered under suspension of the rules",
       "picked": false
     },
@@ -327,5 +339,5 @@
     "h-r-11244",
     "h-r-11245"
   ],
-  "updated": "2026-12-17T01:48:27+00:00"
+  "updated": "2026-12-17T18:30:32+00:00"
 }
