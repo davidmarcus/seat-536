@@ -1,6 +1,6 @@
 {
- "checked": "2026-12-17T01:48:45",
- "last": 364,
+ "checked": "2026-12-17T18:31:20",
+ "last": 380,
  "rolls": {
   "1": {
    "date": "2026-01-06",
@@ -3247,6 +3247,61 @@
    "result": "Passed",
    "yea": 218
   },
+  "365": {
+   "date": "2026-12-16",
+   "desc": "To extend the authority for modifications to the Second Division Memorial in the District of Columbia",
+   "legis": "S 1353",
+   "nay": 88,
+   "not_voting": 11,
+   "present": 0,
+   "question": "On Motion to Suspend the Rules and Pass, as Amended",
+   "result": "Passed",
+   "yea": 333
+  },
+  "366": {
+   "date": "2026-12-16",
+   "desc": "Michael D. Rogers National Defense Authorization Act for Fiscal Year 2027",
+   "legis": "H R 11244",
+   "nay": 216,
+   "not_voting": 11,
+   "present": 0,
+   "question": "On Motion to Suspend the Rules and Pass",
+   "result": "Failed",
+   "yea": 205
+  },
+  "367": {
+   "date": "2026-12-16",
+   "desc": "ALERT Act",
+   "legis": "H R 7613",
+   "nay": 9,
+   "not_voting": 10,
+   "present": 0,
+   "question": "On Motion to Suspend the Rules and Concur in the Senate Amendment",
+   "result": "Passed",
+   "yea": 413
+  },
+  "368": {
+   "date": "2026-12-16",
+   "desc": "Sam Graves Water Resources Development Act",
+   "legis": "H R 11424",
+   "nay": 4,
+   "not_voting": 12,
+   "present": 0,
+   "question": "On Motion to Suspend the Rules and Pass, as Amended",
+   "result": "Passed",
+   "yea": 416
+  },
+  "369": {
+   "date": "2026-12-16",
+   "desc": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act",
+   "legis": "H R 1144",
+   "nay": 44,
+   "not_voting": 11,
+   "present": 0,
+   "question": "On Motion to Suspend the Rules and Pass, as Amended",
+   "result": "Passed",
+   "yea": 376
+  },
   "37": {
    "date": "2026-01-21",
    "desc": "Supporting Pregnant and Parenting Women and Families Act",
@@ -3258,6 +3313,116 @@
    "result": "Passed",
    "yea": 215
   },
+  "370": {
+   "date": "2026-12-16",
+   "desc": "Unaccompanied Children Protection and Accountability Act",
+   "legis": "H R 11158",
+   "nay": 213,
+   "not_voting": 15,
+   "present": 0,
+   "question": "On Motion to Suspend the Rules and Pass",
+   "result": "Failed",
+   "yea": 204
+  },
+  "371": {
+   "date": "2026-12-16",
+   "desc": "Fuel Freedom Act",
+   "legis": "H R 11115",
+   "nay": 301,
+   "not_voting": 13,
+   "present": 0,
+   "question": "On Motion to Suspend the Rules and Pass, as Amended",
+   "result": "Failed",
+   "yea": 117
+  },
+  "372": {
+   "date": "2026-12-16",
+   "desc": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections",
+   "legis": "H J RES 152",
+   "nay": 173,
+   "not_voting": 9,
+   "present": 0,
+   "question": "On Motion to Suspend the Rules and Pass",
+   "result": "Failed",
+   "yea": 250
+  },
+  "373": {
+   "date": "2026-12-16",
+   "desc": "To authorize the Secretary of the Interior to extend certain leases within units of the National Park System without opening the lease to bidding",
+   "legis": "H R 4931",
+   "nay": 208,
+   "not_voting": 8,
+   "present": 0,
+   "question": "On Motion to Suspend the Rules and Concur in the Senate Amendment",
+   "result": "Failed",
+   "yea": 216
+  },
+  "374": {
+   "date": "2026-12-16",
+   "desc": "D.C. Violent Crime Accountability Act",
+   "legis": "H R 11346",
+   "nay": 206,
+   "not_voting": 9,
+   "present": 0,
+   "question": "On Motion to Suspend the Rules and Pass",
+   "result": "Failed",
+   "yea": 217
+  },
+  "375": {
+   "date": "2026-12-16",
+   "desc": "James T. Woods Act",
+   "legis": "S 6019",
+   "nay": 0,
+   "not_voting": 9,
+   "present": 0,
+   "question": "On Motion to Suspend the Rules and Pass",
+   "result": "Passed",
+   "yea": 423
+  },
+  "376": {
+   "date": "2026-12-16",
+   "desc": "Providing for the concurrence by the House in the Senate amendment to H.R. 6703, with amendments",
+   "legis": "H RES 1704",
+   "nay": 15,
+   "not_voting": 8,
+   "present": 0,
+   "question": "On Motion to Suspend the Rules and Agree",
+   "result": "Passed",
+   "yea": 408
+  },
+  "377": {
+   "date": "2026-12-16",
+   "desc": "NASA Authorization Act",
+   "legis": "H R 7273",
+   "nay": 10,
+   "not_voting": 9,
+   "present": 0,
+   "question": "On Motion to Suspend the Rules and Pass, as Amended",
+   "result": "Passed",
+   "yea": 413
+  },
+  "378": {
+   "date": "2026-12-16",
+   "desc": "Take Care of America\u2019s Veterans Act",
+   "legis": "H R 9237",
+   "nay": 51,
+   "not_voting": 9,
+   "present": 0,
+   "question": "On Motion to Suspend the Rules and Concur in the Senate Amendment",
+   "result": "Passed",
+   "yea": 372
+  },
+  "379": {
+   "date": "2026-12-17",
+   "desc": "Epstein Files Transparency Act II",
+   "legis": "H R 185",
+   "nay": 5,
+   "not_voting": 12,
+   "present": 0,
+   "question": "Passage, Objections of the President To The Contrary Notwithstanding",
+   "result": "Passed",
+   "yea": 415
+  },
   "38": {
    "date": "2026-01-21",
    "desc": "Providing for congressional disapproval under chapter 8 of title 5, United States Code, of the rule submitted by the Bureau of Land Management relating to Public Land Order No. 7917 for Withdrawal of Federal Lands; Cook, Lake, and Saint Louis Counties, MN",
@@ -3268,6 +3433,17 @@
    "question": "On Passage",
    "result": "Passed",
    "yea": 214
+  },
+  "380": {
+   "date": "2026-12-17",
+   "desc": "Connected Vehicle Security Act",
+   "legis": "H R 8730",
+   "nay": 7,
+   "not_voting": 19,
+   "present": 1,
+   "question": "On Motion to Suspend the Rules and Concur in the Senate Amendments",
+   "result": "Passed",
+   "yea": 405
   },
   "39": {
    "date": "2026-01-22",
