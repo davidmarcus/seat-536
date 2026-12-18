@@ -20,7 +20,7 @@ import re
 from dataclasses import dataclass
 from datetime import date, datetime, timedelta, timezone
 
-from . import config, effects, house, identities, scoring
+from . import config, effects, house, identities, outcomes, scoring
 
 
 def load_json(path, default):
@@ -35,6 +35,10 @@ def write_json(path, data):
 def weeks_to_run(today: date) -> list[date]:
     monday = house.week_monday(today)
     weeks = [monday]
+    if today.weekday() == 0:
+        # Last week again: a suspension bill voted on after Friday's last run is picked
+        # up now. Bills already analyzed cost nothing.
+        weeks.insert(0, monday - timedelta(days=7))
     if today.weekday() >= 4:  # Friday to Sunday: next week's schedule is usually posted
         weeks.append(monday + timedelta(days=7))
     return weeks
@@ -89,7 +93,8 @@ def run_week(monday: date, client, identities: list[dict], member_names, usage, 
         return
     xml, schedule_url = got_schedule
     items = house.parse_schedule(xml)
-    curated = house.curate(items)
+    rollcalls = outcomes.load_all()
+    curated = house.curate(items, voted=lambda i: outcomes.find_vote(i.legis_num, rollcalls) is not None)
     week_dir = config.DATA_DIR / "weeks" / monday.isoformat()
     # A bill listed in several weeks' schedules belongs to the latest one: earlier
     # listings were postponed. Skip it here if a later week already has it.
@@ -575,6 +580,14 @@ def main(argv=None):
     else:
         weeks = weeks_to_run(date.today())
     limits = RunLimits(max_new=args.max_new, budget_usd=args.run_budget)
+    if not (args.rescore or args.migrate):
+        # Suspension bills are covered once the House holds a recorded vote on them, so
+        # look for new roll calls first (plain code, clerk.house.gov, cached).
+        for year in outcomes.years_to_check():
+            try:
+                outcomes.update(year)
+            except Exception as e:  # keep going with the cached votes
+                print(f"  roll calls {year}: {e}")
     all_identities = [identities.load(i) for i in identities.ids()]
     usage = load_json(config.DATA_DIR / "usage.json", {})
     client = None

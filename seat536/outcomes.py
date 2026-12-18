@@ -25,9 +25,9 @@ DELAY_SECONDS = 1.5
 MAX_FETCH_PER_RUN = 400   # a full year is ~700; the rest comes on the next run
 
 # Questions that decide whether a bill passes the House.
-PASSAGE = re.compile(r"^On (Passage|Motion to Suspend the Rules and Pass|Agreeing to the (Joint )?Resolution)", re.I)
+PASSAGE = re.compile(r"^On (Passage|Motion to Suspend the Rules and (Pass|Agree)|Agreeing to the (Joint )?Resolution)", re.I)
 # For a Senate amendment, the House decides by concurring (or agreeing) in it.
-CONCUR = re.compile(r"^On (Motion to (Concur|Agree)|Concurring|Agreeing to the Senate Amendment)", re.I)
+CONCUR = re.compile(r"^On (Motion to (Suspend the Rules and )?(Concur|Agree)|Concurring|Agreeing to the Senate Amendment)", re.I)
 
 MONTHS = {m: i for i, m in enumerate(["Jan", "Feb", "Mar", "Apr", "May", "Jun", "Jul", "Aug",
                                       "Sep", "Oct", "Nov", "Dec"], 1)}

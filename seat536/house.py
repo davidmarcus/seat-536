@@ -15,13 +15,14 @@ USER_AGENT = "seat-536 (open-source civic project; +https://github.com/davidmarc
 
 CURATION_RULE = (
     "Each week Seat 536 takes the House floor schedule published at docs.house.gov and keeps "
-    "every bill or joint resolution that is not listed under suspension of the rules. Bills "
-    "under suspension are usually uncontroversial and often pass by voice vote; the rest are "
-    "the ones that get debated and get recorded votes. Simple House resolutions (H. Res.) are "
-    "left out, because they are mostly procedural rules or concern individual members, and so "
-    "are concurrent resolutions (H. Con. Res., S. Con. Res.), which don't become law. Items "
-    f"are taken in schedule order, up to {config.MAX_BILLS_PER_WEEK} a week. Items later "
-    "removed from the schedule are dropped."
+    "every bill or joint resolution that is not listed under suspension of the rules, up to "
+    f"{config.MAX_BILLS_PER_WEEK} a week in schedule order. These are the ones that get "
+    "debated, and they are analyzed before the vote. Bills under suspension are usually "
+    "uncontroversial and often pass by voice vote, so one is added only once the House holds "
+    "a recorded vote on passing it; these are analyzed after that vote, without its result. "
+    "Simple House resolutions (H. Res.) are left out, because they are mostly procedural "
+    "rules or concern individual members, and so are concurrent resolutions (H. Con. Res., "
+    "S. Con. Res.), which don't become law. Items later removed from the schedule are dropped."
 )
 
 
@@ -107,11 +108,22 @@ def parse_schedule(xml_bytes: bytes) -> list[FloorItem]:
     return items
 
 
-def curate(items: list[FloorItem]) -> list[FloorItem]:
-    """Apply the published curation rule (see CURATION_RULE)."""
-    picked = []
+def is_suspension(item: FloorItem) -> bool:
+    return "suspension" in item.category.lower()
+
+
+def curate(items: list[FloorItem], voted=None) -> list[FloorItem]:
+    """Apply the published curation rule (see CURATION_RULE).
+
+    `voted(item)` says whether the House has held a recorded passage vote on the item; a
+    suspension item is kept only then. Those don't count toward the weekly cap."""
+    picked, ruled, seen = [], 0, set()
+    # A bill listed both under suspension and under a rule is taken as the rule item.
+    under_rule = {it.slug for it in items if not is_suspension(it)}
     for it in items:
-        if "suspension" in it.category.lower():
+        if it.slug in seen or (is_suspension(it) and it.slug in under_rule):
+            continue
+        if is_suspension(it) and not (voted and voted(it)):
             continue
         # Bills and joint resolutions only, as the rule says: no simple (H. Res.) or
         # concurrent (H. Con. Res., S. Con. Res.) resolutions, which don't become law.
@@ -119,8 +131,13 @@ def curate(items: list[FloorItem]) -> list[FloorItem]:
             continue
         if not any(f["url"] for f in it.files):
             continue
+        if not is_suspension(it):
+            if ruled >= config.MAX_BILLS_PER_WEEK:
+                continue
+            ruled += 1
+        seen.add(it.slug)
         picked.append(it)
-    return picked[: config.MAX_BILLS_PER_WEEK]
+    return picked
 
 
 def choose_text_file(item: FloorItem) -> dict | None:
