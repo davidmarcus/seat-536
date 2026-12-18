@@ -280,7 +280,7 @@ def test_published_verdict_not_rescored_when_values_change(tmp_path, monkeypatch
     monkeypatch.setattr(config, "DATA_DIR", tmp_path)
     monkeypatch.setattr(run.house, "fetch_schedule", lambda m: (b"<schedule/>", "https://example.test/s"))
     monkeypatch.setattr(run.house, "parse_schedule", lambda xml: [item])
-    monkeypatch.setattr(run.house, "curate", lambda items: items)
+    monkeypatch.setattr(run.house, "curate", lambda items, *a, **k: items)
     monkeypatch.setattr(run.house, "get_bill_text", lambda it: (BILL_TEXT, "https://example.test/bill"))
     import hashlib
     wd = tmp_path / "weeks" / monday.isoformat() / "popularist"
@@ -308,7 +308,7 @@ def test_backfill_cap_stops_and_records_unanalyzed(tmp_path, monkeypatch):
     monkeypatch.setattr(config, "DATA_DIR", tmp_path)
     monkeypatch.setattr(run.house, "fetch_schedule", lambda m: (b"<schedule/>", "https://example.test/s"))
     monkeypatch.setattr(run.house, "parse_schedule", lambda xml: items)
-    monkeypatch.setattr(run.house, "curate", lambda its: its)
+    monkeypatch.setattr(run.house, "curate", lambda its, *a, **k: its)
     monkeypatch.setattr(run.house, "get_bill_text", lambda it: (BILL_TEXT + it.slug, "https://example.test/b"))
     monkeypatch.setattr(effects, "score_bill", lambda *a, **k: {"status": "held", "cost_usd": 1.0, "attempts": []})
     limits = run.RunLimits(max_new=1)
@@ -329,7 +329,7 @@ def test_bill_shows_only_in_latest_week(tmp_path, monkeypatch):
     monkeypatch.setattr(config, "DATA_DIR", tmp_path)
     monkeypatch.setattr(run.house, "fetch_schedule", lambda m: (b"<schedule/>", "https://example.test/s"))
     monkeypatch.setattr(run.house, "parse_schedule", lambda xml: [item])
-    monkeypatch.setattr(run.house, "curate", lambda its: its)
+    monkeypatch.setattr(run.house, "curate", lambda its, *a, **k: its)
     monkeypatch.setattr(run.house, "get_bill_text", lambda it: (BILL_TEXT, "https://example.test/b"))
     calls = []
     monkeypatch.setattr(effects, "score_bill", lambda *a, **k: calls.append(1) or {"status": "held", "cost_usd": 1.0, "attempts": []})
@@ -356,6 +356,28 @@ def test_curation_skips_concurrent_resolutions():
     got = [i.legis_num for i in house.curate([mk("H. Con. Res. 113"), mk("S. Con. Res. 33"),
                                               mk("H. Res. 5"), mk("H.J. Res. 210"), mk("H.R. 1")])]
     assert got == ["H.J. Res. 210", "H.R. 1"]
+
+
+def test_curation_adds_suspension_bills_once_voted_outside_the_cap():
+    mk = lambda n, cat: house.FloorItem("1", n, "t", cat, [{"url": "https://x/y.xml", "type": "XML"}])
+    sus = "Items that may be considered under suspension of the rules"
+    rule = "Items that may be considered pursuant to a rule"
+    items = ([mk("H.R. 185", sus), mk("H.R. 2", sus), mk("H. Res. 9", sus)]
+             + [mk(f"H.R. {100 + n}", rule) for n in range(7)])
+    voted = lambda i: i.legis_num in ("H.R. 185", "H. Res. 9")
+    got = [i.legis_num for i in house.curate(items, voted=voted)]
+    assert got == ["H.R. 185", "H.R. 100", "H.R. 101", "H.R. 102", "H.R. 103", "H.R. 104"]
+    assert "H.R. 185" not in [i.legis_num for i in house.curate(items)]
+    twice = [mk("H.R. 9", sus), mk("H.R. 9", rule)]
+    got = house.curate(twice, voted=lambda i: True)
+    assert len(got) == 1 and got[0].category == rule
+
+
+def test_weeks_to_run_adds_last_week_on_mondays():
+    from datetime import date
+    from seat536 import run
+    assert run.weeks_to_run(date(2026, 12, 21)) == [date(2026, 12, 14), date(2026, 12, 21)]
+    assert run.weeks_to_run(date(2026, 12, 22)) == [date(2026, 12, 21)]
 
 
 def test_quote_check_ignores_pdf_margin_line_numbers():
@@ -659,7 +681,7 @@ def test_skipped_rerun_carries_earlier_verdict(tmp_path, monkeypatch):
     monkeypatch.setattr(config, "DATA_DIR", tmp_path)
     monkeypatch.setattr(run.house, "fetch_schedule", lambda m: (b"<schedule/>", "https://example.test/s"))
     monkeypatch.setattr(run.house, "parse_schedule", lambda xml: [item])
-    monkeypatch.setattr(run.house, "curate", lambda its: its)
+    monkeypatch.setattr(run.house, "curate", lambda its, *a, **k: its)
     calls = []
     monkeypatch.setattr(effects, "score_bill", lambda *a, **k: calls.append(1) or {"status": "held", "cost_usd": 1.0, "attempts": []})
     ident = identities.load("popularist")
@@ -696,7 +718,7 @@ def test_unfetchable_text_carries_verdict_for_same_file(tmp_path, monkeypatch):
     monkeypatch.setattr(config, "DATA_DIR", tmp_path)
     monkeypatch.setattr(run.house, "fetch_schedule", lambda m: (b"<schedule/>", "https://example.test/s"))
     monkeypatch.setattr(run.house, "parse_schedule", lambda xml: [item])
-    monkeypatch.setattr(run.house, "curate", lambda its: its)
+    monkeypatch.setattr(run.house, "curate", lambda its, *a, **k: its)
     monkeypatch.setattr(run.house, "get_bill_text", lambda it: (BILL_TEXT, url))
     monkeypatch.setattr(effects, "score_bill", lambda *a, **k: {"status": "held", "cost_usd": 1.0, "attempts": []})
     ident = identities.load("popularist")

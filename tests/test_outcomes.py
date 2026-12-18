@@ -83,3 +83,13 @@ def test_update_stops_on_block_and_keeps_cache(tmp_path, monkeypatch):
 
     cache = outcomes.update(2026, fetch=blocked, sleep=lambda s: None)
     assert cache["last"] == 0 and (tmp_path / "rollcalls" / "2026.json").exists()
+
+
+def test_find_vote_counts_suspension_votes():
+    c = {"year": 2026, "rolls": {
+        "333": {"legis": "H R 185", "question": "On Motion to Suspend the Rules and Pass, as Amended",
+                "result": "Passed", "date": "2026-12-01", "yea": 419, "nay": 4},
+        "334": {"legis": "H R 7", "question": "On Motion to Suspend the Rules and Concur in the Senate Amendment",
+                "result": "Passed", "date": "2026-12-02", "yea": 400, "nay": 4}}}
+    assert outcomes.find_vote("H.R. 185", [c])["roll"] == 333
+    assert outcomes.find_vote("Senate Amendment to H.R. 7", [c])["roll"] == 334
