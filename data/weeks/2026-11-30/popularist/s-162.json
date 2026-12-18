@@ -1,0 +1,18 @@
+{
+  "legis_num": "S. 162",
+  "title": "Recruiting Families Using Data Act of 2025",
+  "category": "Items that may be considered under suspension of the rules",
+  "week_of": "2026-11-30",
+  "slug": "s-162",
+  "source_url": "http://docs.house.gov/billsthisweek/20261130/BILLS-119s162es.pdf",
+  "text_sha256": "bcbc58ae08ce6172d50320d37407fff8017a0e9ed1fa0592fcc0c85a5d0c8b2f",
+  "text_chars": 6831,
+  "analyzed_at": "2026-12-18T11:39:43+00:00",
+  "preliminary": true,
+  "identity": "popularist",
+  "values_version": "2026.5",
+  "effects_sha256": "bcbc58ae08ce6172d50320d37407fff8017a0e9ed1fa0592fcc0c85a5d0c8b2f",
+  "effects_file": "effects/bcbc58ae08ce6172.json",
+  "status": "held",
+  "cost_usd": 0.1788
+}

@@ -1,7 +1,7 @@
 {
   "week_of": "2026-12-14",
   "schedule_url": "https://docs.house.gov/billsthisweek/20261214/20261214.xml",
-  "curation_rule": "Each week Seat 536 takes the House floor schedule published at docs.house.gov and keeps every bill or joint resolution that is not listed under suspension of the rules. Bills under suspension are usually uncontroversial and often pass by voice vote; the rest are the ones that get debated and get recorded votes. Simple House resolutions (H. Res.) are left out, because they are mostly procedural rules or concern individual members, and so are concurrent resolutions (H. Con. Res., S. Con. Res.), which don't become law. Items are taken in schedule order, up to 5 a week. Items later removed from the schedule are dropped.",
+  "curation_rule": "Each week Seat 536 takes the House floor schedule published at docs.house.gov and keeps every bill or joint resolution that is not listed under suspension of the rules, up to 5 a week in schedule order. These are the ones that get debated, and they are analyzed before the vote. Bills under suspension are usually uncontroversial and often pass by voice vote, so one is added only once the House holds a recorded vote on passing it; these are analyzed after that vote, without its result. Simple House resolutions (H. Res.) are left out, because they are mostly procedural rules or concern individual members, and so are concurrent resolutions (H. Con. Res., S. Con. Res.), which don't become law. Items later removed from the schedule are dropped.",
   "considered": [
     {
       "legis_num": "S. 4009",
@@ -25,13 +25,13 @@
       "legis_num": "H.R. 1144",
       "title": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025, as amended",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "H.R. 11158",
       "title": "Unaccompanied Children Protection and Accountability Act",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "H.R. 255",
@@ -43,13 +43,13 @@
       "legis_num": "H.J. Res. 152",
       "title": "Proposing an amendment to the Constitution of the United States to ensure that only citizens are eligible to vote in Federal elections.",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "Senate Amendment to H.R. 4931",
       "title": "National Park System Long-Term Lease Investment Act",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "House Amendment to Senate Amendment to H.R. 2317",
@@ -151,7 +151,7 @@
       "legis_num": "H.R. 11115",
       "title": "Corn Ethanol Mandate Elimination Act of 2026, as amended",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "S. ____",
@@ -199,7 +199,7 @@
       "legis_num": "H.R. 11373",
       "title": "SECURE 2.0 Technical Corrections Act of 2026, as amended",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "S. 3321",
@@ -235,7 +235,7 @@
       "legis_num": "H.R. 11346",
       "title": "D.C. Violent Crime Accountability Act",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "H. Res. ___",
@@ -247,25 +247,25 @@
       "legis_num": "Senate Amendment to H.R. 9237",
       "title": "Major Richard Star Take Care of America’s Veterans Act",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "H.R. 7273",
       "title": "NASA Reauthorization Act of 2026, as amended",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "Senate Amendment to H.R. 7613",
       "title": "ROTOR Act",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "H.R. 11424",
       "title": "Water Resources Development Act of 2026, as amended",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "H.R. 11244",
@@ -277,7 +277,7 @@
       "legis_num": "S. 1353",
       "title": "Foreign Intelligence Accountability Act",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "S. 5985",
@@ -289,13 +289,13 @@
       "legis_num": "S. 6019",
       "title": "James T. Woods Community Safety Act",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "Senate Amendment to H.R. 8730",
       "title": "Connected Vehicle Security Act of 2026",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "S. 4668",
@@ -335,9 +335,23 @@
     }
   ],
   "picked": [
+    "h-r-1144",
+    "h-r-11158",
+    "h-j-res-152",
+    "senate-amendment-to-h-r-4931",
+    "h-r-11115",
+    "h-r-11373",
+    "h-r-11346",
+    "senate-amendment-to-h-r-9237",
+    "h-r-7273",
+    "senate-amendment-to-h-r-7613",
+    "h-r-11424",
+    "s-1353",
+    "s-6019",
+    "senate-amendment-to-h-r-8730",
     "s-4668",
     "h-r-11244",
     "h-r-11245"
   ],
-  "updated": "2026-12-18T00:40:14+00:00"
+  "updated": "2026-12-18T11:35:58+00:00"
 }

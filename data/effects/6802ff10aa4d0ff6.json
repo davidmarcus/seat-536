@@ -1,0 +1,301 @@
+{
+  "legis_num": "Senate Amendment to H.R. 9237",
+  "title": "Major Richard Star Take Care of America’s Veterans Act",
+  "text_sha256": "6802ff10aa4d0ff6a6d07e2f2e95389b0e369da901a7a9f3f8a32d600a90d2d0",
+  "text_path": "texts/2026-12-14/senate-amendment-to-h-r-9237.txt",
+  "source_url": "https://www.congress.gov/119/bills/hr9237/BILLS-119hr9237eas.pdf",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "cabc544c702dea5310051b606807a3077bddb893b4611b692ec4d63d5eee9012",
+  "analyzed_at": "2026-12-18T11:26:00+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "This large veterans package rewrites military retirement and VA benefit rules, health care access, and VA management. It lets combat-disabled medical retirees with under 20 years of service collect full retired pay alongside VA disability pay, and it keeps survivor benefits for spouses who remarry. It adds a monthly payment for veterans who need the most personal care, writes VA community-care wait-time and drive-time standards into law, and expands mental health and addiction treatment access. It also authorizes several billion dollars for VA hospital and state veterans home construction, reorganizes VA finance and acquisition offices, and requires many reports and pilot programs.",
+    "key_provisions": [
+      {
+        "description": "Lets military members retired for combat-related disabilities collect full retired pay without offset against VA disability pay, regardless of years of service.",
+        "quote": "under chapter 61 of this title with a combat-related"
+      },
+      {
+        "description": "Allows surviving spouses who remarry to keep dependency and indemnity compensation and Survivor Benefit Plan annuities.",
+        "quote": "a surviving spouse shall not bar the furnishing of benefits"
+      },
+      {
+        "description": "Adds a $833.33 monthly supplement for veterans receiving the highest levels of aid and attendance compensation.",
+        "quote": "aid and attendance allowance under subsection (r) or"
+      },
+      {
+        "description": "Writes community care access standards into law: 30 minutes and 20 days for primary and mental health care, 60 minutes and 28 days for specialty care, with telehealth not counted toward meeting them.",
+        "quote": "must schedule an appointment for the covered veteran"
+      },
+      {
+        "description": "Requires screening for residential mental health and substance use treatment within 48 hours, with community options if VA cannot admit in time.",
+        "quote": "not later than 48 hours after the date on"
+      },
+      {
+        "description": "Bars denying benefit claims solely because a veteran missed a medical exam, and requires notice before denying military sexual trauma claims.",
+        "quote": "basis that such veteran failed to appear for such medical"
+      },
+      {
+        "description": "Reauthorizes the veteran suicide prevention grant program at $200 million for fiscal years 2027 through 2029.",
+        "quote": "a total of $200,000,000 for fiscal years 2027"
+      },
+      {
+        "description": "Authorizes major medical facility construction, including about $1.64 billion in Indianapolis, plus $461 million for state veterans home projects.",
+        "quote": "$1,641,570,000 for the project under subsection (a), to"
+      },
+      {
+        "description": "Extends VA home loan fees and pension payment limits, partly offsetting the new spending.",
+        "quote": "of such title is amended, in the loan fee table,"
+      },
+      {
+        "description": "Lets VA suspend community care providers that submit fraudulent claims, and requires exclusion-list checks and inspector general access to records.",
+        "quote": "under this chapter, the Secretary may suspend such entity"
+      },
+      {
+        "description": "Requires 60 days' notice to Congress and affected employees before a VA reduction in force.",
+        "quote": "in force with respect to any employee who has not received"
+      }
+    ],
+    "untouched": [
+      "health_costs",
+      "prices",
+      "safety",
+      "environment",
+      "immigration",
+      "security",
+      "growth",
+      "democracy",
+      "foreign",
+      "energy",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "infrastructure",
+      "public_health",
+      "consumers",
+      "disasters",
+      "children",
+      "small_business",
+      "civil_liberties",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "integrity",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "medium",
+        "headline": "Adds fraud suspensions, exclusion checks and inspector general access for VA community care, and protects budget data given to Congress.",
+        "reasoning": "The bill lets VA suspend community care providers that submit fraudulent claims and requires monthly checks against federal exclusion lists. It also requires contract terms giving the inspector general access to records, and adds public dashboards and reports. A new budget office must give Congress certified financial data that other officials cannot alter. These are real accountability tools, but they cover one department's programs.",
+        "evidence": "GAO and the VA inspector general have repeatedly flagged weak provider screening and payment oversight in community care. Exclusion-list screening and audit access are standard program-integrity practices, though their measured effect on fraud is modest and not well quantified.",
+        "quotes": [
+          "under this chapter, the Secretary may suspend such entity",
+          "and may not be altered, delayed, withheld, edited, or modified"
+        ]
+      },
+      {
+        "id": "housing",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Opens VA-guaranteed home loans to Guard and Reserve members with short service, for an extra one-point fee.",
+        "reasoning": "Guard and Reserve members who finish initial training become eligible for VA-guaranteed loans, which require no down payment and no mortgage insurance. They pay a loan fee one percentage point higher than other borrowers. This makes buying a home somewhat cheaper for a defined group, but it does not add to housing supply.",
+        "evidence": "Research and VA program data show that VA loans lower upfront and monthly costs compared with conventional or FHA loans for eligible borrowers. Effects on overall housing affordability are negligible.",
+        "quotes": [
+          "of home loans (subject to the additional loan fee"
+        ]
+      },
+      {
+        "id": "fiscal",
+        "direction": "worsens",
+        "size": "moderate",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Raises federal spending on retirement pay, survivor benefits, community care and construction, with only partial offsets from fee extensions.",
+        "reasoning": "Full concurrent receipt for combat-disabled medical retirees, survivor benefits for remarried spouses, the aid and attendance supplement and higher survivor payments all add mandatory spending. Codifying community care access standards and the construction authorizations add discretionary costs likely to total billions. Extending loan fees and pension limits offsets part of the mandatory cost, and some increases are temporary. Overall the net effect is likely higher deficits measured in billions over a decade.",
+        "evidence": "Budget scores of earlier versions of the concurrent receipt, remarriage and access-standard proposals found multibillion-dollar costs over ten years. The net figure for this combined version is not given in the text, so confidence is low.",
+        "quotes": [
+          "under chapter 61 of this title with a combat-related",
+          "of such title is amended, in the loan fee table,",
+          "$1,641,570,000 for the project under subsection (a), to"
+        ]
+      },
+      {
+        "id": "addiction",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Speeds veterans' access to residential addiction treatment and provides free naloxone through a pilot program.",
+        "reasoning": "The bill requires screening for residential substance use and mental health programs within 48 hours, with non-VA options if VA cannot admit a veteran quickly. It also runs a one-year pilot giving overdose-reversal drugs to any veteran at no charge. It extends VA telehealth prescribing of controlled substances, which can keep addiction treatment such as buprenorphine going without interruption. The effects reach part of the veteran population rather than the whole country.",
+        "evidence": "Studies consistently find that community naloxone distribution reduces overdose deaths, and that faster entry into treatment and telehealth buprenorphine improve retention. Evidence on residential treatment outcomes is more mixed.",
+        "quotes": [
+          "medications available to any veteran at no charge (in this",
+          "not later than 48 hours after the date on"
+        ]
+      },
+      {
+        "id": "jobs",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "low",
+        "headline": "Requires 60 days' notice before VA layoffs, adding job security for VA employees.",
+        "reasoning": "VA may not carry out a reduction in force against an employee who has not received 60 days' notice, along with detailed justifications sent to Congress. This slows layoffs at one of the largest federal employers. It does not prevent layoffs, and a rule of construction leaves existing law in place, which may limit the effect.",
+        "evidence": "This is a direct procedural effect. There is little empirical research on how notice requirements affect federal job losses.",
+        "quotes": [
+          "in force with respect to any employee who has not received"
+        ]
+      },
+      {
+        "id": "education",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Expands GI Bill coverage for online study, licensing tests and apprenticeships, and puts campus counselors in every state.",
+        "reasoning": "The bill lets GI Bill benefits pay for independent online study at federally approved colleges that require regular instructor interaction. It broadens payment for licensing tests, raises first-year apprenticeship housing support for five years, and places at least one campus counselor in each state. These widen access for student veterans. Expanded online eligibility carries some quality risk, which required oversight reviews only partly address.",
+        "evidence": "Research on veterans' education benefits shows they increase enrollment. Studies of fully online programs, especially at some for-profit schools, find weaker completion and earnings, so the net effect on learning is uncertain.",
+        "quotes": [
+          "of the VetSuccess on Campus program is located",
+          "or certification test may not lead to a license or"
+        ]
+      },
+      {
+        "id": "efficiency",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Consolidates VA acquisition under one office and adds independent cost estimates, but piles on many new reports.",
+        "reasoning": "The bill creates a combined management and chief financial officer post and pulls acquisition, procurement and logistics under one assistant secretary. It adds independent cost estimates and outside verification for major programs, and requires claims-processing quality programs. These address long-standing VA management weaknesses. Dozens of new reports, task forces and pilots add administrative work, so the net gain is modest and uncertain.",
+        "evidence": "GAO has long listed VA acquisition management as high risk and recommended stronger cost estimating and program management. Similar reforms at the Defense Department have produced mixed results.",
+        "quotes": [
+          "of Veterans Affairs for Acquisition every activity of"
+        ]
+      },
+      {
+        "id": "veterans",
+        "direction": "improves",
+        "size": "large",
+        "horizon": "near",
+        "confidence": "high",
+        "headline": "Substantially raises benefits and care access for disabled veterans, survivors and caregivers.",
+        "reasoning": "The bill ends the pay offset for combat-disabled medical retirees and keeps survivor benefits for remarried spouses. It adds a monthly supplement for the most severely disabled and locks community care wait-time and drive-time standards into law. It also expands residential mental health access, reauthorizes suicide prevention grants, protects claimants in exam and military sexual trauma cases, and funds new VA facilities. Together these affect hundreds of thousands of veterans and families, with continuing effects on access for millions of VA enrollees.",
+        "evidence": "The direct cash effects follow mechanically from the text. Evidence on whether community care improves timeliness and quality is mixed; GAO has found that its wait times are not always shorter than VA's.",
+        "quotes": [
+          "under chapter 61 of this title with a combat-related",
+          "a surviving spouse shall not bar the furnishing of benefits",
+          "must schedule an appointment for the covered veteran",
+          "basis that such veteran failed to appear for such medical"
+        ]
+      },
+      {
+        "id": "rural",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "medium",
+        "headline": "Expands rural veteran transportation grants and pays rural critical access hospitals to treat veterans.",
+        "reasoning": "The bill widens rural transportation grants to tribes and county agencies and allows larger grants for vehicle purchases. It starts a five-year pilot paying critical access hospitals in frontier states for veterans' outpatient care, and requires every VA medical center to support an agreement with a rural provider. These bring patients and revenue to small rural hospitals and ease travel burdens, but within a limited scope.",
+        "evidence": "Rural hospital finance research shows patient volume and payer mix matter for critical access hospitals' viability. Distance is a well-documented barrier to veterans' care.",
+        "quotes": [
+          "who receive care from a critical access hospital",
+          "enters into or provides material support to an"
+        ]
+      },
+      {
+        "id": "science",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "long",
+        "confidence": "medium",
+        "headline": "Funds research on brain injury, blast exposure and veteran health through grants and research programs.",
+        "reasoning": "The bill creates two three-year grant programs for treatment research on mild traumatic brain injury and adds blast-exposure research to an existing precision medicine initiative. It also sets up a blast overpressure task force and research on the descendants of toxic-exposed veterans. The funding is in the tens of millions per year, which is modest relative to federal medical research spending.",
+        "evidence": "Targeted clinical research funding generally adds to the knowledge base, but returns from programs of this size are small and uncertain.",
+        "quotes": [
+          "Affairs shall establish and carry out a research grant"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "The bill uses Congress's spending, military and civil service powers in conventional ways. Changing access standards requires an enacted joint resolution, which satisfies bicameral passage and presentment. The new advisory commission appointed by the Comptroller General serves Congress only and cannot direct VA, similar to existing congressional advisory bodies.",
+      "quotes": []
+    },
+    "case_for": "Combat-disabled medical retirees and surviving spouses currently lose earned benefits through offsets and remarriage penalties, and this bill fixes those inequities. Writing access standards into law and speeding entry into mental health and addiction treatment address persistent VA delays that harm veterans in crisis. The package pairs new benefits with partial offsets, anti-fraud tools, and acquisition and financial management reforms aimed at long-documented VA weaknesses.",
+    "case_against": "The bill adds billions in new spending with only partial offsets, while VA already struggles to manage its budget and workforce. Locking community care standards into law, and excluding telehealth from them, may shift money to outside providers whose timeliness and quality are not clearly better, and could weaken VA's own system. The sheer number of new reports, pilots and offices may add bureaucracy rather than improve service.",
+    "uncertainties": [
+      "The bill text does not state the net cost after offsets or how much community care use will grow under codified standards.",
+      "It is unclear whether community care actually delivers faster or better care than VA facilities for the added cost.",
+      "Expanded GI Bill eligibility for online independent study could attract low-quality programs despite the required oversight.",
+      "A rule of construction saying the staffing subtitle does not affect prior law creates uncertainty about how much the layoff-notice rules bind.",
+      "Many provisions are plans, studies or pilots whose real effects depend on implementation and future appropriations."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"This large veterans package rewrites military retirement and VA benefit rules, health care access, and VA management. It lets combat-disabled medical retirees with under 20 years of service collect full retired pay alongside VA disability pay, and it keeps survivor benefits for spouses who remarry. It adds a monthly payment for veterans who need the most personal care, writes VA community-care wait-time and drive-time standards into law, and expands mental health and addiction treatment access. It also authorizes several billion dollars for VA hospital and state veterans home construction, reorganizes VA finance and acquisition offices, and requires many reports and pilot programs.\",\"key_provisions\":[{\"description\":\"Lets military members retired for combat-related disabilities collect full retired pay without offset against VA disability pay, regardless of years of service.\",\"quote\":\"under chapter 61 of this title with a combat-related\"},{\"description\":\"Allows surviving spouses who remarry to keep dependency and indemnity compensation and Survivor Benefit Plan annuities.\",\"quote\":\"a surviving spouse shall not bar the furnishing of benefits\"},{\"description\":\"Adds a $833.33 monthly supplement for veterans receiving the highest levels of aid and attendance compensation.\",\"quote\":\"aid and attendance allowance under subsection (r) or\"},{\"description\":\"Writes community care access standards into law: 30 minutes and 20 days for primary and mental health care, 60 minutes and 28 days for specialty care, with telehealth not counted toward meeting them.\",\"quote\":\"must schedule an appointment for the covered veteran\"},{\"description\":\"Requires screening for residential mental health and substance use treatment within 48 hours, with community options if VA cannot admit in time.\",\"quote\":\"not later than 48 hours after the date on\"},{\"description\":\"Bars denying benefit claims solely because a veteran missed a medical exam, and requires notice before denying military sexual trauma claims.\",\"quote\":\"basis that such veteran failed to appear for such medical\"},{\"description\":\"Reauthorizes the veteran suicide prevention grant program at $200 million for fiscal years 2027 through 2029.\",\"quote\":\"a total of $200,000,000 for fiscal years 2027\"},{\"description\":\"Authorizes major medical facility construction, including about $1.64 billion in Indianapolis, plus $461 million for state veterans home projects.\",\"quote\":\"$1,641,570,000 for the project under subsection (a), to\"},{\"description\":\"Extends VA home loan fees and pension payment limits, partly offsetting the new spending.\",\"quote\":\"of such title is amended, in the loan fee table,\"},{\"description\":\"Lets VA suspend community care providers that submit fraudulent claims, and requires exclusion-list checks and inspector general access to records.\",\"quote\":\"under this chapter, the Secretary may suspend such entity\"},{\"description\":\"Requires 60 days' notice to Congress and affected employees before a VA reduction in force.\",\"quote\":\"in force with respect to any employee who has not received\"}],\"untouched\":[\"health_costs\",\"prices\",\"safety\",\"environment\",\"immigration\",\"security\",\"growth\",\"democracy\",\"foreign\",\"energy\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"infrastructure\",\"public_health\",\"consumers\",\"disasters\",\"children\",\"small_business\",\"civil_liberties\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"integrity\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"medium\",\"headline\":\"Adds fraud suspensions, exclusion checks and inspector general access for VA community care, and protects budget data given to Congress.\",\"reasoning\":\"The bill lets VA suspend community care providers that submit fraudulent claims and requires monthly checks against federal exclusion lists. It also requires contract terms giving the inspector general access to records, and adds public dashboards and reports. A new budget office must give Congress certified financial data that other officials cannot alter. These are real accountability tools, but they cover one department's programs.\",\"evidence\":\"GAO and the VA inspector general have repeatedly flagged weak provider screening and payment oversight in community care. Exclusion-list screening and audit access are standard program-integrity practices, though their measured effect on fraud is modest and not well quantified.\",\"quotes\":[\"under this chapter, the Secretary may suspend such entity\",\"and may not be altered, delayed, withheld, edited, or modified\"]},{\"id\":\"housing\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Opens VA-guaranteed home loans to Guard and Reserve members with short service, for an extra one-point fee.\",\"reasoning\":\"Guard and Reserve members who finish initial training become eligible for VA-guaranteed loans, which require no down payment and no mortgage insurance. They pay a loan fee one percentage point higher than other borrowers. This makes buying a home somewhat cheaper for a defined group, but it does not add to housing supply.\",\"evidence\":\"Research and VA program data show that VA loans lower upfront and monthly costs compared with conventional or FHA loans for eligible borrowers. Effects on overall housing affordability are negligible.\",\"quotes\":[\"of home loans (subject to the additional loan fee\"]},{\"id\":\"fiscal\",\"direction\":\"worsens\",\"size\":\"moderate\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Raises federal spending on retirement pay, survivor benefits, community care and construction, with only partial offsets from fee extensions.\",\"reasoning\":\"Full concurrent receipt for combat-disabled medical retirees, survivor benefits for remarried spouses, the aid and attendance supplement and higher survivor payments all add mandatory spending. Codifying community care access standards and the construction authorizations add discretionary costs likely to total billions. Extending loan fees and pension limits offsets part of the mandatory cost, and some increases are temporary. Overall the net effect is likely higher deficits measured in billions over a decade.\",\"evidence\":\"Budget scores of earlier versions of the concurrent receipt, remarriage and access-standard proposals found multibillion-dollar costs over ten years. The net figure for this combined version is not given in the text, so confidence is low.\",\"quotes\":[\"under chapter 61 of this title with a combat-related\",\"of such title is amended, in the loan fee table,\",\"$1,641,570,000 for the project under subsection (a), to\"]},{\"id\":\"addiction\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Speeds veterans' access to residential addiction treatment and provides free naloxone through a pilot program.\",\"reasoning\":\"The bill requires screening for residential substance use and mental health programs within 48 hours, with non-VA options if VA cannot admit a veteran quickly. It also runs a one-year pilot giving overdose-reversal drugs to any veteran at no charge. It extends VA telehealth prescribing of controlled substances, which can keep addiction treatment such as buprenorphine going without interruption. The effects reach part of the veteran population rather than the whole country.\",\"evidence\":\"Studies consistently find that community naloxone distribution reduces overdose deaths, and that faster entry into treatment and telehealth buprenorphine improve retention. Evidence on residential treatment outcomes is more mixed.\",\"quotes\":[\"medications available to any veteran at no charge (in this\",\"not later than 48 hours after the date on\"]},{\"id\":\"jobs\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"low\",\"headline\":\"Requires 60 days' notice before VA layoffs, adding job security for VA employees.\",\"reasoning\":\"VA may not carry out a reduction in force against an employee who has not received 60 days' notice, along with detailed justifications sent to Congress. This slows layoffs at one of the largest federal employers. It does not prevent layoffs, and a rule of construction leaves existing law in place, which may limit the effect.\",\"evidence\":\"This is a direct procedural effect. There is little empirical research on how notice requirements affect federal job losses.\",\"quotes\":[\"in force with respect to any employee who has not received\"]},{\"id\":\"education\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Expands GI Bill coverage for online study, licensing tests and apprenticeships, and puts campus counselors in every state.\",\"reasoning\":\"The bill lets GI Bill benefits pay for independent online study at federally approved colleges that require regular instructor interaction. It broadens payment for licensing tests, raises first-year apprenticeship housing support for five years, and places at least one campus counselor in each state. These widen access for student veterans. Expanded online eligibility carries some quality risk, which required oversight reviews only partly address.\",\"evidence\":\"Research on veterans' education benefits shows they increase enrollment. Studies of fully online programs, especially at some for-profit schools, find weaker completion and earnings, so the net effect on learning is uncertain.\",\"quotes\":[\"of the VetSuccess on Campus program is located\",\"or certification test may not lead to a license or\"]},{\"id\":\"efficiency\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Consolidates VA acquisition under one office and adds independent cost estimates, but piles on many new reports.\",\"reasoning\":\"The bill creates a combined management and chief financial officer post and pulls acquisition, procurement and logistics under one assistant secretary. It adds independent cost estimates and outside verification for major programs, and requires claims-processing quality programs. These address long-standing VA management weaknesses. Dozens of new reports, task forces and pilots add administrative work, so the net gain is modest and uncertain.\",\"evidence\":\"GAO has long listed VA acquisition management as high risk and recommended stronger cost estimating and program management. Similar reforms at the Defense Department have produced mixed results.\",\"quotes\":[\"of Veterans Affairs for Acquisition every activity of\"]},{\"id\":\"veterans\",\"direction\":\"improves\",\"size\":\"large\",\"horizon\":\"near\",\"confidence\":\"high\",\"headline\":\"Substantially raises benefits and care access for disabled veterans, survivors and caregivers.\",\"reasoning\":\"The bill ends the pay offset for combat-disabled medical retirees and keeps survivor benefits for remarried spouses. It adds a monthly supplement for the most severely disabled and locks community care wait-time and drive-time standards into law. It also expands residential mental health access, reauthorizes suicide prevention grants, protects claimants in exam and military sexual trauma cases, and funds new VA facilities. Together these affect hundreds of thousands of veterans and families, with continuing effects on access for millions of VA enrollees.\",\"evidence\":\"The direct cash effects follow mechanically from the text. Evidence on whether community care improves timeliness and quality is mixed; GAO has found that its wait times are not always shorter than VA's.\",\"quotes\":[\"under chapter 61 of this title with a combat-related\",\"a surviving spouse shall not bar the furnishing of benefits\",\"must schedule an appointment for the covered veteran\",\"basis that such veteran failed to appear for such medical\"]},{\"id\":\"rural\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"medium\",\"headline\":\"Expands rural veteran transportation grants and pays rural critical access hospitals to treat veterans.\",\"reasoning\":\"The bill widens rural transportation grants to tribes and county agencies and allows larger grants for vehicle purchases. It starts a five-year pilot paying critical access hospitals in frontier states for veterans' outpatient care, and requires every VA medical center to support an agreement with a rural provider. These bring patients and revenue to small rural hospitals and ease travel burdens, but within a limited scope.\",\"evidence\":\"Rural hospital finance research shows patient volume and payer mix matter for critical access hospitals' viability. Distance is a well-documented barrier to veterans' care.\",\"quotes\":[\"who receive care from a critical access hospital\",\"enters into or provides material support to an\"]},{\"id\":\"science\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"long\",\"confidence\":\"medium\",\"headline\":\"Funds research on brain injury, blast exposure and veteran health through grants and research programs.\",\"reasoning\":\"The bill creates two three-year grant programs for treatment research on mild traumatic brain injury and adds blast-exposure research to an existing precision medicine initiative. It also sets up a blast overpressure task force and research on the descendants of toxic-exposed veterans. The funding is in the tens of millions per year, which is modest relative to federal medical research spending.\",\"evidence\":\"Targeted clinical research funding generally adds to the knowledge base, but returns from programs of this size are small and uncertain.\",\"quotes\":[\"Affairs shall establish and carry out a research grant\"]}],\"constitutional_concerns\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"The bill uses Congress's spending, military and civil service powers in conventional ways. Changing access standards requires an enacted joint resolution, which satisfies bicameral passage and presentment. The new advisory commission appointed by the Comptroller General serves Congress only and cannot direct VA, similar to existing congressional advisory bodies.\",\"quotes\":[]},\"case_for\":\"Combat-disabled medical retirees and surviving spouses currently lose earned benefits through offsets and remarriage penalties, and this bill fixes those inequities. Writing access standards into law and speeding entry into mental health and addiction treatment address persistent VA delays that harm veterans in crisis. The package pairs new benefits with partial offsets, anti-fraud tools, and acquisition and financial management reforms aimed at long-documented VA weaknesses.\",\"case_against\":\"The bill adds billions in new spending with only partial offsets, while VA already struggles to manage its budget and workforce. Locking community care standards into law, and excluding telehealth from them, may shift money to outside providers whose timeliness and quality are not clearly better, and could weaken VA's own system. The sheer number of new reports, pilots and offices may add bureaucracy rather than improve service.\",\"uncertainties\":[\"The bill text does not state the net cost after offsets or how much community care use will grow under codified standards.\",\"It is unclear whether community care actually delivers faster or better care than VA facilities for the added cost.\",\"Expanded GI Bill eligibility for online independent study could attract low-quality programs despite the required oversight.\",\"A rule of construction saying the staffing subtitle does not affect prior law creates uncertainty about how much the layoff-notice rules bind.\",\"Many provisions are plans, studies or pilots whose real effects depend on implementation and future appropriations.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 19822
+      },
+      "cost_usd": 1.6268,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"horizon\": when most of the effect would be felt: \"near\" (within about 2 years of enactment), \"medium\" (2 to 10 years) or \"long\" (more than 10 years). Judge by when the outcome changes, not when the law takes effect: a research program's benefits are usually long, a price cap's near.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 1.6268
+}

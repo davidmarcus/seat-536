@@ -1,0 +1,251 @@
+I 
+119TH CONGRESS 
+2D SESSION H. R. 11235 
+To amend chapter 131 of title 5 to require certain restrictions on stocks 
+for Members of Congress and their spouses and dependents, and for 
+other purposes. 
+IN THE HOUSE OF REPRESENTATIVES 
+DECEMBER 4, 2026 
+Mr. STEIL (for himself and Mr. R OY) introduced the following bill; which was 
+referred to the Committee on Oversight and Government Reform, and in 
+addition to the Committees on House Administration, and the Judiciary, 
+for a period to be subsequently determined by the Speaker, in each case 
+for consideration of such provisions as fall within the jurisdiction of the 
+committee concerned 
+A BILL 
+To amend chapter 131 of title 5 to require certain restric-
+tions on stocks for Members of Congress and their 
+spouses and dependents, and for other purposes. 
+Be it enacted by the Senate and House of Representa-1
+tives of the United States of America in Congress assembled, 2
+SECTION 1. SHORT TITLE. 3
+This Act may be cited as the ‘‘Stop Insider Trading 4
+Act’’. 5
+VerDate Sep 11 2014 19:47 Dec 04, 2026 Jkt 079200 PO 00000 Frm 00001 Fmt 6652 Sfmt 6201 E:\BILLS\H11235.IH H11235kjohnson on DSK7ZCZBW3PROD with $$_JOB
+•HR 11235 IH
+SEC. 2. RESTRICTIONS ON COVERED INVESTMENTS. 1
+(a) TABLE OF CONTENTS.—The table of contents for 2
+chapter 131 of title 5, United States Code, is amended 3
+by adding at the end the following: 4
+‘‘SUBCHAPTER IV —RESTRICTIONS ON COVERED INVESTMENTS  
+‘‘13151. Definitions. 
+‘‘13152. Restrictions on covered investments. 
+‘‘13153. Enforcement.’’. 
+(b) R ESTRICTIONS.—Chapter 131 of title 5, United 5
+States Code, is amended by adding at the end a new sub-6
+chapter: 7
+‘‘SUBCHAPTER IV—RESTRICTIONS ON 8
+COVERED INVESTMENTS 9
+‘‘§ 13151. Definitions 10
+‘‘In this subchapter: 11
+‘‘(1) C OVERED INDIVIDUAL .—The term ‘cov-12
+ered individual’ means any of the following: 13
+‘‘(A) A Member of Congress, as defined in 14
+section 13101. 15
+‘‘(B) A dependent child (as defined in sec-16
+tion 13101) or a spouse of a Member of Con-17
+gress. 18
+‘‘(C) The President, or the spouse or a de-19
+pendent child (as defined in section 13101) of 20
+the President. 21
+VerDate Sep 11 2014 19:47 Dec 04, 2026 Jkt 079200 PO 00000 Frm 00002 Fmt 6652 Sfmt 6201 E:\BILLS\H11235.IH H11235kjohnson on DSK7ZCZBW3PROD with $$_JOB
+•HR 11235 IH
+‘‘(D) The Vice President, or the spouse or 1
+a dependent child (as defined in section 13101) 2
+of the Vice President. 3
+‘‘(E) A Supreme Court Justice, or the 4
+spouse or a dependent child (as defined in sec-5
+tion 13101) of the Supreme Court Justice. 6
+‘‘(2) COVERED INVESTMENT .— 7
+‘‘(A) I N GENERAL .—The term ‘covered in-8
+vestment’ means a security issued by a publicly 9
+traded company or any comparable economic 10
+interest acquired through synthetic means, such 11
+as the use of a derivative, including an option, 12
+warrant, or other similar means. 13
+‘‘(B) E XCLUSION.—The term ‘covered in-14
+vestment’ does not include— 15
+‘‘(i) an excepted investment fund (as 16
+described in section 13104(f)(8)); 17
+‘‘(ii) any other fund that would be an 18
+excepted investment fund but for the fact 19
+that the fund does not meet the diversifica-20
+tion requirement solely because the fund is 21
+concentrated in— 22
+‘‘(I) the United States; or 23
+VerDate Sep 11 2014 19:47 Dec 04, 2026 Jkt 079200 PO 00000 Frm 00003 Fmt 6652 Sfmt 6201 E:\BILLS\H11235.IH H11235kjohnson on DSK7ZCZBW3PROD with $$_JOB
+•HR 11235 IH
+‘‘(II) the State, territory, or Dis-1
+trict of residence of the covered indi-2
+vidual who owns the fund; 3
+‘‘(iii) an interest in a small business 4
+concern as defined under section 3 of the 5
+Small Business Act (15 U.S.C. 632); or 6
+‘‘(iv) investments held in a trust if no 7
+covered individual has any authority over a 8
+trustee of the trust, including the authority 9
+to appoint, replace, or direct the actions of 10
+such a trustee, and the trustee is not the 11
+spouse, child, parent, or sibling of a Mem-12
+ber of Congress, President, Vice President, 13
+or Supreme Court Justice. 14
+‘‘(3) P UBLICLY TRADED COMPANY .—The term 15
+‘publicly traded company’ means an issuer that has 16
+a class of securities registered under section 12 of 17
+the Securities Exchange Act of 1934 (15 U.S.C. 18
+78l). 19
+‘‘(4) S ECURITY.—The term ‘security’ has the 20
+meaning given the term in section 3(a) of the Secu-21
+rities Exchange Act of 1934 (15 U.S.C. 78c(a)). 22
+‘‘(5) S UPERVISING ETHICS OFFICE .—The term 23
+‘supervising ethics office’ has the meaning given the 24
+term in section 13101. 25
+VerDate Sep 11 2014 19:47 Dec 04, 2026 Jkt 079200 PO 00000 Frm 00004 Fmt 6652 Sfmt 6201 E:\BILLS\H11235.IH H11235kjohnson on DSK7ZCZBW3PROD with $$_JOB
+•HR 11235 IH
+‘‘§ 13152. Restrictions on covered investments 1
+‘‘(a) CONDUCT DURING FEDERAL SERVICE.—Except 2
+as described in subsection (c), no covered individual may 3
+purchase a covered investment. 4
+‘‘(b) ADVANCED NOTICE REQUIREMENT.— 5
+‘‘(1) I N GENERAL .—No covered individual shall 6
+sell a covered investment, unless a notice of intent 7
+to sell the covered investment is made by the Mem-8
+ber of Congress, President, Vice President, or Su-9
+preme Court Justice and publicly disclosed at least 10
+calendar days, and no more than 14 calendar 11
+days, prior to the sale in accordance with the re-12
+quirements of this subsection. 13
+‘‘(2) C ONTENTS OF NOTICE .—The notice under 14
+paragraph (1) shall include the following: 15
+‘‘(A) The projected date of sale of a cov-16
+ered investment. 17
+‘‘(B) A description of such sale. 18
+‘‘(C) The number of shares in such sale. 19
+‘‘(3) W ITHDRAWAL.—The notice under para-20
+graph (1) shall be withdrawn by the Member of Con-21
+gress, President, Vice President, or Supreme Court 22
+Justice who filed it, prior to the close of the expira-23
+tion of the notice, if the covered individual deter-24
+mines not to sell the covered investment. 25
+VerDate Sep 11 2014 19:47 Dec 04, 2026 Jkt 079200 PO 00000 Frm 00005 Fmt 6652 Sfmt 6201 E:\BILLS\H11235.IH H11235kjohnson on DSK7ZCZBW3PROD with $$_JOB
+•HR 11235 IH
+‘‘(4) F ILING.—A Member of Congress, Presi-1
+dent, Vice President, or Supreme Court Justice shall 2
+file the notice under paragraph (1) for each intended 3
+sale by the Member, President, Vice President, or 4
+Supreme Court Justice, or the spouse or dependent 5
+child of the Member, President, Vice President, or 6
+Supreme Court Justice, with— 7
+‘‘(A) the Clerk of the House of Represent-8
+atives, in the case of a Representative in Con-9
+gress, a Delegate to Congress, or the Resident 10
+Commissioner from Puerto Rico; 11
+‘‘(B) the Secretary of the Senate, in the 12
+case of a Senator; 13
+‘‘(C) the Director of the Office of Govern-14
+ment Ethics, in the case of the President or 15
+Vice President; or 16
+‘‘(D) the Judicial Conference of the United 17
+States, in the case of a Supreme Court Justice. 18
+‘‘(5) P UBLICATION.—The notice under para-19
+graph (1) and the withdrawal under paragraph (3) 20
+shall, upon receipt, be made publicly available on a 21
+website controlled by the Clerk of the House of Rep-22
+resentatives, the Secretary of the Senate, the Direc-23
+tor of the Office of Government Ethics, or the Judi-24
+cial Conference of the United States, as applicable. 25
+VerDate Sep 11 2014 19:47 Dec 04, 2026 Jkt 079200 PO 00000 Frm 00006 Fmt 6652 Sfmt 6201 E:\BILLS\H11235.IH H11235kjohnson on DSK7ZCZBW3PROD with $$_JOB
+•HR 11235 IH
+‘‘(c) EXCEPTIONS.— 1
+‘‘(1) O CCUPATIONAL EXCEPTION .—Notwith-2
+standing subsections (a) and (b), a spouse or de-3
+pendent child of a Member of Congress, President, 4
+Vice President, or Supreme Court Justice may trade 5
+any covered investment if such covered investment 6
+is— 7
+‘‘(A) not owned by a covered individual 8
+and if such trade is performed as a function of 9
+the primary occupation of the spouse or de-10
+pendent child; or 11
+‘‘(B) made as a part of compensation from 12
+an employer of such individual or in further-13
+ance of any fiduciary or occupational obliga-14
+tions of such individual. 15
+‘‘(2) DIVIDEND REINVESTMENTS EXCEPTION .— 16
+The requirements of subsection (a) shall not apply 17
+to a covered individual with respect to a transaction 18
+for the purpose of reinvesting dividends received 19
+from a covered investment into the same covered in-20
+vestment automatically or without delay. 21
+‘‘§ 13153. Enforcement 22
+‘‘(a) IN GENERAL.—Any covered individual who vio-23
+lates the restrictions in section 13152 with respect to a 24
+VerDate Sep 11 2014 19:47 Dec 04, 2026 Jkt 079200 PO 00000 Frm 00007 Fmt 6652 Sfmt 6201 E:\BILLS\H11235.IH H11235kjohnson on DSK7ZCZBW3PROD with $$_JOB
+•HR 11235 IH
+covered investment, shall, at the direction of the super-1
+vising ethics office— 2
+‘‘(1) incur a fee, as calculated in subsection (b), 3
+to be paid by the Member of Congress, President, 4
+Vice President, or Supreme Court Justice who— 5
+‘‘(A) caused the violation; or 6
+‘‘(B) is the spouse or parent of a covered 7
+individual described in paragraph (1) who 8
+caused the violation; and 9
+‘‘(2) in the case of a purchase of a covered in-10
+vestment, be required to sell a covered investment 11
+purchased in violation of section 13152(a). 12
+‘‘(b) C ALCULATION OF FEES.—The fee required 13
+under subsection (a) shall be equal to the sum of— 14
+‘‘(1) $2,000 or ten percent of the value of the 15
+transaction in the covered investment which violates 16
+section 13152, whichever is greater; and 17
+‘‘(2) the net gain realized, if any, from the cov-18
+ered investment during the period beginning on the 19
+most recent date on which the individual became a 20
+covered individual and ending on the date of disposi-21
+tion of the covered investment, as determined by the 22
+supervising ethics office. 23
+‘‘(c) P AYMENT RESTRICTIONS.—A Member of Con-24
+gress, President, Vice President, or Supreme Court Jus-25
+VerDate Sep 11 2014 19:47 Dec 04, 2026 Jkt 079200 PO 00000 Frm 00008 Fmt 6652 Sfmt 6201 E:\BILLS\H11235.IH H11235kjohnson on DSK7ZCZBW3PROD with $$_JOB
+•HR 11235 IH
+tice may not pay any of the fees under this section by 1
+using amounts from the following sources: 2
+‘‘(1) The Members’ Representational Allowance. 3
+‘‘(2) The Senators’ Official Personnel and Of-4
+fice Expense Account. 5
+‘‘(3) Any contribution (as defined in section 6
+301(8) of the Federal Election Campaign Act of 7
+1971 (52 U.S.C. 30101(8))) accepted as a can-8
+didate, including with respect to any contribution ac-9
+cepted by the principal campaign committee or an 10
+authorized committee of the candidate (as such 11
+terms are defined in section 301 of such Act), and 12
+any other donation received as support for activities 13
+of the individual as a holder of Federal office. 14
+‘‘(4) Any other source of funds, other than a 15
+salary, available to such individual through employ-16
+ment or service in the Federal Government. 17
+‘‘(d) MISCELLANEOUS RECEIPTS.—Any amounts col-18
+lected in fees authorized by this section shall be deposited 19
+in the general fund of the Treasury as miscellaneous re-20
+ceipts in accordance with section 3302(b) of title 31. 21
+‘‘(e) R EFERRAL.—The supervising ethics office has 22
+the authority to refer a former Member of Congress, 23
+President, Vice President, or Supreme Court Justice to 24
+the Department of Justice and section 13106 shall be ap-25
+VerDate Sep 11 2014 19:47 Dec 04, 2026 Jkt 079200 PO 00000 Frm 00009 Fmt 6652 Sfmt 6201 E:\BILLS\H11235.IH H11235kjohnson on DSK7ZCZBW3PROD with $$_JOB
+•HR 11235 IH
+plied in the same manner and to the same extent as a 1
+violation under such section if such former Member, Presi-2
+dent, Vice President, or Supreme Court Justice resigns 3
+or retires before paying the fee under this section. 4
+‘‘(f) INTERPRETATIVE GUIDANCE.—Each supervising 5
+ethics office may issue interpretative guidance on this sub-6
+chapter and in issuing such guidance, may consider miti-7
+gating or aggravating circumstances.’’. 8
+(c) EFFECTIVE DATE.—This section and the amend-9
+ments made by this section shall take effect on the date 10
+that is 180 days after the date of enactment of this Act. 11
+Æ 
+VerDate Sep 11 2014 19:47 Dec 04, 2026 Jkt 079200 PO 00000 Frm 00010 Fmt 6652 Sfmt 6301 E:\BILLS\H11235.IH H11235kjohnson on DSK7ZCZBW3PROD with $$_JOB

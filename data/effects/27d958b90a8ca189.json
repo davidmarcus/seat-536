@@ -1,0 +1,197 @@
+{
+  "legis_num": "H.R. 11236",
+  "title": "Banning Congressional, Presidential and Judicial Stock Trading Act",
+  "text_sha256": "27d958b90a8ca189e993fdcb919c3cb97d87dc6cb5c0173be6cf0a15d8b51ef1",
+  "text_path": "texts/2026-12-07/h-r-11236.txt",
+  "source_url": "http://docs.house.gov/billsthisweek/20261207/STOCKSBAN_xml.pdf",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "cabc544c702dea5310051b606807a3077bddb893b4611b692ec4d63d5eee9012",
+  "analyzed_at": "2026-12-18T11:38:05+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "The bill bars Members of Congress, federal judges, the President, Vice President, senior executive-branch officials and special government employees from buying stocks, crypto, commodities, futures or derivatives. It also bars the spouses and dependent children of Members, judges, the President, the Vice President and special government employees. Diversified publicly traded funds, Treasury and municipal bonds, and small-business interests are exempt. Existing holdings may be kept, but may be sold only after a public 7-day advance notice and a waiver tied to specific life events. Violators face a fine of 10 percent of the investment's value plus disgorgement of profits, and fines are published online.",
+    "key_provisions": [
+      {
+        "description": "Covers Members of Congress, judges, the President and Vice President, special government employees, Senior Executive Service members, Executive Schedule and Schedule C appointees. Also covers dependents and spouses of the first five groups.",
+        "quote": "(A) A Member of Congress (as defined in"
+      },
+      {
+        "description": "Bans purchases of covered investments and allows sales only with a waiver and a public advance notice of intent to sell.",
+        "quote": "files a notice of intent to sell at"
+      },
+      {
+        "description": "Sale waivers may be granted only for listed life events such as death, birth, marriage or divorce, a home change, or serious illness, and waiver requests are public.",
+        "quote": "ethics office for each branch may grant a publicly"
+      },
+      {
+        "description": "Requires the advance sale notice to be filed for each sale by the official or by the official's spouse or dependent child.",
+        "quote": "for each intended sale by the covered individual, or"
+      },
+      {
+        "description": "Allows assets held in qualified blind trusts to be divested under the same notice and waiver process.",
+        "quote": "investment held in a qualified blind trust as defined"
+      },
+      {
+        "description": "Penalizes violations with a fine of 10 percent of the investment's value plus disgorgement of profits.",
+        "quote": "a fine of equal to 10 percent of the"
+      },
+      {
+        "description": "Prohibits paying penalties from office allowances or campaign and officeholder donations.",
+        "quote": "may not pay any of the penalties under this section by"
+      },
+      {
+        "description": "Requires ethics offices to publish each fine, the reason for it and the result online.",
+        "quote": "shall publish on a publicly available website a description"
+      },
+      {
+        "description": "Excludes rank-and-file General Schedule federal employees from the restrictions.",
+        "quote": "apply to any individual occupying a position under the"
+      }
+    ],
+    "untouched": [
+      "health_costs",
+      "prices",
+      "housing",
+      "fiscal",
+      "addiction",
+      "safety",
+      "environment",
+      "immigration",
+      "security",
+      "jobs",
+      "growth",
+      "democracy",
+      "education",
+      "foreign",
+      "energy",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "infrastructure",
+      "public_health",
+      "consumers",
+      "disasters",
+      "children",
+      "small_business",
+      "rural",
+      "science",
+      "civil_liberties",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "integrity",
+        "direction": "improves",
+        "size": "moderate",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Bans top federal officials and their families from buying individual stocks, crypto and derivatives, backed by sizable fines and public reporting.",
+        "reasoning": "The bill stops a broad set of senior officials in all three branches, and many of their spouses and children, from taking new positions in individual securities and other speculative assets. This removes the opportunity to trade on nonpublic government information. Fines of 10 percent of the investment's value plus disgorgement are far stronger than the small late-filing fees under current disclosure law, and public notices and fine reports add transparency. The effect is held to moderate for three reasons: existing individual holdings may be kept, so some ongoing conflicts of interest remain; diversified funds remain allowed; and enforcement rests with each branch's own ethics office, including congressional ethics committees that police their own members.",
+        "evidence": "Academic research is divided on whether lawmakers as a group earn unusual trading returns, though some studies find signs of well-timed trades by officials with privileged information. Government and press reviews have documented frequent late or missing disclosures under the existing STOCK Act regime. The trust benefit is supported by consistent polling, but the size of any reduction in actual misconduct is uncertain.",
+        "quotes": [
+          "a fine of equal to 10 percent of the",
+          "shall publish on a publicly available website a description",
+          "for each intended sale by the covered individual, or"
+        ]
+      },
+      {
+        "id": "efficiency",
+        "direction": "worsens",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Imposes trading limits on part-time advisers and senior managers that may discourage some qualified people from federal service.",
+        "reasoning": "Special government employees, many of them part-time outside experts on advisory committees, are covered along with their spouses and children. Senior Executive Service career managers are also covered. These people could not buy any individual stocks and could sell only under narrow life-event waivers, which may lead some to decline or leave service. The bill also adds new notice, waiver and penalty duties for ethics offices, though the workload should be modest.",
+        "evidence": "Government reviews and practitioner reports have long cited financial disclosure and divestiture rules as one barrier to recruiting appointees and outside advisers. Evidence on how much such rules reduce service is thin.",
+        "quotes": [
+          "(F) A senior executive (as that term is",
+          "ethics office for each branch may grant a publicly"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "possible",
+      "rights_involved": [
+        "Separation of powers (application to the President and federal judges)",
+        "Seventh Amendment and due process (administrative civil fines)"
+      ],
+      "reasoning": "Executive-branch legal opinions have long held that conflict-of-interest statutes generally do not apply to the President and Vice President, partly because of constitutional concerns about Congress adding conditions to constitutional offices. Letting an executive ethics office fine the President raises further enforcement questions. Imposing a substantial civil fine and disgorgement through an ethics office rather than a court could also face challenge under recent Supreme Court precedent requiring jury trials for certain civil penalties. Regulating judges' finances, by contrast, has long-standing precedent in existing disclosure law.",
+      "quotes": [
+        "a fine of equal to 10 percent of the",
+        "(A) A Member of Congress (as defined in"
+      ]
+    },
+    "case_for": "Officials who write laws, set policy and decide cases routinely see market-moving information, and letting them or their families trade individual stocks invites both real and apparent abuse. The bill closes that door across all three branches while still allowing diversified funds and bonds, so officials can save normally. Its fines are large enough to deter, unlike today's token late-filing fees, and public notices make enforcement visible.",
+    "case_against": "Because existing stock holdings can be kept and sold only for narrow life events, the bill may freeze officials into the very positions that create conflicts, instead of requiring divestment. It sweeps in part-time advisers and career senior managers, which could deter qualified people from serving. Leaving enforcement to each branch's own ethics office raises doubts about consistent policing, and applying the rules to the President and judges may draw constitutional challenges.",
+    "uncertainties": [
+      "The maximum notice period before a sale appears to be left blank in the text, so the exact sale window is unclear.",
+      "It is unclear whether officials with no qualifying life event can ever sell existing holdings outside a blind trust, which could lock in conflicts.",
+      "Enforcement depends on congressional ethics committees and other branch ethics offices, whose willingness to impose large fines is uncertain.",
+      "The ban on event-based contracts refers to an 'excluded commodity' that the new definitions do not define, so its scope is uncertain.",
+      "Whether courts would uphold fines imposed on the President or on judges by ethics offices is untested."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill bars Members of Congress, federal judges, the President, Vice President, senior executive-branch officials and special government employees from buying stocks, crypto, commodities, futures or derivatives. It also bars the spouses and dependent children of Members, judges, the President, the Vice President and special government employees. Diversified publicly traded funds, Treasury and municipal bonds, and small-business interests are exempt. Existing holdings may be kept, but may be sold only after a public 7-day advance notice and a waiver tied to specific life events. Violators face a fine of 10 percent of the investment's value plus disgorgement of profits, and fines are published online.\",\"key_provisions\":[{\"description\":\"Covers Members of Congress, judges, the President and Vice President, special government employees, Senior Executive Service members, Executive Schedule and Schedule C appointees. Also covers dependents and spouses of the first five groups.\",\"quote\":\"(A) A Member of Congress (as defined in\"},{\"description\":\"Bans purchases of covered investments and allows sales only with a waiver and a public advance notice of intent to sell.\",\"quote\":\"files a notice of intent to sell at\"},{\"description\":\"Sale waivers may be granted only for listed life events such as death, birth, marriage or divorce, a home change, or serious illness, and waiver requests are public.\",\"quote\":\"ethics office for each branch may grant a publicly\"},{\"description\":\"Requires the advance sale notice to be filed for each sale by the official or by the official's spouse or dependent child.\",\"quote\":\"for each intended sale by the covered individual, or\"},{\"description\":\"Allows assets held in qualified blind trusts to be divested under the same notice and waiver process.\",\"quote\":\"investment held in a qualified blind trust as defined\"},{\"description\":\"Penalizes violations with a fine of 10 percent of the investment's value plus disgorgement of profits.\",\"quote\":\"a fine of equal to 10 percent of the\"},{\"description\":\"Prohibits paying penalties from office allowances or campaign and officeholder donations.\",\"quote\":\"may not pay any of the penalties under this section by\"},{\"description\":\"Requires ethics offices to publish each fine, the reason for it and the result online.\",\"quote\":\"shall publish on a publicly available website a description\"},{\"description\":\"Excludes rank-and-file General Schedule federal employees from the restrictions.\",\"quote\":\"apply to any individual occupying a position under the\"}],\"untouched\":[\"health_costs\",\"prices\",\"housing\",\"fiscal\",\"addiction\",\"safety\",\"environment\",\"immigration\",\"security\",\"jobs\",\"growth\",\"democracy\",\"education\",\"foreign\",\"energy\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"infrastructure\",\"public_health\",\"consumers\",\"disasters\",\"children\",\"small_business\",\"rural\",\"science\",\"civil_liberties\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"integrity\",\"direction\":\"improves\",\"size\":\"moderate\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Bans top federal officials and their families from buying individual stocks, crypto and derivatives, backed by sizable fines and public reporting.\",\"reasoning\":\"The bill stops a broad set of senior officials in all three branches, and many of their spouses and children, from taking new positions in individual securities and other speculative assets. This removes the opportunity to trade on nonpublic government information. Fines of 10 percent of the investment's value plus disgorgement are far stronger than the small late-filing fees under current disclosure law, and public notices and fine reports add transparency. The effect is held to moderate for three reasons: existing individual holdings may be kept, so some ongoing conflicts of interest remain; diversified funds remain allowed; and enforcement rests with each branch's own ethics office, including congressional ethics committees that police their own members.\",\"evidence\":\"Academic research is divided on whether lawmakers as a group earn unusual trading returns, though some studies find signs of well-timed trades by officials with privileged information. Government and press reviews have documented frequent late or missing disclosures under the existing STOCK Act regime. The trust benefit is supported by consistent polling, but the size of any reduction in actual misconduct is uncertain.\",\"quotes\":[\"a fine of equal to 10 percent of the\",\"shall publish on a publicly available website a description\",\"for each intended sale by the covered individual, or\"]},{\"id\":\"efficiency\",\"direction\":\"worsens\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Imposes trading limits on part-time advisers and senior managers that may discourage some qualified people from federal service.\",\"reasoning\":\"Special government employees, many of them part-time outside experts on advisory committees, are covered along with their spouses and children. Senior Executive Service career managers are also covered. These people could not buy any individual stocks and could sell only under narrow life-event waivers, which may lead some to decline or leave service. The bill also adds new notice, waiver and penalty duties for ethics offices, though the workload should be modest.\",\"evidence\":\"Government reviews and practitioner reports have long cited financial disclosure and divestiture rules as one barrier to recruiting appointees and outside advisers. Evidence on how much such rules reduce service is thin.\",\"quotes\":[\"(F) A senior executive (as that term is\",\"ethics office for each branch may grant a publicly\"]}],\"constitutional_concerns\":{\"concern\":\"possible\",\"rights_involved\":[\"Separation of powers (application to the President and federal judges)\",\"Seventh Amendment and due process (administrative civil fines)\"],\"reasoning\":\"Executive-branch legal opinions have long held that conflict-of-interest statutes generally do not apply to the President and Vice President, partly because of constitutional concerns about Congress adding conditions to constitutional offices. Letting an executive ethics office fine the President raises further enforcement questions. Imposing a substantial civil fine and disgorgement through an ethics office rather than a court could also face challenge under recent Supreme Court precedent requiring jury trials for certain civil penalties. Regulating judges' finances, by contrast, has long-standing precedent in existing disclosure law.\",\"quotes\":[\"a fine of equal to 10 percent of the\",\"(A) A Member of Congress (as defined in\"]},\"case_for\":\"Officials who write laws, set policy and decide cases routinely see market-moving information, and letting them or their families trade individual stocks invites both real and apparent abuse. The bill closes that door across all three branches while still allowing diversified funds and bonds, so officials can save normally. Its fines are large enough to deter, unlike today's token late-filing fees, and public notices make enforcement visible.\",\"case_against\":\"Because existing stock holdings can be kept and sold only for narrow life events, the bill may freeze officials into the very positions that create conflicts, instead of requiring divestment. It sweeps in part-time advisers and career senior managers, which could deter qualified people from serving. Leaving enforcement to each branch's own ethics office raises doubts about consistent policing, and applying the rules to the President and judges may draw constitutional challenges.\",\"uncertainties\":[\"The maximum notice period before a sale appears to be left blank in the text, so the exact sale window is unclear.\",\"It is unclear whether officials with no qualifying life event can ever sell existing holdings outside a blind trust, which could lock in conflicts.\",\"Enforcement depends on congressional ethics committees and other branch ethics offices, whose willingness to impose large fines is uncertain.\",\"The ban on event-based contracts refers to an 'excluded commodity' that the new definitions do not define, so its scope is uncertain.\",\"Whether courts would uphold fines imposed on the President or on judges by ethics offices is untested.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 7405
+      },
+      "cost_usd": 0.2113,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"horizon\": when most of the effect would be felt: \"near\" (within about 2 years of enactment), \"medium\" (2 to 10 years) or \"long\" (more than 10 years). Judge by when the outcome changes, not when the law takes effect: a research program's benefits are usually long, a price cap's near.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.2113
+}

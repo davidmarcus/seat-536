@@ -1,0 +1,237 @@
+{
+  "legis_num": "Senate Amendment to H.R. 7613",
+  "title": "ROTOR Act",
+  "text_sha256": "f82d89b20854868bddf4ded31d9487dd6fab9de7cb7309be6db92087b13ea01c",
+  "text_path": "texts/2026-12-14/senate-amendment-to-h-r-7613.txt",
+  "source_url": "http://docs.house.gov/billsthisweek/20261214/S amdt to HR 7613.pdf",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "cabc544c702dea5310051b606807a3077bddb893b4611b692ec4d63d5eee9012",
+  "analyzed_at": "2026-12-18T11:29:41+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "This bill responds to the January 2025 midair collision near Reagan National Airport with a broad package of aviation safety measures. It requires nearly all aircraft that must broadcast their position (ADS-B Out) to also carry traffic-receiving and alerting equipment (ADS-B In) by the end of 2031. It narrows when government aircraft may turn off position broadcasts and orders FAA safety reviews of helicopter routes near busy airports. It also changes air traffic controller training, supervision and drug testing, and sets new aviation safety management, training and transponder rules for military aircraft.",
+    "key_provisions": [
+      {
+        "description": "Requires all aircraft that must broadcast ADS-B Out to carry and use ADS-B In traffic awareness and audible alert equipment by December 31, 2031; portable receivers are allowed for most aircraft.",
+        "quote": "shall require all covered aircraft required to operate with"
+      },
+      {
+        "description": "Requires larger turbine airplanes and aircraft already required to carry collision avoidance systems to install integrated, non-portable ADS-B In systems by the same deadline, with possible extensions of up to 2 years.",
+        "quote": "shall require selected aircraft to be equipped with and"
+      },
+      {
+        "description": "Directs the FAA to presume the ADS-B In rule is cost-beneficial unless strong evidence shows otherwise.",
+        "quote": "the final rule required under subsection (a) is, absent clear"
+      },
+      {
+        "description": "Orders safety reviews of helicopter and other flight routes near Reagan National and other airports with airline service, and revision of routes to keep traffic separated.",
+        "quote": "are safely organized to keep air traffic deconflicted at"
+      },
+      {
+        "description": "Creates a public FAA dashboard tracking the rulemaking and NTSB recommendations, and requires regular briefings for victims' families.",
+        "quote": "publicly available website of the FAA, a dashboard that displays—"
+      },
+      {
+        "description": "Temporarily bars using ADS-B data to identify aircraft for billing owners without consent, except for state and local tax assessment, through September 2029.",
+        "quote": "ADS–B may not be used by any person, governmental"
+      },
+      {
+        "description": "Requires military helicopters to broadcast ADS-B Out by default in busy airspace, except on assessed sensitive missions, and requires frequent checks of military transponders.",
+        "quote": "Such intervals may not be less frequent than once"
+      },
+      {
+        "description": "Convenes a task force to improve the controller conflict alert system and requires a plan to put the improvements in place within two years.",
+        "quote": "more salient and meaningful alerts to air traffic controllers"
+      }
+    ],
+    "untouched": [
+      "health_costs",
+      "prices",
+      "housing",
+      "addiction",
+      "safety",
+      "environment",
+      "immigration",
+      "security",
+      "jobs",
+      "growth",
+      "democracy",
+      "education",
+      "foreign",
+      "energy",
+      "efficiency",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "public_health",
+      "disasters",
+      "children",
+      "rural",
+      "science",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "integrity",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Increases public accountability for FAA and military aviation safety through dashboards, audits, family briefings and limits on routine broadcast exemptions.",
+        "reasoning": "The bill requires a public dashboard on the rulemaking and on NTSB recommendation status, briefings to Congress and victims' families, and recurring inspector general audits of agreements that let government aircraft skip position broadcasts. It also limits those exemptions so routine and proficiency flights and most official transport no longer qualify. These are real transparency gains but are confined to one area of government.",
+        "evidence": "Transparency and inspector general oversight generally improve agency follow-through. GAO and inspector general reviews have repeatedly found slow FAA action on safety recommendations, but the size of the effect here is modest.",
+        "quotes": [
+          "publicly available website of the FAA, a dashboard that displays—",
+          "brief the families of the victims of the midair collision"
+        ]
+      },
+      {
+        "id": "fiscal",
+        "direction": "worsens",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "medium",
+        "headline": "Adds modest federal costs for FAA reviews, new systems and equipping military aircraft with ADS-B In, without offsets.",
+        "reasoning": "The bill directs many new FAA studies, a risk-assessment tool, conflict-alert upgrades and rulemakings. It also requires the Defense Department to equip most of its non-special-mission aircraft with ADS-B In by 2031. None of this is offset, though most spending would depend on future appropriations and is small relative to the budget.",
+        "evidence": "Similar FAA mandate bills typically receive modest discretionary cost estimates from nonpartisan budget analysts. Fleet-wide military avionics retrofits can be costly, but the bill sets no specific amount.",
+        "quotes": [
+          "ADS-B In equipment that provides the pilot or",
+          "more salient and meaningful alerts to air traffic controllers"
+        ]
+      },
+      {
+        "id": "infrastructure",
+        "direction": "improves",
+        "size": "moderate",
+        "horizon": "medium",
+        "confidence": "medium",
+        "headline": "Makes U.S. airspace safer by mandating cockpit traffic alerting, revising risky helicopter routes and upgrading air traffic control tools and training.",
+        "reasoning": "Requiring ADS-B In across the fleet gives pilots of many more aircraft, including general aviation and helicopters, direct traffic awareness and audible alerts. Today many of these aircraft lack such alerts, and see-and-avoid is a known weakness. Route reviews, conflict-alert improvements, controller training and military broadcast rules address the specific failures identified in the collision investigation. Midair collisions are rare, so the national effect is noticeable for the aviation sector rather than large, and most of it arrives after the 2031 equipage deadline.",
+        "evidence": "NTSB investigations have long identified overreliance on visual see-and-avoid as a midair collision risk. The record of airliner collision avoidance systems supports the value of cockpit traffic alerting, though real-world data on how much ADS-B In reduces general aviation collisions is more limited.",
+        "quotes": [
+          "shall require all covered aircraft required to operate with",
+          "are safely organized to keep air traffic deconflicted at",
+          "more salient and meaningful alerts to air traffic controllers"
+        ]
+      },
+      {
+        "id": "consumers",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Temporarily shields aircraft owners from being billed by airports or vendors using ADS-B tracking data without consent.",
+        "reasoning": "The bill bars most parties from using ADS-B data to identify aircraft for collecting revenue without the owner's consent until September 2029, while exempting tax assessment. It also orders a study of inaccurate billing. This protects a narrow group of aircraft owners from data-driven billing they did not agree to, though it may make fee collection harder for some airports.",
+        "evidence": "The evidence on how common or inaccurate ADS-B-based billing is remains thin, which is why the bill orders an assessment. The effect is narrow and time-limited.",
+        "quotes": [
+          "ADS–B may not be used by any person, governmental"
+        ]
+      },
+      {
+        "id": "small_business",
+        "direction": "worsens",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "medium",
+        "headline": "Imposes new avionics equipment costs on small charter, air ambulance and general aviation operators by 2031.",
+        "reasoning": "Many charter, flight school, aerial service and air ambulance businesses fly aircraft that must carry ADS-B Out and so would need ADS-B In. Portable receivers keep costs relatively low for most aircraft. Operators of larger turbine or collision-system-equipped aircraft must install costlier integrated systems. Technical assistance and extension processes soften the burden, but compliance costs fall on small operators.",
+        "evidence": "Industry experience with the earlier ADS-B Out mandate showed meaningful per-aircraft equipage costs for small operators. Allowing portable ADS-B In equipment substantially limits the cost for light aircraft.",
+        "quotes": [
+          "shall require all covered aircraft required to operate with",
+          "shall require selected aircraft to be equipped with and"
+        ]
+      },
+      {
+        "id": "civil_liberties",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "low",
+        "headline": "Extends limits on government use of aircraft tracking data from the FAA to state, local and tribal officials.",
+        "reasoning": "The bill amends an existing restriction on the FAA's use of ADS-B data so that it also binds other federal, state, local, territorial and tribal officials, except for tax purposes. This narrows government use of position-tracking data about private aircraft. Only aircraft operators are affected.",
+        "evidence": "The effect follows directly from the text, but how the expanded prohibition would be applied in practice is uncertain.",
+        "quotes": [
+          "other Federal, State, local, territorial, or Tribal official"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "The bill regulates aviation safety, federal agencies and military aircraft, all well within Congress's commerce and military powers. Limiting state and local officials' use of federally mandated ADS-B data operates in a field long subject to federal regulation, and no clear constitutional problem appears.",
+      "quotes": []
+    },
+    "case_for": "The NTSB found that this collision resulted from systemic failures: a helicopter route placed too close to an approach path, failure to act on known risks, and overreliance on pilots seeing each other. The bill addresses each of these with concrete deadlines. Requiring cockpit traffic alerts across the fleet, reviewing risky routes, and ending routine military flights without position broadcasts are practical steps that could prevent future midair collisions. Public dashboards and audits help keep agencies from letting these reforms stall.",
+    "case_against": "The ADS-B In mandate imposes costs on hundreds of thousands of aircraft owners and small operators. The bill also tells the FAA to presume the rule is cost-beneficial rather than requiring a normal cost-benefit test. The many reports, task forces, working groups and briefings may strain an already understaffed FAA and divert resources from core safety work. Some provisions, such as the temporary ban on ADS-B-based billing, are unrelated to the collision and may hurt airport revenue.",
+    "uncertainties": [
+      "How many aircraft would need new ADS-B In equipment, and the total compliance cost, depend on rules the FAA has not yet written.",
+      "Real-world evidence on how much ADS-B In alerting reduces general aviation midair collisions is limited.",
+      "Whether the FAA can meet the many short deadlines with existing staffing and funding is unclear.",
+      "The practical scope of the expanded limit on government use of ADS-B data under existing law is uncertain.",
+      "Whether the Reagan National arrival-rate assessment will reduce flights there, and by how much, is unknown."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"This bill responds to the January 2025 midair collision near Reagan National Airport with a broad package of aviation safety measures. It requires nearly all aircraft that must broadcast their position (ADS-B Out) to also carry traffic-receiving and alerting equipment (ADS-B In) by the end of 2031. It narrows when government aircraft may turn off position broadcasts and orders FAA safety reviews of helicopter routes near busy airports. It also changes air traffic controller training, supervision and drug testing, and sets new aviation safety management, training and transponder rules for military aircraft.\",\"key_provisions\":[{\"description\":\"Requires all aircraft that must broadcast ADS-B Out to carry and use ADS-B In traffic awareness and audible alert equipment by December 31, 2031; portable receivers are allowed for most aircraft.\",\"quote\":\"shall require all covered aircraft required to operate with\"},{\"description\":\"Requires larger turbine airplanes and aircraft already required to carry collision avoidance systems to install integrated, non-portable ADS-B In systems by the same deadline, with possible extensions of up to 2 years.\",\"quote\":\"shall require selected aircraft to be equipped with and\"},{\"description\":\"Directs the FAA to presume the ADS-B In rule is cost-beneficial unless strong evidence shows otherwise.\",\"quote\":\"the final rule required under subsection (a) is, absent clear\"},{\"description\":\"Orders safety reviews of helicopter and other flight routes near Reagan National and other airports with airline service, and revision of routes to keep traffic separated.\",\"quote\":\"are safely organized to keep air traffic deconflicted at\"},{\"description\":\"Creates a public FAA dashboard tracking the rulemaking and NTSB recommendations, and requires regular briefings for victims' families.\",\"quote\":\"publicly available website of the FAA, a dashboard that displays—\"},{\"description\":\"Temporarily bars using ADS-B data to identify aircraft for billing owners without consent, except for state and local tax assessment, through September 2029.\",\"quote\":\"ADS–B may not be used by any person, governmental\"},{\"description\":\"Requires military helicopters to broadcast ADS-B Out by default in busy airspace, except on assessed sensitive missions, and requires frequent checks of military transponders.\",\"quote\":\"Such intervals may not be less frequent than once\"},{\"description\":\"Convenes a task force to improve the controller conflict alert system and requires a plan to put the improvements in place within two years.\",\"quote\":\"more salient and meaningful alerts to air traffic controllers\"}],\"untouched\":[\"health_costs\",\"prices\",\"housing\",\"addiction\",\"safety\",\"environment\",\"immigration\",\"security\",\"jobs\",\"growth\",\"democracy\",\"education\",\"foreign\",\"energy\",\"efficiency\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"public_health\",\"disasters\",\"children\",\"rural\",\"science\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"integrity\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Increases public accountability for FAA and military aviation safety through dashboards, audits, family briefings and limits on routine broadcast exemptions.\",\"reasoning\":\"The bill requires a public dashboard on the rulemaking and on NTSB recommendation status, briefings to Congress and victims' families, and recurring inspector general audits of agreements that let government aircraft skip position broadcasts. It also limits those exemptions so routine and proficiency flights and most official transport no longer qualify. These are real transparency gains but are confined to one area of government.\",\"evidence\":\"Transparency and inspector general oversight generally improve agency follow-through. GAO and inspector general reviews have repeatedly found slow FAA action on safety recommendations, but the size of the effect here is modest.\",\"quotes\":[\"publicly available website of the FAA, a dashboard that displays—\",\"brief the families of the victims of the midair collision\"]},{\"id\":\"fiscal\",\"direction\":\"worsens\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"medium\",\"headline\":\"Adds modest federal costs for FAA reviews, new systems and equipping military aircraft with ADS-B In, without offsets.\",\"reasoning\":\"The bill directs many new FAA studies, a risk-assessment tool, conflict-alert upgrades and rulemakings. It also requires the Defense Department to equip most of its non-special-mission aircraft with ADS-B In by 2031. None of this is offset, though most spending would depend on future appropriations and is small relative to the budget.\",\"evidence\":\"Similar FAA mandate bills typically receive modest discretionary cost estimates from nonpartisan budget analysts. Fleet-wide military avionics retrofits can be costly, but the bill sets no specific amount.\",\"quotes\":[\"ADS-B In equipment that provides the pilot or\",\"more salient and meaningful alerts to air traffic controllers\"]},{\"id\":\"infrastructure\",\"direction\":\"improves\",\"size\":\"moderate\",\"horizon\":\"medium\",\"confidence\":\"medium\",\"headline\":\"Makes U.S. airspace safer by mandating cockpit traffic alerting, revising risky helicopter routes and upgrading air traffic control tools and training.\",\"reasoning\":\"Requiring ADS-B In across the fleet gives pilots of many more aircraft, including general aviation and helicopters, direct traffic awareness and audible alerts. Today many of these aircraft lack such alerts, and see-and-avoid is a known weakness. Route reviews, conflict-alert improvements, controller training and military broadcast rules address the specific failures identified in the collision investigation. Midair collisions are rare, so the national effect is noticeable for the aviation sector rather than large, and most of it arrives after the 2031 equipage deadline.\",\"evidence\":\"NTSB investigations have long identified overreliance on visual see-and-avoid as a midair collision risk. The record of airliner collision avoidance systems supports the value of cockpit traffic alerting, though real-world data on how much ADS-B In reduces general aviation collisions is more limited.\",\"quotes\":[\"shall require all covered aircraft required to operate with\",\"are safely organized to keep air traffic deconflicted at\",\"more salient and meaningful alerts to air traffic controllers\"]},{\"id\":\"consumers\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Temporarily shields aircraft owners from being billed by airports or vendors using ADS-B tracking data without consent.\",\"reasoning\":\"The bill bars most parties from using ADS-B data to identify aircraft for collecting revenue without the owner's consent until September 2029, while exempting tax assessment. It also orders a study of inaccurate billing. This protects a narrow group of aircraft owners from data-driven billing they did not agree to, though it may make fee collection harder for some airports.\",\"evidence\":\"The evidence on how common or inaccurate ADS-B-based billing is remains thin, which is why the bill orders an assessment. The effect is narrow and time-limited.\",\"quotes\":[\"ADS–B may not be used by any person, governmental\"]},{\"id\":\"small_business\",\"direction\":\"worsens\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"medium\",\"headline\":\"Imposes new avionics equipment costs on small charter, air ambulance and general aviation operators by 2031.\",\"reasoning\":\"Many charter, flight school, aerial service and air ambulance businesses fly aircraft that must carry ADS-B Out and so would need ADS-B In. Portable receivers keep costs relatively low for most aircraft. Operators of larger turbine or collision-system-equipped aircraft must install costlier integrated systems. Technical assistance and extension processes soften the burden, but compliance costs fall on small operators.\",\"evidence\":\"Industry experience with the earlier ADS-B Out mandate showed meaningful per-aircraft equipage costs for small operators. Allowing portable ADS-B In equipment substantially limits the cost for light aircraft.\",\"quotes\":[\"shall require all covered aircraft required to operate with\",\"shall require selected aircraft to be equipped with and\"]},{\"id\":\"civil_liberties\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"low\",\"headline\":\"Extends limits on government use of aircraft tracking data from the FAA to state, local and tribal officials.\",\"reasoning\":\"The bill amends an existing restriction on the FAA's use of ADS-B data so that it also binds other federal, state, local, territorial and tribal officials, except for tax purposes. This narrows government use of position-tracking data about private aircraft. Only aircraft operators are affected.\",\"evidence\":\"The effect follows directly from the text, but how the expanded prohibition would be applied in practice is uncertain.\",\"quotes\":[\"other Federal, State, local, territorial, or Tribal official\"]}],\"constitutional_concerns\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"The bill regulates aviation safety, federal agencies and military aircraft, all well within Congress's commerce and military powers. Limiting state and local officials' use of federally mandated ADS-B data operates in a field long subject to federal regulation, and no clear constitutional problem appears.\",\"quotes\":[]},\"case_for\":\"The NTSB found that this collision resulted from systemic failures: a helicopter route placed too close to an approach path, failure to act on known risks, and overreliance on pilots seeing each other. The bill addresses each of these with concrete deadlines. Requiring cockpit traffic alerts across the fleet, reviewing risky routes, and ending routine military flights without position broadcasts are practical steps that could prevent future midair collisions. Public dashboards and audits help keep agencies from letting these reforms stall.\",\"case_against\":\"The ADS-B In mandate imposes costs on hundreds of thousands of aircraft owners and small operators. The bill also tells the FAA to presume the rule is cost-beneficial rather than requiring a normal cost-benefit test. The many reports, task forces, working groups and briefings may strain an already understaffed FAA and divert resources from core safety work. Some provisions, such as the temporary ban on ADS-B-based billing, are unrelated to the collision and may hurt airport revenue.\",\"uncertainties\":[\"How many aircraft would need new ADS-B In equipment, and the total compliance cost, depend on rules the FAA has not yet written.\",\"Real-world evidence on how much ADS-B In alerting reduces general aviation midair collisions is limited.\",\"Whether the FAA can meet the many short deadlines with existing staffing and funding is unclear.\",\"The practical scope of the expanded limit on government use of ADS-B data under existing law is uncertain.\",\"Whether the Reagan National arrival-rate assessment will reduce flights there, and by how much, is unknown.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 10217
+      },
+      "cost_usd": 0.6,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"horizon\": when most of the effect would be felt: \"near\" (within about 2 years of enactment), \"medium\" (2 to 10 years) or \"long\" (more than 10 years). Judge by when the outcome changes, not when the law takes effect: a research program's benefits are usually long, a price cap's near.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.6
+}

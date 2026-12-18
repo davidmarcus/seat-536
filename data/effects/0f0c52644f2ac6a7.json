@@ -1,0 +1,328 @@
+{
+  "legis_num": "H.R. 11424",
+  "title": "Water Resources Development Act of 2026, as amended",
+  "text_sha256": "0f0c52644f2ac6a78dc3e5c1f0690ad15f1062b030828e3d0d7958f27a616eec",
+  "text_path": "texts/2026-12-14/h-r-11424.txt",
+  "source_url": "http://docs.house.gov/billsthisweek/20261214/H11424_SUS_xml.pdf",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "cabc544c702dea5310051b606807a3077bddb893b4611b692ec4d63d5eee9012",
+  "analyzed_at": "2026-12-18T11:32:34+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "This is the 2026 Water Resources Development Act package. It authorizes more than a hundred new Army Corps of Engineers studies and a slate of navigation, flood, lock and ecosystem projects, including large Everglades, lock-replacement and port projects. It reauthorizes the federal clean water and drinking water revolving loan funds and related grants through 2030, with added money for lead pipe replacement, PFAS, school lead filtration, water-system cybersecurity and regional restoration programs such as the Great Lakes. It also bars the Corps from pausing funded projects without cause, streamlines Corps procedures, adds recycling and critical-mineral recovery programs, and tightens oversight of federal office space.",
+    "key_provisions": [
+      {
+        "description": "Reauthorizes the Clean Water State Revolving Fund at $3.5 billion a year for fiscal years 2027 through 2030.",
+        "quote": "the purposes of this title $3,500,000,000 for each of fiscal"
+      },
+      {
+        "description": "Authorizes Corps projects identified in the Corps' future-development reports, including major lock, port, Everglades and flood projects.",
+        "quote": "in the reports titled ‘‘Report to Congress on Future Water"
+      },
+      {
+        "description": "Bars the Corps from pausing, ending or deferring studies and projects that Congress has funded, except in listed cases.",
+        "quote": "section (e), the Secretary shall not pause, terminate,"
+      },
+      {
+        "description": "Shields the Corps from Superfund liability when it removes contaminated sediment under an EPA-approved joint plan.",
+        "quote": "seq.) for the release of a hazardous substance or pollutant"
+      },
+      {
+        "description": "Raises the authorization for lead reduction grants under the Safe Drinking Water Act to as much as $150 million a year.",
+        "quote": "Section 1459B(e) of the Safe Drinking Water Act"
+      },
+      {
+        "description": "Directs EPA to let nonpotable aquifers be exempted for Class VI (carbon storage) injection wells.",
+        "quote": "for exemptions that allow the use of nonpotable aquifers"
+      },
+      {
+        "description": "Creates a cost-offset program to help water utilities join the Water Information Sharing and Analysis Center, which shares threat data.",
+        "quote": "(2) to offset costs incurred by community water"
+      }
+    ],
+    "untouched": [
+      "health_costs",
+      "prices",
+      "housing",
+      "addiction",
+      "safety",
+      "immigration",
+      "jobs",
+      "growth",
+      "education",
+      "energy",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "consumers",
+      "small_business",
+      "civil_liberties",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "integrity",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Requires public contractor and payment reporting for drinking water loan projects and GAO review of EPA geographic program ethics.",
+        "reasoning": "States must publish yearly the parties, first-tier subcontractors, contract amounts and payment records for projects funded by the drinking water revolving fund. GAO must also review the management and ethics practices of EPA's regional restoration programs, and several Corps reports go to Congress on fixed deadlines. These are useful transparency steps, but they are confined to particular programs.",
+        "evidence": "Spending-transparency requirements generally help oversight bodies and the public spot waste, but their measured effects are modest and depend on enforcement.",
+        "quotes": [
+          "‘‘(ii) the names of the parties to any",
+          "(5) the ethics policies and practices of the office"
+        ]
+      },
+      {
+        "id": "fiscal",
+        "direction": "worsens",
+        "size": "moderate",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Authorizes tens of billions in new water spending and higher federal cost shares with no offsets.",
+        "reasoning": "The bill authorizes billions of dollars a year for the revolving funds and grant programs. It also authorizes multibillion-dollar Corps projects and raises federal cost shares to 90 percent for many disadvantaged-community projects. Nearly all of this is subject to future appropriations, so actual deficit effects depend on later spending bills, and the bill contains no offsets.",
+        "evidence": "Nonpartisan cost estimates of past water resources bills have generally scored most costs as discretionary and subject to appropriation. Historical appropriations have often fallen below authorized levels, so the size here is uncertain.",
+        "quotes": [
+          "in an amount equal to the amount necessary to increase",
+          "the purposes of this title $3,500,000,000 for each of fiscal"
+        ]
+      },
+      {
+        "id": "environment",
+        "direction": "improves",
+        "size": "moderate",
+        "horizon": "long",
+        "confidence": "medium",
+        "headline": "Funds Everglades, Great Lakes, estuary and wastewater cleanup, partly offset by liability shields and aquifer exemptions.",
+        "reasoning": "The bill authorizes major ecosystem restoration, including Everglades and many river and estuary projects. It reauthorizes the Great Lakes, Long Island Sound and National Estuary programs, creates a Southeast New England program, and renews clean water funding, which lowers pollution. Partly offsetting this are a Superfund liability shield for Corps sediment work, easier exemptions of nonpotable aquifers for carbon-storage wells, and harbor deepening that disturbs habitat, though carbon storage itself may cut emissions.",
+        "evidence": "Studies of Clean Water Act grants find measurable water-quality improvements, though at high cost per unit. Restoration outcomes for large projects like the Everglades accrue slowly and depend on full funding.",
+        "quotes": [
+          "be to protect, enhance, and restore the coastal watersheds",
+          "seq.) for the release of a hazardous substance or pollutant",
+          "for exemptions that allow the use of nonpotable aquifers"
+        ]
+      },
+      {
+        "id": "security",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Expands cybersecurity support and threat sharing for drinking water and wastewater utilities.",
+        "reasoning": "The bill pays for utilities to join the water sector's threat-sharing center and adds cybersecurity grants, training and resilience eligibility for water systems. Federal agencies have warned that water systems are vulnerable to malicious cyberattacks. The funding is modest relative to the roughly 50,000 community water systems.",
+        "evidence": "GAO and federal cybersecurity agencies have documented weak cyber defenses at water utilities. Evidence on how much grant-funded training and information sharing reduces successful attacks is limited.",
+        "quotes": [
+          "(2) to offset costs incurred by community water"
+        ]
+      },
+      {
+        "id": "democracy",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Reinforces Congress's power of the purse by barring the Corps from shelving funded projects.",
+        "reasoning": "The bill presumes that a funded study or project delayed more than 45 days without a listed reason has been unlawfully paused, and it requires the Corps to resume work it previously deferred. It also sets 30-day deadlines for answering information requests from committees and members. This strengthens congressional checks on executive control of appropriated funds, but within one agency's civil works program.",
+        "evidence": "This follows the logic of existing impoundment law. Its practical effect depends on enforcement and on the exceptions, such as insufficient funding.",
+        "quotes": [
+          "section (e), the Secretary shall not pause, terminate,"
+        ]
+      },
+      {
+        "id": "foreign",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "long",
+        "confidence": "low",
+        "headline": "Backs an Arctic port with national security benefits and bars restoration grants to entities in countries of concern.",
+        "reasoning": "The bill directs the Corps to treat the Port of Nome as providing national security benefits and authorizes a large expansion of the port, which supports an Arctic presence. It bars funds under several clean water programs from going to entities tied to foreign countries of concern, and it adds a national strategy for recovering critical minerals from waste. Each effect on the country's standing abroad is narrow and slow to arrive.",
+        "evidence": "Little direct empirical evidence exists. The assessment rests on the strategic value of Arctic port access and domestic critical-mineral supply cited in federal strategy documents.",
+        "quotes": [
+          "(1) determine that the Port of Nome, Alaska,",
+          "No Federal funds made available for any of fiscal"
+        ]
+      },
+      {
+        "id": "efficiency",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "medium",
+        "headline": "Streamlines Corps studies and permitting, clears inactive projects, repeals obsolete programs and tightens federal property oversight.",
+        "reasoning": "The bill delegates approval of small-project decisions to district commanders and requires simplified evaluation procedures. It speeds up electronic permit and environmental-review tracking, relaxes design-maturity requirements, and directs the Corps to work down its backlog of authorized but inactive projects. It also repeals dormant Clean Water Act grant sections, adds GSA real-estate reporting and extends the public buildings disposal board. These are procedural gains within a few programs.",
+        "evidence": "GAO has repeatedly documented slow Corps project delivery and underused federal real property. The evidence that similar streamlining speeds delivery is suggestive rather than strong.",
+        "quotes": [
+          "‘‘(4) to address the backlog of water resources",
+          "as swing space to facilitate the sale or major renovation"
+        ]
+      },
+      {
+        "id": "infrastructure",
+        "direction": "improves",
+        "size": "large",
+        "horizon": "medium",
+        "confidence": "medium",
+        "headline": "Authorizes major lock, port, flood-control and water-system investments and renews water revolving funds through 2030.",
+        "reasoning": "The bill authorizes lock replacements, harbor deepenings and hundreds of local water and wastewater infrastructure projects. It renews both state revolving funds at several billion dollars a year, extends WIFIA loan terms, and adds digital-monitoring grants. Together these would measurably improve navigation reliability and water systems nationwide, if appropriations follow.",
+        "evidence": "The revolving funds are the main federal financing channel for water infrastructure. Corps lock and harbor projects carry documented benefit-cost justifications. Realized effects hinge on appropriations, which have often trailed authorizations.",
+        "quotes": [
+          "the purposes of this title $3,500,000,000 for each of fiscal",
+          "in the reports titled ‘‘Report to Congress on Future Water"
+        ]
+      },
+      {
+        "id": "public_health",
+        "direction": "improves",
+        "size": "moderate",
+        "horizon": "medium",
+        "confidence": "medium",
+        "headline": "Expands funding for lead pipe replacement, PFAS treatment and small-system drinking water compliance.",
+        "reasoning": "The bill lets drinking water loan funds pay for lead service line replacement and for addressing emerging contaminants such as PFAS. It raises lead-reduction grants and funds aid to small, disadvantaged and colonia water systems. It also creates a point-of-use filter pilot for communities with contaminant violations. Reducing lead and PFAS exposure across many systems would noticeably improve drinking water safety.",
+        "evidence": "Strong epidemiological evidence links lead in drinking water to harm, and replacing lead service lines reliably lowers exposure. Evidence on PFAS health effects is growing but less settled.",
+        "quotes": [
+          "Section 1459B(e) of the Safe Drinking Water Act",
+          "this section, amounts in a State loan fund may"
+        ]
+      },
+      {
+        "id": "disasters",
+        "direction": "improves",
+        "size": "moderate",
+        "horizon": "medium",
+        "confidence": "medium",
+        "headline": "Authorizes flood, coastal storm and dam safety work and adds wildfire and debris planning.",
+        "reasoning": "The bill authorizes many flood and coastal storm risk studies and projects, plus a new program to modify existing flood projects and higher caps for small flood projects. It extends high-hazard dam rehabilitation grants, gives nonstructural measures such as home elevation equal consideration, and requires wildfire risk assessments at western Corps projects. These would reduce flood losses in many communities over years.",
+        "evidence": "Benefit-cost studies generally find well-targeted flood mitigation and dam rehabilitation avoid more damage than they cost. Results vary widely by project.",
+        "quotes": [
+          "a program to carry out studies and projects for the",
+          "(2) in section 8A(j)(4), by striking ‘‘2026’’ and"
+        ]
+      },
+      {
+        "id": "children",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Funds lead-removing water filters in schools and child care centers, prioritizing disadvantaged communities.",
+        "reasoning": "The bill expands the school and child care lead program to pay for certified point-of-use filters with remote monitoring, without requiring prior testing. It prioritizes disadvantaged and rural schools and authorizes $55 million a year. Children are especially vulnerable to lead, but the funding reaches a limited share of schools.",
+        "evidence": "Research consistently finds that childhood lead exposure harms cognitive development. Certified filters are known to reduce lead at the tap.",
+        "quotes": [
+          "used by child care programs that serve a"
+        ]
+      },
+      {
+        "id": "rural",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "medium",
+        "headline": "Targets water and sanitation aid, workforce programs and digital tools to rural and Alaska Native communities.",
+        "reasoning": "The bill reauthorizes sanitation grants for rural and Alaska Native villages and raises rural water program limits for western states. It prioritizes rural communities for Corps technical assistance, creates digital-infrastructure grants mainly for rural water systems, and focuses the water workforce initiative on small and rural communities. These help rural utilities that often lack the capacity to finance upgrades.",
+        "evidence": "Federal assessments show small and rural systems face higher per-customer costs and more compliance violations. Targeted grants help, but the amounts are modest.",
+        "quotes": [
+          "SEC. 2110. GRANTS TO ALASKA TO IMPROVE SANITATION IN",
+          "water sector workforce in small and rural communities."
+        ]
+      },
+      {
+        "id": "science",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "long",
+        "confidence": "medium",
+        "headline": "Funds water research institutes, Corps engineering research and an EPA study of microplastics removal.",
+        "reasoning": "The bill reauthorizes the state water resources research institutes at $16 million a year. It directs the Corps' research center to test natural infrastructure, shoreline-stabilization and hydrokinetic energy technologies, and it requires an EPA study of technologies to detect and remove microplastics. These are small research investments whose payoffs come slowly.",
+        "evidence": "Applied research programs of this kind yield incremental advances. No specific estimate of their impact is available.",
+        "quotes": [
+          "carry out this section $16,000,000 for each of fiscal",
+          "a study with respect to technologies that may assist public"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "possible",
+      "rights_involved": [
+        "Separation of powers (executive supervision under Article II)"
+      ],
+      "reasoning": "Several provisions limit executive branch control over agency operations. They bar the Corps from pausing funded projects, forbid any federal officer from reviewing the Inland Waterways Users Board's advice before it goes to Congress, and set deadlines for supplying information to members of Congress. The executive branch has historically objected to such provisions as intruding on its supervision of subordinates and internal deliberations. However, Congress's appropriations and oversight powers give these provisions strong footing, and courts are unlikely to strike them down.",
+      "quotes": [
+        "section (e), the Secretary shall not pause, terminate,",
+        "any authority to require the Users Board to"
+      ]
+    },
+    "case_for": "The country's locks, ports, levees and water systems are aging, and this bill authorizes the projects and renews the financing tools needed to repair them. Lead pipe replacement, PFAS treatment and school filtration target well-documented health risks. Its procedural reforms and the bar on shelving funded projects should get more built faster while respecting Congress's spending decisions.",
+    "case_against": "The bill authorizes tens of billions of dollars in new spending with no offsets. It includes hundreds of locally requested water projects that critics have said fall outside the Corps' core mission and are not chosen by national priority. Higher 90 percent federal cost shares weaken local accountability, and the Superfund liability shield and aquifer exemptions for carbon-storage wells could raise environmental risks. Forbidding the Corps to stop funded studies may also keep weak projects alive.",
+    "uncertainties": [
+      "Most spending is authorized, not appropriated, so actual effects depend on future appropriations bills.",
+      "How EPA writes the Class VI aquifer exemption rules will determine whether groundwater risks rise.",
+      "It is unclear how often the Corps will use the new Superfund liability shield and whether cleanup quality changes as a result.",
+      "The rule against pausing funded projects may speed delivery or may keep poorly performing studies going, depending on how the exceptions are applied.",
+      "The cost-effectiveness of the many local environmental infrastructure projects has not been independently evaluated."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"This is the 2026 Water Resources Development Act package. It authorizes more than a hundred new Army Corps of Engineers studies and a slate of navigation, flood, lock and ecosystem projects, including large Everglades, lock-replacement and port projects. It reauthorizes the federal clean water and drinking water revolving loan funds and related grants through 2030, with added money for lead pipe replacement, PFAS, school lead filtration, water-system cybersecurity and regional restoration programs such as the Great Lakes. It also bars the Corps from pausing funded projects without cause, streamlines Corps procedures, adds recycling and critical-mineral recovery programs, and tightens oversight of federal office space.\",\"key_provisions\":[{\"description\":\"Reauthorizes the Clean Water State Revolving Fund at $3.5 billion a year for fiscal years 2027 through 2030.\",\"quote\":\"the purposes of this title $3,500,000,000 for each of fiscal\"},{\"description\":\"Authorizes Corps projects identified in the Corps' future-development reports, including major lock, port, Everglades and flood projects.\",\"quote\":\"in the reports titled ‘‘Report to Congress on Future Water\"},{\"description\":\"Bars the Corps from pausing, ending or deferring studies and projects that Congress has funded, except in listed cases.\",\"quote\":\"section (e), the Secretary shall not pause, terminate,\"},{\"description\":\"Shields the Corps from Superfund liability when it removes contaminated sediment under an EPA-approved joint plan.\",\"quote\":\"seq.) for the release of a hazardous substance or pollutant\"},{\"description\":\"Raises the authorization for lead reduction grants under the Safe Drinking Water Act to as much as $150 million a year.\",\"quote\":\"Section 1459B(e) of the Safe Drinking Water Act\"},{\"description\":\"Directs EPA to let nonpotable aquifers be exempted for Class VI (carbon storage) injection wells.\",\"quote\":\"for exemptions that allow the use of nonpotable aquifers\"},{\"description\":\"Creates a cost-offset program to help water utilities join the Water Information Sharing and Analysis Center, which shares threat data.\",\"quote\":\"(2) to offset costs incurred by community water\"}],\"untouched\":[\"health_costs\",\"prices\",\"housing\",\"addiction\",\"safety\",\"immigration\",\"jobs\",\"growth\",\"education\",\"energy\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"consumers\",\"small_business\",\"civil_liberties\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"integrity\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Requires public contractor and payment reporting for drinking water loan projects and GAO review of EPA geographic program ethics.\",\"reasoning\":\"States must publish yearly the parties, first-tier subcontractors, contract amounts and payment records for projects funded by the drinking water revolving fund. GAO must also review the management and ethics practices of EPA's regional restoration programs, and several Corps reports go to Congress on fixed deadlines. These are useful transparency steps, but they are confined to particular programs.\",\"evidence\":\"Spending-transparency requirements generally help oversight bodies and the public spot waste, but their measured effects are modest and depend on enforcement.\",\"quotes\":[\"‘‘(ii) the names of the parties to any\",\"(5) the ethics policies and practices of the office\"]},{\"id\":\"fiscal\",\"direction\":\"worsens\",\"size\":\"moderate\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Authorizes tens of billions in new water spending and higher federal cost shares with no offsets.\",\"reasoning\":\"The bill authorizes billions of dollars a year for the revolving funds and grant programs. It also authorizes multibillion-dollar Corps projects and raises federal cost shares to 90 percent for many disadvantaged-community projects. Nearly all of this is subject to future appropriations, so actual deficit effects depend on later spending bills, and the bill contains no offsets.\",\"evidence\":\"Nonpartisan cost estimates of past water resources bills have generally scored most costs as discretionary and subject to appropriation. Historical appropriations have often fallen below authorized levels, so the size here is uncertain.\",\"quotes\":[\"in an amount equal to the amount necessary to increase\",\"the purposes of this title $3,500,000,000 for each of fiscal\"]},{\"id\":\"environment\",\"direction\":\"improves\",\"size\":\"moderate\",\"horizon\":\"long\",\"confidence\":\"medium\",\"headline\":\"Funds Everglades, Great Lakes, estuary and wastewater cleanup, partly offset by liability shields and aquifer exemptions.\",\"reasoning\":\"The bill authorizes major ecosystem restoration, including Everglades and many river and estuary projects. It reauthorizes the Great Lakes, Long Island Sound and National Estuary programs, creates a Southeast New England program, and renews clean water funding, which lowers pollution. Partly offsetting this are a Superfund liability shield for Corps sediment work, easier exemptions of nonpotable aquifers for carbon-storage wells, and harbor deepening that disturbs habitat, though carbon storage itself may cut emissions.\",\"evidence\":\"Studies of Clean Water Act grants find measurable water-quality improvements, though at high cost per unit. Restoration outcomes for large projects like the Everglades accrue slowly and depend on full funding.\",\"quotes\":[\"be to protect, enhance, and restore the coastal watersheds\",\"seq.) for the release of a hazardous substance or pollutant\",\"for exemptions that allow the use of nonpotable aquifers\"]},{\"id\":\"security\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Expands cybersecurity support and threat sharing for drinking water and wastewater utilities.\",\"reasoning\":\"The bill pays for utilities to join the water sector's threat-sharing center and adds cybersecurity grants, training and resilience eligibility for water systems. Federal agencies have warned that water systems are vulnerable to malicious cyberattacks. The funding is modest relative to the roughly 50,000 community water systems.\",\"evidence\":\"GAO and federal cybersecurity agencies have documented weak cyber defenses at water utilities. Evidence on how much grant-funded training and information sharing reduces successful attacks is limited.\",\"quotes\":[\"(2) to offset costs incurred by community water\"]},{\"id\":\"democracy\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Reinforces Congress's power of the purse by barring the Corps from shelving funded projects.\",\"reasoning\":\"The bill presumes that a funded study or project delayed more than 45 days without a listed reason has been unlawfully paused, and it requires the Corps to resume work it previously deferred. It also sets 30-day deadlines for answering information requests from committees and members. This strengthens congressional checks on executive control of appropriated funds, but within one agency's civil works program.\",\"evidence\":\"This follows the logic of existing impoundment law. Its practical effect depends on enforcement and on the exceptions, such as insufficient funding.\",\"quotes\":[\"section (e), the Secretary shall not pause, terminate,\"]},{\"id\":\"foreign\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"long\",\"confidence\":\"low\",\"headline\":\"Backs an Arctic port with national security benefits and bars restoration grants to entities in countries of concern.\",\"reasoning\":\"The bill directs the Corps to treat the Port of Nome as providing national security benefits and authorizes a large expansion of the port, which supports an Arctic presence. It bars funds under several clean water programs from going to entities tied to foreign countries of concern, and it adds a national strategy for recovering critical minerals from waste. Each effect on the country's standing abroad is narrow and slow to arrive.\",\"evidence\":\"Little direct empirical evidence exists. The assessment rests on the strategic value of Arctic port access and domestic critical-mineral supply cited in federal strategy documents.\",\"quotes\":[\"(1) determine that the Port of Nome, Alaska,\",\"No Federal funds made available for any of fiscal\"]},{\"id\":\"efficiency\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"medium\",\"headline\":\"Streamlines Corps studies and permitting, clears inactive projects, repeals obsolete programs and tightens federal property oversight.\",\"reasoning\":\"The bill delegates approval of small-project decisions to district commanders and requires simplified evaluation procedures. It speeds up electronic permit and environmental-review tracking, relaxes design-maturity requirements, and directs the Corps to work down its backlog of authorized but inactive projects. It also repeals dormant Clean Water Act grant sections, adds GSA real-estate reporting and extends the public buildings disposal board. These are procedural gains within a few programs.\",\"evidence\":\"GAO has repeatedly documented slow Corps project delivery and underused federal real property. The evidence that similar streamlining speeds delivery is suggestive rather than strong.\",\"quotes\":[\"‘‘(4) to address the backlog of water resources\",\"as swing space to facilitate the sale or major renovation\"]},{\"id\":\"infrastructure\",\"direction\":\"improves\",\"size\":\"large\",\"horizon\":\"medium\",\"confidence\":\"medium\",\"headline\":\"Authorizes major lock, port, flood-control and water-system investments and renews water revolving funds through 2030.\",\"reasoning\":\"The bill authorizes lock replacements, harbor deepenings and hundreds of local water and wastewater infrastructure projects. It renews both state revolving funds at several billion dollars a year, extends WIFIA loan terms, and adds digital-monitoring grants. Together these would measurably improve navigation reliability and water systems nationwide, if appropriations follow.\",\"evidence\":\"The revolving funds are the main federal financing channel for water infrastructure. Corps lock and harbor projects carry documented benefit-cost justifications. Realized effects hinge on appropriations, which have often trailed authorizations.\",\"quotes\":[\"the purposes of this title $3,500,000,000 for each of fiscal\",\"in the reports titled ‘‘Report to Congress on Future Water\"]},{\"id\":\"public_health\",\"direction\":\"improves\",\"size\":\"moderate\",\"horizon\":\"medium\",\"confidence\":\"medium\",\"headline\":\"Expands funding for lead pipe replacement, PFAS treatment and small-system drinking water compliance.\",\"reasoning\":\"The bill lets drinking water loan funds pay for lead service line replacement and for addressing emerging contaminants such as PFAS. It raises lead-reduction grants and funds aid to small, disadvantaged and colonia water systems. It also creates a point-of-use filter pilot for communities with contaminant violations. Reducing lead and PFAS exposure across many systems would noticeably improve drinking water safety.\",\"evidence\":\"Strong epidemiological evidence links lead in drinking water to harm, and replacing lead service lines reliably lowers exposure. Evidence on PFAS health effects is growing but less settled.\",\"quotes\":[\"Section 1459B(e) of the Safe Drinking Water Act\",\"this section, amounts in a State loan fund may\"]},{\"id\":\"disasters\",\"direction\":\"improves\",\"size\":\"moderate\",\"horizon\":\"medium\",\"confidence\":\"medium\",\"headline\":\"Authorizes flood, coastal storm and dam safety work and adds wildfire and debris planning.\",\"reasoning\":\"The bill authorizes many flood and coastal storm risk studies and projects, plus a new program to modify existing flood projects and higher caps for small flood projects. It extends high-hazard dam rehabilitation grants, gives nonstructural measures such as home elevation equal consideration, and requires wildfire risk assessments at western Corps projects. These would reduce flood losses in many communities over years.\",\"evidence\":\"Benefit-cost studies generally find well-targeted flood mitigation and dam rehabilitation avoid more damage than they cost. Results vary widely by project.\",\"quotes\":[\"a program to carry out studies and projects for the\",\"(2) in section 8A(j)(4), by striking ‘‘2026’’ and\"]},{\"id\":\"children\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Funds lead-removing water filters in schools and child care centers, prioritizing disadvantaged communities.\",\"reasoning\":\"The bill expands the school and child care lead program to pay for certified point-of-use filters with remote monitoring, without requiring prior testing. It prioritizes disadvantaged and rural schools and authorizes $55 million a year. Children are especially vulnerable to lead, but the funding reaches a limited share of schools.\",\"evidence\":\"Research consistently finds that childhood lead exposure harms cognitive development. Certified filters are known to reduce lead at the tap.\",\"quotes\":[\"used by child care programs that serve a\"]},{\"id\":\"rural\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"medium\",\"headline\":\"Targets water and sanitation aid, workforce programs and digital tools to rural and Alaska Native communities.\",\"reasoning\":\"The bill reauthorizes sanitation grants for rural and Alaska Native villages and raises rural water program limits for western states. It prioritizes rural communities for Corps technical assistance, creates digital-infrastructure grants mainly for rural water systems, and focuses the water workforce initiative on small and rural communities. These help rural utilities that often lack the capacity to finance upgrades.\",\"evidence\":\"Federal assessments show small and rural systems face higher per-customer costs and more compliance violations. Targeted grants help, but the amounts are modest.\",\"quotes\":[\"SEC. 2110. GRANTS TO ALASKA TO IMPROVE SANITATION IN\",\"water sector workforce in small and rural communities.\"]},{\"id\":\"science\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"long\",\"confidence\":\"medium\",\"headline\":\"Funds water research institutes, Corps engineering research and an EPA study of microplastics removal.\",\"reasoning\":\"The bill reauthorizes the state water resources research institutes at $16 million a year. It directs the Corps' research center to test natural infrastructure, shoreline-stabilization and hydrokinetic energy technologies, and it requires an EPA study of technologies to detect and remove microplastics. These are small research investments whose payoffs come slowly.\",\"evidence\":\"Applied research programs of this kind yield incremental advances. No specific estimate of their impact is available.\",\"quotes\":[\"carry out this section $16,000,000 for each of fiscal\",\"a study with respect to technologies that may assist public\"]}],\"constitutional_concerns\":{\"concern\":\"possible\",\"rights_involved\":[\"Separation of powers (executive supervision under Article II)\"],\"reasoning\":\"Several provisions limit executive branch control over agency operations. They bar the Corps from pausing funded projects, forbid any federal officer from reviewing the Inland Waterways Users Board's advice before it goes to Congress, and set deadlines for supplying information to members of Congress. The executive branch has historically objected to such provisions as intruding on its supervision of subordinates and internal deliberations. However, Congress's appropriations and oversight powers give these provisions strong footing, and courts are unlikely to strike them down.\",\"quotes\":[\"section (e), the Secretary shall not pause, terminate,\",\"any authority to require the Users Board to\"]},\"case_for\":\"The country's locks, ports, levees and water systems are aging, and this bill authorizes the projects and renews the financing tools needed to repair them. Lead pipe replacement, PFAS treatment and school filtration target well-documented health risks. Its procedural reforms and the bar on shelving funded projects should get more built faster while respecting Congress's spending decisions.\",\"case_against\":\"The bill authorizes tens of billions of dollars in new spending with no offsets. It includes hundreds of locally requested water projects that critics have said fall outside the Corps' core mission and are not chosen by national priority. Higher 90 percent federal cost shares weaken local accountability, and the Superfund liability shield and aquifer exemptions for carbon-storage wells could raise environmental risks. Forbidding the Corps to stop funded studies may also keep weak projects alive.\",\"uncertainties\":[\"Most spending is authorized, not appropriated, so actual effects depend on future appropriations bills.\",\"How EPA writes the Class VI aquifer exemption rules will determine whether groundwater risks rise.\",\"It is unclear how often the Corps will use the new Superfund liability shield and whether cleanup quality changes as a result.\",\"The rule against pausing funded projects may speed delivery or may keep poorly performing studies going, depending on how the exceptions are applied.\",\"The cost-effectiveness of the many local environmental infrastructure projects has not been independently evaluated.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 18859
+      },
+      "cost_usd": 2.4177,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"horizon\": when most of the effect would be felt: \"near\" (within about 2 years of enactment), \"medium\" (2 to 10 years) or \"long\" (more than 10 years). Judge by when the outcome changes, not when the law takes effect: a research program's benefits are usually long, a price cap's near.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 2.4177
+}

@@ -1,0 +1,301 @@
+{
+  "legis_num": "H.R. 7273",
+  "title": "NASA Reauthorization Act of 2026, as amended",
+  "text_sha256": "d8c3c5e9e69112011191e637eac3843d75d80cc712a3c7e8a2cc0db37531d7b8",
+  "text_path": "texts/2026-12-14/h-r-7273.txt",
+  "source_url": "http://docs.house.gov/billsthisweek/20261214/H7273_SUS2_xml.pdf",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "cabc544c702dea5310051b606807a3077bddb893b4611b692ec4d63d5eee9012",
+  "analyzed_at": "2026-12-18T11:28:04+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "The bill authorizes about $26.1 billion for NASA for fiscal year 2027 and sets policy across its programs. It directs a crewed lunar surface outpost, extends the International Space Station's authorized life to 2032, and sets up a managed shift to commercial space stations. It also establishes Mars sample return and planetary defense programs, continues wildfire, Earth-data and aviation research, revises STEM grant programs, tightens cost-estimate and reporting rules, and limits bilateral work with China while encouraging space cooperation with Taiwan.",
+    "key_provisions": [
+      {
+        "description": "Authorizes NASA funding for fiscal year 2027, totaling $26,072,336,000 across mission accounts.",
+        "quote": "There are authorized to be appropriated to NASA for"
+      },
+      {
+        "description": "Directs NASA to establish a U.S. lunar surface outpost, with initial elements prioritized by the end of 2030.",
+        "quote": "carry out activities to establish a United States"
+      },
+      {
+        "description": "Establishes a Mars sample return program and bars spending on it until an independent cost estimate is done and Congress approves or funds it.",
+        "quote": "establish in the Science Mission Directorate a program (in"
+      },
+      {
+        "description": "Requires NASA to buy lunar surface mobility from multiple U.S. commercial providers and to keep a multi-provider lunar delivery program.",
+        "quote": "not fewer than two United States commercial providers,"
+      },
+      {
+        "description": "Creates a Planetary Defense Coordination Office in statute to survey and track hazardous near-Earth objects.",
+        "quote": "survey threats posed by near-Earth objects equal to"
+      },
+      {
+        "description": "Bars funds for bilateral cooperation with China unless a later law allows it or NASA certifies no technology-transfer risk after consulting the FBI.",
+        "quote": "any way with the People’s Republic of China, or an"
+      },
+      {
+        "description": "Directs NASA, with NOAA and the State Department, to seek expanded civil space cooperation with Taiwan.",
+        "quote": "Secretary of State, shall seek to engage Taiwan relating"
+      },
+      {
+        "description": "Requires NASA to answer congressional information requests fully by a deadline, within 30 days by default.",
+        "quote": "shall provide to Congress a complete response to any such"
+      },
+      {
+        "description": "Restructures Space Grant funding so at least 85 percent goes to state consortia in equal shares.",
+        "quote": "shall allocate not less than 85 percent among eligible"
+      },
+      {
+        "description": "Creates a public-private employee exchange program with conflict-of-interest safeguards.",
+        "quote": "the Administrator shall implement a system to identify, mitigate,"
+      }
+    ],
+    "untouched": [
+      "health_costs",
+      "prices",
+      "housing",
+      "addiction",
+      "safety",
+      "immigration",
+      "security",
+      "jobs",
+      "democracy",
+      "energy",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "infrastructure",
+      "public_health",
+      "consumers",
+      "children",
+      "small_business",
+      "civil_liberties",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "integrity",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Adds detailed contract, cost and milestone disclosure to Congress and GAO reviews of major NASA programs.",
+        "reasoning": "The bill requires reports on human lunar lander agreements, including payments, milestones and changed requirements. It also orders GAO reviews of Mars sample return, cost caps and early cost estimates, and requires timely answers to congressional requests. The new talent exchange carries conflict-of-interest and nonpublic-information safeguards. These strengthen oversight of one agency rather than government broadly, so the effect is small.",
+        "evidence": "GAO and NASA Inspector General work has long documented cost and schedule overruns tied to weak early estimates and limited visibility. Added reporting generally helps oversight, though its real effect depends on enforcement.",
+        "quotes": [
+          "shall provide to Congress a complete response to any such",
+          "the Administrator shall implement a system to identify, mitigate,"
+        ]
+      },
+      {
+        "id": "fiscal",
+        "direction": "worsens",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "low",
+        "headline": "Authorizes about $26.1 billion for NASA in 2027 with no offsets, though actual spending depends on appropriations.",
+        "reasoning": "An authorization does not spend money by itself, but it sets a target that appropriators often use. The total is close to recent NASA funding levels, so any increase over what would otherwise be spent is modest compared with the federal budget. Cost-estimate requirements may trim some overruns over time but do not offset the authorized total.",
+        "evidence": "CBO typically scores authorizations as discretionary spending subject to appropriation. The net change against the baseline is uncertain and likely small.",
+        "quotes": [
+          "There are authorized to be appropriated to NASA for"
+        ]
+      },
+      {
+        "id": "environment",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "long",
+        "confidence": "low",
+        "headline": "Continues research on lower-emission aircraft and Earth observation, marine debris and algal bloom monitoring.",
+        "reasoning": "The bill continues NASA's electrified powertrain project and allows hydrogen aviation, open-fan and thin-wing research aimed at more efficient aircraft. It also supports Earth science data and pilot marine debris and algal bloom monitoring. These are research and monitoring efforts whose environmental benefits depend on later adoption by industry and other agencies, so the effect is small and distant.",
+        "evidence": "NASA aeronautics research has historically fed into more efficient engines and airframes, but the lag from research to fleet-wide emissions cuts is long. Evidence on the payoff of specific projects is limited.",
+        "quotes": [
+          "aim to reduce aircraft noise and emissions and"
+        ]
+      },
+      {
+        "id": "growth",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Steers NASA purchasing toward multiple U.S. commercial providers for lunar delivery, surface vehicles and space stations.",
+        "reasoning": "The bill requires or encourages buying lunar landers, rovers, payload delivery and low-Earth orbit platforms from several U.S. commercial firms. That can support private investment and competition in the commercial space sector. The sector is small relative to the national economy, so the effect on overall growth is small.",
+        "evidence": "NASA's commercial cargo and crew programs are widely credited with helping build a competitive U.S. launch industry. Whether the same holds for lunar and commercial station markets is less certain.",
+        "quotes": [
+          "of procuring from two or more United States commercial",
+          "not fewer than two United States commercial providers,"
+        ]
+      },
+      {
+        "id": "education",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Restructures Space Grant funding, defines EPSCoR research grants and expands STEM and technical-workforce outreach.",
+        "reasoning": "The bill guarantees most Space Grant money goes to state consortia in equal shares and caps administrative costs. It formalizes EPSCoR grant categories and lets NASA run outreach on apprenticeships and technical careers. The authorized education budget is about $144 million, so national effects on learning are small.",
+        "evidence": "Evaluations of NASA STEM programs report participant engagement but offer limited causal evidence on learning outcomes. The confidence is low.",
+        "quotes": [
+          "shall allocate not less than 85 percent among eligible"
+        ]
+      },
+      {
+        "id": "foreign",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Pursues a U.S.-led lunar presence and Artemis partnerships, limits cooperation with China and seeks space ties with Taiwan.",
+        "reasoning": "The bill aims to keep U.S. leadership in lunar exploration against Chinese competition. It promotes Artemis Accords principles and U.S.-led standards, and continues limits on bilateral NASA work with China. Taiwan engagement may strengthen a partnership, though it could also add friction with China. Net effects on Americans' safety and standing are modest.",
+        "evidence": "Assessments of space programs as tools of national prestige and alliance-building are largely qualitative. Evidence that NASA-China limits reduce technology transfer is debated.",
+        "quotes": [
+          "any way with the People’s Republic of China, or an",
+          "Secretary of State, shall seek to engage Taiwan relating"
+        ]
+      },
+      {
+        "id": "efficiency",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Requires independent cost estimates before funding major projects and repeals some reports, while adding many new ones.",
+        "reasoning": "Requiring independent life-cycle cost estimates before funds are committed, and a management plan for lunar payload deliveries, targets known causes of overruns. The bill repeals a few old reporting requirements but adds dozens of new briefings. It also locks some work at specific centers and bars retiring T-38 trainer jets before a study is done, which may limit cost-saving choices. On balance the cost-discipline provisions likely help modestly.",
+        "evidence": "GAO has repeatedly found that NASA early cost estimates are unreliable and that independent estimates after design review are more accurate. The net effect of extra reporting is uncertain.",
+        "quotes": [
+          "other provision of law, no funds may be obligated for",
+          "amended by repealing subsection (d) of section 20303 and"
+        ]
+      },
+      {
+        "id": "disasters",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "medium",
+        "headline": "Continues NASA wildfire technology and aerial response research and puts asteroid tracking and warning into permanent law.",
+        "reasoning": "The bill continues the FireSense project and wildfire airspace research and directs NASA to adopt relevant wildfire commission recommendations. It also places the Planetary Defense Coordination Office in law to track hazardous asteroids and issue warnings. These mostly continue existing efforts, so the added benefit is modest.",
+        "evidence": "Satellite and airborne data are well established as aids to fire detection and management. Asteroid surveys are the recognized first step in impact preparedness.",
+        "quotes": [
+          "activities across all phases of the fire cycle,",
+          "survey threats posed by near-Earth objects equal to"
+        ]
+      },
+      {
+        "id": "rural",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "low",
+        "headline": "Directs NASA to keep sharing water, soil and crop data with farmers to support irrigation and precision agriculture.",
+        "reasoning": "The bill directs NASA to continue partnering with other agencies to disseminate Earth observation data and tools for agricultural producers. EPSCoR also supports research capacity in less research-intensive states, many of them largely rural. These mostly continue existing activities, so the effect is small.",
+        "evidence": "Satellite data on soil moisture and vegetation is used in drought monitoring and farm decisions. The added effect of this directive beyond current practice is uncertain.",
+        "quotes": [
+          "water data and information to enable efficient use of"
+        ]
+      },
+      {
+        "id": "science",
+        "direction": "improves",
+        "size": "moderate",
+        "horizon": "long",
+        "confidence": "medium",
+        "headline": "Sets NASA's science and exploration priorities, including Mars sample return, a lunar outpost, ISS extension and decadal-survey guidance.",
+        "reasoning": "The bill reaffirms a balanced portfolio guided by National Academies decadal surveys and requires mid-decade reviews. It establishes Mars sample return, extends the ISS to 2032 and plans a transition to commercial stations without a gap. It also supports early-career scientists and continues aeronautics and space technology research. As the authorizing framework for the main U.S. space science agency, it noticeably shapes a whole research sector, though actual funding depends on appropriations.",
+        "evidence": "Decadal-survey-guided planning is widely regarded by the scientific community as effective for prioritizing missions. NASA's science return depends heavily on stable funding, which this bill authorizes but does not guarantee.",
+        "quotes": [
+          "practicable, a steady cadence of large, medium, and small",
+          "establish in the Science Mission Directorate a program (in",
+          "carry out activities to establish a United States"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "possible",
+      "rights_involved": [
+        "Separation of powers: President's authority over foreign affairs and diplomatic engagement",
+        "Presentment and bicameralism, as applied to conditions on spending"
+      ],
+      "reasoning": "Section 716 bars NASA and the White House science office from bilateral engagement with China unless a later law authorizes it or a certification is made. Executive branch legal opinions have argued that similar restrictions intrude on the President's power to conduct diplomacy, though Congress has enforced them through spending limits for years without a court ruling against them. Section 607 conditions Mars sample return spending on congressional approval of a cost estimate, but because enactment of an appropriations act also satisfies the condition, a legislative-veto problem is unlikely. The concern is arguable rather than likely to be struck down.",
+      "quotes": [
+        "any way with the People’s Republic of China, or an",
+        "Secretary of State, shall seek to engage Taiwan relating"
+      ]
+    },
+    "case_for": "The bill gives NASA a stable, bipartisan policy framework at a time of growing competition from China, keeping a continuous U.S. human presence in orbit and a credible path to a lunar base. It ties science priorities to independent expert surveys and adds cost estimates and oversight that target NASA's history of overruns. It also extends practical benefits on Earth, from wildfire tools and farm data to asteroid warning.",
+    "case_against": "The bill authorizes about $26 billion with no offsets and adds an ambitious lunar outpost goal and Mars sample return without guaranteed funding, inviting future overruns or crowding out other science. It loads NASA with dozens of new reports and briefings and locks work at particular centers and aircraft fleets, which can raise costs. Its China restrictions may also intrude on executive foreign-policy authority.",
+    "uncertainties": [
+      "Actual effects depend on appropriations, which may differ substantially from the authorized $26.1 billion.",
+      "Whether commercial providers can deliver lunar landers and commercial space stations on schedule is uncertain, affecting both the ISS transition and the lunar outpost goal.",
+      "The cost and feasibility of Mars sample return remain unresolved until the required independent cost estimate is done.",
+      "The net efficiency effect of new reporting requirements versus repealed ones is hard to gauge.",
+      "The foreign-policy effects of Taiwan engagement and China restrictions depend on how they are implemented."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill authorizes about $26.1 billion for NASA for fiscal year 2027 and sets policy across its programs. It directs a crewed lunar surface outpost, extends the International Space Station's authorized life to 2032, and sets up a managed shift to commercial space stations. It also establishes Mars sample return and planetary defense programs, continues wildfire, Earth-data and aviation research, revises STEM grant programs, tightens cost-estimate and reporting rules, and limits bilateral work with China while encouraging space cooperation with Taiwan.\",\"key_provisions\":[{\"description\":\"Authorizes NASA funding for fiscal year 2027, totaling $26,072,336,000 across mission accounts.\",\"quote\":\"There are authorized to be appropriated to NASA for\"},{\"description\":\"Directs NASA to establish a U.S. lunar surface outpost, with initial elements prioritized by the end of 2030.\",\"quote\":\"carry out activities to establish a United States\"},{\"description\":\"Establishes a Mars sample return program and bars spending on it until an independent cost estimate is done and Congress approves or funds it.\",\"quote\":\"establish in the Science Mission Directorate a program (in\"},{\"description\":\"Requires NASA to buy lunar surface mobility from multiple U.S. commercial providers and to keep a multi-provider lunar delivery program.\",\"quote\":\"not fewer than two United States commercial providers,\"},{\"description\":\"Creates a Planetary Defense Coordination Office in statute to survey and track hazardous near-Earth objects.\",\"quote\":\"survey threats posed by near-Earth objects equal to\"},{\"description\":\"Bars funds for bilateral cooperation with China unless a later law allows it or NASA certifies no technology-transfer risk after consulting the FBI.\",\"quote\":\"any way with the People’s Republic of China, or an\"},{\"description\":\"Directs NASA, with NOAA and the State Department, to seek expanded civil space cooperation with Taiwan.\",\"quote\":\"Secretary of State, shall seek to engage Taiwan relating\"},{\"description\":\"Requires NASA to answer congressional information requests fully by a deadline, within 30 days by default.\",\"quote\":\"shall provide to Congress a complete response to any such\"},{\"description\":\"Restructures Space Grant funding so at least 85 percent goes to state consortia in equal shares.\",\"quote\":\"shall allocate not less than 85 percent among eligible\"},{\"description\":\"Creates a public-private employee exchange program with conflict-of-interest safeguards.\",\"quote\":\"the Administrator shall implement a system to identify, mitigate,\"}],\"untouched\":[\"health_costs\",\"prices\",\"housing\",\"addiction\",\"safety\",\"immigration\",\"security\",\"jobs\",\"democracy\",\"energy\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"infrastructure\",\"public_health\",\"consumers\",\"children\",\"small_business\",\"civil_liberties\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"integrity\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Adds detailed contract, cost and milestone disclosure to Congress and GAO reviews of major NASA programs.\",\"reasoning\":\"The bill requires reports on human lunar lander agreements, including payments, milestones and changed requirements. It also orders GAO reviews of Mars sample return, cost caps and early cost estimates, and requires timely answers to congressional requests. The new talent exchange carries conflict-of-interest and nonpublic-information safeguards. These strengthen oversight of one agency rather than government broadly, so the effect is small.\",\"evidence\":\"GAO and NASA Inspector General work has long documented cost and schedule overruns tied to weak early estimates and limited visibility. Added reporting generally helps oversight, though its real effect depends on enforcement.\",\"quotes\":[\"shall provide to Congress a complete response to any such\",\"the Administrator shall implement a system to identify, mitigate,\"]},{\"id\":\"fiscal\",\"direction\":\"worsens\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"low\",\"headline\":\"Authorizes about $26.1 billion for NASA in 2027 with no offsets, though actual spending depends on appropriations.\",\"reasoning\":\"An authorization does not spend money by itself, but it sets a target that appropriators often use. The total is close to recent NASA funding levels, so any increase over what would otherwise be spent is modest compared with the federal budget. Cost-estimate requirements may trim some overruns over time but do not offset the authorized total.\",\"evidence\":\"CBO typically scores authorizations as discretionary spending subject to appropriation. The net change against the baseline is uncertain and likely small.\",\"quotes\":[\"There are authorized to be appropriated to NASA for\"]},{\"id\":\"environment\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"long\",\"confidence\":\"low\",\"headline\":\"Continues research on lower-emission aircraft and Earth observation, marine debris and algal bloom monitoring.\",\"reasoning\":\"The bill continues NASA's electrified powertrain project and allows hydrogen aviation, open-fan and thin-wing research aimed at more efficient aircraft. It also supports Earth science data and pilot marine debris and algal bloom monitoring. These are research and monitoring efforts whose environmental benefits depend on later adoption by industry and other agencies, so the effect is small and distant.\",\"evidence\":\"NASA aeronautics research has historically fed into more efficient engines and airframes, but the lag from research to fleet-wide emissions cuts is long. Evidence on the payoff of specific projects is limited.\",\"quotes\":[\"aim to reduce aircraft noise and emissions and\"]},{\"id\":\"growth\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Steers NASA purchasing toward multiple U.S. commercial providers for lunar delivery, surface vehicles and space stations.\",\"reasoning\":\"The bill requires or encourages buying lunar landers, rovers, payload delivery and low-Earth orbit platforms from several U.S. commercial firms. That can support private investment and competition in the commercial space sector. The sector is small relative to the national economy, so the effect on overall growth is small.\",\"evidence\":\"NASA's commercial cargo and crew programs are widely credited with helping build a competitive U.S. launch industry. Whether the same holds for lunar and commercial station markets is less certain.\",\"quotes\":[\"of procuring from two or more United States commercial\",\"not fewer than two United States commercial providers,\"]},{\"id\":\"education\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Restructures Space Grant funding, defines EPSCoR research grants and expands STEM and technical-workforce outreach.\",\"reasoning\":\"The bill guarantees most Space Grant money goes to state consortia in equal shares and caps administrative costs. It formalizes EPSCoR grant categories and lets NASA run outreach on apprenticeships and technical careers. The authorized education budget is about $144 million, so national effects on learning are small.\",\"evidence\":\"Evaluations of NASA STEM programs report participant engagement but offer limited causal evidence on learning outcomes. The confidence is low.\",\"quotes\":[\"shall allocate not less than 85 percent among eligible\"]},{\"id\":\"foreign\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Pursues a U.S.-led lunar presence and Artemis partnerships, limits cooperation with China and seeks space ties with Taiwan.\",\"reasoning\":\"The bill aims to keep U.S. leadership in lunar exploration against Chinese competition. It promotes Artemis Accords principles and U.S.-led standards, and continues limits on bilateral NASA work with China. Taiwan engagement may strengthen a partnership, though it could also add friction with China. Net effects on Americans' safety and standing are modest.\",\"evidence\":\"Assessments of space programs as tools of national prestige and alliance-building are largely qualitative. Evidence that NASA-China limits reduce technology transfer is debated.\",\"quotes\":[\"any way with the People’s Republic of China, or an\",\"Secretary of State, shall seek to engage Taiwan relating\"]},{\"id\":\"efficiency\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Requires independent cost estimates before funding major projects and repeals some reports, while adding many new ones.\",\"reasoning\":\"Requiring independent life-cycle cost estimates before funds are committed, and a management plan for lunar payload deliveries, targets known causes of overruns. The bill repeals a few old reporting requirements but adds dozens of new briefings. It also locks some work at specific centers and bars retiring T-38 trainer jets before a study is done, which may limit cost-saving choices. On balance the cost-discipline provisions likely help modestly.\",\"evidence\":\"GAO has repeatedly found that NASA early cost estimates are unreliable and that independent estimates after design review are more accurate. The net effect of extra reporting is uncertain.\",\"quotes\":[\"other provision of law, no funds may be obligated for\",\"amended by repealing subsection (d) of section 20303 and\"]},{\"id\":\"disasters\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"medium\",\"headline\":\"Continues NASA wildfire technology and aerial response research and puts asteroid tracking and warning into permanent law.\",\"reasoning\":\"The bill continues the FireSense project and wildfire airspace research and directs NASA to adopt relevant wildfire commission recommendations. It also places the Planetary Defense Coordination Office in law to track hazardous asteroids and issue warnings. These mostly continue existing efforts, so the added benefit is modest.\",\"evidence\":\"Satellite and airborne data are well established as aids to fire detection and management. Asteroid surveys are the recognized first step in impact preparedness.\",\"quotes\":[\"activities across all phases of the fire cycle,\",\"survey threats posed by near-Earth objects equal to\"]},{\"id\":\"rural\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"low\",\"headline\":\"Directs NASA to keep sharing water, soil and crop data with farmers to support irrigation and precision agriculture.\",\"reasoning\":\"The bill directs NASA to continue partnering with other agencies to disseminate Earth observation data and tools for agricultural producers. EPSCoR also supports research capacity in less research-intensive states, many of them largely rural. These mostly continue existing activities, so the effect is small.\",\"evidence\":\"Satellite data on soil moisture and vegetation is used in drought monitoring and farm decisions. The added effect of this directive beyond current practice is uncertain.\",\"quotes\":[\"water data and information to enable efficient use of\"]},{\"id\":\"science\",\"direction\":\"improves\",\"size\":\"moderate\",\"horizon\":\"long\",\"confidence\":\"medium\",\"headline\":\"Sets NASA's science and exploration priorities, including Mars sample return, a lunar outpost, ISS extension and decadal-survey guidance.\",\"reasoning\":\"The bill reaffirms a balanced portfolio guided by National Academies decadal surveys and requires mid-decade reviews. It establishes Mars sample return, extends the ISS to 2032 and plans a transition to commercial stations without a gap. It also supports early-career scientists and continues aeronautics and space technology research. As the authorizing framework for the main U.S. space science agency, it noticeably shapes a whole research sector, though actual funding depends on appropriations.\",\"evidence\":\"Decadal-survey-guided planning is widely regarded by the scientific community as effective for prioritizing missions. NASA's science return depends heavily on stable funding, which this bill authorizes but does not guarantee.\",\"quotes\":[\"practicable, a steady cadence of large, medium, and small\",\"establish in the Science Mission Directorate a program (in\",\"carry out activities to establish a United States\"]}],\"constitutional_concerns\":{\"concern\":\"possible\",\"rights_involved\":[\"Separation of powers: President's authority over foreign affairs and diplomatic engagement\",\"Presentment and bicameralism, as applied to conditions on spending\"],\"reasoning\":\"Section 716 bars NASA and the White House science office from bilateral engagement with China unless a later law authorizes it or a certification is made. Executive branch legal opinions have argued that similar restrictions intrude on the President's power to conduct diplomacy, though Congress has enforced them through spending limits for years without a court ruling against them. Section 607 conditions Mars sample return spending on congressional approval of a cost estimate, but because enactment of an appropriations act also satisfies the condition, a legislative-veto problem is unlikely. The concern is arguable rather than likely to be struck down.\",\"quotes\":[\"any way with the People’s Republic of China, or an\",\"Secretary of State, shall seek to engage Taiwan relating\"]},\"case_for\":\"The bill gives NASA a stable, bipartisan policy framework at a time of growing competition from China, keeping a continuous U.S. human presence in orbit and a credible path to a lunar base. It ties science priorities to independent expert surveys and adds cost estimates and oversight that target NASA's history of overruns. It also extends practical benefits on Earth, from wildfire tools and farm data to asteroid warning.\",\"case_against\":\"The bill authorizes about $26 billion with no offsets and adds an ambitious lunar outpost goal and Mars sample return without guaranteed funding, inviting future overruns or crowding out other science. It loads NASA with dozens of new reports and briefings and locks work at particular centers and aircraft fleets, which can raise costs. Its China restrictions may also intrude on executive foreign-policy authority.\",\"uncertainties\":[\"Actual effects depend on appropriations, which may differ substantially from the authorized $26.1 billion.\",\"Whether commercial providers can deliver lunar landers and commercial space stations on schedule is uncertain, affecting both the ISS transition and the lunar outpost goal.\",\"The cost and feasibility of Mars sample return remain unresolved until the required independent cost estimate is done.\",\"The net efficiency effect of new reporting requirements versus repealed ones is hard to gauge.\",\"The foreign-policy effects of Taiwan engagement and China restrictions depend on how they are implemented.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 13945
+      },
+      "cost_usd": 1.0127,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"horizon\": when most of the effect would be felt: \"near\" (within about 2 years of enactment), \"medium\" (2 to 10 years) or \"long\" (more than 10 years). Judge by when the outcome changes, not when the law takes effect: a research program's benefits are usually long, a price cap's near.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 1.0127
+}

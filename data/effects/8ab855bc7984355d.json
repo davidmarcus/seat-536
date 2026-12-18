@@ -1,0 +1,207 @@
+{
+  "legis_num": "S. 1353",
+  "title": "Foreign Intelligence Accountability Act",
+  "text_sha256": "8ab855bc7984355d07fe8cbe5d5e57ae016c79835ed1a4c5c2df9a0c109dcae1",
+  "text_path": "texts/2026-12-14/s-1353.txt",
+  "source_url": "http://docs.house.gov/billsthisweek/20261214/S1353_SUS_xml.pdf",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "cabc544c702dea5310051b606807a3077bddb893b4611b692ec4d63d5eee9012",
+  "analyzed_at": "2026-12-18T11:33:32+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "The bill extends Section 702 of the Foreign Intelligence Surveillance Act, which allows warrantless collection of foreigners' communications abroad through U.S. companies, from June 12, 2026 to June 17, 2027, with no changes to how the program works. The extension applies retroactively to June 11, 2026, but only takes effect after two things happen within 45 days. The intelligence director must declassify and release a March 2026 surveillance court opinion, and the Treasury must give Congress an unredacted accounting of the Judgment Fund. The bill also ends the usual carryover of existing 702 certifications at the new deadline, and separately extends authority to modify the Second Division Memorial in Washington through 2033.",
+    "key_provisions": [
+      {
+        "description": "Moves the Section 702 sunset date in the FISA Amendments Act of 2008 from June 12, 2026 to June 17, 2027.",
+        "quote": "Section 403(b) of the FISA Amendments Act of 2008"
+      },
+      {
+        "description": "Ends the usual transition rule: Section 702 certifications in effect on the new sunset date stop being valid that day, and no collection may continue afterward.",
+        "quote": "this section, shall cease to be valid on such date; and"
+      },
+      {
+        "description": "Makes the extension apply retroactively, as if enacted June 11, 2026, once the conditions are met.",
+        "quote": "paragraph (2) and shall apply as if enacted on June"
+      },
+      {
+        "description": "Requires, within 45 days, release of a March 17, 2026 surveillance court opinion and an unredacted Judgment Fund accounting to Congress before the extension takes effect.",
+        "quote": "(A) Not later than 45 days after the date"
+      },
+      {
+        "description": "Requires the intelligence director to notify the House Law Revision Counsel once the conditions are met so the amendments can be carried out.",
+        "quote": "notifies the Law Revision Counsel of the House"
+      },
+      {
+        "description": "Extends existing authority to modify the Second Division Memorial in the District of Columbia through September 30, 2033.",
+        "quote": "the authority provided by section 352 of the"
+      }
+    ],
+    "untouched": [
+      "health_costs",
+      "prices",
+      "housing",
+      "fiscal",
+      "addiction",
+      "safety",
+      "environment",
+      "immigration",
+      "jobs",
+      "growth",
+      "democracy",
+      "education",
+      "energy",
+      "efficiency",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "infrastructure",
+      "public_health",
+      "consumers",
+      "disasters",
+      "children",
+      "small_business",
+      "rural",
+      "science",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "integrity",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Forces release of a secret surveillance court opinion and an unredacted Judgment Fund accounting to Congress.",
+        "reasoning": "The extension cannot take effect until the intelligence director declassifies and publishes a specific surveillance court opinion and the Treasury gives the Judiciary and Appropriations committees a full, unredacted accounting of Judgment Fund payments. Both are one-time disclosures that improve public and congressional insight into secret court rulings and government settlement payouts. The effect is real but limited to two documents.",
+        "evidence": "Oversight bodies and the government's own declassification reviews generally find that releasing surveillance court opinions improves public understanding of compliance problems. The size estimate rests on the narrow scope of the required disclosures.",
+        "quotes": [
+          "(A) Not later than 45 days after the date",
+          "this section shall take effect on the date described in"
+        ]
+      },
+      {
+        "id": "security",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Keeps Section 702 counterterrorism collection legally authorized for about another year.",
+        "reasoning": "Section 702 is a major source of intelligence the government uses to track foreign terrorist targets. Extending it avoids legal uncertainty and a possible lapse in collection and provider cooperation. The marginal effect is modest, because existing certifications can often continue for a time after a sunset, and the extension lasts only about a year.",
+        "evidence": "Government and independent oversight reviews have described Section 702 as valuable for counterterrorism, though public evidence on specific attacks prevented is limited and partly classified.",
+        "quotes": [
+          "Section 403(b) of the FISA Amendments Act of 2008",
+          "Act of 1978 (50 U.S.C. 1881a) in effect on the date"
+        ]
+      },
+      {
+        "id": "foreign",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Preserves a key foreign-intelligence collection tool against foreign governments and other overseas threats through mid-2027.",
+        "reasoning": "Beyond terrorism, Section 702 supports intelligence on foreign governments, cyber intrusions, weapons proliferation and other foreign threats. The extension keeps that collection authorized without interruption. Because the extension is short and existing certifications might have continued for a time anyway, the added effect is limited.",
+        "evidence": "Intelligence community and independent oversight assessments consistently describe 702 as a significant share of foreign-intelligence reporting. Independent verification of its value is constrained by classification.",
+        "quotes": [
+          "(1) in paragraph (1) (50 U.S.C. 1881 note) by"
+        ]
+      },
+      {
+        "id": "civil_liberties",
+        "direction": "worsens",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "low",
+        "headline": "Extends warrantless Section 702 surveillance, including incidental collection of Americans' communications, without adding privacy reforms.",
+        "reasoning": "The bill continues 702 collection for about a year and applies the extension retroactively, with no new warrant requirement or other limits on searching collected data for Americans' communications. Several features slightly offset this: the hard expiration date ends the usual carryover of certifications, and the court opinion must be published. On net the bill keeps a contested surveillance program running, but only briefly.",
+        "evidence": "Surveillance court opinions and independent oversight reports have documented compliance problems with queries of Americans' data under 702. How much a one-year extension adds, compared with lapse or transition rules, is uncertain.",
+        "quotes": [
+          "Section 403(b) of the FISA Amendments Act of 2008",
+          "this section, shall cease to be valid on such date; and"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "possible",
+      "rights_involved": [
+        "Fourth Amendment protection against unreasonable searches"
+      ],
+      "reasoning": "The bill reauthorizes Section 702 collection without a warrant requirement for searching collected data for Americans' communications. Some courts and legal scholars have argued that such searches can violate the Fourth Amendment, though appellate courts have generally upheld the program. The retroactive effective date and the condition tied to executive action are unusual but do not plainly raise a constitutional problem.",
+      "quotes": [
+        "Act of 1978 (50 U.S.C. 1881a) in effect on the date",
+        "paragraph (2) and shall apply as if enacted on June"
+      ]
+    },
+    "case_for": "The bill keeps a key intelligence tool against terrorism and foreign threats from lapsing, avoiding legal uncertainty for the agencies and companies that carry it out. It ties the extension to real transparency: release of a secret surveillance court opinion and a full accounting of the Judgment Fund to Congress. Its short, hard deadline forces Congress to revisit the program soon.",
+    "case_against": "The bill extends warrantless surveillance that has repeatedly swept in Americans' communications, without adding a warrant requirement or other privacy reforms. It applies the extension retroactively. Its transparency conditions are one-time disclosures that leave the program's structure unchanged. A short extension may simply push off the reform debate again.",
+    "uncertainties": [
+      "Whether the disclosure conditions will be met within 45 days. If not, the extension may never take effect.",
+      "How long existing 702 certifications would have continued under the transition rules without this bill, which determines the extension's real added effect.",
+      "What the March 17, 2026 surveillance court opinion contains and how its release affects oversight.",
+      "How courts will treat a retroactive extension that becomes effective only after executive actions are completed."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill extends Section 702 of the Foreign Intelligence Surveillance Act, which allows warrantless collection of foreigners' communications abroad through U.S. companies, from June 12, 2026 to June 17, 2027, with no changes to how the program works. The extension applies retroactively to June 11, 2026, but only takes effect after two things happen within 45 days. The intelligence director must declassify and release a March 2026 surveillance court opinion, and the Treasury must give Congress an unredacted accounting of the Judgment Fund. The bill also ends the usual carryover of existing 702 certifications at the new deadline, and separately extends authority to modify the Second Division Memorial in Washington through 2033.\",\"key_provisions\":[{\"description\":\"Moves the Section 702 sunset date in the FISA Amendments Act of 2008 from June 12, 2026 to June 17, 2027.\",\"quote\":\"Section 403(b) of the FISA Amendments Act of 2008\"},{\"description\":\"Ends the usual transition rule: Section 702 certifications in effect on the new sunset date stop being valid that day, and no collection may continue afterward.\",\"quote\":\"this section, shall cease to be valid on such date; and\"},{\"description\":\"Makes the extension apply retroactively, as if enacted June 11, 2026, once the conditions are met.\",\"quote\":\"paragraph (2) and shall apply as if enacted on June\"},{\"description\":\"Requires, within 45 days, release of a March 17, 2026 surveillance court opinion and an unredacted Judgment Fund accounting to Congress before the extension takes effect.\",\"quote\":\"(A) Not later than 45 days after the date\"},{\"description\":\"Requires the intelligence director to notify the House Law Revision Counsel once the conditions are met so the amendments can be carried out.\",\"quote\":\"notifies the Law Revision Counsel of the House\"},{\"description\":\"Extends existing authority to modify the Second Division Memorial in the District of Columbia through September 30, 2033.\",\"quote\":\"the authority provided by section 352 of the\"}],\"untouched\":[\"health_costs\",\"prices\",\"housing\",\"fiscal\",\"addiction\",\"safety\",\"environment\",\"immigration\",\"jobs\",\"growth\",\"democracy\",\"education\",\"energy\",\"efficiency\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"infrastructure\",\"public_health\",\"consumers\",\"disasters\",\"children\",\"small_business\",\"rural\",\"science\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"integrity\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Forces release of a secret surveillance court opinion and an unredacted Judgment Fund accounting to Congress.\",\"reasoning\":\"The extension cannot take effect until the intelligence director declassifies and publishes a specific surveillance court opinion and the Treasury gives the Judiciary and Appropriations committees a full, unredacted accounting of Judgment Fund payments. Both are one-time disclosures that improve public and congressional insight into secret court rulings and government settlement payouts. The effect is real but limited to two documents.\",\"evidence\":\"Oversight bodies and the government's own declassification reviews generally find that releasing surveillance court opinions improves public understanding of compliance problems. The size estimate rests on the narrow scope of the required disclosures.\",\"quotes\":[\"(A) Not later than 45 days after the date\",\"this section shall take effect on the date described in\"]},{\"id\":\"security\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Keeps Section 702 counterterrorism collection legally authorized for about another year.\",\"reasoning\":\"Section 702 is a major source of intelligence the government uses to track foreign terrorist targets. Extending it avoids legal uncertainty and a possible lapse in collection and provider cooperation. The marginal effect is modest, because existing certifications can often continue for a time after a sunset, and the extension lasts only about a year.\",\"evidence\":\"Government and independent oversight reviews have described Section 702 as valuable for counterterrorism, though public evidence on specific attacks prevented is limited and partly classified.\",\"quotes\":[\"Section 403(b) of the FISA Amendments Act of 2008\",\"Act of 1978 (50 U.S.C. 1881a) in effect on the date\"]},{\"id\":\"foreign\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Preserves a key foreign-intelligence collection tool against foreign governments and other overseas threats through mid-2027.\",\"reasoning\":\"Beyond terrorism, Section 702 supports intelligence on foreign governments, cyber intrusions, weapons proliferation and other foreign threats. The extension keeps that collection authorized without interruption. Because the extension is short and existing certifications might have continued for a time anyway, the added effect is limited.\",\"evidence\":\"Intelligence community and independent oversight assessments consistently describe 702 as a significant share of foreign-intelligence reporting. Independent verification of its value is constrained by classification.\",\"quotes\":[\"(1) in paragraph (1) (50 U.S.C. 1881 note) by\"]},{\"id\":\"civil_liberties\",\"direction\":\"worsens\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"low\",\"headline\":\"Extends warrantless Section 702 surveillance, including incidental collection of Americans' communications, without adding privacy reforms.\",\"reasoning\":\"The bill continues 702 collection for about a year and applies the extension retroactively, with no new warrant requirement or other limits on searching collected data for Americans' communications. Several features slightly offset this: the hard expiration date ends the usual carryover of certifications, and the court opinion must be published. On net the bill keeps a contested surveillance program running, but only briefly.\",\"evidence\":\"Surveillance court opinions and independent oversight reports have documented compliance problems with queries of Americans' data under 702. How much a one-year extension adds, compared with lapse or transition rules, is uncertain.\",\"quotes\":[\"Section 403(b) of the FISA Amendments Act of 2008\",\"this section, shall cease to be valid on such date; and\"]}],\"constitutional_concerns\":{\"concern\":\"possible\",\"rights_involved\":[\"Fourth Amendment protection against unreasonable searches\"],\"reasoning\":\"The bill reauthorizes Section 702 collection without a warrant requirement for searching collected data for Americans' communications. Some courts and legal scholars have argued that such searches can violate the Fourth Amendment, though appellate courts have generally upheld the program. The retroactive effective date and the condition tied to executive action are unusual but do not plainly raise a constitutional problem.\",\"quotes\":[\"Act of 1978 (50 U.S.C. 1881a) in effect on the date\",\"paragraph (2) and shall apply as if enacted on June\"]},\"case_for\":\"The bill keeps a key intelligence tool against terrorism and foreign threats from lapsing, avoiding legal uncertainty for the agencies and companies that carry it out. It ties the extension to real transparency: release of a secret surveillance court opinion and a full accounting of the Judgment Fund to Congress. Its short, hard deadline forces Congress to revisit the program soon.\",\"case_against\":\"The bill extends warrantless surveillance that has repeatedly swept in Americans' communications, without adding a warrant requirement or other privacy reforms. It applies the extension retroactively. Its transparency conditions are one-time disclosures that leave the program's structure unchanged. A short extension may simply push off the reform debate again.\",\"uncertainties\":[\"Whether the disclosure conditions will be met within 45 days. If not, the extension may never take effect.\",\"How long existing 702 certifications would have continued under the transition rules without this bill, which determines the extension's real added effect.\",\"What the March 17, 2026 surveillance court opinion contains and how its release affects oversight.\",\"How courts will treat a retroactive extension that becomes effective only after executive actions are completed.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 6573
+      },
+      "cost_usd": 0.1694,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"horizon\": when most of the effect would be felt: \"near\" (within about 2 years of enactment), \"medium\" (2 to 10 years) or \"long\" (more than 10 years). Judge by when the outcome changes, not when the law takes effect: a research program's benefits are usually long, a price cap's near.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.1694
+}

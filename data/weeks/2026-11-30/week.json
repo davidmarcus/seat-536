@@ -1,7 +1,7 @@
 {
   "week_of": "2026-11-30",
   "schedule_url": "https://docs.house.gov/billsthisweek/20261130/20261130.xml",
-  "curation_rule": "Each week Seat 536 takes the House floor schedule published at docs.house.gov and keeps every bill or joint resolution that is not listed under suspension of the rules. Bills under suspension are usually uncontroversial and often pass by voice vote; the rest are the ones that get debated and get recorded votes. Simple House resolutions (H. Res.) are left out, because they are mostly procedural rules or concern individual members. Items are taken in schedule order, up to 5 a week. Items later removed from the schedule are dropped.",
+  "curation_rule": "Each week Seat 536 takes the House floor schedule published at docs.house.gov and keeps every bill or joint resolution that is not listed under suspension of the rules, up to 5 a week in schedule order. These are the ones that get debated, and they are analyzed before the vote. Bills under suspension are usually uncontroversial and often pass by voice vote, so one is added only once the House holds a recorded vote on passing it; these are analyzed after that vote, without its result. Simple House resolutions (H. Res.) are left out, because they are mostly procedural rules or concern individual members, and so are concurrent resolutions (H. Con. Res., S. Con. Res.), which don't become law. Items later removed from the schedule are dropped.",
   "considered": [
     {
       "legis_num": "H.R. 2332",
@@ -25,7 +25,7 @@
       "legis_num": "S. 162",
       "title": "Recruiting Families Using Data Act of 2025",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "H.R. 3514",
@@ -43,13 +43,13 @@
       "legis_num": "S. 4394",
       "title": "Promoting Police Leadership Act",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "H.R. 3100",
       "title": "CHILD Act of 2026, as amended",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "S. 4850",
@@ -97,7 +97,7 @@
       "legis_num": "H.R. 4382",
       "title": "America’s Olympic and Paralympic Games Commemorative Coins Act",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "H.R. 1628",
@@ -121,7 +121,7 @@
       "legis_num": "H.R. 185",
       "title": "Epstein Files Transparency Act II, as amended",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "Senate amendment to H.R. 2347",
@@ -161,10 +161,15 @@
     }
   ],
   "picked": [
+    "s-162",
+    "s-4394",
+    "h-r-3100",
+    "h-r-4382",
+    "h-r-185",
     "senate-amendment-to-h-r-2347",
     "h-r-11142",
     "h-r-3495",
     "h-r-5267"
   ],
-  "updated": "2026-12-08T10:26:52+00:00"
+  "updated": "2026-12-18T11:43:24+00:00"
 }

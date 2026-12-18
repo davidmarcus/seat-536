@@ -1,0 +1,4170 @@
+In the Senate of the United States, 
+December 10 (legislative day, December 9), 2026. 
+Resolved, That the bill from the House of Representa-
+tives (H.R. 7613) entitled ‘‘An Act to require certain aircraft 
+to be equipped and operating with collision prevention tech-
+nology, to improve helicopter route safety and separation 
+around airports, to update air traffic control processes and 
+procedures, to address national airspace system safety in De-
+partment of Defense activities, and for other purposes.’’, do 
+pass with the following 
+AMENDMENT: 
+Strike all after the enacting clause and insert the 
+following: 
+SECTION 1. SHORT TITLE; TABLE OF CONTENTS. 1
+(a) S HORT TITLE.—This Act may be cited as the 2
+‘‘Rotorcraft Operations Transparency and Oversight Re-3
+form Act’’ or the ‘‘ROTOR Act’’. 4
+(b) T ABLE OF CONTENTS.—The table of contents for 5
+this Act is as follows: 6
+Sec. 1. Short title; table of contents. 
+Sec. 2. Definitions. 
+† HR 7613 EAS 
+Sec. 3. Findings; sense of Congress. 
+TITLE I—CIVIL AVIATION MATTERS 
+Subtitle A—Collision Prevention 
+Sec. 101. ADS–B In requirements. 
+Sec. 102. Airborne Collision Avoidance System X action plan. 
+Sec. 103. FAA evaluation of airborne collision avoidance system altitude. 
+Sec. 104. FAA determination of technology performance. 
+Sec. 105. FAA transparency and accountability. 
+Sec. 106. Revision to exception for ADS–B Out transmission. 
+Subtitle B—Safety Culture 
+Sec. 111. Expert compliance review of FAA safety management system. 
+Sec. 112. Safety culture and safety management review. 
+Sec. 113. Prohibition on certain use of ADS–B data. 
+Sec. 114. Close proximity encounters. 
+Sec. 115. Notification of close proximity encounters and analysis of data. 
+Sec. 116. Sense of Congress regarding Helicopter Route 4 near Ronald Reagan 
+Washington National Airport. 
+Sec. 117. Office of FAA–DOD Coordination. 
+Sec. 118. Safety reviews of airspace and helicopter routes. 
+Subtitle C—Air Traffic Organization Improvements 
+Sec. 121. Safety risk assessment tool. 
+Sec. 122. Controller visual separation training. 
+Sec. 123. Postaccident and postincident drug and alcohol testing. 
+Sec. 124. Documentation of control position combinations. 
+Sec. 125. Time-on-position limits. 
+Sec. 126. Controller threat and error management training. 
+Sec. 127. Operational rates at Ronald Reagan Washington National Airport. 
+Sec. 128. Helicopter routes safety study in complex and high-density airspace. 
+Sec. 129. Antiblocking technology. 
+Sec. 130. Time-based flow management. 
+Sec. 131. Working group to evaluate shared frequency around Ronald Reagan 
+Washington National Airport. 
+Sec. 132. Separation standards; relevant controller training. 
+Sec. 133. Task force to identify improvements to air traffic controller conflict 
+alert system. 
+TITLE II—DEPARTMENT OF DEFENSE MATTERS 
+Sec. 201. Aviation Safety. 
+Sec. 202. Repeal of prior authorities. 
+Sec. 203. Applicability to Coast Guard. 
+Sec. 204. Report on communications degradation. 
+Sec. 205. Report on proficiency flights in National Capital Region. 
+Sec. 206. Briefing on virtual constructive training. 
+Sec. 207. Transparency regarding midair collision near Ronald Reagan Wash-
+ington National Airport on January 29, 2025. 
+SEC. 2. DEFINITIONS. 1
+In section 3 and title I: 2
+† HR 7613 EAS 
+(1) A DMINISTRATOR.—The term ‘‘Adminis-1
+trator’’ means the Administrator of the Federal Avia-2
+tion Administration. 3
+(2) ADS–B.—The term ‘‘ADS–B’’ means auto-4
+matic dependent surveillance-broadcast. 5
+(3) ADS–B IN.—The term ‘‘ADS–B In’’ has the 6
+meaning given such term in section 44749 of title 49, 7
+United States Code. 8
+(4) ADS–B OUT.—The term ‘‘ADS–B Out’’ 9
+means information broadcasted from the aircraft in 10
+accordance with sections 91.225 and 91.227 of title 11
+14, Code of Federal Regulations (or any successor reg-12
+ulations). 13
+(5) A PPROPRIATE COMMITTEES OF CONGRESS .— 14
+The term ‘‘appropriate committees of Congress’’ 15
+means the Committee on Commerce, Science, and 16
+Transportation of the Senate and the Committee on 17
+Transportation and Infrastructure of the House of 18
+Representatives. 19
+(6) FAA.—The term ‘‘FAA’’ means the Federal 20
+Aviation Administration. 21
+(7) IFR.—The term ‘‘IFR’’ means instrument 22
+flight rules. 23
+† HR 7613 EAS 
+(8) I NTEGRATED.—The term ‘‘integrated’’ has 1
+the meaning given such term in section 44749 of title 2
+49, United States Code. 3
+(9) NATIONAL CAPITAL REGION ; NCR.—The terms 4
+‘‘National Capital Region’’ and ‘‘NCR’’ mean the geo-5
+graphic area located within the boundaries of— 6
+(A) the District of Columbia; 7
+(B) Montgomery and Prince George’s Coun-8
+ties in the State of Maryland; and 9
+(C) Arlington, Fairfax, Loudoun, and 10
+Prince William Counties and the City of Alexan-11
+dria in the Commonwealth of Virginia. 12
+(10) NTSB.—The term ‘‘NTSB’’ means the Na-13
+tional Transportation Safety Board. 14
+(11) P OWERED-LIFT.—The term ‘‘powered-lift’’ 15
+has the meaning given such term in section 1.1 of 16
+title 14, Code of Federal Regulations (or any suc-17
+cessor regulation). 18
+(12) R OTORCRAFT.—The term ‘‘rotorcraft’’ has 19
+the meaning given such term in section 1.1 of title 14, 20
+Code of Federal Regulations (or any successor regula-21
+tion). 22
+(13) S ECRETARY.—The term ‘‘Secretary’’ means 23
+the Secretary of Transportation. 24
+† HR 7613 EAS 
+(14) TITLE 49 .—The definitions in section 40102 1
+of title 49, United States Code, shall apply. 2
+(15) T RANSPORT AIRPLANE .—The term ‘‘trans-3
+port airplane’’ has the meaning given such term in 4
+section 44741 of title 49, United States Code. 5
+(16) U NMANNED AIRCRAFT SYSTEM ; UAS.—The 6
+terms ‘‘unmanned aircraft system’’ and ‘‘UAS’’ have 7
+the meaning given the term ‘‘unmanned aircraft sys-8
+tem’’ in section 44801 of title 49, United States Code. 9
+(17) VFR.—The term ‘‘VFR’’ means visual flight 10
+rules. 11
+SEC. 3. FINDINGS; SENSE OF CONGRESS. 12
+(a) FINDINGS.—Congress finds the following: 13
+(1) On January 29, 2025, at about 8:48 p.m. 14
+Eastern Standard Time, a Sikorsky UH–60L oper-15
+ated by the United States Army under the callsign 16
+PAT25 (Priority Air Transport 25) and an MHI RJ 17
+Aviation (formerly Bombardier) CRJ700 operated by 18
+PSA Airlines as American Airlines flight 5342, col-19
+lided in flight about 0.5 miles southeast of Ronald 20
+Reagan Washington National Airport (DCA), Arling-21
+ton, Virginia, and impacted the Potomac River in 22
+southwest District of Columbia. 23
+† HR 7613 EAS 
+(2) The 2 pilots, 2 flight attendants, and 60 pas-1
+sengers onboard the airplane and 3 crewmembers on-2
+board the helicopter died. 3
+(3) This tragedy represents the deadliest aviation 4
+disaster in the United States since the crash of Amer-5
+ican Airlines flight 587 in 2001 and the first fatal 6
+major commercial passenger flight accident in the 7
+United States since Colgan Air flight 3407 in 2009. 8
+(4) Passengers aboard flight 5342 included 9
+American citizens from across the country and inter-10
+national travelers; among them were championship 11
+figure skaters and coaches returning from competi-12
+tion, military servicemembers, and families traveling 13
+for personal and professional reasons, each of whom 14
+is mourned by loved ones. 15
+(5) Crewmembers aboard flight 5342 served their 16
+passengers with professionalism and dedication and 17
+the three United States Army soldiers aboard Priority 18
+Air Transport 25 gave their lives in service to the Na-19
+tion. 20
+(6) Emergency responders from Alexandria City 21
+Fire Department, Alexandria Police Department, 22
+Anne Arundel County Fire Department, Arlington 23
+County Fire & Rescue, Arlington County Office of 24
+Emergency Management, Arlington County Police 25
+† HR 7613 EAS 
+Department, Baltimore City Fire Department, Balti-1
+more County Police Department, Charles County Fire 2
+and Rescue, DC Fire Department & EMS, Fairfax 3
+City Fire & Rescue, Fairfax County Fire & Rescue 4
+Department, Federal Aviation Administration, Fed-5
+eral Bureau of Investigation, Maryland Natural Re-6
+sources Police, Maryland State Police, Metropolitan 7
+Police Department, Montgomery County Fire and 8
+Rescue, Metropolitan Washington Airports Authority 9
+(MWAA) Fire & Rescue, MWAA Police, NCR–Inci-10
+dent Management Team, Office of Chief Medical Ex-11
+aminer of the District of Columbia, Prince George’s 12
+County Fire & Rescue, Prince William Fire & Res-13
+cue, U.S. Air Force, U.S. Army, U.S. Army Corps of 14
+Engineers, U.S. Coast Guard, U.S. Navy Supervisor 15
+of Salvage and Diving, Virginia Department of 16
+Emergency Management, Virginia State Police, and 17
+other local, State, and Federal agencies conducted he-18
+roic rescue and recovery operations in frigid, dan-19
+gerous conditions, including near-freezing water tem-20
+peratures and strong winds, working tirelessly to re-21
+cover all 67 victims and reunite them with their loved 22
+ones. 23
+(7) The National Transportation Safety Board 24
+(NTSB) immediately launched a full investigation 25
+† HR 7613 EAS 
+and, on March 7, 2025, issued urgent safety rec-1
+ommendations to prohibit operations on Helicopter 2
+Route 4 during simultaneous runway operations, 3
+which the Department of Transportation and Federal 4
+Aviation Administration promptly implemented. 5
+(8) The NTSB held a public meeting on January 6
+27, 2026, where the NTSB determined that the prob-7
+able cause of the accident was— 8
+(A) the FAA’s placement of a helicopter 9
+route in close proximity to a runway approach 10
+path; 11
+(B) the FAA’s failure to regularly review 12
+and evaluate helicopter routes and available 13
+data, and to act on recommendations to mitigate 14
+the risk of a midair collision near DCA; and 15
+(C) the air traffic system’s overreliance on 16
+visual separation in order to promote efficient 17
+traffic flow without consideration for the limita-18
+tions of the see-and-avoid concept. 19
+(9) The NTSB, on January 27, 2026, adopted 74 20
+findings and issued 50 safety recommendations to the 21
+Department of Transportation, the FAA, the United 22
+States Army, the Department of Defense Policy Board 23
+on Federal Aviation, the Inspector General of the De-24
+partment of Transportation, and the RTCA Program 25
+† HR 7613 EAS 
+Management Committee to prevent similar accidents 1
+in the future. 2
+(10) The families and friends of the victims have 3
+demonstrated extraordinary courage and dignity in 4
+their grief, and have called for accountability and 5
+systemic reform so that no other family will endure 6
+such loss. 7
+(11) Congress remains committed to ensuring 8
+that the aviation system of the United States achieves 9
+the highest possible standard of safety, and that the 10
+lessons of this tragedy are fully learned and acted 11
+upon. 12
+(b) S ENSE OF CONGRESS.—It is the sense of Congress 13
+that Congress— 14
+(1) mourns the loss of all 67 lives taken in the 15
+midair collision near Ronald Reagan Washington 16
+National Airport on January 29, 2025, and extends 17
+its deepest condolences to the families, friends, and 18
+communities of all those who perished; 19
+(2) honors the four crew members of American 20
+Airlines flight 5342 who served their passengers with 21
+professionalism and dedication; 22
+(3) honors the three United States Army soldiers 23
+aboard Priority Air Transport 25, who gave their 24
+lives in service to the Nation; 25
+† HR 7613 EAS 
+(4) honors the passengers of flight 5342, whose 1
+lives, achievements, and contributions to their fami-2
+lies and communities are irreplaceable; 3
+(5) commends the first responders who worked 4
+with valor and dedication under dangerous conditions 5
+to conduct rescue and recovery operations in the Poto-6
+mac River; 7
+(6) affirms its full support for the National 8
+Transportation Safety Board, its mission of inde-9
+pendent accident investigation, and the integrity of 10
+its investigative process; 11
+(7) further commits to conducting rigorous over-12
+sight to ensure accountability and ensuring the sys-13
+temic failures that contributed to this disaster are 14
+fully addressed; and 15
+(8) pledges, on behalf of the American people, 16
+that the 67 lives lost on January 29, 2025, will not 17
+be forgotten, and that their memory will be honored 18
+by the Nation’s commitment to an aviation system 19
+that is worthy of the trust placed in it by every pas-20
+senger who boards an aircraft in the United States. 21
+† HR 7613 EAS 
+TITLE I—CIVIL AVIATION 1
+MATTERS 2
+Subtitle A—Collision Prevention 3
+SEC. 101. ADS–B IN REQUIREMENTS. 4
+(a) I N GENERAL.—Chapter 447 of title 49, United 5
+States Code, is amended by adding at the end the following 6
+new section: 7
+‘‘§ 44749. ADS–B In requirements 8
+‘‘(a) ADS–B IN COMPLIANCE DEADLINES.— 9
+‘‘(1) ADS–B IN OPERATIONAL REQUIREMENT  10
+WHERE ADS –B OUT IS REQUIRED .—The Adminis-11
+trator of the Federal Aviation Administration shall 12
+require all covered aircraft required to operate with 13
+ADS–B Out in accordance with section 91.225 of title 14
+14, Code of Federal Regulations, to be equipped with 15
+and operating with onboard ADS–B In equipment 16
+that provides the pilot or flight crew with advisories, 17
+passive surveillance, situational awareness to the lo-18
+cation and direction of surrounding traffic, and aural 19
+traffic alerts not later than December 31, 2031. 20
+‘‘(2) I NTEGRATED ADS –B IN SYSTEM REQUIRE -21
+MENT FOR SELECTED AIRCRAFT .—The Administrator 22
+shall require selected aircraft to be equipped with and 23
+operate an integrated ADS–B In system that provides 24
+the pilot or flight crew with advisories, passive sur-25
+† HR 7613 EAS 
+veillance, situational awareness to the location and 1
+direction of surrounding traffic, and aural traffic 2
+alerts not later than December 31, 2031. 3
+‘‘(b) PERFORMANCE REQUIREMENTS.—In issuing reg-4
+ulations to carry out subsection (a), the Administrator 5
+shall, at a minimum, issue performance requirements 6
+that— 7
+‘‘(1) require ADS–B In data with directional 8
+traffic symbols that convey, at a minimum, position, 9
+direction, altitude, speed, and identity to be displayed 10
+on a Cockpit Display of Traffic Information located, 11
+to the maximum extent practicable, in the primary 12
+optimum field of view of the pilot and flight crew; 13
+‘‘(2) require ADS–B In equipment to be config-14
+ured to provide audible alerts to the pilot and flight 15
+crew that include, after evaluation, clock position, rel-16
+ative altitude, range, and vertical tendency, to the ex-17
+tent it is consistent with safety and considers any re-18
+lated human factors; 19
+‘‘(3) update traffic advisory aural alert stand-20
+ards based on the requirements in paragraph (2); 21
+‘‘(4) for ADS–B In equipment or technology that 22
+the Administrator determines acceptable in satisfying 23
+subsection (a)(1) for covered aircraft, at a min-24
+imum— 25
+† HR 7613 EAS 
+‘‘(A) provide passive surveillance and situa-1
+tional awareness to the location and direction of 2
+surrounding traffic, as well as traffic alerting 3
+and advisory information; and 4
+‘‘(B) allow for the use of portable ADS–B 5
+In receivers and displays that allows for a Cock-6
+pit Display of Traffic Information, including ex-7
+isting and future electronic flight bags or panel 8
+mounted displays, provided that such equipment 9
+does not adversely affect other required avionics, 10
+the airworthiness of the aircraft, or otherwise ad-11
+versely affect aviation safety; and 12
+‘‘(5) for integrated ADS–B In systems to satisfy 13
+the requirements of subsection (a)(2)— 14
+‘‘(A) provide safety enhancements to a pilot 15
+or flight crew by providing passive surveillance 16
+and increasing situational awareness to the loca-17
+tion and direction of surrounding traffic while 18
+airborne and on the airport surface and by pro-19
+viding sufficient awareness, including through 20
+the use of visual and aural alerts, to the pilot 21
+and flight crew while airborne or approaching a 22
+runway; and 23
+‘‘(B) do not consist of portable receivers or 24
+displays, as allowable under paragraph (4)(B). 25
+† HR 7613 EAS 
+‘‘(c) DEADLINE FOR PROPOSED RULE.—The Adminis-1
+trator shall— 2
+‘‘(1) not later than 1 year after the date of enact-3
+ment of this section, issue a proposed rule to carry 4
+out the requirements under subsection (a); and 5
+‘‘(2) notify the appropriate committees of Con-6
+gress on the date a draft of such proposed rule is sub-7
+mitted for review to— 8
+‘‘(A) the Secretary of Transportation; and 9
+‘‘(B) the Administrator of the Office of In-10
+formation and Regulatory Affairs. 11
+‘‘(d) DEADLINE FOR PUBLICATION OF FINAL RULE.— 12
+The Administrator shall— 13
+‘‘(1) not later than 28 months after the date of 14
+enactment of this section, publish a final rule to carry 15
+out the requirements under subsection (a); and 16
+‘‘(2) notify the appropriate committees of Con-17
+gress on the date a draft of such final rule is sub-18
+mitted for review to— 19
+‘‘(A) the Secretary of Transportation; and 20
+‘‘(B) the Administrator of the Office of In-21
+formation and Regulatory Affairs. 22
+‘‘(e) C ONSULTATION.—In carrying out subsection (a), 23
+the Administrator shall consult with— 24
+† HR 7613 EAS 
+‘‘(1) aviation safety experts with specific knowl-1
+edge of human factors or human factors experts with 2
+specific knowledge of aviation safety; 3
+‘‘(2) the exclusive bargaining representative of 4
+air traffic controllers certified under section 7111 of 5
+title 5; and 6
+‘‘(3) representatives of— 7
+‘‘(A) air carriers operating under part 121 8
+of title 14, Code of Federal Regulations, includ-9
+ing cargo air carriers, regional air carriers, and 10
+air carriers with a low-cost or ultra-low-cost 11
+business model; 12
+‘‘(B) air carriers operating under part 135 13
+of title 14, Code of Federal Regulations; 14
+‘‘(C) air carriers operating under subpart K 15
+of part 91 of title 14, Code of Federal Regula-16
+tions; 17
+‘‘(D) Department of Defense operators; 18
+‘‘(E) general aviation; 19
+‘‘(F) business aviation; 20
+‘‘(G) rotorcraft and powered-lift operators; 21
+‘‘(H) air ambulance operators; 22
+‘‘(I) transport category aircraft manufac-23
+turers; 24
+† HR 7613 EAS 
+‘‘(J) general aviation aircraft manufactur-1
+ers; 2
+‘‘(K) rotorcraft manufacturers; 3
+‘‘(L) powered-lift manufacturers; 4
+‘‘(M) avionics manufacturers; 5
+‘‘(N) supplemental type certificate holders; 6
+‘‘(O) modification service providers; 7
+‘‘(P) the organization representing the cer-8
+tified bargaining representative of aviation safe-9
+ty inspectors and engineers for the Federal Avia-10
+tion Administration; 11
+‘‘(Q) organizations representing certified 12
+collective bargaining representatives of airline 13
+pilots; 14
+‘‘(R) research institutions with relevant 15
+aviation safety or human factors subject matter 16
+expertise; 17
+‘‘(S) the National Transportation Safety 18
+Board as observers; and 19
+‘‘(T) any other stakeholders the Adminis-20
+trator determines appropriate. 21
+‘‘(f) PRESUMPTION.—The Administrator shall presume 22
+the final rule required under subsection (a) is, absent clear 23
+and compelling evidence to the contrary, cost beneficial. 24
+† HR 7613 EAS 
+‘‘(g) C ONSIDERATIONS.—In carrying out subsection 1
+(a), the Administrator shall consider— 2
+‘‘(1) the feasibility of using existing antennas 3
+and existing systems; 4
+‘‘(2) how the location of the antenna or system, 5
+especially in the case of portable solutions, impacts 6
+the reception and efficacy of the system; 7
+‘‘(3) for covered aircraft, the field of view of the 8
+pilots, human factors, and, if applicable, mounting 9
+method of such technology, to ensure that such tech-10
+nology can be readily utilized and has minimal risk 11
+of unexpected detachment; 12
+‘‘(4) for selected aircraft— 13
+‘‘(A) the ability to leverage existing in-14
+stalled cockpit displays; and 15
+‘‘(B) the feasibility of using Line Replace-16
+able Units of existing collision avoidance sys-17
+tems; 18
+‘‘(5) the commercial availability of the necessary 19
+components required to equip covered aircraft under 20
+subsection (a)(1) with ADS–B In and selected air-21
+craft with integrated ADS–B In systems under sub-22
+section (a)(2); 23
+‘‘(6) actions the Administrator can take to en-24
+courage and prioritize the certification and installa-25
+† HR 7613 EAS 
+tion of integrated ADS–B In systems for selected air-1
+craft; 2
+‘‘(7) changes that may be required for the oper-3
+ating rules and training that may be necessary for 4
+air traffic controllers, pilots, and others; 5
+‘‘(8) harmonization of global standards associ-6
+ated with situational awareness, traffic alerting, and 7
+collision avoidance systems, including ADS–B In; 8
+and 9
+‘‘(9) any other considerations the Administrator 10
+determines appropriate. 11
+‘‘(h) RETROFIT ACCOMMODATIONS.— 12
+‘‘(1) IN GENERAL .—In issuing a final rule under 13
+subsection (d)(1) to carry out the requirements of sub-14
+section (a)(2), the Administrator shall establish a 15
+process by which the operator, owner, or agent of a 16
+selected aircraft issued a valid airworthiness certifi-17
+cate before the effective date of the final rule may 18
+apply to the Administrator to request an extension of 19
+the compliance timeframe for the minimal time nec-20
+essary to achieve compliance, not to exceed a total pe-21
+riod of 2 years after the deadline described in sub-22
+section (a)(2), provided that— 23
+‘‘(A) such application includes— 24
+† HR 7613 EAS 
+‘‘(i) a justification by the applicant as 1
+to why an extension is needed; 2
+‘‘(ii) a description of actions taken to 3
+date demonstrating progress toward achiev-4
+ing compliance; and 5
+‘‘(iii) a proposed timeline of actions to 6
+be taken to ensure the applicant meets the 7
+new compliance deadline; 8
+‘‘(B) the Administrator makes a determina-9
+tion for each application that— 10
+‘‘(i) the justification, description of ac-11
+tions taken, and timeline submitted in the 12
+application are acceptable; 13
+‘‘(ii) the applicant is working expedi-14
+tiously and in good faith to comply; 15
+‘‘(iii) if the Administrator has pre-16
+viously identified noncompliances with sub-17
+chapters F or G of chapter I of title 14, 18
+Code of Federal Regulations, by the owner 19
+or operator, the owner or operator and Ad-20
+ministrator have jointly agreed on a correc-21
+tive action plan satisfactory to the Admin-22
+istrator; 23
+‘‘(iv) in consultation with the Sec-24
+retary of Transportation, additional time is 25
+† HR 7613 EAS 
+necessary to mitigate a significant disrup-1
+tion to air transportation; and 2
+‘‘(v) considers factors outside the con-3
+trol of the applicant; and 4
+‘‘(C) the Administrator notifies the appro-5
+priate committees of Congress on a quarterly 6
+basis enumerating the owners, operators, or 7
+agents of a selected aircraft that have applied 8
+and been approved for an extension. 9
+‘‘(2) S PECIAL RULE FOR AGENTS .—With the ex-10
+ception of an agent representing an owner or operator 11
+of transport airplanes, for the purposes of this sub-12
+section, an agent may represent more than 1 aircraft 13
+operator or owner of the same type, model, or manu-14
+facturer and may submit 1 or more applications 15
+under paragraph (1), each of which may contain 16
+multiple aircraft operators or owners. 17
+‘‘(i) T ECHNICAL ASSISTANCE.—The Administrator 18
+shall provide— 19
+‘‘(1) technical assistance to facilitate equipage 20
+across the entire fleet of affected aircraft to provide 21
+support for aircraft operators in complying with the 22
+requirements of this section; and 23
+‘‘(2) any other associated guidance necessary to 24
+assist operators and other stakeholders in identifying 25
+† HR 7613 EAS 
+equipment that satisfies the performance requirements 1
+described in subsection (b) prior to and following the 2
+compliance deadlines described in subsection (a). 3
+‘‘(j) PROACTIVE EQUIPAGE.—With respect to any air-4
+craft for which ADS–B In equipment is available and com-5
+plies with a final rule issued in accordance with subsection 6
+(a), the operator of such aircraft shall take all appropriate 7
+actions necessary to expeditiously equip such aircraft with 8
+such equipment prior to the December 31, 2031, compliance 9
+deadline set forth in subsection (a). 10
+‘‘(k) DEFINITIONS.—In this section: 11
+‘‘(1) ADS–B.—The term ‘ADS–B’ means auto-12
+matic dependent surveillance-broadcast. 13
+‘‘(2) ADS–B OUT.—The term ‘ADS–B Out’ 14
+means ADS–B broadcasted information from the air-15
+craft in accordance with sections 91.225 and 91.227 16
+of title 14, Code of Federal Regulations (or any suc-17
+cessor regulations). 18
+‘‘(3) ADS–B IN.—The term ‘ADS–B In’ means 19
+onboard avionics equipment that receives and proc-20
+esses Automatic Dependent Surveillance–Broadcast 21
+transmissions that are broadcast in accordance with 22
+sections 91.225 and 91.227 of title 14, Code of Federal 23
+Regulations (or any successor regulations), and other 24
+aviation advisory information from ground stations, 25
+† HR 7613 EAS 
+and provides pilots or flight crews with advisories 1
+and situational awareness to the location of sur-2
+rounding traffic and aural traffic alerts. 3
+‘‘(4) COVERED AIRCRAFT .— 4
+‘‘(A) I N GENERAL .—The term ‘covered air-5
+craft’ means any aircraft that is required to 6
+equip with ADS–B Out under section 91.225 of 7
+title 14, Code of Federal Regulations, or any suc-8
+cessor regulation. 9
+‘‘(B) E XCLUSION.—The term ‘covered air-10
+craft’ does not include aircraft that have either 11
+a limited category special airworthiness certifi-12
+cate or an experimental airworthiness certificate 13
+that are authorized to deviate from section 14
+91.225 of title 14, Code of Federal Regulations, 15
+in accordance with subsections (e) or (g) of such 16
+section. 17
+‘‘(5) I NTEGRATED.—The term ‘integrated’ means 18
+technology, including systems, equipment, and soft-19
+ware— 20
+‘‘(A) which operates in coordination with 21
+the avionics suite of an aircraft, including exist-22
+ing or future electronic displays installed in the 23
+flight deck, audio controls, and other aural and 24
+visual alerting capabilities of the aircraft, to en-25
+† HR 7613 EAS 
+sure consistent and prioritized information is 1
+presented to the pilot; and 2
+‘‘(B) for type certificated aircraft, that is 3
+installed in accordance with part 21 of title 14, 4
+Code of Federal Regulations, and applicable air-5
+worthiness standards. 6
+‘‘(6) S ELECTED AIRCRAFT .—The term ‘selected 7
+aircraft’ means any nonmilitary aircraft that is— 8
+‘‘(A) a turbine-powered fixed wing aircraft 9
+with a maximum certificated takeoff weight of 10
+over 12,500 pounds; or 11
+‘‘(B) required, as of the date of enactment 12
+of this section or when certificated, whichever oc-13
+curs later, to be equipped with traffic alert and 14
+collision avoidance systems as required under 15
+sections 121.356, 125.224, 129.18, 135.180, and 16
+91.1045 of title 14, Code of Federal Regulations, 17
+or any successor regulations. 18
+‘‘(7) T RANSPORT AIRPLANE .—The term ‘trans-19
+port airplane’ has the meaning given such term in 20
+section 44741.’’. 21
+(b) CLERICAL AMENDMENT.—The analysis for chapter 22
+447 of title 49, United States Code, is amended by adding 23
+at the end the following: 24
+‘‘Sec. 44749. ADS–B In requirements.’’. 
+† HR 7613 EAS 
+SEC. 102. AIRBORNE COLLISION AVOIDANCE SYSTEM X AC-1
+TION PLAN. 2
+(a) IN GENERAL.—Not later than 1 year after the date 3
+of enactment of this Act, the Administrator shall submit 4
+to the appropriate committees of Congress an action plan 5
+for supporting the development and deployment of Airborne 6
+Collision Avoidance System X (in this section referred to 7
+as ‘‘ACAS X’’) variants, or any successor technology, in the 8
+national airspace system, including a means by which 9
+ACAS X may be utilized to comply with the requirements 10
+of the final rule published pursuant to section 44749 of title 11
+49, United States Code, when enabled by ADS–B In data 12
+and installed in— 13
+(1) turbine-powered fixed wing civil aircraft 14
+with a maximum certificated takeoff weight of over 15
+12,500 pounds; 16
+(2) aircraft required, as of the date of enactment 17
+of this Act or when certificated, whichever occurs 18
+later, to be equipped with traffic alert and collision 19
+avoidance systems as required under sections 121.356, 20
+125.224, 129.18, 135.180 and 91.1045 of title 14, 21
+Code of Federal Regulations, or their successor regula-22
+tions; or 23
+(3) rotorcraft and powered lift operating in air-24
+space for which ADS–B equipage is required under 25
+† HR 7613 EAS 
+section 91.225 of title 14, Code of Federal Regula-1
+tions. 2
+(b) P UBLICATION.—The Administrator shall publish 3
+the action plan directed under subsection (a) in a publicly 4
+available format not later than 10 days after submitting 5
+such action plan to the appropriate committees of Congress. 6
+(c) C ONTENT.—In developing the action plan under 7
+subsection (a), the Administrator shall include in the 8
+plan— 9
+(1) a strategic roadmap for the development and 10
+deployment of ACAS X technology that includes ac-11
+tions the FAA can take and actions the FAA needs 12
+the aviation industry to take in order to support the 13
+technology; 14
+(2) actions and funding necessary to support 15
+and complete any applicable research, development, 16
+testing, evaluation, and standards development needed 17
+to certify such technology; 18
+(3) relevant actions that may need to be taken 19
+to support the aviation supply chain; 20
+(4) a timeline for completing the evaluation re-21
+quired under section 103 following the publication of 22
+the results of the evaluation of the feasibility of safely 23
+decreasing traffic advisory and resolution advisory 24
+inhibit altitudes and any low altitude performance 25
+† HR 7613 EAS 
+recommendations developed by the Low Altitude 1
+Working Group of RTCA, Inc.; 2
+(5) plans to provide the technical assistance 3
+needed to ensure that ACAS X variants, or any suc-4
+cessor technology, can be interoperable with ADS–B 5
+In equipment and software as required by section 6
+44749 of title 49, United States Code; and 7
+(6) any planned administrative or recommended 8
+legislative actions to advance such technology deploy-9
+ment. 10
+(d) C ONSIDERATIONS.—In developing the action plan 11
+under subsection (a), the Administrator shall consider— 12
+(1) the anticipated timeline for issuing regula-13
+tions, as appropriate, for, at a minimum, aircraft re-14
+quired to equip with and operate with traffic alert 15
+and collision avoidance systems as required under 16
+sections 121.356, 125.224, 129.18, 135.180, and 17
+91.1045 of title 14, Code of Federal Regulations, and 18
+rotorcraft and powered lift operating in Class B air-19
+space, to equip with appropriate ACAS X variants; 20
+(2) the anticipated certification timeline for nec-21
+essary ACAS X equipment and software across 22
+variants and actions the Administrator can take to 23
+prioritize the certification of ACAS Xa and ACAS 24
+Xr; 25
+† HR 7613 EAS 
+(3) information regarding the anticipated com-1
+mercial availability of all necessary components asso-2
+ciated with integrated ACAS X systems; 3
+(4) recommendations issued by the National 4
+Transportation Safety Board pursuant to ‘‘Aviation 5
+Investigation Report AIR–26–02’’, adopted on Janu-6
+ary 27, 2026; 7
+(5) ACAS X, ADS–B In, and ADS–B Out 8
+equipment and software interoperability; and 9
+(6) changes that may be required for the oper-10
+ating and training requirements for air traffic con-11
+trollers, pilots, and others. 12
+(e) C ONSULTATION.—In developing and executing the 13
+plan under this section, the Administrator shall consult 14
+with— 15
+(1) aircraft operators, including— 16
+(A) air carriers operating under part 121 of 17
+title 14, Code of Federal Regulations, including 18
+cargo air carriers, regional air carriers, and air 19
+carriers with a low-cost or ultra-low cost busi-20
+ness model; 21
+(B) air carriers operating under part 135 22
+of title 14, Code of Federal Regulations; 23
+(C) operators under subpart K of part 91 of 24
+title 14, Code of Federal Regulations; 25
+† HR 7613 EAS 
+(D) Department of Defense operators; 1
+(E) general aviation; 2
+(F) business aviation; 3
+(G) rotorcraft and powered-lift; and 4
+(H) air ambulance operators; 5
+(2) aviation manufacturers, including— 6
+(A) avionics manufacturers; 7
+(B) transport category aircraft manufactur-8
+ers; 9
+(C) general aviation manufacturers; 10
+(D) rotorcraft manufacturers; 11
+(E) supplemental type certificate holders; 12
+and 13
+(F) modification service providers; 14
+(3) aviation safety experts with specific knowl-15
+edge of human factors or human factors experts with 16
+specific knowledge of aviation safety; 17
+(4) the exclusive bargaining representative of air 18
+traffic controllers of the FAA certified under section 19
+7111 of title 5, United States Code; 20
+(5) organizations representing certified collective 21
+bargaining representatives of airline pilots; 22
+(6) research institutions with relevant aviation 23
+safety or human factors subject matter expertise; 24
+† HR 7613 EAS 
+(7) career staff of the National Transportation 1
+Safety Board with subject matter expertise; and 2
+(8) any other stakeholders determined appro-3
+priate by the Administrator. 4
+(f) I MPLEMENTATION.—The Administrator shall take 5
+actions, as appropriate, to— 6
+(1) implement the action plan developed under 7
+subsection (a); and 8
+(2) engage with foreign civil aviation authorities 9
+to harmonize international standards for certification 10
+and operation of such technologies. 11
+(g) B RIEFING.—Not later than 30 days after the date 12
+on which the Administrator submits the action plan under 13
+subsection (a), the Administrator shall brief the appropriate 14
+committees of Congress on the contents of such action plan 15
+and actions taken to begin the implementation of such plan. 16
+(h) T IMELINESS OF ADS–B IN RULEMAKING.—Noth-17
+ing in this section shall be construed to limit or delay the 18
+rulemaking required by section 44749 of title 49, United 19
+States Code. 20
+(i) D EFINITION OF ACAS X A AND ACAS X R.—The 21
+term ‘‘ACAS Xa and ACAS Xr’’ means the variants of 22
+ACAS X for transport category aircraft and rotorcraft. 23
+† HR 7613 EAS 
+SEC. 103. FAA EVALUATION OF AIRBORNE COLLISION 1
+AVOIDANCE SYSTEM ALTITUDE. 2
+(a) IN GENERAL.—Not later than 2 years after receiv-3
+ing the results of the RTCA report relating to low altitude 4
+performance recommendations, the Administrator shall 5
+complete an evaluation of the feasibility of safely decreasing 6
+traffic advisory and resolution advisory inhibit altitudes to 7
+enable improved alerting throughout more phases of flight. 8
+(b) E VALUATION.—In carrying out the evaluation 9
+under subsection (a), the Administrator shall consider— 10
+(1) the results and any recommendations from 11
+the Low Altitude Working Group of RTCA, Inc.; 12
+(2) analyses from testing involving, at a min-13
+imum, pilots with experience flying operations under 14
+part 121 and part 135 of title 14, Code of Federal 15
+Regulations; 16
+(3) any applicable safety benefits to the public, 17
+including reductions in the probability of midair and 18
+near-midair collisions at lower altitudes; 19
+(4) any applicable safety benefits and risks to 20
+the ability of pilots and air traffic controllers to en-21
+sure operational safety; 22
+(5) false, misleading, nuisance, or potentially 23
+overlapping alerts or resolution advisories; 24
+(6) technological advances in software and hard-25
+ware capabilities to limit nuisance or false alerts; 26
+† HR 7613 EAS 
+(7) the impact of such alerts on pilots and air 1
+traffic controller procedures during critical phases of 2
+flight; 3
+(8) training requirements for pilots and air traf-4
+fic controllers; 5
+(9) human factors considerations; 6
+(10) reports from the Low Altitude Working 7
+Group of RTCA, Inc.; 8
+(11) research and simulations of reduced resolu-9
+tion advisory inhibit altitudes conducted by the Na-10
+tional Transportation Safety Board during the course 11
+of the investigation related to ‘‘Aviation Investigation 12
+Report AIR–26–02’’, adopted on January 27, 2026; 13
+and 14
+(12) any other considerations the Administrator 15
+determines appropriate. 16
+(c) C ONSULTATION.—In conducting the evaluation 17
+under subsection (a), the Administrator shall consult 18
+with— 19
+(1) representatives of— 20
+(A) air carriers operating under part 121 of 21
+title 14, Code of Federal Regulations, including 22
+regional air carriers and air carriers with a 23
+low-cost or ultra-low-cost business model; 24
+† HR 7613 EAS 
+(B) air carriers operating under part 135 1
+of title 14, Code of Federal Regulations; 2
+(C) operators under part 91 of title 14, 3
+Code of Federal Regulations; 4
+(D) cargo air carriers; 5
+(E) transport category aircraft manufactur-6
+ers; 7
+(F) general aviation aircraft manufactur-8
+ers; 9
+(G) avionics manufacturers; 10
+(H) organizations representing certified col-11
+lective bargaining representatives of airline pi-12
+lots; 13
+(I) aviation safety experts with specific 14
+knowledge of human factors or human factors ex-15
+perts with specific knowledge of aviation safety; 16
+(J) research institutions with relevant avia-17
+tion safety or human factors subject matter ex-18
+pertise; and 19
+(K) the National Transportation Safety 20
+Board; 21
+(2) the exclusive bargaining representatives of 22
+air traffic controllers certified under section 7111 of 23
+title 5, United States Code; 24
+† HR 7613 EAS 
+(3) the certified bargaining representative of 1
+aviation safety inspectors and engineers for the FAA; 2
+and 3
+(4) any other stakeholders the Administrator de-4
+termines appropriate. 5
+SEC. 104. FAA DETERMINATION OF TECHNOLOGY PERFORM-6
+ANCE. 7
+If the Administrator determines that airborne collision 8
+avoidance systems, or successor technologies, certified by the 9
+Administrator fully satisfy the performance requirements 10
+promulgated by the final rule required by section 44749 of 11
+title 49, United States Code, the Administrator shall notify 12
+and brief the appropriate committees of Congress on such 13
+determination within 90 days. 14
+SEC. 105. FAA TRANSPARENCY AND ACCOUNTABILITY. 15
+(a) P UBLIC DASHBOARD.—Not later than 90 days 16
+after the date of enactment of this Act, the Administrator 17
+shall establish, maintain, and make available on a publicly 18
+available website of the FAA, a dashboard that displays— 19
+(1) for the rulemaking required under section 20
+44749 of title 49, United States Code— 21
+(A) deadlines and actual dates for the sub-22
+mission of all required reports to the Adminis-23
+trator or Congress; 24
+† HR 7613 EAS 
+(B) publication dates of, and a hyperlink 1
+to, any rulemaking documents; 2
+(C) the opening and closing of any public 3
+comment periods and a hyperlink to public com-4
+ments; and 5
+(D) the publication of, and a hyperlink to, 6
+any final rule issued pursuant to such section; 7
+(2) hyperlinks to copies of official correspondence 8
+with the NTSB regarding the status of NTSB safety 9
+recommendations issued pursuant to ‘‘Aviation Inves-10
+tigation Report AIR–26–02’’; and 11
+(3) any additional information the Adminis-12
+trator determines will increase transparency without 13
+delaying any related actions. 14
+(b) CONGRESSIONAL AND FAMILY BRIEFINGS.— 15
+(1) B RIEFING TO CONGRESS .—Not later than 16
+180 days after the date of enactment of this Act and 17
+every 90 days thereafter until the final rule is pub-18
+lished pursuant to section 44749 of title 49, United 19
+States Code, the Administrator shall brief the appro-20
+priate committees of Congress on— 21
+(A) the status of the rulemaking, including 22
+the progress of issuing the proposed rule and 23
+final rule; and 24
+† HR 7613 EAS 
+(B) the status of the development and im-1
+plementation of the action plan required under 2
+section 102 prior to and after the submission of 3
+such action plan to Congress through December 4
+31, 2028. 5
+(2) B RIEFING TO FAMILIES .—Not later than 180 6
+days after the date of enactment of this Act and every 7
+180 days thereafter until the proposed rule and final 8
+rule pursuant to section 44749 of title 49, United 9
+States Code, are published, the Administrator shall 10
+brief the families of the victims of the midair collision 11
+referenced in National Transportation Safety Board 12
+‘‘Aviation Investigation Report AIR–26–02’’ adopted 13
+on January 27, 2026, on the progress of issuing such 14
+proposed rule and final rule. 15
+(c) CONGRESSIONAL OVERSIGHT IN CASE OF FAILURE 16
+TO MEET DEADLINES.— 17
+(1) I N GENERAL .—If the Administrator fails to 18
+meet any rulemaking deadline established in section 19
+44749 of title 49, United States Code, the Adminis-20
+trator shall brief the appropriate committees of Con-21
+gress in person not later than 4 weeks after the date 22
+on which such deadline is not met. 23
+(2) D EADLINE FOR INITIAL OUTREACH AND CO -24
+ORDINATION.—Not later than 4 days after the date 25
+† HR 7613 EAS 
+described in paragraph (1), the Administrator shall 1
+begin initial outreach to and coordination with the 2
+appropriate committees of Congress to arrange and 3
+organize logistics of the briefing required under para-4
+graph (1). 5
+(3) F ORMAT AND TIME OF BRIEFING .—The brief-6
+ing required under paragraph (1) shall be in a for-7
+mat and at a time to be determined by the appro-8
+priate committees of Congress. 9
+(d) ADS–B IN COMPLIANCE.—Not later than 180 days 10
+after the publication of the final rule required pursuant to 11
+section 44749 of title 49, United States Code, and every 12
+180 days thereafter until December 31, 2033, the Adminis-13
+trator shall brief the appropriate committees of Congress 14
+on the status of the implementation and oversight of the 15
+rulemaking established under such section. 16
+SEC. 106. REVISION TO EXCEPTION FOR ADS–B OUT TRANS-17
+MISSION. 18
+(a) ADS–B OUT REFORMS.— 19
+(1) R ULEMAKING AND ADMINISTRATIVE AC -20
+TION.— 21
+(A) IN GENERAL .—Beginning on the date of 22
+enactment of this Act, in applying section 23
+91.225(f)(1) of title 14, Code of Federal Regula-24
+tions, the term ‘‘sensitive government mission’’ 25
+† HR 7613 EAS 
+shall not include routine flights, proficiency 1
+flights, or transportation of any Government of-2
+ficial other than the President, Vice President, a 3
+head of an executive department (as such term is 4
+defined in section 101 of title 5, United States 5
+Code), a member of the Joint Chiefs of Staff, or 6
+a commander of a combatant command, and in 7
+the case of the Department of Defense, sensitive 8
+government missions shall be construed in a 9
+manner consistent with chapter 158 of title 10, 10
+United States Code. 11
+(B) R EVISIONS TO REGULATIONS AND  12
+AGREEMENTS.—Not later than 1 year after the 13
+date of enactment of this Act, the Administrator 14
+shall— 15
+(i) issue or revise regulations to update 16
+section 91.225(f) of title 14, Code of Federal 17
+Regulations, to comply with the require-18
+ments of this section; and 19
+(ii) revise any memorandum of agree-20
+ment between the FAA and any other Fed-21
+eral, State, local, or Tribal agency to con-22
+form with the revised regulations directed 23
+under clause (i), excluding any agreement 24
+pursuant to section 2656 of title 10, United 25
+† HR 7613 EAS 
+States Code, that is established and man-1
+aged in accordance with such section. 2
+(C) B RIEFING OF NON -REVISIONS.—If the 3
+Administrator fails to issue or revise regulations 4
+pursuant to subparagraph (B) or revise any 5
+memorandum of agreement that is not otherwise 6
+terminated between the FAA and any other 7
+agency pursuant to such subparagraph, the Ad-8
+ministrator shall, not later than 30 days after 9
+the deadline set forth in subparagraph (B), brief 10
+the appropriate committees of Congress on the 11
+status of such regulations and memorandums of 12
+agreement, including the reason such regulation 13
+or memorandum of agreement was not issued or 14
+revised as directed under such subparagraph. 15
+(2) C OMPLIANCE REVIEW TO ENSURE SAFE OP -16
+ERATIONS.—Beginning not later than 18 months after 17
+the date of enactment of this Act, and annually there-18
+after, the Administrator shall— 19
+(A) consult with Federal, State, local, and 20
+Tribal agencies with which the Administrator 21
+has a memorandum of agreement that provides 22
+for an exception from section 91.225 of title 14, 23
+Code of Federal Regulations, excluding any 24
+agreement pursuant to section 2656 of title 10, 25
+† HR 7613 EAS 
+United States Code, that is reviewed and up-1
+dated in accordance with such section; and 2
+(B) update any such agreement as necessary 3
+to ensure— 4
+(i) safety in the National Airspace 5
+System; and, 6
+(ii) compliance with agreement terms, 7
+interagency coordination requirements, and 8
+notification procedures; 9
+(C) collect from such agencies an attestation 10
+that aircraft operations conducted under such 11
+memorandum, that are not sensitive government 12
+missions, are regularly transmitting ADS–B Out 13
+and are conducted with proper consideration for 14
+aviation safety. 15
+(b) INSPECTOR GENERAL AUDITS.— 16
+(1) I N GENERAL .—Beginning on the date that is 17
+years after the date of enactment of this Act and 18
+every 2 years thereafter through 2035, the inspector 19
+general of the Department of Transportation (in this 20
+section referred to as the ‘‘Inspector General’’) shall 21
+conduct an audit of FAA oversight and enforcement 22
+of all memorandums of agreement governing oper-23
+ations that utilize an exception under section 24
+91.225(f)(1) of title 14, Code of Federal Regulations 25
+† HR 7613 EAS 
+(or any successor regulation), including revisions to 1
+such agreements. 2
+(2) R EQUIREMENTS.—In conducting an audit 3
+under paragraph (1), the Inspector General shall as-4
+sess the efficacy of FAA oversight related to— 5
+(A) ensuring the use of exceptions under 6
+such section 91.225(f)(1) (or any successor regu-7
+lation) are in accordance with relevant laws and 8
+regulations; 9
+(B) ensuring exceptions under section 10
+91.225(f)(1) (or any successor regulation) are 11
+appropriately used by operators; 12
+(C) the process for updating a memo-13
+randum of agreement under subsection 14
+(a)(1)(B)(ii) or paragraph (2); 15
+(D) identifying and engaging with any op-16
+erator not in compliance with relevant laws and 17
+regulations relating to section 91.225 or an ex-18
+ception under section 91.225(f)(1) (or any suc-19
+cessor regulation); and 20
+(E) any other factor determined appro-21
+priate by the Inspector General related to the 22
+management of such a memorandum by the 23
+FAA. 24
+† HR 7613 EAS 
+(3) B RIEFINGS TO CONGRESS .—The Inspector 1
+General shall brief the appropriate committees of 2
+Congress after the completion of such audit and, for 3
+audits of the management of agreements with the De-4
+partment of Defense, shall additionally brief the Com-5
+mittee on Armed Services of the Senate and the Com-6
+mittee on Armed Services of the House of Representa-7
+tives. 8
+Subtitle B—Safety Culture 9
+SEC. 111. EXPERT COMPLIANCE REVIEW OF FAA SAFETY 10
+MANAGEMENT SYSTEM. 11
+(a) EXPERT COMPLIANCE REVIEW.— 12
+(1) ESTABLISHMENT.— 13
+(A) I N GENERAL .—Not later than 60 days 14
+after the date of enactment of this section, the 15
+Administrator shall convene an independent ex-16
+pert review panel (in this section referred to as 17
+the ‘‘review panel’’) to review and make findings 18
+and recommendations on the matters listed in 19
+paragraph (2). 20
+(B) PURPOSE.— 21
+(i) I N GENERAL .—The purpose of the 22
+review panel is to review and evaluate FAA 23
+orders and policies to inform the FAA’s im-24
+† HR 7613 EAS 
+plementation of a comprehensive and inte-1
+grated SMS within the FAA. 2
+(ii) R EQUIREMENT.—In carrying out 3
+this section, the review panel shall take into 4
+account the obligations of the United States 5
+as a contracting State under the Convention 6
+on International Civil Aviation, including 7
+Article 37 (Adoption of International 8
+Standards and Procedures) and Article 38 9
+(Notification of Differences), and shall con-10
+sider compliance with ICAO Annex 19, in-11
+cluding any differences formally filed by the 12
+United States. 13
+(2) C ONTENTS OF REVIEW .—The review panel 14
+shall review and evaluate the following: 15
+(A) The extent to which the FAA’s SMS 16
+complies with relevant FAA orders and policies 17
+and whether changes to such orders and policies 18
+could improve the effectiveness of the SMS. 19
+(B) The actual and projected safety en-20
+hancements achieved through the FAA’s prior 21
+implementation of SMS, including as required 22
+by FAA Order 8000.369 and successor orders 23
+through FAA Order 8000.369c. 24
+† HR 7613 EAS 
+(C) The effectiveness of FAA’s SMS, includ-1
+ing with respect to the implementation of the fol-2
+lowing 4 components: 3
+(i) Safety policy. 4
+(ii) Safety risk management. 5
+(iii) Safety assurance. 6
+(iv) Safety promotion. 7
+(D) The extent to which the FAA’s safety 8
+culture promotes or fosters the SMS consistent 9
+with the principles of the ICAO’s Safety Man-10
+agement Manual (Doc. 9859) or any similar suc-11
+cessor document. 12
+(E) The effectiveness of FAA’s internal 13
+audit processes to determine, at a minimum, the 14
+performance of FAA’s SMS. 15
+(F) The extent to which SMS and each of 16
+the 4 components described in subparagraph (C) 17
+are integrated appropriately among and across 18
+applicable lines of business of the FAA. 19
+(G) The extent to which SMS and each of 20
+the 4 components described in subparagraph (C) 21
+are understood by, communicated to, and in-22
+cluded in training for, personnel at the FAA. 23
+(H) The efficacy of the SMS in place at ap-24
+plicable lines of business of the FAA prior to 25
+† HR 7613 EAS 
+January 1, 2026, including the Air Traffic Or-1
+ganization, the Aviation Safety Organization, 2
+and the Office of Airports. 3
+(I) The efficacy of the FAA’s Voluntary 4
+Safety Reporting Programs as part of SMS, in-5
+cluding the efficacy of specific voluntary safety 6
+reporting programs at applicable lines of busi-7
+ness, and any actions taken by the FAA in re-8
+sponse to reports filed under such programs. 9
+(J) Whether the Federal Government should 10
+advocate for changes to Annex 19–Safety Man-11
+agement of the ICAO to ensure appropriate up-12
+dates to the State Safety Program standards and 13
+recommended practices, including— 14
+(i) a systems-level approach to evalu-15
+ating and improving SMS for air naviga-16
+tion service providers; and 17
+(ii) the implementation of SMS for 18
+civil aviation regulators and whether there 19
+is a need for globally consistent approaches 20
+to State Safety Program implementation 21
+and SMS framework across ICAO con-22
+tracting States. 23
+(K) The extent to which FAA’s 2026 reorga-24
+nization establishing the Aviation SMS Organi-25
+† HR 7613 EAS 
+zation, which is intended to lead an agency-wide 1
+safety management system by centralizing safety 2
+management activities previously conducted in 5 3
+separate lines of business, addresses any defi-4
+ciencies identified by the review panel. 5
+(L) Any other matter determined by the Ad-6
+ministrator for which review by the review panel 7
+would be consistent with the public interest in 8
+aviation safety. 9
+(3) COMPOSITION OF REVIEW PANEL .— 10
+(A) A PPOINTED MEMBERS .—The review 11
+panel shall consist of the following members ap-12
+pointed by the Administrator: 13
+(i) 2 representatives of the National 14
+Aeronautics and Space Administration with 15
+expertise in SMSs. 16
+(ii) 5 appropriately qualified rep-17
+resentatives of aviation labor organizations 18
+(designated by the applicable represented 19
+organization), including— 20
+(I) organizations representing cer-21
+tified collective bargaining representa-22
+tives of airline pilots; 23
+(II) the exclusive collective bar-24
+gaining representatives of FAA air 25
+† HR 7613 EAS 
+traffic controllers certified under sec-1
+tion 7111 of title 5, United States 2
+Code; and 3
+(III) the exclusive collective bar-4
+gaining representative for aviation 5
+safety inspectors certified under section 6
+7111 of title 5, United States Code. 7
+(iii) Not fewer than 5 independent sub-8
+ject matter experts in safety management 9
+systems who— 10
+(I) have not served as a political 11
+appointee in the FAA; and 12
+(II) have a minimum of 10 years 13
+of relevant applied experience. 14
+(iv) 3 air carrier employees whose job 15
+responsibilities include administration of a 16
+SMS. 17
+(v) 2 individuals representing holders 18
+of a certificate issued under part 21 of title 19
+14, Code of Federal Regulations, whose job 20
+responsibilities include administration of a 21
+SMS. 22
+(vi) 1 representative from the aero-23
+space industry who does not meet the cri-24
+teria described in clauses (iv) and (v) and 25
+† HR 7613 EAS 
+has expertise in SMS or whose job respon-1
+sibilities include administration of a SMS. 2
+(vii) A representative of the United 3
+States Mission to the ICAO, with sufficient 4
+expertise in SMS, as a nonvoting member. 5
+(viii) A career official from the Na-6
+tional Transportation Safety Board, as a 7
+nonvoting member. 8
+(B) ADVISORY MEMBERS .— 9
+(i) I N GENERAL .—In addition to the 10
+appointed members described in subpara-11
+graph (A), the Administrator shall select 12
+not less than 3 and not more than 5 advi-13
+sory members of the review panel, at least 14
+of whom shall be subject matter experts in 15
+implementing SMS at the FAA. 16
+(ii) D UTIES.—The advisory members 17
+described in clause (i) may take part in de-18
+liberations of the review panel and provide 19
+subject matter expertise with respect to the 20
+review panel’s work. 21
+(4) R ECOMMENDATIONS.—The review panel shall 22
+issue recommendations to the Administrator based on 23
+the review of the matters listed in paragraph (2) in 24
+order to inform the FAA’s improvement of and imple-25
+† HR 7613 EAS 
+mentation of a comprehensive and integrated SMS for 1
+lines of business within the FAA. 2
+(5) REPORT.— 3
+(A) S UBMISSION.—Not later than 270 days 4
+after the date of the first meeting of the review 5
+panel, the review panel shall submit to the Ad-6
+ministrator and the appropriate committees of 7
+Congress a report containing the findings and 8
+recommendations regarding the matters listed in 9
+paragraph (2) that are endorsed by at least 2⁄3 10
+of the appointed members of the review panel. 11
+(B) D ISSENTING VIEWS .—In submitting the 12
+report under subparagraph (A), the review panel 13
+shall append to such report the dissenting views 14
+of any individual appointed member or group of 15
+appointed members of the review panel regarding 16
+the findings or recommendations of the review 17
+panel. 18
+(C) P UBLICATION.—Not later than 5 days 19
+after receiving the report under subparagraph 20
+(A), the Administrator shall publish such report, 21
+including any dissenting views appended to the 22
+report, on the website of the FAA. 23
+† HR 7613 EAS 
+(D) T ERMINATION.—The review panel shall 1
+terminate upon the submission of the report 2
+under subparagraph (A). 3
+(6) ADMINISTRATIVE PROVISIONS .— 4
+(A) ACCESS TO INFORMATION .— 5
+(i) I N GENERAL .—The review panel 6
+shall have the authority to perform the fol-7
+lowing actions if a majority of the ap-8
+pointed members of the review panel con-9
+sider each action necessary and appro-10
+priate: 11
+(I) Entering onto the premises of 12
+the FAA for access to and inspection of 13
+records. 14
+(II) Notwithstanding any other 15
+provision of law, except as provided in 16
+clause (ii), accessing and inspecting 17
+de-identified, but otherwise unredacted, 18
+records directly necessary for the com-19
+pletion of the review panel’s work 20
+under this section that are records and 21
+information created by the FAA. 22
+(III) Notwithstanding any other 23
+provision of law, and with the ap-24
+proval of the Administrator, inter-25
+† HR 7613 EAS 
+viewing employees of the FAA as nec-1
+essary for the review panel to complete 2
+its work. 3
+(ii) N ON-FEDERAL GOVERNMENT MEM -4
+BERS.—Members of the review panel who 5
+are not officers or employees of the Federal 6
+Government shall only have access to, and 7
+be allowed to inspect, information provided 8
+to the FAA pursuant to section 40123 of 9
+title 49, United States Code, and part 193 10
+of title 14, Code of Federal Regulations, in 11
+a de-identified form. 12
+(iii) A CCESS TO CLASSIFIED INFORMA -13
+TION.—Nothing in this section shall be con-14
+strued as authorizing access to classified in-15
+formation by any member of the review 16
+panel who does not possess the appropriate 17
+level of security clearance, have a need-to- 18
+know, or meet all other applicable access re-19
+quirements. 20
+(B) N ONDISCLOSURE OF NONPUBLIC INFOR -21
+MATION.— 22
+(i) NONDISCLOSURE FOR NON -FEDERAL 23
+GOVERNMENT MEMBERS .— 24
+† HR 7613 EAS 
+(I) N ON-FEDERAL GOVERNMENT  1
+PARTICIPANTS.—Prior to participating 2
+on the review panel, each individual 3
+serving on the review panel rep-4
+resenting a non-Federal entity shall 5
+execute an agreement with the Admin-6
+istrator in which the individual shall 7
+be prohibited from disclosing at any 8
+time, except as required by applicable 9
+Federal law, to any person, foreign or 10
+domestic, any nonpublic information 11
+made available to the panel under sub-12
+paragraph (A). 13
+(II) F EDERAL GOVERNMENT PAR -14
+TICIPANTS.—Federal officers or em-15
+ployees serving on the review panel as 16
+representatives of the Federal Govern-17
+ment and subject to the requirement to 18
+protect confidential information (in-19
+cluding proprietary information and 20
+trade secrets under section 1905 of title 21
+18, United States Code) shall not be re-22
+quired to execute agreements under this 23
+clause. 24
+† HR 7613 EAS 
+(ii) P ROTECTION OF INFORMATION .— 1
+The obtaining or reviewing of information 2
+by the review panel shall not constitute a 3
+waiver of the protections applicable to the 4
+information under section 552 of title 5, 5
+United States Code (commonly referred to 6
+as the ‘‘Freedom of Information Act’’) or 7
+any other provision of law. Members of the 8
+review panel shall protect such information 9
+to the extent required under applicable Fed-10
+eral law. 11
+(iii) P ROTECTION OF PROPRIETARY IN -12
+FORMATION AND TRADE SECRETS .—Mem-13
+bers of the review panel shall protect propri-14
+etary information, trade secrets, and other 15
+information otherwise exempt under section 16
+552 of title 5, United States Code, to the ex-17
+tent permitted under applicable Federal 18
+law. 19
+(7) I NAPPLICABILITY OF FACA .—The review 20
+panel shall not be subject to chapter 10 of title 5, 21
+United States Code (commonly referred to as the 22
+‘‘Federal Advisory Committee Act’’). 23
+(8) C ONGRESSIONAL BRIEFINGS .—Not later than 24
+180 days after the submission of the report under 25
+† HR 7613 EAS 
+paragraph (5), and every 90 days thereafter, for 2 1
+years, the Administrator shall report to the appro-2
+priate committees of Congress on the status of any on-3
+going actions in response to such recommendations, 4
+including the status of implementation of each of the 5
+recommendations of the review panel, if any, with 6
+which the Administrator concurs. The briefing re-7
+quirement shall cease to be effective 2 years after the 8
+date of the submission of the report under paragraph 9
+(5). 10
+(b) N ONCONCURRENCE WITH RECOMMENDATIONS.— 11
+Not later than 6 months after submission of the rec-12
+ommendations under subsection (a)(4), with respect to each 13
+recommendation of the review panel with which the Admin-14
+istrator does not concur, if any, the Administrator shall 15
+publish on the website of the FAA and submit to the appro-16
+priate committees of Congress a detailed explanation for 17
+such determination. 18
+(c) DEFINITIONS.—In this section: 19
+(1) ICAO.—The term ‘‘ICAO’’ means the Inter-20
+national Civil Aviation Organization. 21
+(2) SMS.—The term ‘‘SMS’’ means a safety 22
+management system. 23
+† HR 7613 EAS 
+SEC. 112. SAFETY CULTURE AND SAFETY MANAGEMENT RE-1
+VIEW. 2
+(a) IN GENERAL.—Not later than 1 year after the date 3
+of enactment of this Act, the inspector general of the Depart-4
+ment of Transportation shall submit a report with the re-5
+sults of the audit titled ‘‘FAA Air Traffic Organization’s 6
+Safety Management System and Organizational Culture’’ 7
+to the appropriate committees of Congress and the Secretary 8
+together with any appropriate recommendations for legisla-9
+tive or administrative action. 10
+(b) R ESPONSE TO RECOMMENDATIONS.—Not later 11
+than 120 days after submission of the report required under 12
+subsection (a)— 13
+(1) the Secretary shall respond to any rec-14
+ommendations in such report that are directed at the 15
+Department of Transportation or the FAA; and 16
+(2) the Secretary shall submit to the appropriate 17
+committees of Congress a report describing how the 18
+Secretary intends to implement such recommenda-19
+tions. 20
+SEC. 113. PROHIBITION ON CERTAIN USE OF ADS–B DATA. 21
+(a) IN GENERAL.— 22
+(1) L IMITATION ON USE OF DATA .—Data from 23
+ADS–B may not be used by any person, governmental 24
+agency (except a State or local government for the as-25
+sessment of taxes and preventing tax evasion), or 26
+† HR 7613 EAS 
+other entity to identify aircraft for the purpose of ob-1
+taining revenue from the owner or operator of such 2
+aircraft, without the consent of such owner or oper-3
+ator. 4
+(2) U SE OF DATA BY AIR TRAFFIC CON -5
+TROLLER.—ADS–B data may be used to assist air 6
+traffic controllers in tracking aircraft and improving 7
+air traffic safety and efficiency. 8
+(3) S UNSET.—The limitation on the use of data 9
+under paragraph (1) shall cease to be effective after 10
+September 30, 2029. 11
+(b) L IMIT ON USE OF ADS–B D ATA.—Section 12
+46101(c)(1) of title 49, United States Code, is amended by 13
+striking ‘‘the Administrator of the Federal Aviation Admin-14
+istration may not’’ and inserting ‘‘neither the Adminis-15
+trator of the Federal Aviation Administration nor any 16
+other Federal, State, local, territorial, or Tribal official 17
+may, except for the assessment of taxes or the prevention 18
+of tax evasion,’’. 19
+(c) E VALUATION.—Not later than 30 days after the 20
+date of enactment of this Act, the Administrator shall— 21
+(1) initiate an assessment of— 22
+(A) the frequency at which individuals or 23
+entities— 24
+† HR 7613 EAS 
+(i) fail to transmit or inaccurately 1
+transmit ADS–B Out information during 2
+takeoff and landing, in airspace in which 3
+ADS–B Out is required, during the 3 cal-4
+endar years preceding the date of enactment 5
+of this Act; and 6
+(ii) are billed based on the use of 7
+ADS–B Out data to track an aircraft; 8
+(B) the average fee an airport operator 9
+charges for landing at airports, delineated by 10
+Metropolitan Statistical Area region; 11
+(C) the extent to which FAA has authority 12
+to enforce ADS–B Out requirements under cur-13
+rent law and the range of enforcement actions 14
+FAA uses in response to such violations; 15
+(D) patterns of noncompliance with section 16
+91.225(f) of title 14, Code of Federal Regula-17
+tions, including instances involving recurring 18
+noncompliance by an operator, an aircraft, or by 19
+type of operation, any identified reasons for such 20
+noncompliance, and the potential risk posed by 21
+such noncompliance; and 22
+(E) the use of ADS–B data for nonsafety 23
+purposes; and 24
+† HR 7613 EAS 
+(2) consult with general aviation organizations 1
+and airports to facilitate the assessment. 2
+(d) R EPORT TO CONGRESS.—Not later than 1 year 3
+after the date of enactment of this Act, the Administrator 4
+shall submit to the appropriate committees of Congress the 5
+findings of the assessment conducted under subsection (c) 6
+including— 7
+(1) an evaluation of whether the Sanction 8
+Ranges outlined in FAA Order 2150.3C are effective 9
+in deterring ADS–B Out noncompliance and whether 10
+updates to FAA Order 2150.3C are warranted; 11
+(2) the frequency at which airport operators are 12
+utilizing ADS–B Out data to bill pilots for airport 13
+usage; 14
+(3) a description of the process for detecting, log-15
+ging, investigating, and determining the intent be-16
+hind a noncompliance; 17
+(4) the scale at which pilots experience unex-18
+pected or inaccurate billing based on ADS–B Out 19
+data, including from entities administering tax laws, 20
+airport operators, and third-party vendors and con-21
+tractors of such entities; 22
+(5) mediation options available to recipients of 23
+suspected inaccurate billing, including from third- 24
+party vendors; and 25
+† HR 7613 EAS 
+(6) an evaluation of cost-feasible alternatives to 1
+ADS–B Out and the relative accuracy of such alter-2
+natives as compared to ADS–B Out. 3
+(e) SAVINGS CLAUSE.—No information provided to the 4
+Administrator or evaluated by the Administrator solely for 5
+the purposes of completing the evaluation under subsection 6
+(c) or writing the report under subsection (d) shall be used 7
+to initiate an enforcement action against a pilot or oper-8
+ator, or to take a personnel action against a controller. 9
+SEC. 114. CLOSE PROXIMITY ENCOUNTERS. 10
+(a) I N GENERAL.—Not later than 6 months after the 11
+date of enactment of this Act, the Administrator shall— 12
+(1) establish objective definitions of close prox-13
+imity encounters that account for the type of vehicle 14
+involved, the operating rules applicable to such vehi-15
+cle, and relevant airspace requirements; 16
+(2) establish associated parameters and processes 17
+for monitoring the prevalence of such encounters and 18
+identifying areas of potential traffic conflict for pur-19
+poses of safety assurance and safety risk management; 20
+and 21
+(3) make publicly available aggregated and de- 22
+identified information regarding such encounters, in-23
+cluding the date and location of each encounter. 24
+† HR 7613 EAS 
+(b) CONSIDERATIONS.—In carrying out subsection (a), 1
+the Administrator shall consider— 2
+(1) existing airborne separation rules and re-3
+quired loss of airborne separation reporting require-4
+ments; 5
+(2) data gathered from aviation safety reporting 6
+systems and reports, including the Aviation Safety 7
+Information Analysis and Sharing Program, the 8
+Aviation Safety Action Program, the Performance 9
+Data Analysis and Reporting System, the Aviation 10
+Risk Identification and Assessment (‘‘ARIA’’) system, 11
+preliminary ARIA reports, the Air Traffic Safety Ac-12
+tion Program, the Aviation Safety Reporting System, 13
+the Near Midair Collision System, mandatory occur-14
+rence reports, and other relevant systems and reports; 15
+(3) the NTSB report titled ‘‘Aviation Investiga-16
+tion Report AIR–26–02’’, adopted on January 27, 17
+2026; 18
+(4) FAA risk assessment guidance, policies, and 19
+regulations in place prior to the date of enactment of 20
+this Act; 21
+(5) best practices or similar relevant risk assess-22
+ment tools and methods used by foreign civil aviation 23
+authorities; and 24
+† HR 7613 EAS 
+(6) any other information determined appro-1
+priate by the Administrator. 2
+(c) C ONSENSUS-BASED STANDARDS.—In imple-3
+menting subsection (a), the Administrator shall consider 4
+consensus standards, as described in section 12(d) of the Na-5
+tional Technology Transfer and Advancement Act of 1996 6
+(15 U.S.C. 272 note), to the extent practicable. 7
+(d) CONSENSUS STANDARDS DEFINED.— 8
+(1) IN GENERAL .—In this section, the term ‘‘con-9
+sensus standards’’ means standards developed by an 10
+organization described in paragraph (2) that may in-11
+clude provisions requiring that owners of relevant in-12
+tellectual property have agreed to make that intellec-13
+tual property available on a nondiscriminatory, roy-14
+alty-free, or reasonable royalty basis to all interested 15
+persons. 16
+(2) O RGANIZATIONS DESCRIBED .—An organiza-17
+tion described in this paragraph is a domestic or 18
+international organization that— 19
+(A) plans, develops, establishes, or coordi-20
+nates, through a process based on consensus and 21
+using agreed-upon procedures, voluntary stand-22
+ards; and 23
+(B) operates in a transparent manner, con-24
+siders a balanced set of interests with respect to 25
+† HR 7613 EAS 
+such standards, and provides for due process and 1
+an appeals process with respect to such stand-2
+ards. 3
+SEC. 115. NOTIFICATION OF CLOSE PROXIMITY ENCOUN-4
+TERS AND ANALYSIS OF DATA. 5
+(a) I N GENERAL.—Not later than 9 months after the 6
+date of enactment of this Act, the Administrator, in accord-7
+ance with the mandatory occurrence reporting requirements 8
+in FAA Order JO 7210.632A, titled ‘‘Air Traffic Organiza-9
+tion Occurrence Reporting’’ (or any successor document), 10
+FAA Order 8020.11D, titled ‘‘Aircraft Accident and Inci-11
+dent Notification, Investigation, and Reporting’’ (or any 12
+successor document), and FAA Advisory Circular AC 90– 13
+120, titled ‘‘Operational Use of Airborne Collision Avoid-14
+ance Systems’’ (or any successor document), shall establish 15
+a process to— 16
+(1) notify, with respect to each event, parties in-17
+volved with— 18
+(A) a near midair collision event; 19
+(B) a traffic collision avoidance system res-20
+olution advisory event; 21
+(C) a close proximity encounter, as defined 22
+by the Administrator pursuant to section 114(a); 23
+and 24
+† HR 7613 EAS 
+(D) any other events, as determined by the 1
+Administrator; and 2
+(2) provide de-identified event data to the Avia-3
+tion Safety Information Analysis and Sharing pro-4
+gram. 5
+(b) R EQUIREMENTS.—In establishing the process 6
+under subsection (a), the Administrator shall— 7
+(1) establish a database that tracks the details of 8
+events described in subsection (a)(1); 9
+(2) continuously monitor and review such data-10
+base to identify areas of potential traffic conflict for 11
+safety assurance and safety risk management; and 12
+(3) ensure timeliness of notifications to the par-13
+ties described in subsection (a)(1) so that relevant 14
+data remains available before meaningful safety anal-15
+ysis, reporting, or corrective action is no longer prac-16
+ticable. 17
+(c) A DDITIONAL REVIEW OF INFORMATION SHARING 18
+AND EVENT CATEGORIES.—Separately from the process es-19
+tablished under subsection (a), the Administrator shall— 20
+(1) consider whether, and under what cir-21
+cumstances, de-identified or aggregated data regard-22
+ing events described in subsection (a)(1) may be ap-23
+propriately shared with other frequent operators for 24
+† HR 7613 EAS 
+safety assurance and safety risk management pur-1
+poses; and 2
+(2) evaluate the practicality and usefulness of de-3
+veloping notification or information-sharing processes 4
+for additional categories of events, including— 5
+(A) airport surface loss of separation; 6
+(B) loss of separation with terrain or obsta-7
+cles; 8
+(C) airborne loss of separation; and 9
+(D) any other events as determined by the 10
+Administrator. 11
+(d) CONSULTATION.—In establishing the process under 12
+subsection (a), the Administrator shall consult with— 13
+(1) air carriers operating under part 121 of title 14
+14, Code of Federal Regulations; 15
+(2) air carriers operating under part 135 of title 16
+14, Code of Federal Regulations; 17
+(3) operators under part 91 of title 14, Code of 18
+Federal Regulations; 19
+(4) organizations representing helicopter avia-20
+tion operators and pilots; 21
+(5) organizations representing the general avia-22
+tion community; 23
+(6) organizations representing business aviation 24
+operators; 25
+† HR 7613 EAS 
+(7) organizations representing experimental air-1
+craft operators; 2
+(8) organizations representing powered-lift oper-3
+ators; 4
+(9) organizations representing certified collective 5
+bargaining representatives of airline pilots; 6
+(10) the certified exclusive bargaining represent-7
+atives of air traffic controllers of the Administration 8
+certified under section 7111 of title 5, United States 9
+Code; 10
+(11) air traffic control operational supervisors 11
+and managers; 12
+(12) FAA subject matter experts, including avia-13
+tion safety inspectors; and 14
+(13) other aviation safety experts determined ap-15
+propriate by the Administrator. 16
+(e) P UBLIC DISCLOSURE.—Information reported pur-17
+suant to subsection (c) shall be exempt from disclosure pur-18
+suant to section 552 of title 5, United States Code, in ac-19
+cordance with subsection (b)(3) of such section, except in 20
+the form of aggregate and de-identified data. 21
+(f) B RIEFING.—Not later than 30 days after estab-22
+lishing the process required under subsection (a), the Ad-23
+ministrator shall brief the appropriate committees of Con-24
+gress on the implementation of this section. 25
+† HR 7613 EAS 
+(g) REPORT.—Not later than 1 year after establishing 1
+the process required under subsection (a), and annually 2
+thereafter, the Administrator shall submit to the appro-3
+priate committees of Congress a report containing— 4
+(1) data on the number and location of— 5
+(A) near midair collision events; 6
+(B) traffic collision avoidance system reso-7
+lution advisory events; and 8
+(C) close proximity encounters, as defined 9
+by the Administrator pursuant to section 114(a); 10
+(2) the time of notification to parties involved in 11
+such events; 12
+(3) identified locations of concern or other 13
+trends; and 14
+(4) actions taken to mitigate identified risks and 15
+reduce such events. 16
+(h) PROTECTION OF DATA.— 17
+(1) I N GENERAL .—Data collected pursuant to 18
+this section shall be used solely for safety assurance 19
+and safety risk management. 20
+(2) C ONSISTENCY WITH EXISTING SAFETY PRO -21
+GRAMS.—In carrying out this section, the Adminis-22
+trator shall ensure consistency with existing vol-23
+untary safety programs, including the Aviation Safe-24
+ty Action Program, the Aviation Safety Reporting 25
+† HR 7613 EAS 
+System, the Air Traffic Safety Action Program, and 1
+flight operational quality assurance programs. 2
+SEC. 116. SENSE OF CONGRESS REGARDING HELICOPTER 3
+ROUTE 4 NEAR RONALD REAGAN WASH-4
+INGTON NATIONAL AIRPORT. 5
+It is the sense of Congress that— 6
+(1) the safety of the national airspace system re-7
+quires clear and durable measures to mitigate the risk 8
+of midair collisions in the vicinity of Ronald Reagan 9
+Washington National Airport; 10
+(2) the January 29, 2025, collision near Ronald 11
+Reagan Washington National Airport demonstrated 12
+the need to reassess helicopter operations in close 13
+proximity to fixed-wing arrival and departure paths; 14
+(3) the segment of Helicopter Route 4, as such 15
+Route existed on January 29, 2025, located between 16
+Hains Point and the Woodrow Wilson Memorial 17
+Bridge in the District of Columbia presented unac-18
+ceptable operational risk when used in proximity to 19
+fixed-wing operations at Ronald Reagan Washington 20
+National Airport; 21
+(4) following the January 29, 2025, collision, the 22
+Administrator of the FAA took temporary action 23
+through a temporary flight restriction that ‘‘prohib-24
+ited helicopter traffic from operating over the Poto-25
+† HR 7613 EAS 
+mac River near DCA’’ and ‘‘effectively closed Wash-1
+ington Route 4 near DCA’’; 2
+(5) on January 23, 2026, the Administrator 3
+published an interim final rule in the Federal Reg-4
+ister to permanently implement flight restrictions in 5
+the vicinity of Ronald Reagan Washington National 6
+Airport, providing that ‘‘No person may operate a 7
+helicopter or powered-lift operating in the vertical-lift 8
+flight mode in the Ronald Reagan Washington Na-9
+tional Airport Flight Restrictions Area unless the per-10
+son is conducting an essential operation’’; and 11
+(6) as Secretary of Transportation, Sean Duffy 12
+stated with respect to the immediate post-accident re-13
+strictions, ‘‘The American people deserve full con-14
+fidence in our aviation system and today’s action is 15
+a significant step towards restoring that trust’’. 16
+SEC. 117. OFFICE OF FAA–DOD COORDINATION. 17
+(a) FAA–DOD C OORDINATION.—Not later than 30 18
+days after the date of enactment of this Act, the Adminis-19
+trator shall establish or designate an office within the FAA 20
+as the ‘‘Office of FAA–DOD Coordination’’ (in this section 21
+referred to as the ‘‘Office’’) that shall— 22
+(1) coordinate with relevant FAA lines of busi-23
+ness, including the Air Traffic Organization, regard-24
+ing military use of civil airspace; 25
+† HR 7613 EAS 
+(2) coordinate with the Office of the Whistle-1
+blower Ombudsman, or any successor office, of the 2
+FAA to ensure employee complaints and whistle-3
+blower protections concerning FAA–DOD interactions 4
+are considered, documented, and promptly referred to 5
+the appropriate investigative authority and tracked to 6
+disposition in a timely manner; 7
+(3) improve management and consolidation of 8
+aviation safety information system databases to en-9
+hance civil and military aviation incident reporting; 10
+and 11
+(4) participate in the safety reviews required 12
+under section 118. 13
+(b) S AVINGS CLAUSE.—Nothing in subsection (a)(2) 14
+shall be construed to authorize the Office to conduct an in-15
+vestigation or to alter the jurisdiction or responsibilities of 16
+the Office of Inspector General, the Office of the Whistle-17
+blower Ombudsman, or any other Federal investigative au-18
+thority. 19
+SEC. 118. SAFETY REVIEWS OF AIRSPACE AND HELICOPTER 20
+ROUTES. 21
+(a) R EVIEW OF RONALD REAGAN WASHINGTON NA-22
+TIONAL AIRPORT.— 23
+(1) I N GENERAL .—Not later than 90 days after 24
+the date of enactment of this Act, the Administrator 25
+† HR 7613 EAS 
+shall initiate a safety review of all military, law en-1
+forcement, and civilian rotary wing, powered lift, 2
+fixed wing, and unmanned aircraft system flight 3
+routes in the National Capital Region, emergency re-4
+sponse providers, and air medical transport opera-5
+tors, to evaluate any associated safety risk to oper-6
+ations at Ronald Reagan Washington National Air-7
+port. 8
+(2) H ELICOPTER ROUTE EVALUATION .—As part 9
+of the safety review required under paragraph (1), the 10
+Administrator shall evaluate, through the safety risk 11
+management process in accordance with FAA Order 12
+8040.4C, titled ‘‘Safety Risk Management Policy’’ (or 13
+any successor document), charted helicopter routes in 14
+the vicinity of Ronald Reagan Washington National 15
+Airport. 16
+(3) R EVISIONS TO DECONFLICT TRAFFIC .—Upon 17
+completion of each route evaluation under paragraph 18
+(2), the Administrator shall immediately, as nec-19
+essary, revise helicopter routes to ensure that such 20
+routes and the routes utilized by fixed-wing aircraft 21
+are safely organized to keep air traffic deconflicted at 22
+all times. 23
+(4) S AFETY RISK MANAGEMENT REVIEW .—In 24
+carrying out any route revision under paragraph (3), 25
+† HR 7613 EAS 
+the Administrator shall conduct a safety risk manage-1
+ment review, as necessary, for any helicopter route 2
+changes in accordance with FAA Order 8040.4C, ti-3
+tled ‘‘Safety Risk Management Policy’’ (or any suc-4
+cessor document). 5
+(5) C ONSULTATION.—In conducting a safety re-6
+view under paragraph (1), the Administrator shall 7
+consult with local operators and labor organizations, 8
+including as appropriate— 9
+(A) the Secretary of Defense; 10
+(B) Federal, State, and local agencies; 11
+(C) law enforcement agencies; 12
+(D) emergency response providers, including 13
+air medical transport operators; 14
+(E) air carriers; 15
+(F) business aviation operators; 16
+(G) general aviation operators; 17
+(H) aviation labor organizations, including, 18
+at a minimum— 19
+(i) the exclusive bargaining representa-20
+tive of air traffic controllers of the FAA cer-21
+tified under section 7111 of title 5, United 22
+States Code; 23
+† HR 7613 EAS 
+(ii) the organization representing air 1
+traffic control operational supervisors and 2
+managers; and 3
+(iii) organizations representing cer-4
+tified collective bargaining representatives 5
+of airline pilots; and 6
+(I) other stakeholders determined appro-7
+priate by the Administrator. 8
+(6) D EADLINE FOR COMPLETION OF SAFETY RE -9
+VIEW.—The Administrator shall complete the safety 10
+review required by this subsection not later than 120 11
+days after the date on which such review is initiated. 12
+(b) OTHER AIRPORT REVIEWS.— 13
+(1) I N GENERAL .—The Administrator shall con-14
+duct safety reviews of all military, law enforcement, 15
+and civilian rotary wing, powered lift, fixed wing, 16
+and unmanned aircraft system flight routes at all 17
+airports that provide passenger service under part 18
+121 of title 14, Code of Federal Regulations, deter-19
+mined to meet the risk criteria set forth in paragraph 20
+(3) to evaluate collision risks. For purposes of such re-21
+views, the Administrator shall prioritize risks to com-22
+mercial transport aircraft operations and may con-23
+sider risks to other aircraft operations, as appro-24
+priate. 25
+† HR 7613 EAS 
+(2) C ONSULTATION.—In conducting safety re-1
+views under paragraph (1), the Administrator shall 2
+consult with local operators and labor organizations, 3
+including as appropriate— 4
+(A) the Secretary of Defense; 5
+(B) Federal, State, local, and Tribal agen-6
+cies; 7
+(C) law enforcement agencies; 8
+(D) emergency response providers; 9
+(E) air carriers; 10
+(F) business aviation operators; 11
+(G) general aviation operators; 12
+(H) aviation labor organizations, including, 13
+at a minimum— 14
+(i) the exclusive bargaining representa-15
+tive of air traffic controllers of the FAA cer-16
+tified under section 7111 of title 5, United 17
+States Code; 18
+(ii) the organization representing air 19
+traffic control operational supervisors and 20
+managers; and 21
+(iii) organizations representing cer-22
+tified collective bargaining representatives 23
+of airline pilots; and 24
+† HR 7613 EAS 
+(I) other stakeholders determined appro-1
+priate by the Administrator. 2
+(3) P RIORITIZATION AND RISK CRITERIA .—In 3
+conducting and prioritizing the safety reviews under 4
+paragraph (1) the Administrator shall, at a min-5
+imum, consider the following risk criteria: 6
+(A) The type of airspace the airport is lo-7
+cated in and the type of tower at the airport. 8
+(B) Whether the airport has surveillance 9
+equipment available. 10
+(C) The total number of air traffic oper-11
+ations at the airport per calendar year, as re-12
+ported in the Operations Network data of the 13
+FAA, and the rate of growth measured over the 14
+preceding 20-year period. 15
+(D) The collision avoidance system resolu-16
+tion advisory rates at the airport compared to 17
+the number of arrivals at the airport. 18
+(E) The presence of parallel runways at 19
+such airport. 20
+(F) The presence of VFR corridors in prox-21
+imity to such airport. 22
+(G) The presence of a helicopter corridor in 23
+proximity to the airport or nearby helicopter op-24
+erations. 25
+† HR 7613 EAS 
+(H) The presence of dense VFR operations 1
+at such airport. 2
+(I) The presence of complex VFR procedures 3
+at such airport or in the adjacent airspace. 4
+(4) D EADLINE OF INITIATION OF REVIEWS .—The 5
+Administrator shall initiate the reviews under this 6
+subsection within 90 days of the date of enactment of 7
+this Act and complete all such reviews within 1 year 8
+with reviews of airports prioritized by risk as set 9
+forth in paragraph (3). 10
+(c) REQUIREMENTS.—In conducting the safety reviews 11
+required under this section, the Administrator shall— 12
+(1) analyze air traffic and airspace management 13
+practices and workloads; 14
+(2) evaluate the level of coordination the Admin-15
+istrator exercises with the Secretary of Defense, the 16
+heads of other Federal, State, local, and Tribal agen-17
+cies, and other operators as appropriate, to inform 18
+the designation and approval of airspace use and 19
+flight routes for aircraft operations; 20
+(3) assess any risks posed to operators at such 21
+airports from rotorcraft, powered lift, and unmanned 22
+aircraft systems described in subsection (b)(1); and 23
+(4) review relevant incidents submitted to the 24
+Administrator through Air Traffic Mandatory Occur-25
+† HR 7613 EAS 
+rence Reports (as documented via FAA Form 7210– 1
+13), Aviation Safety Reporting System reports, and 2
+Aviation Safety Action Program reports to identify 3
+any safety trends regarding the operation of military 4
+aircraft and rotorcraft, civil rotorcraft, powered lift 5
+aircraft, and unmanned aircraft systems described in 6
+subsection (b)(1). 7
+(d) REPORTS.— 8
+(1) R EVIEW OF RONALD REAGAN WASHINGTON  9
+NATIONAL AIRPORT .—Not later than 60 days after 10
+completing the safety review required by subsection 11
+(a), the Administrator shall submit to the appropriate 12
+committees of Congress a report detailing the analyses 13
+and results of such review, together with relevant 14
+findings and recommendations, and any corrective 15
+action plans to address any risks identified, and rec-16
+ommendations for legislative action determined ap-17
+propriate by the Administrator. 18
+(2) OTHER AIRPORT REVIEWS .—Not later than 6 19
+months after the date of enactment of this Act, and 20
+every 6 months thereafter until all reviews required 21
+under subsection (b) are complete, the Administrator 22
+shall submit to the appropriate committees of Con-23
+gress a summary of the analyses and results of the 24
+safety reviews for each airport completed pursuant to 25
+† HR 7613 EAS 
+subsection (b) since the preceding report under this 1
+paragraph (or, in the case of the first such report, 2
+since such date of enactment), together with relevant 3
+findings and recommendations, including any correc-4
+tive action plans to address any risks identified, and 5
+any recommendations for legislative or administrative 6
+actions determined appropriate by the Administrator 7
+to address system-wide concerns. 8
+(e) DESIGNATION.—The Administrator shall designate 9
+an individual within the Air Traffic Organization of the 10
+FAA to be directly responsible for overseeing the completion 11
+of the requirements of this section. 12
+(f) S TAFFING.—The Administrator shall ensure ade-13
+quate staffing and support from the relevant FAA offices 14
+to conduct the safety reviews within the deadlines specified 15
+in this section. 16
+(g) N ON-FEDERAL GOVERNMENT PARTICIPANTS.— 17
+Participants in the safety reviews who are not officers or 18
+employees of the Federal Government shall not be considered 19
+members of a Federal Advisory Committee for the purposes 20
+of completing the reviews directed under this section and 21
+shall only have access to, and be allowed to inspect, infor-22
+mation provided to the FAA pursuant to section 40123 of 23
+title 49, United States Code, and part 193 of title 14, Code 24
+of Federal Regulations, in a de-identified form. 25
+† HR 7613 EAS 
+Subtitle C—Air Traffic 1
+Organization Improvements 2
+SEC. 121. SAFETY RISK ASSESSMENT TOOL. 3
+(a) IN GENERAL.—Not later than 1 year after the date 4
+of enactment of this Act, the Administrator shall develop 5
+a safety risk assessment tool for use by air traffic control-6
+lers, including by supervisory air traffic control personnel, 7
+to assist in airspace risk identification, mitigation, and 8
+operational decision making. 9
+(b) CONSIDERATIONS.—In carrying out subsection (a), 10
+the Administrator shall consider, at a minimum— 11
+(1) the development of a safety risk assessment 12
+tool capable of supporting air traffic controllers in— 13
+(A) identifying safety risks; 14
+(B) analyzing the impact of and 15
+prioritizing such risks; and 16
+(C) developing strategies to reduce or elimi-17
+nate such risks in real time; 18
+(2) data, reports, studies, and best practices on 19
+threat and error management; 20
+(3) findings and recommendations of the— 21
+(A) National Transportation Safety Board, 22
+including as contained in the final ‘‘Aviation 23
+Investigation Report AIR–26–02’’, adopted on 24
+January 27, 2026; 25
+† HR 7613 EAS 
+(B) National Airspace System Safety Re-1
+view Team as contained in the final report titled 2
+‘‘Discussion and Recommendations to Address 3
+Risk in the National Airspace System’’, issued 4
+on November 15, 2023; and 5
+(C) frontline manager workload study au-6
+thorized under section 412 of the FAA Reauthor-7
+ization Act of 2024 (Public Law 118–63); 8
+(4) air traffic facility type and staffing level; 9
+(5) risk assessment guidance, policies, and regu-10
+lations of the Administration in place prior to the 11
+date of enactment of this Act; 12
+(6) data gathered from aviation safety reporting 13
+programs; 14
+(7) best practices or similar relevant risk assess-15
+ment tools and methods used by foreign civil aviation 16
+authorities; 17
+(8) the feasibility of leveraging commercially 18
+available products or technologies that may be uti-19
+lized to develop such a tool; 20
+(9) benefits of incorporating such tool into a 21
+common automation platform, meaning a single plat-22
+form consolidating the current systems controllers use 23
+to track and control aircraft, including the En Route 24
+† HR 7613 EAS 
+Automation Modernization and Standard Terminal 1
+Automation Replacement System; and 2
+(10) any other factors determined relevant by the 3
+Administrator. 4
+(c) C ONSULTATION.—In developing the safety risk as-5
+sessment tool under subsection (a), the Administrator shall 6
+consult with— 7
+(1) air traffic control operational supervisors 8
+and managers; 9
+(2) the exclusive bargaining representative of air 10
+traffic controllers certified under section 7111 of title 11
+5, United States Code; 12
+(3) aviation safety experts with specific knowl-13
+edge of threat and error management; 14
+(4) aviation safety experts with specific knowl-15
+edge of human factors and human decision making in 16
+realistic operational settings; 17
+(5) organizations representing operators of Fed-18
+eral contract towers pursuant to section 47124 of title 19
+49, United States Code; and 20
+(6) any other stakeholders determined relevant 21
+by the Administrator. 22
+(d) B RIEFING TO CONGRESS.—Not later than 18 23
+months after the date of enactment of this Act, the Adminis-24
+† HR 7613 EAS 
+trator shall brief the appropriate committees of Congress 1
+on— 2
+(1) the development of the safety risk assessment 3
+tool required under this section and recommendations 4
+for implementation; 5
+(2) the progress of implementation described in 6
+subsection (e); and 7
+(3) any recommendations to improve the deploy-8
+ment of the safety risk assessment tool. 9
+(e) I MPLEMENTATION.—The Administrator shall de-10
+ploy the safety risk assessment tool developed under this sec-11
+tion at— 12
+(1) the Ronald Reagan Washington National 13
+Airport air traffic control tower, not later than 1 14
+year after the development of the safety risk assess-15
+ment tool is completed; 16
+(2) air traffic control facilities that provide serv-17
+ices to mixed traffic around airports that provide 18
+passenger service to operators operating under parts 19
+121, 135, and subpart K of part 91 of title 14, Code 20
+of Federal Regulations, not later than 18 months after 21
+the development of the safety risk assessment tool is 22
+completed; and 23
+† HR 7613 EAS 
+(3) any remaining air traffic control facilities 1
+not later than 2 years after the development of the 2
+safety risk assessment tool. 3
+(f) THREAT AND ERROR MANAGEMENT DEFINED.—In 4
+this section, the term ‘‘threat and error management’’ has 5
+the meaning described in chapter 6 of the Risk Management 6
+Handbook (FAA H–8083–2A) or any successor document. 7
+SEC. 122. CONTROLLER VISUAL SEPARATION TRAINING. 8
+(a) I N GENERAL.—Not later than 270 days after the 9
+date of enactment of this Act, the Administrator shall de-10
+velop and implement initial, recurrent, and refresher train-11
+ing for air traffic controllers on tower-applied and pilot- 12
+applied visual separation procedures that is instructor-led 13
+and scenario-based. 14
+(b) CONSULTATION.—In developing and implementing 15
+the training required under subsection (a), the Adminis-16
+trator shall consult with representatives of— 17
+(1) the exclusive bargaining representative of air 18
+traffic controllers certified under section 7111 of title 19
+5, United States Code; 20
+(2) the certified bargaining representative of 21
+aviation safety inspectors and engineers for the FAA; 22
+(3) organizations representing certified collective 23
+bargaining representatives of airline pilots; 24
+† HR 7613 EAS 
+(4) organizations representing air traffic control 1
+managers and supervisors; 2
+(5) organizations representing general aviation 3
+pilots; and 4
+(6) aviation safety experts with specific knowl-5
+edge of— 6
+(A) human factors and human decision 7
+making in realistic operational settings; and 8
+(B) tower-applied and pilot-applied visual 9
+separation procedures and regulations. 10
+(c) C ONSIDERATIONS.—In developing the training 11
+under subsection (a), the Administrator shall consider, at 12
+a minimum— 13
+(1) the findings and recommendations made by 14
+the National Transportation Safety Board, including 15
+as contained in the final ‘‘Aviation Investigation Re-16
+port AIR–26–02’’, adopted on January 27, 2026; 17
+(2) the requirements of— 18
+(A) FAA Order JO 3120.4S, titled ‘‘Air 19
+Traffic Technical Training’’, issued on August 20
+28, 2024; 21
+(B) FAA Order JO 7210.3EE, titled ‘‘Facil-22
+ity Operation and Administration’’, issued on 23
+February 20, 2025; 24
+† HR 7613 EAS 
+(C) FAA Order JO 7110.65BB, titled ‘‘Air 1
+Traffic Control’’, issued on February 20, 2025; 2
+(D) FAA Order JO 7110.801, titled ‘‘In-3
+terim Helicopter Separation Procedures’’, issued 4
+on March 18, 2026; and 5
+(E) other relevant air traffic control stand-6
+ards, guidance, and policies; 7
+(3) the frequency of the recurrent and refresher 8
+training described in subsection (a), including— 9
+(A) whether such frequency should be in-10
+creased for air traffic controllers in facilities 11
+managing high-complexity or high-volume air-12
+space; and 13
+(B) the need for advanced training and 14
+guidance ahead of any changes to FAA visual 15
+separation policies; 16
+(4) the use of tower simulator systems and other 17
+advanced training technologies to supplement the re-18
+current and refresher training described in subsection 19
+(a), including the use of data analytics from such sys-20
+tems and technologies to individualize instruction; 21
+(5) the use of data analytics to identify systemic 22
+gaps in the recurrent and refresher training described 23
+in subsection (a) and to dynamically enhance train-24
+ing curriculum and techniques; 25
+† HR 7613 EAS 
+(6) data gathered from aviation safety reporting 1
+programs; and 2
+(7) any other item determined appropriate by 3
+the Administrator. 4
+(d) I MPLEMENTATION.—Not later than 90 days after 5
+the development of the training under subsection (a), the 6
+Administrator shall revise, as appropriate, the orders of the 7
+FAA described in subsection (c)(2), or any successor docu-8
+ments, and any corresponding policy or guidance materials, 9
+to reflect the requirements of this section. 10
+(e) T HIRD-PARTY EVALUATION.—Not later than 1 11
+year after the development of the training under subsection 12
+(a), the Comptroller General shall evaluate the FAA’s 13
+progress on implementation of such training and submit 14
+a report on its findings and recommendations for any im-15
+provements to such training to the FAA and the appro-16
+priate committees of Congress. 17
+SEC. 123. POSTACCIDENT AND POSTINCIDENT DRUG AND 18
+ALCOHOL TESTING. 19
+(a) R EVISION OF PROCEDURES.—Not later than 180 20
+days after the date of enactment of this Act, the Adminis-21
+trator shall revise procedures of the Air Traffic Organiza-22
+tion to ensure an appropriate supervisor makes each 23
+postaccident and postincident drug and alcohol testing de-24
+termination in a timely manner based on an assessment 25
+† HR 7613 EAS 
+of such supervisor of whether the event meets testing criteria 1
+and which controllers had duties pertaining to the involved 2
+aircraft without need to wait for investigation or approval. 3
+(b) TRAINING.— 4
+(1) I N GENERAL .—Not later than 1 year after 5
+the date of enactment of this Act, the Administrator 6
+shall incorporate training on the revised postaccident 7
+and postincident drug and alcohol testing determina-8
+tion procedure described in subsection (a) for all staff 9
+of the Air Traffic Organization who have responsibil-10
+ities under such procedure. 11
+(2) R EQUIREMENTS.—The training described 12
+under this subsection shall, at a minimum— 13
+(A) be administered during initial training, 14
+and annually thereafter; and 15
+(B) include a post-learning knowledge as-16
+sessment. 17
+(c) REVIEW.— 18
+(1) I N GENERAL .—Not later than 1 year after 19
+the date of enactment of this Act, and annually there-20
+after, the Secretary shall conduct a review of the abil-21
+ity of each FAA-operated air traffic control facility to 22
+routinely accomplish the required postaccident and 23
+postincident drug and alcohol testing within the Sec-24
+† HR 7613 EAS 
+retary’s specified timeframes of within 2 hours for al-1
+cohol testing and within 4 hours for drug testing. 2
+(2) R EQUIREMENTS.—The review described 3
+under this subsection shall, at a minimum, require 4
+each FAA-operated air traffic control facility to con-5
+duct a demonstration to establish the time that would 6
+be required for urine and breath evidence collection to 7
+begin if testing were unexpectedly needed during a 8
+time with the lowest routinely anticipated level of re-9
+source availability for testing. 10
+(3) R EMEDIATION.—After each review under 11
+paragraph (1), the Administrator shall work with the 12
+Secretary to mitigate identified barriers to timely 13
+postaccident and postincident drug and alcohol test-14
+ing, and to remediate the performance of each facility 15
+for which the demonstration under paragraph (2) in-16
+dicated inability to meet required timeframes for 17
+postaccident drug or alcohol testing. 18
+(4) R EPORT.—Not later than 3 months after 19
+each review under paragraph (1), the Secretary shall 20
+submit to the appropriate committees of Congress a 21
+report detailing the results of the review, including fa-22
+cilities in need of remediation, progress at facilities 23
+previously identified for remediation, and planned 24
+approaches to remediation. 25
+† HR 7613 EAS 
+SEC. 124. DOCUMENTATION OF CONTROL POSITION COM-1
+BINATIONS. 2
+(a) IN GENERAL.—Not later than 1 year after the date 3
+of enactment of this Act, the Administrator shall review and 4
+revise, as appropriate, procedures regarding the documenta-5
+tion of the combination of air traffic control position re-6
+sponsibilities, including each occurrence in which any air 7
+traffic control position is combined with any other position. 8
+(b) R EQUIREMENTS.—In reviewing and revising the 9
+procedures described in subsection (a), the Administrator 10
+shall— 11
+(1) evaluate procedures and guidance regarding 12
+the combination of control position responsibilities 13
+that are in effect prior to the date of enactment of this 14
+Act, including such position combinations that poten-15
+tially increase workload, decrease awareness, and de-16
+grade safety; 17
+(2) examine the feasibility of digitizing, or pro-18
+viding an electronic version of, the documentation de-19
+scribed in subsection (a); 20
+(3) require the facility air traffic manager to pe-21
+riodically review documentation of occurrences of 22
+combined control position responsibilities described in 23
+subsection (a) and report on deviations from the 24
+standard operating procedures to the district air traf-25
+fic manager who will be responsible for cataloging 26
+† HR 7613 EAS 
+and reporting the information for an agency level 1
+quarterly analysis of how such deviations may be im-2
+pacting air traffic controller workload; 3
+(4) consider air traffic facility type and staffing 4
+level; and 5
+(5) consult with representatives of— 6
+(A) the exclusive bargaining representative 7
+of air traffic controllers certified under section 8
+7111 of title 5, United States Code; 9
+(B) air traffic control managers and oper-10
+ational supervisors; and 11
+(C) aviation safety experts with specific 12
+knowledge in information technology. 13
+(c) B RIEFING TO CONGRESS.—Not later than 1 year 14
+after the completion of the review required under subsection 15
+(a), the Administrator shall brief the appropriate commit-16
+tees of Congress on implementation of this section. 17
+(d) RULE OF CONSTRUCTION.—Nothing in this section 18
+may be construed to interfere with any agreement between 19
+a governmental agency and the exclusive bargaining rep-20
+resentative of air traffic controllers certified under section 21
+7111 of title 5, United States Code or section 7106(a) of 22
+title 5, United States Code. 23
+(e) DEFINITIONS.—In this section: 24
+† HR 7613 EAS 
+(1) C ONTROLLER-IN-CHARGE.—The term ‘‘con-1
+troller-in-charge’’ means an air traffic control spe-2
+cialist performing duties of a shift supervisor in ac-3
+cordance with— 4
+(A) FAA Order JO 7210.3EE, titled ‘‘Facil-5
+ity Operation and Administration’’, issued on 6
+February 20, 2025; and 7
+(B) FAA Order JO 7110.65BB, titled ‘‘Air 8
+Traffic Control’’, issued on February 20, 2025. 9
+(2) O PERATIONS SUPERVISOR .—The term ‘‘oper-10
+ations supervisor’’ means managerial personnel re-11
+sponsible for the direct supervision of air traffic con-12
+trol operational personnel in accordance with— 13
+(A) FAA Order JO 7210.3EE, titled ‘‘Facil-14
+ity Operation and Administration’’, issued on 15
+February 20, 2025; and 16
+(B) FAA Order JO 7110.65BB, titled ‘‘Air 17
+Traffic Control’’, issued on February 20, 2025. 18
+SEC. 125. TIME-ON-POSITION LIMITS. 19
+(a) TIME-ON-POSITION LIMITS.— 20
+(1) I N GENERAL .—Not later than 1 year after 21
+the date of enactment of this Act, the Administrator 22
+shall establish time-on-position limits for operations 23
+supervisors. 24
+† HR 7613 EAS 
+(2) C ONSIDERATIONS AND ACTIONS .—In devel-1
+oping the limits described in paragraph (1), the Ad-2
+ministrator shall— 3
+(A) evaluate appropriate time-on-position 4
+limits for operations supervisors, prioritizing the 5
+evaluation of such limits at Ronald Reagan 6
+Washington National Airport and other air traf-7
+fic facilities with high volumes of traffic; 8
+(B) establish limits for Air Traffic Organi-9
+zation operations supervisors at air traffic facili-10
+ties; 11
+(C) develop guidance for district and facil-12
+ity-level management to adapt such limits to ac-13
+count for their own staffing and local standard 14
+operating procedures; 15
+(D) consider the operational needs and 16
+staffing levels of the air traffic facilities described 17
+in the previous subparagraphs to ensure effective 18
+oversight and monitoring of safety critical oper-19
+ations; 20
+(E) consider air traffic control specialists 21
+performing watch supervision in the controller- 22
+in-charge position; 23
+(F) consider requirements of FAA Order JO 24
+7210.3EE, titled ‘‘Facility Operation and Ad-25
+† HR 7613 EAS 
+ministration’’, issued on February 20, 2025, or 1
+any successor document, and FAA Order JO 2
+7110.65BB, titled ‘‘Air Traffic Control’’, issued 3
+on February 20, 2025, or any successor docu-4
+ment; 5
+(G) consider data, reports, and best prac-6
+tices pertaining to human factors; and 7
+(H) consider any other items determined 8
+appropriate by the Administrator. 9
+(3) C ONSULTATION.—The Administrator shall 10
+consult with— 11
+(A) organizations representing air traffic 12
+controller managers and supervisors; and 13
+(B) the exclusive bargaining representative 14
+of air traffic controllers certified under section 15
+7111 of title 5, United States Code. 16
+(b) RULE OF CONSTRUCTION.—Nothing in this section 17
+shall be construed to interfere with any agreement between 18
+a governmental agency and the exclusive bargaining rep-19
+resentative of air traffic controllers certified under section 20
+7111 of title 5, United States Code, section 7106(a) of title 21
+5, United States Code, or section 40122 of title 49, United 22
+States Code. 23
+(c) DEFINITIONS.—In this section: 24
+† HR 7613 EAS 
+(1) C ONTROLLER-IN-CHARGE.—The term ‘‘con-1
+troller-in-charge’’ means an air traffic control spe-2
+cialist performing duties of a shift supervisor in ac-3
+cordance with— 4
+(A) FAA Order JO 7210.3EE, titled ‘‘Facil-5
+ity Operation and Administration’’, issued on 6
+February 20, 2025; and 7
+(B) FAA Order JO 7110.65BB, titled ‘‘Air 8
+Traffic Control’’, issued on February 20, 2025. 9
+(2) O PERATIONAL OVERSIGHT .—The term ‘‘oper-10
+ational oversight’’ means the duty of the individual 11
+in charge of the operation to effectively lead and man-12
+age the delivery of air traffic services by maintaining 13
+intentional engagement, situational awareness, and 14
+accountability within the area of supervision. 15
+(3) O PERATIONS SUPERVISOR .—The term ‘‘oper-16
+ations supervisor’’ means managerial personnel re-17
+sponsible for the direct supervision of air traffic con-18
+trol operational personnel in accordance with— 19
+(A) FAA Order JO 7210.3EE, titled ‘‘Facil-20
+ity Operation and Administration’’, issued on 21
+February 20, 2025; and 22
+(B) FAA Order JO 7110.65BB, titled ‘‘Air 23
+Traffic Control’’, issued on February 20, 2025. 24
+† HR 7613 EAS 
+SEC. 126. CONTROLLER THREAT AND ERROR MANAGEMENT 1
+TRAINING. 2
+(a) I N GENERAL.—Not later than 9 months after the 3
+date of enactment of this Act, the Administrator shall up-4
+date initial, recurrent, and refresher training for air traffic 5
+controllers on threat and error management, including 6
+training that is instructor-led and scenario-based. 7
+(b) C ONSULTATION.—In updating the training under 8
+subsection (a), the Administrator shall consult with— 9
+(1) the exclusive bargaining representative of air 10
+traffic controllers certified under section 7111 of title 11
+5, United States Code; 12
+(2) representatives of organizations representing 13
+air traffic control managers and operations super-14
+visors; 15
+(3) aviation safety experts with specific knowl-16
+edge of— 17
+(A) human factors and human decision 18
+making in realistic operational settings; and 19
+(B) threat and error management best prac-20
+tices and policies; and 21
+(4) a career official from the National Transpor-22
+tation Safety Board with subject matter expertise as 23
+an observer. 24
+† HR 7613 EAS 
+(c) C ONSIDERATIONS.—In updating the training de-1
+scribed in subsection (a), the Administrator shall consider, 2
+at a minimum— 3
+(1) the relevant findings and recommendations of 4
+the National Transportation Safety Board, including 5
+as contained in the final ‘‘Aviation Investigation Re-6
+port AIR–26–02’’, adopted on January 27, 2026; 7
+(2) the requirements of— 8
+(A) FAA Order JO 3120.4S, titled ‘‘Air 9
+Traffic Technical Training’’, issued on August 10
+28, 2024; 11
+(B) FAA Order JO 7210.3EE, titled ‘‘Facil-12
+ity Operation and Administration’’, issued on 13
+February 20, 2025; 14
+(C) FAA Order JO 7110.65BB, titled ‘‘Air 15
+Traffic Control’’, issued on February 20, 2025; 16
+and 17
+(D) other relevant air traffic control stand-18
+ards, guidance, and policies; 19
+(3) the frequency of the recurrent and refresher 20
+training described in subsection (a) and whether such 21
+frequency is appropriate for air traffic controllers in 22
+facilities managing high-complexity or high-volume 23
+airspace, as determined by the Administrator; 24
+† HR 7613 EAS 
+(4) data, reports, and peer-reviewed studies on 1
+human factors and threat and error management best 2
+practices; 3
+(5) the use of tower simulator systems and other 4
+advanced training technologies to supplement the re-5
+current training described in subsection (a), includ-6
+ing the use of data analytics from such systems and 7
+technologies to individualize instruction; 8
+(6) the use of data analytics to identify systemic 9
+gaps in the recurrent and refresher training described 10
+in subsection (a) and to dynamically enhance train-11
+ing curriculum and techniques; 12
+(7) data gathered from aviation safety reporting 13
+programs; and 14
+(8) any other item determined appropriate by 15
+the Administrator. 16
+(d) I MPLEMENTATION.—Not later than 90 days after 17
+the Administrator updates the training under subsection 18
+(a), the Administrator shall revise, as appropriate, the or-19
+ders of the FAA described in subsection (c)(2), or any suc-20
+cessor documents, and any corresponding policy or guid-21
+ance materials, to reflect the requirements of this section. 22
+(e) T HIRD-PARTY EVALUATION.—Not later than 1 23
+year after the Administrator completes the updates of the 24
+training required under subsection (a), the Comptroller 25
+† HR 7613 EAS 
+General of the United States shall evaluate such training 1
+and provide recommendations for any improvements to the 2
+Administrator and the appropriate committees of Congress. 3
+(f) BRIEFING TO CONGRESS.—Not later than 180 days 4
+after the Administrator updates the training requirements 5
+under this section, the Administrator shall brief the appro-6
+priate committees of Congress on the implementation of 7
+such training. 8
+(g) THREAT AND ERROR MANAGEMENT DEFINED.—In 9
+this section, the term ‘‘threat and error management’’ has 10
+the meaning described in chapter 6 of the Risk Management 11
+Handbook (FAA H–8083–2A) or any successor document. 12
+SEC. 127. OPERATIONAL RATES AT RONALD REAGAN WASH-13
+INGTON NATIONAL AIRPORT. 14
+(a) I N GENERAL.—Not later than 30 days after the 15
+date of enactment of this Act, the Administrator shall ini-16
+tiate an assessment of the aircraft arrival rate at Ronald 17
+Reagan Washington National Airport, as determined by the 18
+Administrator according to FAA Order 7210.3EE section 19
+10–7–5, as of the date of enactment of this Act. 20
+(b) C ONSIDERATIONS.—In conducting the assessment 21
+described in subsection (a), the Administrator shall con-22
+sider— 23
+(1) airspace complexity; 24
+(2) airfield limitations; 25
+† HR 7613 EAS 
+(3) mixed-fleet operations; 1
+(4) traffic volume; 2
+(5) expertise provided by the Air Traffic Organi-3
+zation; and 4
+(6) any other considerations the Administrator 5
+determines appropriate. 6
+(c) COMPLETION OF ASSESSMENT.—Not later than 180 7
+days after the Administrator initiates the assessment under 8
+subsection (a), the Administrator shall complete and submit 9
+to the appropriate committees of Congress such assessment, 10
+including any related findings and recommendations. 11
+(d) E LIMINATING SCHEDULE BANKS.—Not later than 12
+days after completing the assessment pursuant to sub-13
+section (c), and taking such assessment into account, the 14
+Administrator shall encourage dynamic scheduling prac-15
+tices that distribute the number of operations at Ronald 16
+Reagan Washington National Airport that can occur dur-17
+ing any period no greater than 30 minutes or any 2 con-18
+secutive 30-minute periods to alleviate the effects of com-19
+pacted demand, to the greatest extent practicable. The Ad-20
+ministrator may, if the Administrator determines it is nec-21
+essary, exercise authority under section 40103 of title 49, 22
+United States Code, to require any air carrier to adopt such 23
+dynamic scheduling practices at the Ronald Reagan Wash-24
+ington National Airport. 25
+† HR 7613 EAS 
+(e) R EPORT TO ADMINISTRATOR.—Not later than 180 1
+days after engaging with the Administrator with respect to 2
+dynamic scheduling practices pursuant to subsection (d), 3
+air carriers operating at Ronald Reagan Washington Na-4
+tional Airport under part 121 of title 14, Code of Federal 5
+Regulations, shall provide operational data and scheduling 6
+practices to the Administrator. After reviewing such oper-7
+ational data and taking the assessment under subsection (a) 8
+into account, the Administrator shall revise relevant FAA 9
+orders necessary to eliminate scheduling periods during 10
+which operations at Ronald Reagan Washington National 11
+Airport experience compacted demand, to the greatest extent 12
+practicable. 13
+(f) E NGAGEMENT.—In issuing or revising any FAA 14
+Orders as described in subsection (e), the Administrator 15
+shall engage with the following: 16
+(1) Any air carrier operating under part 121 of 17
+title 14, Code of Federal Regulations, with scheduled 18
+operations at Ronald Reagan Washington National 19
+Airport, including regional air carriers and low-cost 20
+and ultra-low-cost air carriers. 21
+(2) Operators under parts 91, including subpart 22
+K, and 135 of title 14, Code of Federal Regulations, 23
+authorized to conduct nonscheduled operations at 24
+Ronald Reagan Washington National Airport. 25
+† HR 7613 EAS 
+(3) The exclusive bargaining representatives of 1
+air traffic controllers certified under section 7111 of 2
+title 5, United States Code. 3
+(4) Any other stakeholders the Administrator de-4
+termines appropriate. 5
+SEC. 128. HELICOPTER ROUTES SAFETY STUDY IN COMPLEX 6
+AND HIGH-DENSITY AIRSPACE. 7
+(a) S TUDY REQUIREMENTS.—Not later than 1 year 8
+after the date of enactment of this Act, the Administrator 9
+shall complete a study regarding the safety implications of 10
+the use, publication, and implementation of helicopter 11
+routes in airspace, within high-density and complex air-12
+space environments. 13
+(b) S COPE.—In carrying out the study under sub-14
+section (a), the Administrator shall— 15
+(1) evaluate whether the establishment and use of 16
+charted helicopter routes in airspace increases, de-17
+creases, or has no material effect on safety risk in 18
+high-density and complex airspace environments and 19
+other locations with significant concentrations of IFR 20
+and VFR operations, including operations of manned 21
+and unmanned aircraft on approach and departure 22
+paths to airports, heliports, and vertiports; 23
+(2) analyze the interaction of helicopter routes— 24
+100 
+† HR 7613 EAS 
+(A) with operations conducted in accord-1
+ance with section 91.119 of title 14, Code of Fed-2
+eral Regulations, including how helicopter routes 3
+affect or are affected by minimum safe altitude 4
+practices; 5
+(B) published in accordance with the types 6
+of procedures described in special air traffic 7
+rules under section 93.103 of title 14, Code of 8
+Federal Regulations, with users of adjacent air-9
+space; 10
+(C) with operations of unmanned aircraft 11
+systems in airspace; 12
+(D) with operations of powered-lift and 13
+other emerging aircraft types; and 14
+(E) with operations of manned aircraft on 15
+approach and departure paths to airports, heli-16
+ports, and vertiports, including procedures and 17
+flight paths published in instrument flight proce-18
+dures and visual flight rules guidance; 19
+(3) assess whether the publication and use of 20
+charted helicopter routes in airspace— 21
+(A) introduces new conflict points or in-22
+crease the complexity of traffic flows; 23
+101 
+† HR 7613 EAS 
+(B) affects strategic and tactical 1
+deconfliction among UAS, powered-lift, heli-2
+copters, and fixed-wing aircraft; 3
+(C) creates any measurable changes in colli-4
+sion risk or loss-of-separation risk in high-den-5
+sity and complex airspace; and 6
+(D) increases or decreases cognitive de-7
+mands on air traffic controllers; 8
+(4) consider how current and planned regulatory 9
+frameworks, and any applicable orders, circulars, or 10
+policy documents, inform— 11
+(A) where UAS and powered-lift operations 12
+may be conducted; 13
+(B) where helicopters may operate with or 14
+without published helicopter routes; and 15
+(C) how aircraft on arrival and departure 16
+paths are protected from conflicting traffic; 17
+(5) identify any gaps, inconsistencies, or ambi-18
+guities in existing regulations, policies, or procedures 19
+that may contribute to an unacceptable safety risk 20
+when helicopter routes are established in airspace 21
+with significant UAS, powered-lift, and conventional 22
+fixed and rotor wing operations; and 23
+(6) solicit feedback on the effect that voluntary 24
+helicopter routes with no defined vertical or lateral 25
+102 
+† HR 7613 EAS 
+boundaries have on the expectation bias of the opera-1
+tors and air traffic controllers responsible for main-2
+taining safe separation in the national airspace sys-3
+tem from appropriate stakeholders and UAS opera-4
+tors. 5
+(c) R EPORT TO CONGRESS.—Not later than 3 months 6
+after completing the study required under this section, the 7
+Administrator shall submit to the appropriate committees 8
+of Congress a report on the results of the study which shall 9
+include— 10
+(1) a description of the methodology, data 11
+sources, and analytical approaches used in the study; 12
+(2) details on the safety risks, if any, associated 13
+with the publication and implementation of helicopter 14
+routes, particularly in high-density and complex air-15
+space environments; 16
+(3) an explanation of how such risks relate to, 17
+and are constrained or mitigated by existing regula-18
+tions and procedures, including section 91.119 of title 19
+14, Code of Federal Regulations, and the types of pro-20
+cedures described in section 93.103 of such title; and 21
+(4) a list of specific recommendations, including 22
+regulatory, procedural, and operational measures, to 23
+address any identified safety risks, such as— 24
+103 
+† HR 7613 EAS 
+(A) modifications to helicopter route design 1
+criteria; 2
+(B) modifications to the annual review 3
+process of helicopter routes; 4
+(C) changes to the conditions in which heli-5
+copter routes are established or required; 6
+(D) integration mechanisms for UAS, pow-7
+ered-lift, helicopters, and conventional aircraft in 8
+shared or adjacent airspace; 9
+(E) any additional tools, technologies, or 10
+information requirements to maintain or im-11
+prove safety; and 12
+(F) if applicable, any changes to helicopter 13
+route charts. 14
+(d) D ETERMINATION REGARDING SAFETY OF PUB-15
+LISHED HELICOPTER ROUTES.—The Administrator shall 16
+determine, based on the study required under subsection (a), 17
+whether the publication and use of helicopter routes, par-18
+ticularly in high-density and complex airspace environ-19
+ments, presents unacceptable safety risks, and— 20
+(1) if the Administrator makes the determination 21
+that published helicopter routes present unacceptable 22
+safety risks, not later than 30 days after completion 23
+of the study, the Administrator shall submit to the 24
+104 
+† HR 7613 EAS 
+appropriate committees of Congress a detailed jus-1
+tification for that determination including— 2
+(A) a description of the data, metrics, and 3
+analyses supporting the conclusion that pub-4
+lished helicopter routes increase collision risk, 5
+loss-of-separation risk, or operational complexity 6
+relative to helicopter operations conducted with-7
+out such routes; 8
+(B) an explanation of how helicopter routes 9
+interact with UAS, powered-lift, and conven-10
+tional aircraft operations on approach and de-11
+parture paths, and how such interactions con-12
+tribute to heightened safety risk; 13
+(C) specific recommendations for regulatory, 14
+procedural, or operational changes to reduce or 15
+eliminate such risk, which may include limiting 16
+or removing the requirement for published heli-17
+copter routes, revising route design criteria, or 18
+transitioning to alternative methods of traffic 19
+management; and 20
+(D) a summary of the safety risk manage-21
+ment process conducted; or 22
+(2) if the Administrator makes the determination 23
+that published helicopter routes do not present unac-24
+ceptable safety risks, not later than 30 days after 25
+105 
+† HR 7613 EAS 
+completion of the study, the Administrator shall sub-1
+mit to the appropriate committees of Congress a de-2
+tailed explanation of— 3
+(A) the basis for that determination, includ-4
+ing the assumptions, mitigations, and conditions 5
+relied upon; and 6
+(B) how continued use of published heli-7
+copter routes is consistent with maintaining or 8
+improving safety in high-density and complex 9
+airspace environments where UAS, powered-lift, 10
+helicopters, and conventional aircraft operate. 11
+(e) FAILURE TO SUBMIT.— 12
+(1) I N GENERAL .—If the Administrator fails to 13
+submit the report required under subsection (c) on or 14
+before the date on which such report is required to be 15
+submitted, the Chief Operating Officer of the Air 16
+Traffic Organization shall brief the appropriate com-17
+mittees of Congress in person not later than 30 days 18
+after such date. 19
+(2) D EADLINE FOR INITIAL OUTREACH AND CO -20
+ORDINATION.—Not later than 4 days after the report 21
+is required to be submitted, the Administrator shall 22
+begin initial outreach to and coordination with the 23
+appropriate committees of Congress to arrange and 24
+106 
+† HR 7613 EAS 
+organize logistics of the briefing required under para-1
+graph (1). 2
+(3) F ORMAT AND TIME OF BRIEFING .—The brief-3
+ing required under paragraph (1) shall be in a for-4
+mat and at a time to be determined by such commit-5
+tees. 6
+(f) R EVIEW OF MINIMUM SAFE ALTITUDE EXCEP-7
+TION.—In conducting the study under subsection (a), the 8
+Administrator shall review the safety implications of oper-9
+ations conducted under section 91.119(d) of title 14, Code 10
+of Federal Regulations, with respect to the integration of 11
+rotorcraft and other aircraft. The review shall— 12
+(1) assess how operations conducted under such 13
+section, including helicopter operations, interact 14
+with— 15
+(A) published or proposed helicopter routes; 16
+(B) operations of UAS and powered-lift; 17
+and 18
+(C) arrivals and departures of conventional 19
+aircraft to and from airports, heliports, and 20
+vertiports; 21
+(2) evaluate whether operations conducted under 22
+such section present collision, loss-of-separation, or 23
+other operational risks, including where such oper-24
+ations interact with procedures established under spe-25
+107 
+† HR 7613 EAS 
+cial air traffic rules under section 93.103 of title 14, 1
+Code of Federal Regulations; and 2
+(3) identify any regulatory, policy, or procedural 3
+changes that the Administrator determines appro-4
+priate to address safety risks identified under this 5
+subsection. 6
+SEC. 129. ANTIBLOCKING TECHNOLOGY. 7
+(a) A SSESSMENT.—Not later than 30 days after the 8
+date of enactment of this Act, the Administrator shall ini-9
+tiate an assessment on the feasibility, maturity, hazards, 10
+and safety benefits of technology that serves to alert air traf-11
+fic controllers or flight crews to instances of potentially 12
+blocked transmissions when simultaneous broadcasting oc-13
+curs. 14
+(b) C ONSIDERATIONS.—In conducting the assessment 15
+under subsection (a), the Administrator shall, at a min-16
+imum, consider— 17
+(1) technologies currently in use domestically 18
+and internationally that alert an air traffic controller 19
+or flight crew to instances in which radio trans-20
+missions may have been blocked; 21
+(2) the technical standards written for, and asso-22
+ciated with, the use of such technologies; 23
+(3) existing and proposed technologies not in use 24
+that could alert an air traffic controller or flight crew 25
+108 
+† HR 7613 EAS 
+to instances in which radio transmissions may have 1
+been blocked; 2
+(4) the technical standards that would be needed 3
+to implement the technologies described in paragraph 4
+(3); 5
+(5) the potential benefits and enhanced aware-6
+ness that the adoption of such technologies would pro-7
+vide; 8
+(6) the technological limitations associated with 9
+such technologies; 10
+(7) air traffic controller training requirements; 11
+(8) the effort of the FAA to modernize the air 12
+traffic control system, including timelines, the incor-13
+poration of new technologies, and planned training; 14
+and 15
+(9) any benefits and detriments to air traffic 16
+controller situational awareness, including avail-17
+ability of information, nuisance alerts, and human 18
+factors. 19
+(c) C ONSULTATION.—In conducting the assessment 20
+under subsection (a), the Administrator shall consult with 21
+stakeholders or standards organizations, including— 22
+(1) the exclusive bargaining representatives of 23
+air traffic controllers certified under section 7111 of 24
+title 5, United States Code; 25
+109 
+† HR 7613 EAS 
+(2) air traffic control operational supervisors 1
+and managers; 2
+(3) the certified bargaining representative of 3
+aviation safety inspectors and engineers for the FAA; 4
+(4) an organization representing manufacturers 5
+of air traffic management systems, equipment and 6
+technologies; 7
+(5) an organization representing helicopter avia-8
+tion operators and pilots; 9
+(6) an organization representing general avia-10
+tion operators and pilots; and 11
+(7) any other organization or agency the Admin-12
+istrator determines appropriate. 13
+(d) R EPORT.—Not later than 1 year after the date of 14
+enactment of this Act, the Administrator shall submit to 15
+the appropriate committees of Congress a report on the re-16
+sults of the assessment under subsection (a) that includes— 17
+(1) a list of technologies identified by the Admin-18
+istrator serving the purpose described in subsection 19
+(a); 20
+(2) a list of technologies the Administrator pro-21
+poses that could serve the purpose described in sub-22
+section (a); 23
+(3) results of simulations and testing; and 24
+110 
+† HR 7613 EAS 
+(4) a plan to implement the technologies listed 1
+under paragraphs (1) and (2) if the assessment under 2
+subsection (a) finds such technology can be safely im-3
+plemented, including— 4
+(A) the scope of potential upgrades; 5
+(B) predicted costs; 6
+(C) a projected timeline; and 7
+(D) how the potential upgrades to facilities 8
+and equipment within the scope of subparagraph 9
+(A) would be prioritized. 10
+SEC. 130. TIME-BASED FLOW MANAGEMENT. 11
+(a) I N GENERAL.—Not later than 180 days after the 12
+date of enactment of this Act, the Administrator shall im-13
+plement operational use of the time-based flow management 14
+system or equivalent capabilities throughout the national 15
+airspace system, with priority given to facilities in the Na-16
+tional Capital Region, including Potomac Consolidated 17
+Terminal Radar Approach Control, Washington Dulles 18
+International Airport Tower, and Ronald Reagan Wash-19
+ington National Airport Tower. 20
+(b) O PERATIONAL DISCRETION.—In carrying out the 21
+implementation of subsection (a), the Administrator shall 22
+ensure that the time-based flow management system or 23
+equivalent capabilities are preferred and available for use 24
+in appropriate operational contexts but shall not require 25
+111 
+† HR 7613 EAS 
+the use of such a system or equivalent capabilities in every 1
+operational context. 2
+SEC. 131. WORKING GROUP TO EVALUATE SHARED FRE-3
+QUENCY AROUND RONALD REAGAN WASH-4
+INGTON NATIONAL AIRPORT. 5
+(a) I N GENERAL.—Not later than 3 months after the 6
+date of enactment of this Act, the Administrator shall con-7
+vene a working group (in this section referred to as the 8
+‘‘Working Group’’) to conduct a comprehensive evaluation 9
+of the safety benefits and risks of requiring all aircraft to 10
+use the same communications frequency during any period 11
+in which helicopter and local air traffic control positions 12
+are combined in the Ronald Reagan Washington National 13
+Airport air traffic control tower. 14
+(b) M EMBERS.—The Working Group convened under 15
+subsection (a) shall be comprised of representatives of— 16
+(1) the exclusive bargaining representatives of 17
+air traffic controllers certified under section 7111 of 18
+title 5, United States Code; 19
+(2) the organization representing air traffic con-20
+trol operational supervisors and managers; 21
+(3) not fewer than 3 separate organizations rep-22
+resenting the certified collective bargaining represent-23
+atives of pilots operating under part 121 of title 14, 24
+Code of Federal Regulations; 25
+112 
+† HR 7613 EAS 
+(4) air medical services; 1
+(5) an organization representing helicopter avia-2
+tion operators and pilots; 3
+(6) an organization representing business avia-4
+tion operators and pilots; 5
+(7) an organization representing air carriers op-6
+erating under part 121 of title 14, Code of Federal 7
+Regulations; 8
+(8) an organization representing avionics manu-9
+facturers; 10
+(9) an individual that has expertise in an oper-11
+ational or academic discipline that is relevant to the 12
+analysis of human factors in aviation, which may in-13
+clude air carrier operations, line pilot expertise, or 14
+air traffic control; 15
+(10) the FAA, provided the representative has ex-16
+pertise on flight operations in the area described in 17
+subsection (a); 18
+(11) the Department of Defense, provided the 19
+representative has expertise on Department of Defense 20
+flight operations in the area described in subsection 21
+(a); 22
+(12) the Coast Guard, provided the representa-23
+tive has expertise on Coast Guard flight operations in 24
+the area described in subsection (a); 25
+113 
+† HR 7613 EAS 
+(13) the National Transportation Safety Board, 1
+as a nonvoting member; and 2
+(14) other organizations or agencies as deter-3
+mined necessary by the Administrator. 4
+(c) L OCAL OPERATOR PREFERENCE.—The members 5
+described in paragraphs (3), (4), (5), (6), and (7) of sub-6
+section (b) shall be, or represent, individuals who operate 7
+in the Washington, DC Metropolitan Area Special Flight 8
+Rules Area, as defined in subpart V of part 93 of title 14, 9
+Code of Federal Regulations. 10
+(d) G OVERNMENT REPRESENTATIVES.—The members 11
+described in paragraphs (10), (11), (12), (13) and, in the 12
+case of a representative chosen by the Administrator that 13
+is from a governmental agency, (14) of subsection (b) may 14
+not be political appointees. 15
+(e) DURATION.— 16
+(1) I N GENERAL .—Members of the Working 17
+Group shall be appointed for the duration of the 18
+Working Group. 19
+(2) LENGTH OF EXISTENCE .— 20
+(A) I N GENERAL .—The Working Group 21
+shall have an initial duration of 1 year. 22
+(B) O PTIONAL EXTENSION .—The Adminis-23
+trator may extend the duration of the Working 24
+Group for an additional period of up to 1 year. 25
+114 
+† HR 7613 EAS 
+(f) C ONSIDERATIONS.—In conducting the comprehen-1
+sive evaluation under subsection (a), the Working Group 2
+shall solicit feedback through public meetings, listening ses-3
+sions, written requests for information, surveys, interviews, 4
+or such other methods as the Working Group determines ap-5
+propriate to obtain operational perspectives. The Working 6
+Group shall prioritize input from individuals and entities 7
+with recent operational experience in the airspace controlled 8
+by the local or helicopter control positions of the Ronald 9
+Reagan Washington National Airport air traffic control 10
+tower. 11
+(g) C ONSIDERATIONS.—In conducting the comprehen-12
+sive evaluation under subsection (a), the Working Group 13
+shall, at a minimum, consider— 14
+(1) the safety benefits and risks of requiring all 15
+aircraft operators to use the same communications 16
+frequency during any period in which helicopter and 17
+local air traffic control positions are combined in the 18
+Ronald Reagan Washington National Airport air 19
+traffic control tower; 20
+(2) the effect of such a requirement on pilot and 21
+air traffic controller situational awareness, including 22
+relevant human factors; 23
+(3) the effect of such a requirement on pilots and 24
+air traffic controllers during critical phases of flight, 25
+115 
+† HR 7613 EAS 
+including relevant human factors and cockpit- and 1
+controller-workload considerations; 2
+(4) the potential for overlapping, conflicting, si-3
+multaneous, misdirected, missed, or stepped-on com-4
+munications, including— 5
+(A) conditions existing before and after the 6
+implementation of any improvements resulting 7
+from the assessment conducted pursuant to sec-8
+tion 129; and 9
+(B) any differences between communications 10
+involving fixed-wing aircraft and communica-11
+tions involving rotary-wing or powered-lift air-12
+craft; 13
+(5) pilot training requirements and other train-14
+ing considerations related to monitoring, transmitting 15
+on, and managing communications on a shared fre-16
+quency in complex or congested airspace; 17
+(6) air traffic controller training requirements 18
+and other training considerations necessary to facili-19
+tate the safe use, management, and deconfliction of 20
+communications on a shared frequency during com-21
+bined helicopter and local control operations; 22
+(7) any technological, equipage, avionics, radio- 23
+management, or operational limitations or challenges 24
+116 
+† HR 7613 EAS 
+that may affect or impede implementation of such a 1
+requirement; 2
+(8) existing products, findings, recommendations, 3
+reports, or safety analyses developed by other working 4
+groups or organizations relating to human factors, 5
+frequency congestion, or aviation safety; 6
+(9) recommendations of the NTSB relating to 7
+miscommunications on congested frequencies, includ-8
+ing relevant recommendations contained in NTSB 9
+‘‘Aviation Investigation Report AIR–26–02’’, adopted 10
+on January 27, 2026; 11
+(10) the use of radio repeaters or equivalent tech-12
+nologies to relay communications; and 13
+(11) alternative procedures, technologies, phrase-14
+ology, or operational practices that could improve 15
+communications, deconfliction, and situational 16
+awareness in the airspace described in subsection (a). 17
+(h) R EPORT.—Not later than 6 months after the con-18
+clusion of the Working Group, the Working Group shall sub-19
+mit to the Administrator and the appropriate committees 20
+of Congress a report which shall include— 21
+(1) a summary of feedback received from the 22
+members of the Working Group established under this 23
+section, including any areas of consensus, disagree-24
+ment, or operational concern; 25
+117 
+† HR 7613 EAS 
+(2) the findings and recommendations resulting 1
+from the activities carried out under this section; and 2
+(3) whether such findings and recommendations 3
+can be applied to one or more other areas of the na-4
+tional airspace system in which fixed-wing aircraft 5
+operate in complex or congested airspace with rotary- 6
+wing or powered-lift aircraft. 7
+(i) I MPLEMENTATION.—Not later than 6 months after 8
+receiving recommendations outlined in the report under 9
+subsection (h), the Administrator shall operationally vali-10
+date such recommendations and may take such action, as 11
+appropriate, to implement such recommendations. 12
+SEC. 132. SEPARATION STANDARDS; RELEVANT CON-13
+TROLLER TRAINING. 14
+(a) REVISION OF ORDERS.— 15
+(1) I N GENERAL .—Not later than 18 months 16
+after the effective date of the final rule described in 17
+section 44749 of title 49, United States Code, the Ad-18
+ministrator shall revise FAA Order 7110.65 titled 19
+‘‘Air Traffic Control’’ (or any successor document) 20
+and any other applicable FAA Orders to update sepa-21
+ration standards, as appropriate, that leverage ADS– 22
+B Out or ADS–B In equipment, and all other avail-23
+able technological capabilities in the air traffic con-24
+trol system, to achieve safety and efficiency benefits 25
+118 
+† HR 7613 EAS 
+throughout the national airspace system, including on 1
+an airport surface and within Class E airspace (as 2
+defined in section 71.71 of title 14, Code of Federal 3
+Regulations, or any successor regulation). 4
+(2) C ONSULTATION.—In revising applicable or-5
+ders under this subsection, the Administrator shall 6
+consult with appropriate stakeholders including, at a 7
+minimum— 8
+(A) representatives of— 9
+(i) air carriers; 10
+(ii) original equipment manufacturers; 11
+(iii) general aviation organizations; 12
+and 13
+(iv) organizations representing cer-14
+tified collective bargaining representatives 15
+of airline pilots; 16
+(B) the exclusive bargaining representative 17
+of air traffic controllers of the FAA certified 18
+under section 7111 of title 5, United States Code; 19
+(C) organizations representing air traffic 20
+control operational supervisors and managers; 21
+(D) aviation safety experts from outside the 22
+FAA; and 23
+(E) any other stakeholder deemed appro-24
+priate by the Administrator. 25
+119 
+† HR 7613 EAS 
+(b) RELEVANT CONTROLLER TRAINING.— 1
+(1) I N GENERAL .—Not later than 1 year after 2
+the compliance deadline described in section 44749 of 3
+title 49, United States Code, the Administrator shall 4
+revise initial and recurrent air traffic controller 5
+training, as appropriate, in accordance with FAA 6
+Orders 3000.22 and 3120.4 and revise associated or-7
+ders and directives, as appropriate, to ensure such 8
+controllers are trained to apply any new separation 9
+standards and procedures. 10
+(2) REQUIREMENTS.—In revising training under 11
+paragraph (1), the Administrator shall— 12
+(A) consider human factors impacts, appro-13
+priate phraseology adjustments, and surface 14
+movement applications; and 15
+(B) consult with the exclusive bargaining 16
+representative of air traffic controllers of the 17
+FAA certified under section 7111 of title 5, 18
+United States Code. 19
+SEC. 133. TASK FORCE TO IDENTIFY IMPROVEMENTS TO AIR 20
+TRAFFIC CONTROLLER CONFLICT ALERT SYS-21
+TEM. 22
+(a) I N GENERAL.—Not later than 3 months after the 23
+date of enactment of this Act, the Administrator shall con-24
+vene a task force (in this section referred to as the ‘‘Task 25
+120 
+† HR 7613 EAS 
+Force’’) to develop a framework detailing the priorities, 1
+goals, timeline, and recommendations to implement im-2
+provements to the air traffic conflict alert system to provide 3
+more salient and meaningful alerts to air traffic controllers 4
+based on the severity of the conflict triggering the alert. 5
+(b) M EMBERS.—The Task Force convened under sub-6
+section (a) shall be comprised of representatives of— 7
+(1) the exclusive bargaining representatives of 8
+air traffic controllers certified under section 7111 of 9
+title 5, United States Code; 10
+(2) air traffic control operational supervisors 11
+and managers; 12
+(3) the organization representing operators 13
+under the Contract Tower Program established under 14
+section 47124 of title 49, United States Code; 15
+(4) the certified bargaining representative of 16
+aviation safety inspectors and engineers for the FAA; 17
+(5) individuals with expertise in the human fac-18
+tors of alert design and related impacts on human 19
+performance; 20
+(6) individuals with expertise in an operational 21
+or academic discipline that is relevant to the analysis 22
+of human factors in aviation, which may include air 23
+carrier operations, line pilot expertise, air traffic con-24
+trol, linguistics, human-machine integration, general 25
+121 
+† HR 7613 EAS 
+aviation operations, and organizational behavior and 1
+culture; 2
+(7) the FAA, including the Air Traffic Organiza-3
+tion and the Office of Finance and Management, pro-4
+vided such representative has expertise on equipment 5
+procurement; and 6
+(8) any other organizations, as determined nec-7
+essary by the Administrator. 8
+(c) DURATION.— 9
+(1) I N GENERAL .—Members of the Task Force 10
+shall be appointed for the duration of the Task Force. 11
+(2) LENGTH OF EXISTENCE .— 12
+(A) I N GENERAL .—The Task Force shall 13
+have an initial duration of 1 year. 14
+(B) O PTIONAL EXTENSION .—The Adminis-15
+trator may extend the duration of the Task Force 16
+for an additional period of up to 6 months. 17
+(d) C ONSIDERATIONS.—In developing the framework 18
+under subsection (a), the Task Force shall, at a minimum, 19
+consider— 20
+(1) the benefits and detriments to air traffic con-21
+troller situational awareness, including availability of 22
+information, nuisance and false alerts, and human 23
+factors; 24
+122 
+† HR 7613 EAS 
+(2) opportunities and challenges of consolidating 1
+numerous systems and underlying data sources into a 2
+single display, including through the deployment of 3
+the Enterprise-Information Display System; 4
+(3) existing products by other working groups re-5
+lated to human factors in aviation safety; 6
+(4) air traffic controller training requirements; 7
+(5) advances in available technology not being 8
+utilized as of the date on which the Task Force is con-9
+vened; 10
+(6) technological limitations; 11
+(7) National Transportation Safety Board rec-12
+ommendations pertaining to air traffic controller 13
+alerts, distractions, and loss of focus; 14
+(8) the effort of the FAA to modernize the air 15
+traffic control system, including timelines, new tech-16
+nologies being incorporated, and planned training; 17
+and 18
+(9) solicited feedback from equipment manufac-19
+turers and entities involved with the air traffic con-20
+trol modernization effort of the Administrator. 21
+(e) R EPORT.—Not later than 4 months after the con-22
+clusion of the Task Force, the Task Force shall submit to 23
+the Administrator and the appropriate committees of Con-24
+123 
+† HR 7613 EAS 
+gress a report that includes the framework developed under 1
+subsection (a). 2
+(f) IMPLEMENTATION PLAN.— 3
+(1) I N GENERAL .—Not later than 8 months after 4
+receiving the framework contained in the report under 5
+subsection (e), the Administrator shall finalize and 6
+submit to the appropriate committees of Congress a 7
+plan (in this section referred to as the ‘‘Plan’’) to im-8
+plement such framework. 9
+(2) C ONTENTS.—Such Plan shall include, as ap-10
+propriate— 11
+(A) specific training requirements for air 12
+traffic controllers, as detailed in— 13
+(i) FAA Order JO 3120.4S, titled ‘‘Air 14
+Traffic Technical Training’’, issued on Au-15
+gust 28, 2024; 16
+(ii) FAA Order JO 7210.3EE, titled 17
+‘‘Facility Operation and Administration’’, 18
+issued on February 20, 2025; and 19
+(iii) any successor or other relevant 20
+documents or guidance; and 21
+(B) a publicly available prioritized list of 22
+airports enumerating the order in which they 23
+will receive such upgrades. 24
+124 
+† HR 7613 EAS 
+(3) T IME LIMIT .—The Plan may not contain a 1
+timeline of implementation that exceeds 2 years. 2
+(g) I MPLEMENTATION.—The Administrator shall im-3
+mediately begin implementing the Plan upon the submis-4
+sion of such Plan under subsection (f)(1) to the appropriate 5
+committees of Congress. 6
+(h) B RIEFINGS TO CONGRESS.—Not later than 6 7
+months after the submission of the Plan to the appropriate 8
+committees of Congress under subsection (f)(1), and every 9
+months thereafter until the full implementation of the 10
+Plan, the Administrator shall brief the appropriate commit-11
+tees of Congress on the progress of implementation. 12
+(i) APPLICATION OF CHAPTER 10 OF TITLE 5.—Chap-13
+ter 10 of title 5, United States Code, does not apply to the 14
+work of the Task Force established under this section. 15
+TITLE II—DEPARTMENT OF 16
+DEFENSE MATTERS 17
+SEC. 201. AVIATION SAFETY. 18
+Title 10, United States Code, is amended by inserting 19
+after chapter 157 the following new chapter: 20
+‘‘CHAPTER 158—AVIATION SAFETY 21
+‘‘Sec. 
+‘‘2655. Definitions. 
+‘‘2656. Memorandum of agreement. 
+‘‘2657. Scope of agreement. 
+‘‘2658. Required risk assessment and mitigation for sensitive Government mis-
+sions. 
+‘‘2659. Manned aircraft safety management system. 
+‘‘2660. Flight data monitoring improvements. 
+‘‘2660a. Initial and recurring training on highly congested airspace. 
+125 
+† HR 7613 EAS 
+‘‘2660b. Barometric altimeters. 
+‘‘2660c. Transponder maintenance. 
+‘‘2660d. Congressional notification and reports on certain close proximity encoun-
+ters in National Capital Region. 
+‘‘2660e. Rule of construction. 
+‘‘§ 2655. Definitions 1
+‘‘In this chapter: 2
+‘‘(1) The term ‘ADS–B’ means automatic de-3
+pendent surveillance-broadcast. 4
+‘‘(2) The term ‘ADS–B In’ means onboard avi-5
+onics equipment that— 6
+‘‘(A) receives and processes ADS–B trans-7
+missions that are broadcast in accordance with 8
+sections 91.225 and 91.227 of title 14, Code of 9
+Federal Regulations (or any successor regula-10
+tions) and other aviation advisory information 11
+from ground stations; and 12
+‘‘(B) provides the pilots or flight crew with 13
+advisories, situational awareness to the location 14
+of surrounding traffic, and aural traffic alerts. 15
+‘‘(3) The term ‘ADS–B Out’ means ADS–B in-16
+formation broadcasted from the aircraft in accordance 17
+with sections 91.225 and 91.227 of title 14, Code of 18
+Federal Regulations (or any successor regulations). 19
+‘‘(4) The term ‘air traffic control’ means a serv-20
+ice that promotes the safe, orderly, and expeditious 21
+flow of air traffic, including airport, approach, de-22
+parture, and en route air traffic control. 23
+126 
+† HR 7613 EAS 
+‘‘(5) The term ‘appropriate congressional com-1
+mittees’ means the congressional defense committees, 2
+the Committee on Transportation and Infrastructure 3
+of the House of Representatives, and the Committee 4
+on Commerce, Science, and Transportation of the 5
+Senate. 6
+‘‘(6) The term ‘covered airspace’ means the air-7
+space specified in section 91.225 of title 14, Code of 8
+Federal Regulations (or any successor regulation) 9
+other than a restricted area or prohibited area des-10
+ignated under part 73 of such title (or any successor 11
+regulations). 12
+‘‘(7) The term ‘Department of Defense aircraft’ 13
+means any aircraft, either manned or an unmanned 14
+aircraft system, that is owned, operated, or controlled 15
+by the Department of Defense or operated pursuant to 16
+a contract entered into by the Department of Defense, 17
+provided that such contractor-operated aircraft meet 18
+the statutory requirements for public aircraft oper-19
+ations under section 40102(a)(41)(E) of title 49 and 20
+section 40125 of title 49. 21
+‘‘(8) The term ‘Department of Defense manned 22
+rotary wing aircraft’ means any Department of De-23
+fense aircraft, other than a fighter aircraft, bomber 24
+aircraft, or unmanned aircraft system, that depends 25
+127 
+† HR 7613 EAS 
+for its support in flight on the lift generated by one 1
+or more rotors, including such aircraft with rotors ca-2
+pable of varying in pitch from near vertical to near 3
+horizontal configuration relative to the wing and fuse-4
+lage. 5
+‘‘(9) The term ‘Department of Defense sensitive 6
+Government mission’— 7
+‘‘(A) means a mission of the Department of 8
+Defense, or conducted at the request of and in di-9
+rect support of the Department of Defense, for 10
+national defense purposes for which broadcasting 11
+the position of an aircraft through ADS–B Out 12
+would compromise the operations security of 13
+such mission; and 14
+‘‘(B) does not include— 15
+‘‘(i) a routine flight; 16
+‘‘(ii) a flight crew proficiency flight; or 17
+‘‘(iii) the transportation of any Gov-18
+ernment official other than the President, 19
+Vice President, a head of an executive de-20
+partment (as such term is defined in section 21
+101 of title 5), a member of the Joint Chiefs 22
+of Staff, or the commander of a combatant 23
+command. 24
+‘‘(10) The term ‘historical flight data’— 25
+128 
+† HR 7613 EAS 
+‘‘(A) means data derived from Department 1
+of Defense or external sources regarding the ac-2
+tual flights taken by relevant Department of De-3
+fense aircraft, such as flight paths, altitudes, and 4
+other flight characteristics, that would provide a 5
+point of comparison to evaluate planned flights 6
+or review prior flights for adherence to published 7
+flight routes or flight plans; and 8
+‘‘(B) does not include notional data gen-9
+erated for planning or training purposes. 10
+‘‘(11) The term ‘manned aircraft safety manage-11
+ment system’— 12
+‘‘(A) means the implementation of safety 13
+policy, safety risk management, safety assurance, 14
+and safety promotion to proactively identify and 15
+mitigate risks related to manned aircraft avia-16
+tion safety; and 17
+‘‘(B) does not refer to equipment installed 18
+or carried on aircraft for flight operations. 19
+‘‘(12) The term ‘National Capital Region’ means 20
+the geographical area comprising the ‘Washington, 21
+D.C., Special Flight Rules Area’, as defined in section 22
+93.331 of title 14, Code of Federal Regulations. 23
+129 
+† HR 7613 EAS 
+‘‘(13) The term ‘operations security’ has the 1
+meaning given such term in Department of Defense 2
+Directive 5205.02E, or any successor document. 3
+‘‘(14) The term ‘sensitive aircraft data’ means— 4
+‘‘(A) Department of Defense aircraft infor-5
+mation relating to aircraft involved in con-6
+tinuity of Government operations or nuclear 7
+command and control or special mission air-8
+craft; and 9
+‘‘(B) flight data and track data collected or 10
+stored by Government surveillance sensors and 11
+information technology systems that are des-12
+ignated as Department of Defense critical infra-13
+structure security information under section 14
+130e of this title. 15
+‘‘(15) The term ‘special mission aircraft’ 16
+means— 17
+‘‘(A) a Department of Defense fighter air-18
+craft, bomber aircraft, or unmanned aircraft sys-19
+tem; or 20
+‘‘(B) any other Department of Defense air-21
+craft performing a Department of Defense sen-22
+sitive Government mission that has been either 23
+permanently or temporarily assigned by the Sec-24
+130 
+† HR 7613 EAS 
+retary of Defense to perform such mission, for 1
+the duration of such operation. 2
+‘‘(16) The term ‘unmanned aircraft system’ has 3
+the meaning given such term in section 44801 of title 4
+49. 5
+‘‘§ 2656. Memorandum of agreement 6
+‘‘(a) I N GENERAL.—(1) Not later than December 31, 7
+2027, the Administrator of the Federal Aviation Adminis-8
+tration and the Secretary of Defense shall update the memo-9
+randum of agreement entered into on May 10, 2024, con-10
+sistent with this chapter, and not later than 30 days after 11
+the date of such update, shall jointly submit to the appro-12
+priate congressional committees a copy of such updated 13
+memorandum. The updated memorandum shall include— 14
+‘‘(A) a provision that special mission aircraft 15
+that are not equipped or not yet equipped with ADS– 16
+B Out or ADS–B In will be reasonably accommo-17
+dated for safe operations in the national airspace sys-18
+tem and provided with necessary air traffic control 19
+services; 20
+‘‘(B) the establishment of, or updates to, policies 21
+governing the operation of ADS–B Out or ADS–B In, 22
+including proper maintenance and routine 23
+verification practices for such systems, on Department 24
+of Defense aircraft, consistent with this chapter; 25
+131 
+† HR 7613 EAS 
+‘‘(C) the implementation of ADS–B Out or 1
+ADS–B In, as required by section 44749 of title 49, 2
+with appropriate accommodations for special mission 3
+aircraft and aircraft described in subsection (b)(3); 4
+‘‘(D) the establishment of a framework for the 5
+Secretary of Defense and Administrator of the Federal 6
+Aviation Administration to use to identify categories 7
+of operations that qualify as Department of Defense 8
+sensitive government missions; and 9
+‘‘(E) the establishment of a framework for the 10
+Secretary of Defense and Administrator of the Federal 11
+Aviation Administration to use to concur on oper-12
+ations that do not otherwise qualify as a Department 13
+of Defense sensitive Government mission pursuant to 14
+subparagraph (D) but that may be treated in the 15
+same manner as a Department of Defense sensitive 16
+Government mission, including routine or flight crew 17
+proficiency flights. 18
+‘‘(2) The Administrator of the Federal Aviation Ad-19
+ministration and the Secretary of Defense, or the designees 20
+thereof, shall consult not less frequently than annually on 21
+any appropriate updates to the memorandum of agreement 22
+updated under this subsection to reflect safe, effective, and 23
+modern air traffic identification, air space management, 24
+and related equipment. 25
+132 
+† HR 7613 EAS 
+‘‘(3) Nothing in the memorandum of agreement up-1
+dated under this subsection shall be construed to limit the 2
+authority of the Administrator of the Federal Aviation Ad-3
+ministration under title 49 to ensure the safe and efficient 4
+use of the national airspace system. 5
+‘‘(b) ADS–B I N AND ADS–B O UT.—(1) In addition 6
+to the requirements of subsection (a), the Secretary of De-7
+fense shall ensure— 8
+‘‘(A) that the memorandum of agreement up-9
+dated under subsection (a) includes— 10
+‘‘(i) a requirement that, beginning on a 11
+date agreed to and set forth in such memo-12
+randum or the date that is one year after the 13
+date of the enactment of this section, whichever 14
+occurs first, the Secretary of a military depart-15
+ment may not authorize any Department of De-16
+fense manned rotary wing aircraft to operate a 17
+mission within covered airspace, unless such air-18
+craft is actively transmitting an ADS–B Out 19
+broadcast, or successor technology, unless— 20
+‘‘(I) the Secretary of the military de-21
+partment, in coordination with the Sec-22
+retary of Transportation, has conducted a 23
+risk assessment pursuant to section 2658 of 24
+this title and implemented mitigations, as 25
+133 
+† HR 7613 EAS 
+appropriate, to ensure safety in such air-1
+space; and 2
+‘‘(II) such aircraft is carrying out a 3
+Department of Defense sensitive Govern-4
+ment mission; 5
+‘‘(ii) procedures describing the use of ADS– 6
+B Out as the default practice by Department of 7
+Defense manned rotary wing aircraft when oper-8
+ating in the covered airspace, unless such air-9
+craft is carrying out a Department of Defense 10
+sensitive Government mission; 11
+‘‘(iii) consistent with section 2660c of this 12
+title, procedures for ensuring the correct configu-13
+ration of ADS–B Out equipment and other tran-14
+sponders, including routine intervals for 15
+verifying transponder settings and proper oper-16
+ation; 17
+‘‘(iv) operational procedures to allow flight 18
+crews to enable ADS–B Out transmission while 19
+in flight in the national airspace system, includ-20
+ing in response to air traffic or weather condi-21
+tions, except when doing so would reveal the lo-22
+cation of a classified site or activity of the De-23
+partment of Defense or any other Government 24
+agency; and 25
+134 
+† HR 7613 EAS 
+‘‘(v) provisions to protect sensitive aircraft 1
+data from unnecessary disclosure, including by 2
+mitigating risks regarding the inadvertent dis-3
+closure of such data or information regarding 4
+Department of Defense sensitive Government 5
+missions; and 6
+‘‘(B) that the Secretary of Transportation re-7
+ceives accurate information regarding the configura-8
+tions recommended by each military department for 9
+each relevant aircraft type while such aircraft operate 10
+in the national airspace system. 11
+‘‘(2)(A) In implementing the memorandum of agree-12
+ment updated under subsection (a), the Secretary of Defense 13
+shall ensure that— 14
+‘‘(i) not later than December 31, 2031, De-15
+partment of Defense aircraft that are not special 16
+mission aircraft or aircraft subject to exemptions 17
+under paragraph (3) or section 91.225 of title 18
+14, Code of Federal Regulations (or successor 19
+regulations), are equipped with and operating 20
+ADS-B In equipment that provides the pilot or 21
+flight crew with advisories and situational 22
+awareness to the location of surrounding traffic, 23
+and aural traffic alerts to pilots and flight crew, 24
+as required by section 44749 of title 49, whether 25
+135 
+† HR 7613 EAS 
+integrated into appropriate flight instrumenta-1
+tion displays or as a stand-alone system; and 2
+‘‘(ii) aircraft covered by clause (i) shall, to 3
+the maximum extent practicable, be outfitted 4
+with equipment that integrates the advisory and 5
+situational awareness functions required by such 6
+section 44749 into appropriate flight instrumen-7
+tation displays during the next depot mainte-8
+nance cycle of the aircraft; and 9
+‘‘(iii) ADS–B In equipment required by 10
+such section 44749 is configured to provide alerts 11
+that are audible to the pilot and flight crew. 12
+‘‘(B) In carrying out subparagraph (A), the Secretary 13
+of Defense shall take into consideration— 14
+‘‘(i) any need to protect the technology, equip-15
+ment, or systems described in such subparagraph 16
+against man-made electronic interference; 17
+‘‘(ii) appropriate mitigations to known security 18
+vulnerabilities associated with such technology, equip-19
+ment, or systems; 20
+‘‘(iii) appropriate safeguards for sensitive air-21
+craft data, classified material or equipment, or De-22
+partment of Defense sensitive Government missions 23
+when aircraft covered by such subparagraph are 24
+equipped with and operating with ADS–B In; 25
+136 
+† HR 7613 EAS 
+‘‘(iv) updated guidance, tactics, techniques, pro-1
+cedures, or training with respect to electromagnetic 2
+emissions related to such technology, equipment, and 3
+systems; and 4
+‘‘(v) accounting for effects on human factors, in-5
+cluding placement in flight deck and field of view of 6
+pilots and flight crew, to ensure such technology is ef-7
+fective, may be readily used, and has minimal risk of 8
+unexpected detachment, with consideration given to 9
+the flight characteristics of the aircraft concerned. 10
+‘‘(3) In implementing the memorandum of agreement 11
+updated under subsection (a), the Secretary of Defense, or 12
+the Secretary of a military department, may exempt from 13
+relevant portions of such memorandum an individual air-14
+craft on a case-by-case basis if such Secretary determines 15
+that the aircraft— 16
+‘‘(A) is not airworthy, is otherwise unrepairable, 17
+or is not reasonably expected to return to service; 18
+‘‘(B) is scheduled to be retired from service prior 19
+to September 30, 2028; or 20
+‘‘(C) is an unpowered aircraft not suitable for 21
+ADS–B In or ADS–B Out due to airframe limita-22
+tions, including gliders used for pilot instruction. 23
+‘‘(c) N OTICE REQUIREMENT.—The Secretary of De-24
+fense shall provide to the Secretary of Transportation notice 25
+137 
+† HR 7613 EAS 
+of any aircraft the Secretary of Defense designates as a spe-1
+cial mission aircraft operating within the United States (as 2
+such term is defined in section 1.1 of title 14, Code of Fed-3
+eral Regulations), for purposes of this chapter. Such notice 4
+may identify such aircraft by type, model, series, or another 5
+means agreed to in the memorandum of agreement updated 6
+under subsection (a). 7
+‘‘(d) T ECHNOLOGY EQUIPAGE.—In implementing a 8
+memorandum of agreement pursuant to this section or any 9
+other provision of law, to protect the operations security 10
+of Department of Defense aircraft, the Secretary of Defense 11
+shall retain the sole control over the determination of which 12
+specific device, software, or system configuration is appro-13
+priate for installation and operation in any such aircraft 14
+to meet the requirements of this chapter, consistent with the 15
+requirements of section 44749 of title 49. 16
+‘‘§ 2657. Scope of agreement 17
+‘‘The Secretary of Defense and the Administrator of 18
+the Federal Aviation Administration— 19
+‘‘(1) shall ensure that any rule, guidance, plan, 20
+carriage requirement, or memorandum relating to air 21
+traffic control accommodation, ADS–B In operation 22
+or equipment requirements, or ADS–B Out operation 23
+or equipment requirements that is established, modi-24
+fied, or reissued pursuant to any provision of law 25
+138 
+† HR 7613 EAS 
+other than this chapter is applied to a Department of 1
+Defense aircraft exclusively through processes estab-2
+lished in the updated memorandum of agreement re-3
+quired by section 2656 of this title; and 4
+‘‘(2) may not require a Department of Defense 5
+aircraft to compromise operations security during a 6
+combat operation. 7
+‘‘§ 2658. Required risk assessment and mitigation for 8
+sensitive Government missions 9
+‘‘(a) RISK ASSESSMENT.—The Secretary of each mili-10
+tary department, in coordination with the Secretary of 11
+Transportation, shall conduct a risk assessment, and rec-12
+ommend and implement, as appropriate, mitigations as a 13
+result of such assessment, to ensure safety in the national 14
+airspace system for each type of planned or anticipated De-15
+partment of Defense sensitive Government mission of a 16
+manned rotary wing aircraft of such military department 17
+that would involve operations occurring within covered air-18
+space. 19
+‘‘(b) I MPLEMENTATION.—The requirement under sub-20
+section (a) shall be carried out in a manner mutually 21
+agreed to by the Secretary of Defense and the Secretary of 22
+Transportation in the updated memorandum of agreement 23
+required by section 2656 of this title. 24
+139 
+† HR 7613 EAS 
+‘‘(c) R EPORTS REQUIRED.—(1) Not later than one 1
+year after the date on which the Secretary of Defense and 2
+the Secretary of Transportation submit to the appropriate 3
+congressional committees a copy of the updated memo-4
+randum of agreement required by section 2656 of this title, 5
+and quarterly thereafter, the Secretary of Defense shall sub-6
+mit to the congressional defense committees a report on the 7
+types of Department of Defense sensitive Government mis-8
+sion activities assessed, and any mitigation recommended 9
+or implemented, pursuant to subsection (a). Each such re-10
+port shall include, for each month during the one-year pe-11
+riod preceding the date of the submission of the report, the 12
+types of Department of Defense sensitive Government mis-13
+sions that required mitigations pursuant to subsection (a) 14
+flown with ADS–B Out turned off, in whole or in part, 15
+within covered airspace, disaggregated by Department of 16
+Defense sensitive Government mission activity. 17
+‘‘(2) Concurrently with the submission of each report 18
+required under paragraph (1), the Secretary of Defense 19
+shall submit to the Committee on Transportation and In-20
+frastructure of the House of Representatives and the Com-21
+mittee on Commerce, Science, and Transportation of the 22
+Senate a report identifying the total number of Department 23
+of Defense sensitive Government mission types assessed pur-24
+suant to subsection (a). 25
+140 
+† HR 7613 EAS 
+‘‘(3) The reports required by this subsection shall be 1
+submitted in unclassified form, but may include a classified 2
+annex. 3
+‘‘§ 2659. Manned aircraft safety management system 4
+‘‘(a) R EQUIREMENT.—The Secretary of Defense shall 5
+ensure that, by not later than March 1, 2028, the Secretary 6
+of each military department has established a robust 7
+manned aircraft safety management system, or updated 8
+such an existing system, to provide for— 9
+‘‘(1) responsibilities with respect to such system 10
+that are clearly delineated from other occupational 11
+safety responsibilities; 12
+‘‘(2) staffing and other resources required for the 13
+operation of such system; and 14
+‘‘(3) the implementation of such system in a 15
+manner that is functionally integrated with relevant 16
+units. 17
+‘‘(b) QUALIFICATION PROTECTIONS.—The Secretary of 18
+Defense shall ensure that the implementation of a manned 19
+aircraft safety management system required under sub-20
+section (a) does not preclude an individual assigned 21
+manned aircraft safety management system duties from 22
+maintaining appropriate qualifications, flying hours, pro-23
+fessional military education, or other activities required for 24
+141 
+† HR 7613 EAS 
+career advancement on the basis of being assigned such du-1
+ties. 2
+‘‘(c) AVIATOR SURVEY.—Not later than one year after 3
+the date of the enactment of this section, the Secretary of 4
+Defense shall complete a survey of manned aircraft flight 5
+crews across the Department of Defense to identify oper-6
+ationally relevant and responsive flight safety reporting 7
+systems. Such survey shall include the collection of informa-8
+tion regarding— 9
+‘‘(1) barriers to the use of such systems perceived 10
+by pilots; 11
+‘‘(2) responsive reporting methods for identifying 12
+and collecting relevant aviation safety reporting; 13
+‘‘(3) systems for collecting relevant safety report-14
+ing that may be used in conjunction with historical 15
+flight data to provide insights that may be used in 16
+carrying out section 2660 of this title; 17
+‘‘(4) options for reporting safety incidents, in-18
+cluding encounters with civil air traffic operating in 19
+the national airspace system, without retaliation, 20
+judgment, or undue consequence; 21
+‘‘(5) preserving reports of persistent issues with 22
+communications, either incoming or outgoing, with 23
+air traffic controllers or other aircraft in controlled 24
+airspace; and 25
+142 
+† HR 7613 EAS 
+‘‘(6) integrating improved flight safety reporting 1
+into current operations. 2
+‘‘(d) REPORTS.—Not later than 90 days after the date 3
+on which the survey under subsection (c) is completed, and 4
+on a semiannual basis thereafter until December 31, 2031, 5
+the Secretary of Defense shall submit to the congressional 6
+defense committees a report containing— 7
+‘‘(1) an outline of the funding and personnel re-8
+sources necessary to implement the requirements 9
+under subsection (a), and appropriate findings from 10
+the survey under subsection (c), with respect to each 11
+military department; 12
+‘‘(2) an outline of the safety functions, practices, 13
+training, and reporting required under each manned 14
+aircraft safety management system established or up-15
+dated under subsection (a); 16
+‘‘(3) an assessment of which military department 17
+practices most closely align to the best practicable so-18
+lutions identified pursuant to the findings from the 19
+survey under subsection (c); 20
+‘‘(4) a plan to implement the requirements under 21
+subsection (a) and appropriate findings from the sur-22
+vey under subsection (c); and 23
+143 
+† HR 7613 EAS 
+‘‘(5) a plan to ensure active duty units and Na-1
+tional Guard units receive the same benefits from an 2
+improved manned aircraft safety management system. 3
+‘‘(e) C OMPTROLLER GENERAL REVIEW.—(1) The 4
+Comptroller General of the United States shall conduct a 5
+review of the efficacy of the manned aircraft safety manage-6
+ment systems established or updated pursuant to subsection 7
+(a). Such review shall include— 8
+‘‘(A) an assessment of the extent to which the 9
+Secretary has implemented the requirements under 10
+subsection (a); 11
+‘‘(B) an assessment of the extent to which the 12
+Secretary has developed an approach to identify and 13
+mitigate any risks in implementing subsection (a); 14
+and 15
+‘‘(C) any other matters the Comptroller General 16
+determines are relevant. 17
+‘‘(2) Not later than September 1, 2028, the Comptroller 18
+General shall provide to the congressional defense commit-19
+tees a briefing on the preliminary findings of the review 20
+required under paragraph (1). The Comptroller General 21
+shall provide to such committees the final results of such 22
+review in a mutually agreed upon format and timeframe. 23
+144 
+† HR 7613 EAS 
+‘‘§ 2660. Flight data monitoring improvements 1
+‘‘(a) I N GENERAL.—Not later than one year after the 2
+date of the enactment of this section, the Secretary of De-3
+fense shall develop and implement standards across the 4
+military departments to ensure that Department of Defense 5
+manned rotary wing aircraft operations in the national 6
+airspace system, and associated training, routes, and ac-7
+tivities, are informed by accurate recorded flight data to— 8
+‘‘(1) monitor operational patterns; 9
+‘‘(2) identify operational safety risks; and 10
+‘‘(3) support the development and implementa-11
+tion of effective risk controls for missions in the na-12
+tional airspace system. 13
+‘‘(b) D ATA USE.—In carrying out subsection (a), the 14
+Secretary shall— 15
+‘‘(1) seek to use— 16
+‘‘(A) existing data sets and tools to allow 17
+for convenient and expeditious use of such data 18
+at the lowest possible level; and 19
+‘‘(B) systems that allow for flight data to be 20
+evaluated for accuracy on a recurrent basis; and 21
+‘‘(2) conduct a review, and establish procedures 22
+based on the results of such review, to ensure flight 23
+data is evaluated for accuracy at an appropriate or-24
+ganizational level and on a recurrent basis not to ex-25
+ceed 18 months. 26
+145 
+† HR 7613 EAS 
+‘‘(c) IMPLEMENTATION UPDATES.—The Secretary shall 1
+provide to the congressional defense committees annual up-2
+dates on— 3
+‘‘(1) the implementation of this section; and 4
+‘‘(2) the incorporation of the standards developed 5
+and data collected pursuant to this section into the 6
+manned rotary wing aviation safety management sys-7
+tems required under section 2659 of this title. 8
+‘‘(d) D ATA SHARING.—(1) The Secretary of Defense 9
+shall— 10
+‘‘(A) conduct a review across the military de-11
+partments to identify flight data pursuant to sub-12
+section (a) that may be readily shared with the Sec-13
+retary of Transportation and Administrator of the 14
+Federal Aviation Administration to facilitate commu-15
+nications and analysis of any applicable effects on the 16
+safety and efficiency of civil aviation operations and 17
+to mitigate risk in the national airspace system; and 18
+‘‘(B) implement a process to share flight data 19
+and associated safety data pursuant to subsection (a) 20
+with the Secretary of Transportation and Adminis-21
+trator of the Federal Aviation Administration on a 22
+recurring basis. 23
+‘‘(2) To the extent the Secretary of Defense determines 24
+necessary, data shared pursuant to paragraph (1) may be 25
+146 
+† HR 7613 EAS 
+de-identified and additional steps may be taken to restrict 1
+data that is designated as Department of Defense critical 2
+infrastructure security information pursuant to section 3
+130e of this title. 4
+‘‘§ 2660a. Initial and recurring training on highly 5
+congested airspace 6
+‘‘(a) R EQUIRED TRAINING.—The Secretary of Defense 7
+shall ensure that, by not later than March 1, 2027, flight 8
+crews for Department of Defense manned rotary wing air-9
+craft operating in the national airspace system receive ap-10
+propriate initial and annual recurring training regarding 11
+other aviation traffic routinely encountered in the course 12
+of operations from the assigned duty station of the flight 13
+crew. Such training shall include training on approach and 14
+departure paths used by commercial and general aviation, 15
+runway configurations, and the interaction of traffic flows 16
+with routes published by the Administrator of the Federal 17
+Aviation Administration. 18
+‘‘(b) USE OF ALTERNATIVE TRAINING METHODS.—The 19
+training described in subsection (a) shall, to the maximum 20
+extent practicable, use flight simulators, synthetic training 21
+environments, and other ground-based methods to replicate 22
+operations in the airspace described in such subsection, in-23
+cluding approach and departure paths, runway configura-24
+147 
+† HR 7613 EAS 
+tions, and the interaction of traffic flows with published 1
+routes. 2
+‘‘(c) U SE OF HISTORICAL FLIGHT DATA.—In devel-3
+oping the training described in subsection (a), the Secretary 4
+shall consider historical flight data from Department of De-5
+fense aircraft operating in the associated airspace. 6
+‘‘(d) C OORDINATION.—In developing the training de-7
+scribed in subsection (a), the Secretary shall coordinate 8
+with the Administrator of the Federal Aviation Administra-9
+tion. 10
+‘‘(e) REPORT.—Not later than March 1, 2027, the Sec-11
+retary shall submit to the appropriate congressional com-12
+mittees a report containing a description of how each mili-13
+tary department has implemented the training require-14
+ments under subsection (a) and how the Secretary has en-15
+sured consistency with respect to such implementation 16
+across the military departments. 17
+‘‘§ 2660b. Barometric altimeters 18
+‘‘(a) MANUALS.—Not later than one year after the date 19
+of the enactment of this section the Secretary of Defense 20
+shall update, and maintain on a recurring basis thereafter, 21
+appropriate manuals of the Department of Defense for De-22
+partment of Defense aircraft to provide clear guidance re-23
+garding— 24
+148 
+† HR 7613 EAS 
+‘‘(1) the allowable error tolerances and expected 1
+standard margin of error for barometric altimeters 2
+for each class of such aircraft; and 3
+‘‘(2) the total potential error resulting from ad-4
+ditional aircraft equipment with respect to an other-5
+wise airworthy barometric altimeter, including in-6
+creased position error associated with external stores 7
+support system configurations. 8
+‘‘(b) I NCORPORATION OF DATA.—In updating and 9
+maintaining the manuals under subsection (a), the Sec-10
+retary shall incorporate observations derived from external 11
+data sources, including historical flight data monitoring 12
+from external sources, to better understand the total poten-13
+tial error of barometric altimeters in various aircraft con-14
+figurations. 15
+‘‘(c) TRAINING.—Not later than 30 days after the date 16
+on which the Secretary updates the manuals under sub-17
+section (a), the Secretary shall require appropriate refresher 18
+training for the crew of any aircraft subject to such an up-19
+dated manual. 20
+‘‘§ 2660c. Transponder maintenance 21
+‘‘(a) R EQUIRED INTERVALS.—The Secretary of each 22
+military department shall establish routine intervals for 23
+verifying the correct configuration and function of ADS– 24
+B Out transponders, and related equipment, for aircraft of 25
+149 
+† HR 7613 EAS 
+such military department required to use such tran-1
+sponders. Such intervals may not be less frequent than once 2
+every 90 days. 3
+‘‘(b) REPORTS.—Not later than 30 days after the date 4
+of the submission of the budget of the President under sec-5
+tion 1105(a) of title 31 for each of fiscal years 2028 through 6
+2033, the Secretary of each military department shall sub-7
+mit to the congressional defense committees a report that 8
+includes, for the year covered by the report, a description 9
+of each of the following: 10
+‘‘(1) Compliance across such military depart-11
+ment with respect to the required maintenance inter-12
+vals established under subsection (a). 13
+‘‘(2) The total number of instances, disaggregated 14
+by military installation, in which an ADS–B Out 15
+transponder was not serviced in accordance with the 16
+applicable maintenance interval established under 17
+subsection (a). 18
+‘‘(3) Any additional personnel, resources, or 19
+equipment required to simplify or otherwise improve 20
+maintenance requirements associated with carrying 21
+out this section. 22
+150 
+† HR 7613 EAS 
+‘‘§ 2660d. Congressional notification and reports on 1
+certain close proximity encounters in Na-2
+tional Capital Region 3
+‘‘(a) N OTIFICATION REQUIREMENT.—Not later than 4
+ten days after the date on which a covered close proximity 5
+encounter occurs, the Secretary of Defense shall submit to 6
+the appropriate congressional committees notification of 7
+such event. 8
+‘‘(b) E STABLISHMENT OF ASSOCIATED DEFINITION.— 9
+Not later than 60 days after the date on which the Adminis-10
+trator of the Federal Aviation Administration establishes 11
+definitions pursuant to section 114 of the Rotorcraft Oper-12
+ations Transparency and Oversight Reform Act, the Sec-13
+retary shall adopt a definition of the term ‘close proximity 14
+encounter’ consistent with the meaning determined by the 15
+Administrator of the Federal Aviation Administration 16
+under such section 114 for purposes of this section. 17
+‘‘(c) REPORTS.—Not later than 180 days after the date 18
+on which the definition of close proximity encounters is 19
+adopted pursuant to subsection (b), on a semiannual basis 20
+thereafter for the following two-year period, and not less 21
+frequently than annually thereafter, the Secretary of De-22
+fense shall submit to the appropriate congressional commit-23
+tees a report containing, with respect to the period covered 24
+by the report— 25
+151 
+† HR 7613 EAS 
+‘‘(1) an identification of the number of covered 1
+close proximity encounters that occurred during such 2
+period; 3
+‘‘(2) for each such event, an identification of any 4
+cause of such event; 5
+‘‘(3) a description of any modification to rel-6
+evant standard operating procedures or other policies 7
+of the Department of Defense issued, or planned to be 8
+issued, to address such events; and 9
+‘‘(4) a description of the status of implementa-10
+tion of any such modification. 11
+‘‘(d) C OVERED CLOSE PROXIMITY ENCOUNTER DE-12
+FINED.—In this section, the term ‘covered close proximity 13
+encounter’ means a close proximity encounter (as such term 14
+is defined pursuant to subsection (b)) that— 15
+‘‘(1) involves at least one Department of Defense 16
+aircraft and 17
+‘‘(2) occurs in the National Capital Region. 18
+‘‘(e) N O PREJUDICE IN PROCEEDINGS.—Notification 19
+provided pursuant to this section is designed to address po-20
+tential urgent safety matters and the facts contained in any 21
+such notification shall not— 22
+‘‘(1) be construed as final, adverse, or derogatory 23
+in any proceeding solely on the basis of their inclu-24
+sion in such notification; or 25
+152 
+† HR 7613 EAS 
+‘‘(2) otherwise influence the outcome of any pro-1
+ceeding solely on the basis of their inclusion in such 2
+notification. 3
+‘‘§ 2660e. Rule of construction 4
+‘‘Nothing in this chapter shall be construed to— 5
+‘‘(1) vest in the Secretary of Defense any author-6
+ity of the Secretary of Transportation or the Admin-7
+istrator of the Federal Aviation Administration under 8
+title 49 or any other provision of law; 9
+‘‘(2) vest in the Secretary of Transportation or 10
+the Administrator of the Federal Aviation Adminis-11
+tration any authority of the Secretary of Defense 12
+under this title or any other provision of law; or 13
+‘‘(3) limit the authority or discretion of the Sec-14
+retary of Transportation or the Administrator of the 15
+Federal Aviation Administration to operate air traf-16
+fic control services to ensure the safe minimum sepa-17
+ration of aircraft in flight and the efficient use of air-18
+space.’’. 19
+SEC. 202. REPEAL OF PRIOR AUTHORITIES. 20
+(a) C ONFORMING REPEAL.—Effective on the date of 21
+the enactment of this Act, section 1046 of the John S. 22
+McCain National Defense Authorization Act for Fiscal Year 23
+2019 (Public Law 115–232; 49 U.S.C. 40101 note) is 24
+amended by striking subsection (a). 25
+153 
+† HR 7613 EAS 
+(b) R EPEAL OF AUTHORITIES SUPERSEDED BY  1
+MOU.— 2
+(1) R EPEAL.—On the date on which the updated 3
+memorandum of agreement required by section 2656 4
+of title 10, United States Code, as added by section 5
+201, is submitted to the appropriate congressional 6
+committees, the following provisions of law are re-7
+pealed: 8
+(A) Section 1046 of the John S. McCain 9
+National Defense Authorization Act for Fiscal 10
+Year 2019 (Public Law 115–232; 49 U.S.C. 11
+40101 note), as amended by subsection (a) of this 12
+section. 13
+(B) Section 2654 of title 10, United States 14
+Code. 15
+(2) A DDITIONAL NOTICE .—On the date referred 16
+to in paragraph (1), the Administrator of the Federal 17
+Aviation Administration and the Secretary of Defense 18
+shall jointly submit to the Law Revision Counsel of 19
+the House of Representatives a notification of the sub-20
+mission of the memorandum of agreement referred to 21
+in such paragraph so that the Law Revision Counsel 22
+may execute the repeals required under such para-23
+graph. 24
+154 
+† HR 7613 EAS 
+SEC. 203. APPLICABILITY TO COAST GUARD. 1
+(a) M EMORANDUM OF UNDERSTANDING.—Not later 2
+than 90 days after the date of the enactment of this section, 3
+the Administrator of the Federal Aviation Administration 4
+shall enter into a memorandum of understanding with the 5
+Secretary of the Department in which the Coast Guard is 6
+operating to authorize, to the maximum extent practicable, 7
+the sharing of information required by section 2660 of title 8
+10, United States Code, as added by this Act, from all ap-9
+plicable Coast Guard aviation safety information systems 10
+to facilitate communications and analysis of any applicable 11
+effects on the safety and efficiency of civil aviation oper-12
+ations and to mitigate risk in the national airspace system. 13
+(b) N OTIFICATION.—Not later than seven days after 14
+the date on which the Administrator of the Federal Aviation 15
+Administration enters into any memorandum of under-16
+standing under paragraph (1) the Administrator shall sub-17
+mit to each of the appropriate congressional committees a 18
+notification containing a copy of such memorandum. 19
+(c) A PPROPRIATE CONGRESSIONAL COMMITTEES DE-20
+FINED.—In this section, the term ‘‘appropriate congres-21
+sional committees’’ has the meaning given such terms in 22
+section 2655 of title 10, United States Code, as added by 23
+section 201. 24
+155 
+† HR 7613 EAS 
+SEC. 204. REPORT ON COMMUNICATIONS DEGRADATION. 1
+(a) R EPORT.—Not later than one year after the date 2
+of the enactment of this Act, the Secretary of Defense and 3
+the Administrator of the Federal Aviation Administration 4
+shall jointly submit to the appropriate congressional com-5
+mittees a report containing— 6
+(1) an assessment on the degradation of radio 7
+transmission or reception between Department of De-8
+fense aircraft and air traffic controllers or other air-9
+craft operating in the national airspace system; 10
+(2) an identification of factors that may con-11
+tribute to such degradation; and 12
+(3) an assessment of potential actions to reme-13
+diate such degradation. 14
+(b) P LAN.—Not later than 90 days after the date on 15
+which the Secretary and the Administrator jointly submit 16
+to the appropriate congressional committees a copy of the 17
+updated memorandum of agreement required under section 18
+2656 of title 10, United States Code, as added by section 19
+201, the Secretary shall submit to the appropriate congres-20
+sional committees a plan to leverage major avionics up-21
+grades or depot-level maintenance associated with the in-22
+stallation or provision of ADS–B In equipment to upgrade 23
+communications systems in Department of Defense aircraft 24
+(particularly with respect to manned rotary wing aircraft), 25
+156 
+† HR 7613 EAS 
+for the purpose of improving the clarity and reliability of 1
+transmissions to and from such aircraft. 2
+(c) IMPLEMENTATION.—Not later than two years after 3
+the date of the submission of the plan under subsection (b), 4
+the Secretary and the Administrator shall certify to the ap-5
+propriate congressional committees that each action to re-6
+mediate degradation assessed pursuant to subsection (a) is 7
+fully implemented. 8
+(d) D EFINITIONS.—In this section, the terms ‘‘ADS– 9
+B In’’, ‘‘appropriate congressional committees’’, and ‘‘De-10
+partment of Defense aircraft’’ have the meanings given such 11
+terms in section 2655 of title 10, United States Code, as 12
+added by section 201. 13
+SEC. 205. REPORT ON PROFICIENCY FLIGHTS IN NATIONAL 14
+CAPITAL REGION. 15
+(a) A NNUAL REPORT.—Not later than one year after 16
+the date of the enactment of this Act, and annually there-17
+after for each of the two subsequent years, the Secretary of 18
+Defense shall submit to the appropriate congressional com-19
+mittees a report on the number of Department of Defense 20
+proficiency flights that occurred in the National Capital 21
+Region during the one-year period preceding the date of the 22
+submission of the report. 23
+(b) D EFINITIONS.—In this section, the terms ‘‘appro-24
+priate congressional committees’’ and ‘‘National Capital 25
+157 
+† HR 7613 EAS 
+Region’’ have the meanings given such terms in section 1
+2655 of title 10, United States Code, as added by section 2
+201. 3
+SEC. 206. BRIEFING ON VIRTUAL CONSTRUCTIVE TRAINING. 4
+Not later than 180 days after the date of the enactment 5
+of this Act, the Secretary of Defense shall provide to the 6
+congressional defense committees a briefing on the feasi-7
+bility of using virtual constructive training to optimize the 8
+amount of in-air training used by the Armed Forces. 9
+SEC. 207. TRANSPARENCY REGARDING MIDAIR COLLISION 10
+NEAR RONALD REAGAN WASHINGTON NA-11
+TIONAL AIRPORT ON JANUARY 29, 2025. 12
+(a) S UBMISSIONS TO CONGRESS.—Not later than 60 13
+days after the date of the enactment of this Act, the Sec-14
+retary of the Army shall submit to the appropriate congres-15
+sional committees an implementation plan for the rec-16
+ommendations in the command investigation of the midair 17
+collision that occurred near Ronald Reagan Washington 18
+National Airport on January 29, 2025, with appropriate 19
+markings to distinguish non-public or national security in-20
+formation and ensure compliance with section 552a of title 21
+5, United States Code (commonly referred to as the ‘‘Pri-22
+vacy Act of 1974’’), as applicable. 23
+(b) I NSPECTOR GENERAL OF THE ARMY ASSESS-24
+MENT.— 25
+158 
+† HR 7613 EAS 
+(1) ASSESSMENT.—Not later than 120 days after 1
+the date of the enactment of this Act, the Inspector 2
+General of the Army shall commence an assessment of 3
+the sufficiency of the recommendations and implemen-4
+tation plan specified in subsection (a). 5
+(2) C ONSIDERATIONS.—In assessing the suffi-6
+ciency of the recommendations and implementation 7
+plan specified in subsection (a), the Inspector General 8
+of the Army shall consider— 9
+(A) the policy of the Army on ADS–B Out 10
+equipage, usage, and activation; 11
+(B) historical maintenance protocols for 12
+UH–60 Black Hawk helicopters operated by the 13
+12th Army Aviation Brigade, including the cali-14
+bration of any system that transmits altitude 15
+and position information outside the aircraft 16
+and the calibration of systems that send altitude 17
+and position information to the pilots inside the 18
+aircraft, and the frequency with which such 19
+maintenance protocols occur; 20
+(C) any reports filed by Department of the 21
+Defense personnel regarding operational difficul-22
+ties in the National Capital Region, including 23
+reports relating to procedural deviations or tech-24
+159 
+† HR 7613 EAS 
+nological breakdowns such as radio degradation 1
+or interoperability challenges; 2
+(D) historical compliance with letters of 3
+memoranda or letters of agreement used to gov-4
+ern flight operations in the National Capital Re-5
+gion, including the May 10, 2024, memorandum 6
+of agreement executed between the Department of 7
+Defense and the Federal Aviation Administra-8
+tion, and the September 29, 2021, letter of agree-9
+ment executed between the Pentagon Heliport Air 10
+Traffic Control Tower and the Ronald Reagan 11
+Washington National Airport Air Traffic Con-12
+trol Tower; and 13
+(E) the review by the Army of close prox-14
+imity encounters between Army aircraft and 15
+civil aircraft in the National Capital Region. 16
+(3) R EPORT.—Not later than 180 days after the 17
+date of the enactment of this Act, the Inspector Gen-18
+eral of the Army shall submit to the appropriate con-19
+gressional committees a report, with appropriate 20
+markings to distinguish non-public or national secu-21
+rity information and ensure compliance with section 22
+552a of title 5, United States Code (commonly re-23
+ferred to as the ‘‘Privacy Act of 1974’’), as applicable, 24
+containing— 25
+160 
+† HR 7613 EAS 
+(A) the results of the assessment under 1
+paragraph (1); and 2
+(B) any additional recommendations by the 3
+Inspector General relating to the matters so as-4
+sessed, as applicable. 5
+(c) T RANSMISSION TO FAMILIES.—The Army and the 6
+Inspector General of the Army shall provide family mem-7
+bers of the victims who died on Flight 5342 or PAT 25 8
+on January 29, 2025 access, with appropriate redactions 9
+or markings to distinguish non-public or national security 10
+information and ensure compliance with section 552a of 11
+title 5, United States Code (commonly referred to as the 12
+‘‘Privacy Act of 1974’’), as applicable, to the report ref-13
+erenced in subsection (b)(3). 14
+(d) D EFINITIONS.—In this section, the terms ‘‘ADS– 15
+B Out’’, ‘‘appropriate congressional committees’’, and ‘‘Na-16
+tional Capital Region’’ have the meaning given such terms 17
+in section 2655 of title 10, United States Code, as added 18
+by section 201. 19
+Attest: 
+Secretary. 
+
+119THCONGRESS 
+2DSESSION H.R. 7613 
+AMENDMENT

@@ -1,7 +1,7 @@
 {
   "week_of": "2026-12-07",
   "schedule_url": "https://docs.house.gov/billsthisweek/20261207/20261207.xml",
-  "curation_rule": "Each week Seat 536 takes the House floor schedule published at docs.house.gov and keeps every bill or joint resolution that is not listed under suspension of the rules. Bills under suspension are usually uncontroversial and often pass by voice vote; the rest are the ones that get debated and get recorded votes. Simple House resolutions (H. Res.) are left out, because they are mostly procedural rules or concern individual members, and so are concurrent resolutions (H. Con. Res., S. Con. Res.), which don't become law. Items are taken in schedule order, up to 5 a week. Items later removed from the schedule are dropped.",
+  "curation_rule": "Each week Seat 536 takes the House floor schedule published at docs.house.gov and keeps every bill or joint resolution that is not listed under suspension of the rules, up to 5 a week in schedule order. These are the ones that get debated, and they are analyzed before the vote. Bills under suspension are usually uncontroversial and often pass by voice vote, so one is added only once the House holds a recorded vote on passing it; these are analyzed after that vote, without its result. Simple House resolutions (H. Res.) are left out, because they are mostly procedural rules or concern individual members, and so are concurrent resolutions (H. Con. Res., S. Con. Res.), which don't become law. Items later removed from the schedule are dropped.",
   "considered": [
     {
       "legis_num": "S. 2682",
@@ -103,7 +103,7 @@
       "legis_num": "S. 675",
       "title": "Theodore Roosevelt Presidential Library Act",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "S. 257",
@@ -313,7 +313,7 @@
       "legis_num": "S. 4395",
       "title": "Terrorism Risk Insurance Program Reauthorization Act of 2026",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "S. 388",
@@ -337,13 +337,13 @@
       "legis_num": "H.R. 11236",
       "title": "Banning Congressional, Presidential and Judicial Stock Trading Act",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "S. 3897",
       "title": "Officer John Barnes and Chief Michael Ansbro Public Safety Officers' Benefit Program Expansion Act of 2026",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "S. 5848",
@@ -361,7 +361,7 @@
       "legis_num": "H.R. 11235",
       "title": "Stop Insider Trading Act",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "S. 4668",
@@ -419,9 +419,14 @@
     }
   ],
   "picked": [
+    "s-675",
+    "s-4395",
+    "h-r-11236",
+    "s-3897",
+    "h-r-11235",
     "h-r-11270"
   ],
-  "updated": "2026-12-12T07:00:04+00:00",
+  "updated": "2026-12-18T11:39:43+00:00",
   "moved_to_later_week": {
     "s-4668": "2026-12-14",
     "h-r-11244": "2026-12-14",

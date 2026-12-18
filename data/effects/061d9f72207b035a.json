@@ -1,0 +1,214 @@
+{
+  "legis_num": "H.R. 11158",
+  "title": "Unaccompanied Children Protection and Accountability Act",
+  "text_sha256": "061d9f72207b035a2fd12beec5f9374bebe4bde4f32589a162d6445610c6adad",
+  "text_path": "texts/2026-12-14/h-r-11158.txt",
+  "source_url": "http://docs.house.gov/billsthisweek/20261214/BILLS-119hr11158ih.pdf",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "cabc544c702dea5310051b606807a3077bddb893b4611b692ec4d63d5eee9012",
+  "analyzed_at": "2026-12-18T11:18:31+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "The bill would let the government hold migrant children who arrive with a parent in family detention, overriding the Flores settlement's limits and barring state licensing of those facilities. It would extend fast-track return, now used for Mexican and Canadian children, to unaccompanied children from every country. It would also require health officials to share sponsors' personal data with immigration enforcement, which must then start removal cases against sponsors here unlawfully. Finally, it would limit Special Immigrant Juvenile status to children who cannot reunify with either parent.",
+    "key_provisions": [
+      {
+        "description": "Overrides the Flores settlement for children who arrive with a parent. Their detention would fall under general immigration detention law, with no presumption against detaining them.",
+        "quote": "shall be governed by sections 217, 235, 236, and"
+      },
+      {
+        "description": "States that the changes are meant to satisfy the Flores settlement as a court interpreted it to cover accompanied minors.",
+        "quote": "to satisfy the requirements of the Settlement Agreement"
+      },
+      {
+        "description": "Bars states from requiring licenses for facilities that detain children or families.",
+        "quote": "no State may require that an immigration detention"
+      },
+      {
+        "description": "Applies the state-licensing preemption to family detention facilities.",
+        "quote": "years of age, or families consisting of one or more of such"
+      },
+      {
+        "description": "Extends expedited return to unaccompanied children from any country and makes return mandatory for children who pass the screening. Children with trafficking or fear claims get an immigration judge hearing within 14 days, and DHS may hold them up to 30 days before transfer to HHS.",
+        "quote": "later than 30 days after determining that such"
+      },
+      {
+        "description": "Requires HHS to give DHS a sponsor's personal data before placing a child, and requires DHS to start removal proceedings against sponsors found to be unlawfully present.",
+        "quote": "individual with whom a child is placed is"
+      },
+      {
+        "description": "Narrows Special Immigrant Juvenile status by removing eligibility based on inability to reunify with only one parent.",
+        "quote": "with 1 or both of the immigrant’s parents"
+      }
+    ],
+    "untouched": [
+      "integrity",
+      "health_costs",
+      "prices",
+      "housing",
+      "addiction",
+      "safety",
+      "environment",
+      "security",
+      "jobs",
+      "growth",
+      "democracy",
+      "education",
+      "foreign",
+      "energy",
+      "efficiency",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "infrastructure",
+      "public_health",
+      "consumers",
+      "disasters",
+      "small_business",
+      "rural",
+      "science",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "fiscal",
+        "direction": "worsens",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "low",
+        "headline": "Adds unfunded costs for family detention, longer DHS custody of children and new sponsor removal cases.",
+        "reasoning": "Family detention beds cost far more per day than release with monitoring. The bill requires detaining certain parents with their children and starts removal cases against sponsors, all without new appropriations or offsets. Faster repatriation and limits on government-paid counsel could offset part of this. Actual costs depend on how much detention capacity agencies build.",
+        "evidence": "Past budget documents and GAO reviews show family detention is costlier per person than alternatives to detention. No CBO estimate of this bill is available.",
+        "quotes": [
+          "shall be governed by sections 217, 235, 236, and"
+        ]
+      },
+      {
+        "id": "immigration",
+        "direction": "improves",
+        "size": "moderate",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Expands detention, fast-track child returns and sponsor enforcement, which may modestly reduce unlawful family and child arrivals.",
+        "reasoning": "Ending release requirements for families, repatriating screened children from all countries, and pursuing removal of unlawfully present sponsors raise the expected cost of unlawful entry. Supporters argue the Flores release limits encourage family migration. The deterrent effect is uncertain, because migration from Central America is driven largely by violence and economic conditions. Narrowing Special Immigrant Juvenile status reduces a lawful pathway, which could leave some children here without status.",
+        "evidence": "Research on whether detention and family separation deter migration is mixed. Several studies find that conditions in origin countries outweigh enforcement policy, while some analyses find short-term deterrent effects.",
+        "quotes": [
+          "to satisfy the requirements of the Settlement Agreement",
+          "individual with whom a child is placed is"
+        ]
+      },
+      {
+        "id": "children",
+        "direction": "worsens",
+        "size": "moderate",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Allows extended detention of migrant children, removes state licensing oversight and narrows protection for abused or abandoned children.",
+        "reasoning": "Medical research links immigration detention of children to anxiety, depression, developmental harm and other health effects. The bill also lifts state licensing standards for these facilities. Requiring sponsor data sharing and removal referrals is likely to discourage relatives from sponsoring children, lengthening government custody, as happened when similar sharing was tried. Fast-track screening by border officers risks returning some trafficking victims, and the narrower Special Immigrant Juvenile test cuts off relief for children abused or abandoned by one parent.",
+        "evidence": "Pediatric and public-health research consistently finds harm to children from detention. GAO and HHS inspector general reports have documented weak screening of contiguous-country children and longer HHS stays after sponsor information-sharing began.",
+        "quotes": [
+          "years of age, or families consisting of one or more of such",
+          "no State may require that an immigration detention",
+          "with 1 or both of the immigrant’s parents"
+        ]
+      },
+      {
+        "id": "civil_liberties",
+        "direction": "worsens",
+        "size": "moderate",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Expands detention of children and parents, speeds hearings and shares sponsors' personal data for enforcement, reducing due-process protections.",
+        "reasoning": "The bill removes the presumption against detaining children who arrive with a parent and applies that change to past actions. It lets DHS hold unaccompanied children up to 30 days instead of 72 hours, and sets immigration judge hearings within 14 days, which leaves little time to find a lawyer. It also stops requiring that a child be able to decide independently before withdrawing an application for admission. Sponsors' Social Security numbers and addresses would be shared with enforcement agencies, with removal proceedings required for unlawfully present sponsors.",
+        "evidence": "Studies of immigration court outcomes consistently find that children with lawyers are far more likely to win relief. Rapid hearing timelines reduce access to counsel. The direction is well supported, though the scale depends on implementation.",
+        "quotes": [
+          "later than 30 days after determining that such",
+          "shall transfer the custody of such child to the"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "possible",
+      "rights_involved": [
+        "Fifth Amendment due process (detention and expedited removal of minors)",
+        "Federalism / state police power over facility licensing"
+      ],
+      "reasoning": "Detaining children with no presumption of release, applying that rule retroactively, and returning children quickly with limited access to counsel invite due-process challenges, though courts have generally given Congress broad power over immigration detention. Preempting state licensing of detention facilities is likely within Congress's immigration and Supremacy Clause powers, but states may still challenge it. Neither concern is clearly fatal.",
+      "quotes": [
+        "shall be governed by sections 217, 235, 236, and",
+        "no State may require that an immigration detention"
+      ]
+    },
+    "case_for": "Supporters would say court-imposed release limits for families created an incentive for adults to bring children on a dangerous journey, and that letting families be detained together closes that loophole. Treating children from all countries the same way, and returning those with no trafficking or fear claim, is consistent and orderly. Vetting sponsors more closely can help protect children from being placed with traffickers. Limiting Special Immigrant Juvenile status to children who truly have no parent to return to keeps it from being used as a general immigration pathway.",
+    "case_against": "Opponents would say detention harms children's health and development, and that removing state licensing strips away basic oversight of where children are held. Fast-track screening by border agents has historically missed trafficking victims, and the 14-day hearing timeline with no government-paid counsel leaves children unable to present valid claims. Sharing sponsor data for enforcement is likely to deter relatives from coming forward, keeping children in government custody longer. Narrowing Special Immigrant Juvenile status would deny protection to children abused or abandoned by one parent.",
+    "uncertainties": [
+      "How much detention capacity DHS would build and fund, which drives both cost and the number of children affected.",
+      "Whether detention and faster repatriation meaningfully deter migration, given conflicting evidence.",
+      "The sponsor-review provision omits the number of days DHS has to act, which leaves its deadline unclear.",
+      "How courts would treat the retroactive override of the Flores settlement.",
+      "Whether non-contiguous countries would accept expedited returns of unaccompanied children."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill would let the government hold migrant children who arrive with a parent in family detention, overriding the Flores settlement's limits and barring state licensing of those facilities. It would extend fast-track return, now used for Mexican and Canadian children, to unaccompanied children from every country. It would also require health officials to share sponsors' personal data with immigration enforcement, which must then start removal cases against sponsors here unlawfully. Finally, it would limit Special Immigrant Juvenile status to children who cannot reunify with either parent.\",\"key_provisions\":[{\"description\":\"Overrides the Flores settlement for children who arrive with a parent. Their detention would fall under general immigration detention law, with no presumption against detaining them.\",\"quote\":\"shall be governed by sections 217, 235, 236, and\"},{\"description\":\"States that the changes are meant to satisfy the Flores settlement as a court interpreted it to cover accompanied minors.\",\"quote\":\"to satisfy the requirements of the Settlement Agreement\"},{\"description\":\"Bars states from requiring licenses for facilities that detain children or families.\",\"quote\":\"no State may require that an immigration detention\"},{\"description\":\"Applies the state-licensing preemption to family detention facilities.\",\"quote\":\"years of age, or families consisting of one or more of such\"},{\"description\":\"Extends expedited return to unaccompanied children from any country and makes return mandatory for children who pass the screening. Children with trafficking or fear claims get an immigration judge hearing within 14 days, and DHS may hold them up to 30 days before transfer to HHS.\",\"quote\":\"later than 30 days after determining that such\"},{\"description\":\"Requires HHS to give DHS a sponsor's personal data before placing a child, and requires DHS to start removal proceedings against sponsors found to be unlawfully present.\",\"quote\":\"individual with whom a child is placed is\"},{\"description\":\"Narrows Special Immigrant Juvenile status by removing eligibility based on inability to reunify with only one parent.\",\"quote\":\"with 1 or both of the immigrant’s parents\"}],\"untouched\":[\"integrity\",\"health_costs\",\"prices\",\"housing\",\"addiction\",\"safety\",\"environment\",\"security\",\"jobs\",\"growth\",\"democracy\",\"education\",\"foreign\",\"energy\",\"efficiency\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"infrastructure\",\"public_health\",\"consumers\",\"disasters\",\"small_business\",\"rural\",\"science\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"fiscal\",\"direction\":\"worsens\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"low\",\"headline\":\"Adds unfunded costs for family detention, longer DHS custody of children and new sponsor removal cases.\",\"reasoning\":\"Family detention beds cost far more per day than release with monitoring. The bill requires detaining certain parents with their children and starts removal cases against sponsors, all without new appropriations or offsets. Faster repatriation and limits on government-paid counsel could offset part of this. Actual costs depend on how much detention capacity agencies build.\",\"evidence\":\"Past budget documents and GAO reviews show family detention is costlier per person than alternatives to detention. No CBO estimate of this bill is available.\",\"quotes\":[\"shall be governed by sections 217, 235, 236, and\"]},{\"id\":\"immigration\",\"direction\":\"improves\",\"size\":\"moderate\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Expands detention, fast-track child returns and sponsor enforcement, which may modestly reduce unlawful family and child arrivals.\",\"reasoning\":\"Ending release requirements for families, repatriating screened children from all countries, and pursuing removal of unlawfully present sponsors raise the expected cost of unlawful entry. Supporters argue the Flores release limits encourage family migration. The deterrent effect is uncertain, because migration from Central America is driven largely by violence and economic conditions. Narrowing Special Immigrant Juvenile status reduces a lawful pathway, which could leave some children here without status.\",\"evidence\":\"Research on whether detention and family separation deter migration is mixed. Several studies find that conditions in origin countries outweigh enforcement policy, while some analyses find short-term deterrent effects.\",\"quotes\":[\"to satisfy the requirements of the Settlement Agreement\",\"individual with whom a child is placed is\"]},{\"id\":\"children\",\"direction\":\"worsens\",\"size\":\"moderate\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Allows extended detention of migrant children, removes state licensing oversight and narrows protection for abused or abandoned children.\",\"reasoning\":\"Medical research links immigration detention of children to anxiety, depression, developmental harm and other health effects. The bill also lifts state licensing standards for these facilities. Requiring sponsor data sharing and removal referrals is likely to discourage relatives from sponsoring children, lengthening government custody, as happened when similar sharing was tried. Fast-track screening by border officers risks returning some trafficking victims, and the narrower Special Immigrant Juvenile test cuts off relief for children abused or abandoned by one parent.\",\"evidence\":\"Pediatric and public-health research consistently finds harm to children from detention. GAO and HHS inspector general reports have documented weak screening of contiguous-country children and longer HHS stays after sponsor information-sharing began.\",\"quotes\":[\"years of age, or families consisting of one or more of such\",\"no State may require that an immigration detention\",\"with 1 or both of the immigrant’s parents\"]},{\"id\":\"civil_liberties\",\"direction\":\"worsens\",\"size\":\"moderate\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Expands detention of children and parents, speeds hearings and shares sponsors' personal data for enforcement, reducing due-process protections.\",\"reasoning\":\"The bill removes the presumption against detaining children who arrive with a parent and applies that change to past actions. It lets DHS hold unaccompanied children up to 30 days instead of 72 hours, and sets immigration judge hearings within 14 days, which leaves little time to find a lawyer. It also stops requiring that a child be able to decide independently before withdrawing an application for admission. Sponsors' Social Security numbers and addresses would be shared with enforcement agencies, with removal proceedings required for unlawfully present sponsors.\",\"evidence\":\"Studies of immigration court outcomes consistently find that children with lawyers are far more likely to win relief. Rapid hearing timelines reduce access to counsel. The direction is well supported, though the scale depends on implementation.\",\"quotes\":[\"later than 30 days after determining that such\",\"shall transfer the custody of such child to the\"]}],\"constitutional_concerns\":{\"concern\":\"possible\",\"rights_involved\":[\"Fifth Amendment due process (detention and expedited removal of minors)\",\"Federalism / state police power over facility licensing\"],\"reasoning\":\"Detaining children with no presumption of release, applying that rule retroactively, and returning children quickly with limited access to counsel invite due-process challenges, though courts have generally given Congress broad power over immigration detention. Preempting state licensing of detention facilities is likely within Congress's immigration and Supremacy Clause powers, but states may still challenge it. Neither concern is clearly fatal.\",\"quotes\":[\"shall be governed by sections 217, 235, 236, and\",\"no State may require that an immigration detention\"]},\"case_for\":\"Supporters would say court-imposed release limits for families created an incentive for adults to bring children on a dangerous journey, and that letting families be detained together closes that loophole. Treating children from all countries the same way, and returning those with no trafficking or fear claim, is consistent and orderly. Vetting sponsors more closely can help protect children from being placed with traffickers. Limiting Special Immigrant Juvenile status to children who truly have no parent to return to keeps it from being used as a general immigration pathway.\",\"case_against\":\"Opponents would say detention harms children's health and development, and that removing state licensing strips away basic oversight of where children are held. Fast-track screening by border agents has historically missed trafficking victims, and the 14-day hearing timeline with no government-paid counsel leaves children unable to present valid claims. Sharing sponsor data for enforcement is likely to deter relatives from coming forward, keeping children in government custody longer. Narrowing Special Immigrant Juvenile status would deny protection to children abused or abandoned by one parent.\",\"uncertainties\":[\"How much detention capacity DHS would build and fund, which drives both cost and the number of children affected.\",\"Whether detention and faster repatriation meaningfully deter migration, given conflicting evidence.\",\"The sponsor-review provision omits the number of days DHS has to act, which leaves its deadline unclear.\",\"How courts would treat the retroactive override of the Flores settlement.\",\"Whether non-contiguous countries would accept expedited returns of unaccompanied children.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 8420
+      },
+      "cost_usd": 0.2217,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"horizon\": when most of the effect would be felt: \"near\" (within about 2 years of enactment), \"medium\" (2 to 10 years) or \"long\" (more than 10 years). Judge by when the outcome changes, not when the law takes effect: a research program's benefits are usually long, a price cap's near.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.2217
+}

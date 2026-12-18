@@ -1,0 +1,175 @@
+{
+  "legis_num": "Senate Amendment to H.R. 8730",
+  "title": "Connected Vehicle Security Act of 2026",
+  "text_sha256": "314c5c42246b4387728e32da25c5b2a84c61a1e9fd171e1f642503590576bd84",
+  "text_path": "texts/2026-12-14/senate-amendment-to-h-r-8730.txt",
+  "source_url": "http://docs.house.gov/billsthisweek/20261214/h8730_eas.pdf",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "cabc544c702dea5310051b606807a3077bddb893b4611b692ec4d63d5eee9012",
+  "analyzed_at": "2026-12-18T11:35:35+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "This text contains only two Senate amendments to a House-passed bill. According to its title, the underlying bill bans importing, making or selling motor vehicles and related software and hardware associated with foreign adversaries. The amendments replace two percentage thresholds on page 8 of the House bill (20 percent and 15 percent), but the replacement numbers are not legible in the text provided. Most likely these thresholds define how much foreign-adversary ownership or content triggers the ban. Accepting the amendments would complete passage of the underlying bill, so the effects below reflect that bill as described in its title, with low confidence.",
+    "key_provisions": [
+      {
+        "description": "Describes the underlying House bill as banning the import, sale and interstate distribution of vehicles and related technology tied to foreign adversaries.",
+        "quote": "United States of motor vehicles and related software and"
+      },
+      {
+        "description": "Covers introduction or delivery of such vehicles into interstate commerce, not just imports.",
+        "quote": "or delivery for introduction into interstate commerce in the"
+      },
+      {
+        "description": "First amendment replaces a 20 percent threshold on page 8 of the House bill with a different figure.",
+        "quote": "On page 8, line 14, strike ø20 percent ¿ and insert 1"
+      }
+    ],
+    "untouched": [
+      "integrity",
+      "health_costs",
+      "housing",
+      "fiscal",
+      "addiction",
+      "safety",
+      "environment",
+      "immigration",
+      "security",
+      "jobs",
+      "growth",
+      "democracy",
+      "education",
+      "energy",
+      "efficiency",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "infrastructure",
+      "public_health",
+      "disasters",
+      "children",
+      "small_business",
+      "rural",
+      "science",
+      "civil_liberties",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "prices",
+        "direction": "worsens",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Keeps some lower-cost foreign-adversary-linked vehicles and parts off the U.S. market, slightly limiting price competition.",
+        "reasoning": "Barring vehicles and components tied to foreign adversaries removes potential low-cost suppliers from the U.S. auto market. Existing tariffs and executive-branch rules already largely keep such vehicles out, so the extra effect on car prices is likely small. Stricter ownership or content thresholds could pull in more parts suppliers and raise costs somewhat more.",
+        "evidence": "Trade research generally finds that excluding low-cost suppliers raises domestic prices. The size here is uncertain because the bill's thresholds and scope cannot be read from the amendment text.",
+        "quotes": [
+          "or delivery for introduction into interstate commerce in the"
+        ]
+      },
+      {
+        "id": "foreign",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Writes into law a ban on connected vehicles and technology tied to foreign adversaries, reducing exposure to foreign tampering.",
+        "reasoning": "Connected vehicles collect location and sensor data and receive remote software updates. That could give a hostile government access to data or remote control. A statutory ban makes the restriction harder to reverse than an agency rule. Because similar restrictions already exist administratively, the added security benefit is likely modest.",
+        "evidence": "National security agencies and nonpartisan analysts have identified connected-vehicle software as a potential channel for espionage or sabotage. There is little empirical evidence measuring how much bans reduce actual risk.",
+        "quotes": [
+          "United States of motor vehicles and related software and"
+        ]
+      },
+      {
+        "id": "consumers",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Limits foreign-adversary access to drivers' location and vehicle data by barring their connected-car software and hardware.",
+        "reasoning": "Keeping software and hardware linked to foreign adversaries out of U.S. vehicles reduces the chance that drivers' personal data flows to those governments. The benefit is limited because few such vehicles are on U.S. roads today, and the bill does not regulate data practices more broadly.",
+        "evidence": "This rests on general privacy and cybersecurity analysis of connected vehicles rather than measured outcomes, so confidence is low.",
+        "quotes": [
+          "United States of motor vehicles and related software and"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "Regulating imports and interstate commerce in vehicles falls within Congress's commerce and foreign-commerce powers. The amendment text only changes numeric thresholds and raises no apparent constitutional issue.",
+      "quotes": []
+    },
+    "case_for": "Connected cars are rolling computers that collect sensitive data and can be updated or controlled remotely. Letting foreign adversaries supply that technology creates real espionage and sabotage risks. Writing a ban into law, with clear ownership or content thresholds, gives automakers certainty and protects drivers more durably than an agency rule.",
+    "case_against": "Similar restrictions already exist through executive action, so the bill may add little security while locking in rigid thresholds that are hard to adjust. Broad definitions could sweep in global supply-chain components, raising costs for automakers and consumers. Readers also cannot evaluate the amendments themselves, because the new threshold numbers are not legible in this text.",
+    "uncertainties": [
+      "The replacement percentages are not legible in the provided text, so it is unclear whether the amendments tighten or loosen the thresholds.",
+      "The full text of the underlying House bill is not provided, so its scope, definitions and enforcement are known only from its long title.",
+      "How much the bill adds beyond existing executive-branch restrictions on connected-vehicle technology is uncertain.",
+      "How broadly 'associated with foreign adversaries' reaches into global auto parts supply chains is unknown."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"This text contains only two Senate amendments to a House-passed bill. According to its title, the underlying bill bans importing, making or selling motor vehicles and related software and hardware associated with foreign adversaries. The amendments replace two percentage thresholds on page 8 of the House bill (20 percent and 15 percent), but the replacement numbers are not legible in the text provided. Most likely these thresholds define how much foreign-adversary ownership or content triggers the ban. Accepting the amendments would complete passage of the underlying bill, so the effects below reflect that bill as described in its title, with low confidence.\",\"key_provisions\":[{\"description\":\"Describes the underlying House bill as banning the import, sale and interstate distribution of vehicles and related technology tied to foreign adversaries.\",\"quote\":\"United States of motor vehicles and related software and\"},{\"description\":\"Covers introduction or delivery of such vehicles into interstate commerce, not just imports.\",\"quote\":\"or delivery for introduction into interstate commerce in the\"},{\"description\":\"First amendment replaces a 20 percent threshold on page 8 of the House bill with a different figure.\",\"quote\":\"On page 8, line 14, strike ø20 percent ¿ and insert 1\"}],\"untouched\":[\"integrity\",\"health_costs\",\"housing\",\"fiscal\",\"addiction\",\"safety\",\"environment\",\"immigration\",\"security\",\"jobs\",\"growth\",\"democracy\",\"education\",\"energy\",\"efficiency\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"infrastructure\",\"public_health\",\"disasters\",\"children\",\"small_business\",\"rural\",\"science\",\"civil_liberties\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"prices\",\"direction\":\"worsens\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Keeps some lower-cost foreign-adversary-linked vehicles and parts off the U.S. market, slightly limiting price competition.\",\"reasoning\":\"Barring vehicles and components tied to foreign adversaries removes potential low-cost suppliers from the U.S. auto market. Existing tariffs and executive-branch rules already largely keep such vehicles out, so the extra effect on car prices is likely small. Stricter ownership or content thresholds could pull in more parts suppliers and raise costs somewhat more.\",\"evidence\":\"Trade research generally finds that excluding low-cost suppliers raises domestic prices. The size here is uncertain because the bill's thresholds and scope cannot be read from the amendment text.\",\"quotes\":[\"or delivery for introduction into interstate commerce in the\"]},{\"id\":\"foreign\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Writes into law a ban on connected vehicles and technology tied to foreign adversaries, reducing exposure to foreign tampering.\",\"reasoning\":\"Connected vehicles collect location and sensor data and receive remote software updates. That could give a hostile government access to data or remote control. A statutory ban makes the restriction harder to reverse than an agency rule. Because similar restrictions already exist administratively, the added security benefit is likely modest.\",\"evidence\":\"National security agencies and nonpartisan analysts have identified connected-vehicle software as a potential channel for espionage or sabotage. There is little empirical evidence measuring how much bans reduce actual risk.\",\"quotes\":[\"United States of motor vehicles and related software and\"]},{\"id\":\"consumers\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Limits foreign-adversary access to drivers' location and vehicle data by barring their connected-car software and hardware.\",\"reasoning\":\"Keeping software and hardware linked to foreign adversaries out of U.S. vehicles reduces the chance that drivers' personal data flows to those governments. The benefit is limited because few such vehicles are on U.S. roads today, and the bill does not regulate data practices more broadly.\",\"evidence\":\"This rests on general privacy and cybersecurity analysis of connected vehicles rather than measured outcomes, so confidence is low.\",\"quotes\":[\"United States of motor vehicles and related software and\"]}],\"constitutional_concerns\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"Regulating imports and interstate commerce in vehicles falls within Congress's commerce and foreign-commerce powers. The amendment text only changes numeric thresholds and raises no apparent constitutional issue.\",\"quotes\":[]},\"case_for\":\"Connected cars are rolling computers that collect sensitive data and can be updated or controlled remotely. Letting foreign adversaries supply that technology creates real espionage and sabotage risks. Writing a ban into law, with clear ownership or content thresholds, gives automakers certainty and protects drivers more durably than an agency rule.\",\"case_against\":\"Similar restrictions already exist through executive action, so the bill may add little security while locking in rigid thresholds that are hard to adjust. Broad definitions could sweep in global supply-chain components, raising costs for automakers and consumers. Readers also cannot evaluate the amendments themselves, because the new threshold numbers are not legible in this text.\",\"uncertainties\":[\"The replacement percentages are not legible in the provided text, so it is unclear whether the amendments tighten or loosen the thresholds.\",\"The full text of the underlying House bill is not provided, so its scope, definitions and enforcement are known only from its long title.\",\"How much the bill adds beyond existing executive-branch restrictions on connected-vehicle technology is uncertain.\",\"How broadly 'associated with foreign adversaries' reaches into global auto parts supply chains is unknown.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 3765
+      },
+      "cost_usd": 0.105,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"horizon\": when most of the effect would be felt: \"near\" (within about 2 years of enactment), \"medium\" (2 to 10 years) or \"long\" (more than 10 years). Judge by when the outcome changes, not when the law takes effect: a research program's benefits are usually long, a price cap's near.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.105
+}

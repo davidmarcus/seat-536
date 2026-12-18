@@ -1,0 +1,224 @@
+{
+  "legis_num": "H.R. 1144",
+  "title": "Frederick Douglass Trafficking Victims Prevention and Protection Reauthorization Act of 2025, as amended",
+  "text_sha256": "1449f1e140ee39850a8cd0e514de2decf4f799e7bc37ced705ca7a76511b4264",
+  "text_path": "texts/2026-12-14/h-r-1144.txt",
+  "source_url": "http://docs.house.gov/billsthisweek/20261214/August 30, 2025 HR 1144.Submit for July 2026 Floor (2).pdf",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "cabc544c702dea5310051b606807a3077bddb893b4611b692ec4d63d5eee9012",
+  "analyzed_at": "2026-12-18T11:17:13+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "The bill extends federal anti-trafficking programs through fiscal 2030 and raises their authorized funding levels. It renames and expands a school-based child trafficking prevention education grant and creates a five-year employment and education program for adult trafficking survivors. It also adds counter-trafficking goals to foreign aid policy and redefines which aid is cut off to governments that fail minimum anti-trafficking standards.",
+    "key_provisions": [
+      {
+        "description": "Revises school prevention education grants to prioritize high-trafficking areas and require a scalable, evidence-based model that can be used by any school, with annual public reporting.",
+        "quote": "address the needs of any school to prevent"
+      },
+      {
+        "description": "Creates an HHS program giving adult trafficking survivors up to five years of education, job training, life skills, scholarship and case management help.",
+        "quote": "through social services support for the attainment of"
+      },
+      {
+        "description": "Includes help expunging nonviolent criminal records that stemmed from a survivor's victimization.",
+        "quote": "records when such records are for nonviolent crimes"
+      },
+      {
+        "description": "Raises HHS authorizations to $30.755 million a year, including $5 million for the National Human Trafficking Hotline and public education campaigns.",
+        "quote": "and responding as needed to cases of human"
+      },
+      {
+        "description": "Authorizes $35 million a year for Justice Department housing assistance grants for trafficking victims.",
+        "quote": "of Crime Housing Assistance Grants for Victims of"
+      },
+      {
+        "description": "Redefines the aid withheld from governments failing anti-trafficking standards, exempting humanitarian, health, food, trade and NGO-delivered aid and any aid the President certifies by October 1. It adds funding for officials' educational exchanges to the list of restricted aid.",
+        "quote": "than October 1 of each fiscal year, is"
+      },
+      {
+        "description": "Directs that disaster-related foreign aid not create conditions that raise trafficking among vulnerable people.",
+        "quote": "or contribute to conditions that can be rea-"
+      },
+      {
+        "description": "Extends International Megan's Law authorizations, which cover notification about traveling sex offenders, through 2030.",
+        "quote": "vent Child Exploitation and Other Sexual Crimes Through"
+      }
+    ],
+    "untouched": [
+      "integrity",
+      "health_costs",
+      "prices",
+      "housing",
+      "addiction",
+      "environment",
+      "immigration",
+      "security",
+      "jobs",
+      "growth",
+      "democracy",
+      "energy",
+      "efficiency",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "infrastructure",
+      "public_health",
+      "consumers",
+      "disasters",
+      "small_business",
+      "rural",
+      "science",
+      "civil_liberties",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "fiscal",
+        "direction": "worsens",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "medium",
+        "headline": "Raises authorized anti-trafficking spending to roughly $200 million a year through 2030 without offsets.",
+        "reasoning": "The bill raises several authorization levels above prior amounts: State Department, HHS and international programs, plus a new $35 million housing line. All of it depends on future appropriations, and the bill contains no offsets. Relative to the federal budget the amounts are very small.",
+        "evidence": "Authorization levels are stated in the bill text. Actual spending depends on appropriations, and CBO generally scores such authorizations as discretionary spending subject to appropriation.",
+        "quotes": [
+          "the fiscal years 2026 through 2030, of which",
+          "of Crime Housing Assistance Grants for Victims of"
+        ]
+      },
+      {
+        "id": "safety",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Funds trafficking prevention, the national hotline and victim housing, modestly helping reduce trafficking and sexual exploitation.",
+        "reasoning": "Human trafficking and child sexual exploitation are violent crimes. The bill sustains and modestly expands federal efforts to identify victims, house them and keep survivors from being exploited again. The funding is small, and much of it continues existing programs, so any national effect on violent crime is limited.",
+        "evidence": "Evaluations of anti-trafficking programs are limited and methodologically weak. Hotlines and victim services plausibly increase identification of victims, but rigorous evidence that they reduce how often trafficking occurs is thin.",
+        "quotes": [
+          "and responding as needed to cases of human",
+          "of Crime Housing Assistance Grants for Victims of"
+        ]
+      },
+      {
+        "id": "education",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "medium",
+        "headline": "Creates an education and job training program helping adult trafficking survivors earn diplomas, credentials and college scholarships.",
+        "reasoning": "The new HHS program offers survivors basic and literacy education, high school equivalency, vocational training, help enrolling in college and scholarships for up to five years. Expungement help for victimization-related records can remove barriers to schooling and work. The eligible population is small, so the national effect is limited.",
+        "evidence": "Research on wraparound education and job training for disadvantaged adults shows modest gains in credentials and earnings. Evidence specific to trafficking survivors is sparse.",
+        "quotes": [
+          "through social services support for the attainment of",
+          "records when such records are for nonviolent crimes"
+        ]
+      },
+      {
+        "id": "foreign",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Extends international anti-trafficking programs and refines aid penalties for noncompliant governments, protecting humanitarian aid while keeping pressure on officials.",
+        "reasoning": "The bill reauthorizes international anti-trafficking funding through 2030, including programs to end modern slavery, and adds counter-trafficking to development policy. It narrows the aid cutoff for failing governments by exempting humanitarian, health, food and NGO-delivered aid and any aid the President certifies. That spares vulnerable populations but could weaken leverage. It also adds a new restriction on funding officials' exchange programs.",
+        "evidence": "Studies of the annual trafficking-in-persons rankings suggest that public ratings and the threat of sanctions have prompted some legislative reforms abroad. Evidence on how aid restrictions in particular change behavior is mixed.",
+        "quotes": [
+          "than October 1 of each fiscal year, is",
+          "tion by officials or employees of such central"
+        ]
+      },
+      {
+        "id": "children",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Funds school-based training to help students, teachers and guardians recognize and prevent child trafficking and online exploitation.",
+        "reasoning": "The renamed prevention education grants prioritize school districts in high-trafficking areas and at-risk youth such as foster and homeless children. They require age-appropriate, evidence-based training and a model any school can use. Annual reports must track training results and children identified and served. Funding is limited, so reach is modest.",
+        "evidence": "Evaluations of school-based abuse prevention programs generally find gains in knowledge and in children disclosing abuse. Evidence that such programs reduce victimization is weaker, and trafficking-specific evaluations are few.",
+        "quotes": [
+          "address the needs of any school to prevent",
+          "to the public a report, including data on the"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "The bill authorizes spending and grant programs, adjusts foreign assistance conditions and requires reports, all within Congress's spending and foreign affairs powers. Reports must exclude individually identifiable information about children.",
+      "quotes": []
+    },
+    "case_for": "Trafficking victims, especially foster, homeless and runaway youth, need prevention and a real path to stability, and this bill funds both through 2030 at modest cost. The survivor program targets the education, job and record-clearing barriers that leave people open to being exploited again. The foreign aid changes keep pressure on failing governments without cutting off humanitarian help to the people most at risk.",
+    "case_against": "Most of these programs have little rigorous evidence showing they reduce trafficking, and the bill raises authorized spending without offsets. Broad new exemptions, including any aid the President certifies, could hollow out the main sanction against governments that tolerate trafficking. The new survivor program may duplicate existing workforce and victim-service programs.",
+    "uncertainties": [
+      "How much of the authorized funding will actually be appropriated.",
+      "Whether school prevention training reduces trafficking rather than just raising awareness, given limited evaluations.",
+      "How broadly the President will use the new authority to exempt aid from trafficking-related restrictions.",
+      "How many survivors will enroll in the new employment and education program."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill extends federal anti-trafficking programs through fiscal 2030 and raises their authorized funding levels. It renames and expands a school-based child trafficking prevention education grant and creates a five-year employment and education program for adult trafficking survivors. It also adds counter-trafficking goals to foreign aid policy and redefines which aid is cut off to governments that fail minimum anti-trafficking standards.\",\"key_provisions\":[{\"description\":\"Revises school prevention education grants to prioritize high-trafficking areas and require a scalable, evidence-based model that can be used by any school, with annual public reporting.\",\"quote\":\"address the needs of any school to prevent\"},{\"description\":\"Creates an HHS program giving adult trafficking survivors up to five years of education, job training, life skills, scholarship and case management help.\",\"quote\":\"through social services support for the attainment of\"},{\"description\":\"Includes help expunging nonviolent criminal records that stemmed from a survivor's victimization.\",\"quote\":\"records when such records are for nonviolent crimes\"},{\"description\":\"Raises HHS authorizations to $30.755 million a year, including $5 million for the National Human Trafficking Hotline and public education campaigns.\",\"quote\":\"and responding as needed to cases of human\"},{\"description\":\"Authorizes $35 million a year for Justice Department housing assistance grants for trafficking victims.\",\"quote\":\"of Crime Housing Assistance Grants for Victims of\"},{\"description\":\"Redefines the aid withheld from governments failing anti-trafficking standards, exempting humanitarian, health, food, trade and NGO-delivered aid and any aid the President certifies by October 1. It adds funding for officials' educational exchanges to the list of restricted aid.\",\"quote\":\"than October 1 of each fiscal year, is\"},{\"description\":\"Directs that disaster-related foreign aid not create conditions that raise trafficking among vulnerable people.\",\"quote\":\"or contribute to conditions that can be rea-\"},{\"description\":\"Extends International Megan's Law authorizations, which cover notification about traveling sex offenders, through 2030.\",\"quote\":\"vent Child Exploitation and Other Sexual Crimes Through\"}],\"untouched\":[\"integrity\",\"health_costs\",\"prices\",\"housing\",\"addiction\",\"environment\",\"immigration\",\"security\",\"jobs\",\"growth\",\"democracy\",\"energy\",\"efficiency\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"infrastructure\",\"public_health\",\"consumers\",\"disasters\",\"small_business\",\"rural\",\"science\",\"civil_liberties\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"fiscal\",\"direction\":\"worsens\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"medium\",\"headline\":\"Raises authorized anti-trafficking spending to roughly $200 million a year through 2030 without offsets.\",\"reasoning\":\"The bill raises several authorization levels above prior amounts: State Department, HHS and international programs, plus a new $35 million housing line. All of it depends on future appropriations, and the bill contains no offsets. Relative to the federal budget the amounts are very small.\",\"evidence\":\"Authorization levels are stated in the bill text. Actual spending depends on appropriations, and CBO generally scores such authorizations as discretionary spending subject to appropriation.\",\"quotes\":[\"the fiscal years 2026 through 2030, of which\",\"of Crime Housing Assistance Grants for Victims of\"]},{\"id\":\"safety\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Funds trafficking prevention, the national hotline and victim housing, modestly helping reduce trafficking and sexual exploitation.\",\"reasoning\":\"Human trafficking and child sexual exploitation are violent crimes. The bill sustains and modestly expands federal efforts to identify victims, house them and keep survivors from being exploited again. The funding is small, and much of it continues existing programs, so any national effect on violent crime is limited.\",\"evidence\":\"Evaluations of anti-trafficking programs are limited and methodologically weak. Hotlines and victim services plausibly increase identification of victims, but rigorous evidence that they reduce how often trafficking occurs is thin.\",\"quotes\":[\"and responding as needed to cases of human\",\"of Crime Housing Assistance Grants for Victims of\"]},{\"id\":\"education\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"medium\",\"headline\":\"Creates an education and job training program helping adult trafficking survivors earn diplomas, credentials and college scholarships.\",\"reasoning\":\"The new HHS program offers survivors basic and literacy education, high school equivalency, vocational training, help enrolling in college and scholarships for up to five years. Expungement help for victimization-related records can remove barriers to schooling and work. The eligible population is small, so the national effect is limited.\",\"evidence\":\"Research on wraparound education and job training for disadvantaged adults shows modest gains in credentials and earnings. Evidence specific to trafficking survivors is sparse.\",\"quotes\":[\"through social services support for the attainment of\",\"records when such records are for nonviolent crimes\"]},{\"id\":\"foreign\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Extends international anti-trafficking programs and refines aid penalties for noncompliant governments, protecting humanitarian aid while keeping pressure on officials.\",\"reasoning\":\"The bill reauthorizes international anti-trafficking funding through 2030, including programs to end modern slavery, and adds counter-trafficking to development policy. It narrows the aid cutoff for failing governments by exempting humanitarian, health, food and NGO-delivered aid and any aid the President certifies. That spares vulnerable populations but could weaken leverage. It also adds a new restriction on funding officials' exchange programs.\",\"evidence\":\"Studies of the annual trafficking-in-persons rankings suggest that public ratings and the threat of sanctions have prompted some legislative reforms abroad. Evidence on how aid restrictions in particular change behavior is mixed.\",\"quotes\":[\"than October 1 of each fiscal year, is\",\"tion by officials or employees of such central\"]},{\"id\":\"children\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Funds school-based training to help students, teachers and guardians recognize and prevent child trafficking and online exploitation.\",\"reasoning\":\"The renamed prevention education grants prioritize school districts in high-trafficking areas and at-risk youth such as foster and homeless children. They require age-appropriate, evidence-based training and a model any school can use. Annual reports must track training results and children identified and served. Funding is limited, so reach is modest.\",\"evidence\":\"Evaluations of school-based abuse prevention programs generally find gains in knowledge and in children disclosing abuse. Evidence that such programs reduce victimization is weaker, and trafficking-specific evaluations are few.\",\"quotes\":[\"address the needs of any school to prevent\",\"to the public a report, including data on the\"]}],\"constitutional_concerns\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"The bill authorizes spending and grant programs, adjusts foreign assistance conditions and requires reports, all within Congress's spending and foreign affairs powers. Reports must exclude individually identifiable information about children.\",\"quotes\":[]},\"case_for\":\"Trafficking victims, especially foster, homeless and runaway youth, need prevention and a real path to stability, and this bill funds both through 2030 at modest cost. The survivor program targets the education, job and record-clearing barriers that leave people open to being exploited again. The foreign aid changes keep pressure on failing governments without cutting off humanitarian help to the people most at risk.\",\"case_against\":\"Most of these programs have little rigorous evidence showing they reduce trafficking, and the bill raises authorized spending without offsets. Broad new exemptions, including any aid the President certifies, could hollow out the main sanction against governments that tolerate trafficking. The new survivor program may duplicate existing workforce and victim-service programs.\",\"uncertainties\":[\"How much of the authorized funding will actually be appropriated.\",\"Whether school prevention training reduces trafficking rather than just raising awareness, given limited evaluations.\",\"How broadly the President will use the new authority to exempt aid from trafficking-related restrictions.\",\"How many survivors will enroll in the new employment and education program.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 9226
+      },
+      "cost_usd": 0.2668,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"horizon\": when most of the effect would be felt: \"near\" (within about 2 years of enactment), \"medium\" (2 to 10 years) or \"long\" (more than 10 years). Judge by when the outcome changes, not when the law takes effect: a research program's benefits are usually long, a price cap's near.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.2668
+}
