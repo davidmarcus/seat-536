@@ -1,0 +1,129 @@
+{
+  "week_of": "2026-12-21",
+  "schedule_url": "https://docs.house.gov/billsthisweek/20261221/20261221.xml",
+  "curation_rule": "Each week Seat 536 takes the House floor schedule published at docs.house.gov and keeps every bill or joint resolution that is not listed under suspension of the rules, up to 5 a week in schedule order. These are the ones that get debated, and they are analyzed before the vote. Bills under suspension are usually uncontroversial and often pass by voice vote, so one is added only once the House holds a recorded vote on passing it; these are analyzed after that vote, without its result. Simple House resolutions (H. Res.) are left out, because they are mostly procedural rules or concern individual members, and so are concurrent resolutions (H. Con. Res., S. Con. Res.), which don't become law. Items later removed from the schedule are dropped.",
+  "considered": [
+    {
+      "legis_num": "S. 4035",
+      "title": "DEATH BETS Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 2440",
+      "title": "A bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 1262",
+      "title": "A bill to require the Secretary of Agriculture to release a reversionary interest in certain land in the Black River State Forest in Millston, Wisconsin, and for other purposes.",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 277",
+      "title": "A bill to release a Federal reversionary interest and convey mineral interests in Chester County, Tennessee, and for other purposes.",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "Senate Amendment to H.R. 8770",
+      "title": "SAFEGUARDS Act of 2026",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 3923",
+      "title": "Weather Research and Forecasting Innovation Reauthorization Act of 2026",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 296",
+      "title": "Finish the Arkansas Valley Conduit Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 620",
+      "title": "Veterinary Services to Improve Public Health in Rural Communities Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 1514",
+      "title": "Quinault Indian Nation Land Transfer Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 282",
+      "title": "Katahdin Woods and Waters National Monument Access Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 3467",
+      "title": "Virginia Graeme Baker Pool and Spa Safety Reauthorization Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Res. 1705",
+      "title": "Calling on elected officials and civil society leaders to educate the public on the contributions of the Indian-American community, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 71",
+      "title": "Baby Changing on Board Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 6875",
+      "title": "AI OVERWATCH Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 3447",
+      "title": "Chip Security Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8170",
+      "title": "MATCH Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 5853",
+      "title": "To amend the Export Control Reform Act of 2018 to increase civil penalties that may be imposed under such Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8283",
+      "title": "Deterring American AI Model Theft Act, as amended",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "S. 5691",
+      "title": "Memorializing Peace Corps Service Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    },
+    {
+      "legis_num": "Senate Amendment to H.R. 6504",
+      "title": "An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
+    }
+  ],
+  "picked": [],
+  "updated": "2026-12-19T00:33:57+00:00"
+}
