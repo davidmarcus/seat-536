@@ -82,36 +82,6 @@
       "picked": false
     },
     {
-      "legis_num": "H.R. 6875",
-      "title": "AI OVERWATCH Act, as amended",
-      "category": "Items that may be considered under suspension of the rules",
-      "picked": false
-    },
-    {
-      "legis_num": "H.R. 3447",
-      "title": "Chip Security Act, as amended",
-      "category": "Items that may be considered under suspension of the rules",
-      "picked": false
-    },
-    {
-      "legis_num": "H.R. 8170",
-      "title": "MATCH Act, as amended",
-      "category": "Items that may be considered under suspension of the rules",
-      "picked": false
-    },
-    {
-      "legis_num": "H.R. 5853",
-      "title": "To amend the Export Control Reform Act of 2018 to increase civil penalties that may be imposed under such Act, as amended",
-      "category": "Items that may be considered under suspension of the rules",
-      "picked": false
-    },
-    {
-      "legis_num": "H.R. 8283",
-      "title": "Deterring American AI Model Theft Act, as amended",
-      "category": "Items that may be considered under suspension of the rules",
-      "picked": false
-    },
-    {
       "legis_num": "S. 5691",
       "title": "Memorializing Peace Corps Service Act",
       "category": "Items that may be considered under suspension of the rules",
@@ -122,8 +92,14 @@
       "title": "An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments",
       "category": "Items that may be considered under suspension of the rules",
       "picked": false
+    },
+    {
+      "legis_num": "S. 6088",
+      "title": "Export Controls Modernization Act",
+      "category": "Items that may be considered under suspension of the rules",
+      "picked": false
     }
   ],
   "picked": [],
-  "updated": "2026-12-19T00:33:57+00:00"
+  "updated": "2026-12-21T21:44:24+00:00"
 }
