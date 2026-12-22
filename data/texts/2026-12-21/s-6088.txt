@@ -1,0 +1,2486 @@
+ROS26J83 28T  S.L.C. 
+119TH CONGRESS 
+2D SESSION S. ll 
+To require the Under Secretary of Commerce for Industry and Security  
+to require a license for the export, reexport, or in-country transfer  
+of certain integrated circuits, and for other purposes.  
+IN THE SENATE OF THE UNITED STATES  
+llllllllll 
+llllllllll introduced the following bill; which was read twice  
+and referred to the Committee on llllllllll 
+A BILL 
+To require the Under Secretary of Commerce for Industry  
+and Security to require a license for the export, reexport,  
+or in-country transfer of certain integrated circuits, and  
+for other purposes.  
+Be it enacted by the Senate and House of Representa -1
+tives of the United States of America in Congress assembled,  2
+SECTION 1. SHORT TITLE. 3
+This Act may be cited as the ‘‘Export Controls Mod -4
+ernization Act of 2026’’. 5
+ROS26J83 28T  S.L.C. 
+SEC. 2. LICENSE REQUIREMENT FOR EXPORTS OF COV -1
+ERED INTEGRATED CIRCUITS TO COUNTRIES  2
+OF CONCERN. 3
+The Export Controls Act of 2018 (50 U.S.C. 4811  4
+et seq.) is amended by inserting after section 1758 the  5
+following: 6
+‘‘SEC. 1758A. CONTROL OF EXPORTS OF COVERED INTE -7
+GRATED CIRCUITS. 8
+‘‘(a) LICENSE REQUIREMENT.— 9
+‘‘(1) I N GENERAL .—Beginning on the date of  10
+the enactment of this section, the Under Secretary  11
+of Commerce for Industry and Security, in consulta -12
+tion with each agency that is part of the Operating  13
+Committee for Export Policy, shall require a license  14
+for the export, reexport, or in-country transfer of a  15
+covered integrated circuit or a restricted integrated  16
+circuit to an entity that is located or headquartered  17
+in, or the ultimate parent company of which is  18
+headquartered in, a country of concern.  19
+‘‘(2) G ENERAL LICENSE PROHIBITED .—The 20
+Under Secretary may not issue a general license for  21
+the purpose of fulfilling the license requirement in  22
+paragraph (1). 23
+‘‘(b) CERTIFICATION TO CONGRESS.—Not fewer than 24
+days prior to approving any license for the export, reex -25
+port, or in-country transfer of a covered integrated circuit  26
+ROS26J83 28T  S.L.C. 
+to an entity that is located or headquartered in, or the  1
+ultimate parent company of which is headquartered in, a  2
+country of concern, the Under Secretary of Commerce for  3
+Industry and Security, in consultation with each agency  4
+that is part of the Operating Committee for Export Policy,  5
+shall submit to the appropriate congressional committees  6
+a copy of the license application and proposed license, in -7
+cluding— 8
+‘‘(1) the quantity of the covered integrated cir -9
+cuit, identified by an Export Control Classification  10
+Number, as applicable, and by technical parameters  11
+of the covered integrated circuit;  12
+‘‘(2) the ultimate consignee or end-user of the  13
+covered integrated circuit;  14
+‘‘(3) the quantity of the covered integrated cir -15
+cuit that has been shipped to end-users in the  16
+United States at the time of the license application;  17
+and 18
+‘‘(4) any and all license conditions, which shall  19
+include a certification with necessary supporting  20
+data submitted as part of the license application  21
+that— 22
+‘‘(A) the covered integrated circuit is not  23
+prohibited under subsection (d) and specify how  24
+many units of the items have been shipped to  25
+ROS26J83 28T  S.L.C. 
+a customer within the United States at the time  1
+of the license application;  2
+‘‘(B) there is sufficient supply of the cov -3
+ered integrated circuit in the United States  4
+such that export of the covered integrated cir -5
+cuit authorized by the license would not result  6
+in any delay in fulfilling any existing or new or -7
+ders of covered integrated circuits from cus -8
+tomers in the United States for end use in the  9
+United States (taking into account normal lead  10
+times); 11
+‘‘(C) global foundry capacity that would  12
+otherwise be used to produce similar node or  13
+more covered integrated circuits for end users  14
+in the United States will not be diverted to  15
+produce the commodities authorized by the li -16
+cense for exports to the People’s Republic of  17
+China; 18
+‘‘(D) the aggregate shipments of the cov -19
+ered integrated circuit to the People’s Republic  20
+of China and Macau will be not more than 50  21
+percent of the total covered integrated circuits  22
+shipped to customers for end use in the United  23
+States of that covered integrated circuit;  24
+ROS26J83 28T  S.L.C. 
+‘‘(E) the transaction is not prohibited by  1
+end user, end use controls, or controls for non -2
+military end uses or end users;  3
+‘‘(F) the license applicant, ultimate con -4
+signee, and end user will employ rigorous know  5
+your customer procedures to screen and prevent  6
+unauthorized remote access to unauthorized  7
+parties (such as prohibited parties under part  8
+744 of title 15, Code of Federal Regulations, or  9
+successor regulations); 10
+‘‘(G) the license applicant has provided the  11
+Under Secretary with a list of remote end users  12
+located in Belarus, China, Cuba, Iran, Macau,  13
+North Korea, and Russia, or whose ultimate  14
+parent company is headquartered in any such  15
+country; and 16
+‘‘(H) appropriate safeguards have been put  17
+in place to ensure the export authorized by the  18
+license will not adversely impact the national se -19
+curity or technology leadership of the United  20
+States. 21
+‘‘(c) AMERICAN ARTIFICIAL INTELLIGENCE VICTORY 22
+STRATEGY.—Not later than 180 days after the date of  23
+the enactment of this section, the Under Secretary of  24
+Commerce for Industry and Security, in consultation with  25
+ROS26J83 28T  S.L.C. 
+each agency that is part of the Operating Committee for  1
+Export Policy, shall submit to the appropriate congres -2
+sional committees an American Artificial Intelligence Vic -3
+tory Strategy, that details— 4
+‘‘(1) a whole-of-government framework to win  5
+the artificial intelligence race;  6
+‘‘(2) the effect that access by countries of con -7
+cern to covered integrated circuits would have on the  8
+artificial intelligence race, the capabilities of the  9
+People’s Republic of China, and United States na -10
+tional security; 11
+‘‘(3) recommendations for policy changes the  12
+United States Government should make to best posi -13
+tion the United States in the artificial intelligence  14
+race against the People’s Republic of China; and  15
+‘‘(4) an assessment of the covered integrated  16
+circuit production numbers, in terms of annual pro -17
+duction volumes, and capabilities of the People’s Re -18
+public of China for fiscal years 2027, 2028, and  19
+2029, including a comparison of the covered inte -20
+grated circuit production numbers and capabilities of  21
+the People’s Republic of China to the covered inte -22
+grated circuit production numbers and capabilities of  23
+the United States and allies of the United States.  24
+ROS26J83 28T  S.L.C. 
+‘‘(d) L ICENSE PROHIBITION.—The Under Secretary  1
+of Commerce for Industry and Security, in consultation  2
+with each agency that is part of the Operating Committee  3
+for Export Policy, shall deny all licenses for the export,  4
+reexport, or in-country transfer of a restricted integrated  5
+circuit to— 6
+‘‘(1) an entity that is located in a country of  7
+concern; or 8
+‘‘(2) an entity that is located outside of a coun -9
+try of concern, if such entity or any direct or indi -10
+rect parent company of such entity is identified as  11
+a Chinese military company pursuant section 1260H  12
+of the William Mac Thornberry National Defense  13
+Authorization Act (Public Law 116-283; 10 U.S.C.  14
+113 note). 15
+‘‘(e) PRESUMPTION OF DENIAL.—Except as provided 16
+in subsection (d), the Under Secretary of Commerce for  17
+Industry and Security, in consultation with each agency  18
+head that is part of the Operating Committee for Export  19
+Policy, shall review under a presumption of denial any ap -20
+plication for a license for the export, reexport, or in-coun -21
+try transfer of— 22
+‘‘(1) a restricted integrated circuit to an entity  23
+that is located outside of a country of concern that  24
+is headquartered in, or the ultimate parent company  25
+ROS26J83 28T  S.L.C. 
+of which is headquartered in, a country of concern;  1
+and 2
+‘‘(2) a covered integrated circuit to an entity lo -3
+cated outside of a country of concern that is  4
+headquartered in a country of concern, or the ulti -5
+mate parent company of which is headquartered in,  6
+a country of concern.  7
+‘‘(f) E XPORTS OF CERTAIN INTEGRATED CIR-8
+CUITS.— 9
+‘‘(1) IN GENERAL.—No later than 60 days after  10
+the date of the enactment of this section, the Under  11
+Secretary of Commerce for Industry and Security, in  12
+consultation with relevant Federal agencies, shall  13
+publish final regulations to require a license for ac -14
+cess on a purposeful, knowing, reckless, or negligent  15
+basis to a covered integrated circuit or restricted in -16
+tegrated circuit (as such terms are defined in sub -17
+section (f) and which may be subject to updates pur -18
+suant to paragraph 4(B) and paragraph 7(B) of  19
+such subsection), subject to the jurisdiction of the  20
+United States by, at minimum, a person that is lo -21
+cated or headquartered in, or the ultimate parent  22
+company of which is headquartered in, a country of  23
+concern, at an aggregate compute threshold deter -24
+ROS26J83 28T  S.L.C. 
+mined by the Under Secretary, in consultation with  1
+relevant Federal agencies.  2
+‘‘(2) A CCESS THROUGH NETWORK CONNEC -3
+TION.—For purposes of paragraph (1), access in -4
+cludes access through a network connection, such as  5
+through the internet or a cloud computing service,  6
+from a location other than where the covered inte -7
+grated circuit or restricted integrated circuit is spe -8
+cifically located. 9
+‘‘(3) A DMINISTRATIVE PROCEDURES AND CON -10
+FIDENTIALITY OF INFORMATION .—The provisions of  11
+sections 1762 and 1761(h) of the Export Control  12
+Reform Act of 2018 (50 U.S.C. 4821 and 4820(h))  13
+shall apply to this subsection in the same manner  14
+and to the same extent as such provisions apply to  15
+the Export Control Reform Act of 2018.  16
+‘‘(g) DEFINITIONS.—In this section: 17
+‘‘(1) A PPROPRIATE CONGRESSIONAL COMMIT -18
+TEES.—The term ‘appropriate congressional com -19
+mittees’ means the Committee on Foreign Affairs of  20
+the House of Representatives and the Committee on  21
+Banking, Housing, and Urban Affairs of the Senate.  22
+‘‘(2) C OMMERCE CONTROL LIST .—The term  23
+‘Commerce Control List’ means the list set forth in  24
+ROS26J83 28T  S.L.C. 
+Supplement No. 1 to part 774 of the Export Admin -1
+istration Regulations. 2
+‘‘(3) C OUNTRY OF CONCERN .—The term ‘coun -3
+try of concern’ means any foreign country listed in  4
+Country Group D:5 under Supplement No. 1 to part  5
+740 of the Export Administration Regulations on  6
+the date of the enactment of this section or other -7
+wise subject to a comprehensive arms embargo, in -8
+cluding the Hong Kong and Macau Special Adminis -9
+trative Regions. 10
+‘‘(4) COVERED INTEGRATED CIRCUIT .— 11
+‘‘(A) I N GENERAL .—Subject to subpara -12
+graphs (B), (C), and (D), the term ‘covered in -13
+tegrated circuit’ means—  14
+‘‘(i) an integrated circuit, computer,  15
+or other product—  16
+‘‘(I) classified under Export Con -17
+trol Classification Number 3A090 or  18
+4A090 or related Export Control  19
+Classification Numbers; or  20
+‘‘(II) that is functionally equiva -21
+lent or substantially similar to a cir -22
+cuit, computer, or product described  23
+in subclause (I); or  24
+ROS26J83 28T  S.L.C. 
+‘‘(ii) an integrated circuit that has 1  1
+or more digital processing units with—  2
+‘‘(I) a total processing perform -3
+ance of 4,800 or more;  4
+‘‘(II) a total processing perform -5
+ance of 2,400 or more and a perform -6
+ance density of 1.6 or more;  7
+‘‘(III) a total processing perform -8
+ance of 1,600 or more and a perform -9
+ance density of 3.2 or more; or  10
+‘‘(IV) a total DRAM bandwidth  11
+of 1,400 gigabytes per second or  12
+more, interconnect bandwidth of  13
+1,100 gigabytes per second or more,  14
+or a sum of DRAM bandwidth and  15
+interconnect bandwidth of 1,700  16
+gigabytes per second or more.  17
+‘‘(B) A UTHORITY TO UPDATE TECHNICAL  18
+PARAMETERS.—Beginning 18 months after the  19
+date of the enactment of this section, the Under  20
+Secretary of Commerce for Industry and Secu -21
+rity may add or modify technical parameters for  22
+the definition of ‘covered integrated circuit’ for  23
+purposes of this section through notice in the  24
+Federal Register, so long as—  25
+ROS26J83 28T  S.L.C. 
+‘‘(i) the addition or modification poses  1
+no adverse impact on the national security  2
+of the United States; and  3
+‘‘(ii) not fewer than 30 days before  4
+the addition or modification takes effect,  5
+the Under Secretary—  6
+‘‘(I) consults with the appro -7
+priate congressional committees re -8
+garding the addition or modification;  9
+and 10
+‘‘(II) in consultation with each  11
+agency that is part of the Operating  12
+Committee for Export Policy, submits  13
+the addition or modification to the ap -14
+propriate congressional committees.  15
+‘‘(C) P RODUCTS INCLUDED .—Except as  16
+provided in subparagraph (D), the term ‘cov -17
+ered integrated circuit’ includes a product con -18
+taining such a covered integrated circuit.  19
+‘‘(D) E XCLUSION.—The term ‘covered in -20
+tegrated circuit’ does not include—  21
+‘‘(i) covered integrated circuits or  22
+products containing a covered integrated  23
+circuit that are not designed or marketed  24
+for use in a data center; or  25
+ROS26J83 28T  S.L.C. 
+‘‘(ii) microprocessor microcircuits,  1
+such as central processing units, that are  2
+not graphics processing units or similar  3
+products. 4
+‘‘(5) I NTERCONNECT BANDWIDTH ; PERFORM-5
+ANCE DENSITY ; TOTAL DRAM BANDWDITH , TOTAL 6
+PROCESSING PERFORMANCE .—The terms ‘inter -7
+connect bandwidth’, ‘performance density’, ‘total  8
+DRAM bandwidth’, and ‘total processing perform -9
+ance’ have the meanings given those terms in, and  10
+are calculated as provided for under, Export Control  11
+Classification Number 3A090 in the Commerce Con -12
+trol List (as in effect on January 1, 2026) and Part  13
+748 of the Export Administration Regulations (as in  14
+effect on November 1, 2026).  15
+‘‘(6) OPERATING COMMITTEE FOR EXPORT POL -16
+ICY.—The term ‘Operating Committee for Export  17
+Policy’ means the Operating Committee for Export  18
+Policy referred to in section 1763(c) of the Export  19
+Control Reform Act of 2018 (50 U.S.C. 4822(c)).  20
+‘‘(7) RESTRICTED INTEGRATED CIRCUIT .— 21
+‘‘(A) I N GENERAL .—Subject to subpara -22
+graphs (B), (C), and (D), the term ‘restricted  23
+integrated circuit’ means a covered integrated  24
+circuit that has one or more digital processing  25
+ROS26J83 28T  S.L.C. 
+units with a total processing performance of  1
+21,000 or more or a total DRAM bandwidth of  2
+6,500 gigabytes per second or more.  3
+‘‘(B) A UTHORITY TO UPDATE TECHNICAL  4
+PARAMETERS.—The Under Secretary of Com -5
+merce for Industry and Security may add or  6
+modify technical parameters for the definition  7
+of ‘restricted integrated circuit’ in the same  8
+manner and subject to the same restrictions as  9
+the authority described in paragraph (4)(B).  10
+‘‘(C) P RODUCTS INCLUDED .—Except as  11
+provided by subparagraph (D), the term ‘re -12
+stricted integrated circuit’ includes a product  13
+containing such a restricted integrated circuit.  14
+‘‘(D) E XCLUSION.—The term ‘restricted  15
+integrated circuit’ does not include—  16
+‘‘(i) restricted integrated circuits or  17
+products containing a restricted integrated  18
+circuit that are not designed or marketed  19
+for use in a data center; or  20
+‘‘(ii) microprocessor microcircuits,  21
+such as central processing units, that are  22
+not graphics processing units or similar  23
+products.’’. 24
+ROS26J83 28T  S.L.C. 
+SEC. 3. MULTILATERAL ALIGNMENT OF CONTROLS ON  1
+SEMICONDUCTOR MANUFACTURING EQUIP -2
+MENT. 3
+(a) REVIEW.— 4
+(1) I N GENERAL .—Not later than 90 days after  5
+the date of the enactment of this Act, and annually  6
+thereafter for five years, the Under Secretary of  7
+Commerce for Industry and Security, in coordination  8
+with the Secretary of State, and in consultation with  9
+United States partners and allies, shall conduct a re -10
+view to identify all key chokepoint semiconductor  11
+manufacturing equipment and all covered facilities  12
+located in countries of concern that warrant export  13
+controls to safeguard the national security of the  14
+United States and its allies and partners.  15
+(2) K EY CHOKEPOINT SEMICONDUCTOR MANU -16
+FACTURING EQUIPMENT DESCRIBED .—For purposes  17
+of this section, key chokepoint semiconductor manu -18
+facturing equipment must be an applicable item or  19
+semiconductor manufacturing equipment that—  20
+(A)(i) the Under Secretary of Commerce  21
+for Industry and Security and the Secretary of  22
+State jointly determine that—  23
+(I) no country of concern produces in  24
+sufficient volumes with capabilities com -25
+parable to those of the product sold by the  26
+ROS26J83 28T  S.L.C. 
+United States or allied supplier countries  1
+and enables the manufacturing of ad -2
+vanced-node integrated circuits, including  3
+through the use of multi-patterning tech -4
+niques, as of the date of the enactment of  5
+this Act; and  6
+(II) warrants export controls to safe -7
+guard the national security of the United  8
+States and its allies and partners; and  9
+(ii) includes— 10
+(I) all deep ultraviolet immersion pho -11
+tolithography machines (defined as equip -12
+ment meeting the parameters of Export  13
+Control Classification Number 3B993.f.1  14
+(excluding the parameters described in  15
+3B993.F.1.b2), as in effect on January 1,  16
+2026); and 17
+(II) semiconductor manufacturing  18
+equipment or components specified in Ex -19
+port Control Classification Number 3B001  20
+or 3B002 (as in effect on January 1,  21
+2026), advanced through silicon via deposi -22
+tion and etch tools, advanced hybrid bond -23
+ing and thermocompression bonding equip -24
+ment; and 25
+ROS26J83 28T  S.L.C. 
+(B) is not dry deep ultraviolet photolithog -1
+raphy machines. 2
+(3) C ONSIDERATION.—The review required by  3
+paragraph (1) shall include consideration of through  4
+silicon via deposition and etch tools, cryogenic etch  5
+equipment, cobalt deposition equipment,  6
+thermocompression bonding equipment, and specially  7
+designed components therefor, electrostatic chucks,  8
+certain radio frequency power generators, impedance  9
+matching networks, advanced optics, and advanced  10
+lasers. 11
+(4) P UBLIC ENGAGEMENT .—The Under Sec -12
+retary of Commerce for Industry and Security, in  13
+coordination with the Secretary of State, shall pro -14
+vide a mechanism for the public and industry to con -15
+fidentially share information in carrying out the re -16
+view required by paragraph (1).  17
+(5) S UBMISSION.—Not later than 90 days after  18
+the date of the enactment of this Act, the Under  19
+Secretary of Commerce for Industry and Security, in  20
+coordination with the Secretary of State, shall sub -21
+mit to the appropriate congressional committees a  22
+list, which may include a classified annex, of all key  23
+chokepoint semiconductor manufacturing equipment  24
+ROS26J83 28T  S.L.C. 
+and all covered facilities identified in the review re -1
+quired by paragraph (1).  2
+(b) DIPLOMATIC ENGAGEMENT.— 3
+(1) I N GENERAL .—Upon submission of the list  4
+required by subsection (a)(5) to the appropriate con -5
+gressional committees, the Under Secretary of Com -6
+merce for Industry and Security and the Secretary  7
+of State shall jointly seek to secure agreements with  8
+the governments of allied supplier countries to  9
+adopt— 10
+(A) countrywide controls on key chokepoint  11
+semiconductor manufacturing equipment that  12
+are subject to the jurisdiction of such allied  13
+supplier country; and  14
+(B) license requirements, subject to a pre -15
+sumption of denial, for the export, reexport, or  16
+in-country transfer of all applicable items to  17
+any covered facility located in a country of con -18
+cern and license requirements for the servicing  19
+of all applicable items in covered facilities lo -20
+cated in countries of concern.  21
+(2) C ERTIFICATION OF DIPLOMATIC ALIGN -22
+MENT.—Except as provided in subsection (c)(3), for  23
+each allied supplier country, the Under Secretary of  24
+Commerce for Industry and Security and the Sec -25
+ROS26J83 28T  S.L.C. 
+retary of State shall jointly certify, not later than  1
+150 days after the date of the enactment of this Act,  2
+to the appropriate congressional committees that ei -3
+ther— 4
+(A) the allied supplier country has imple -5
+mented controls that are harmonized with those  6
+described in subparagraphs (A) and (B) of  7
+paragraph (1) or will implement harmonized  8
+controls simultaneously with the enactment of  9
+United States controls in described in sub -10
+section (c)(1); or  11
+(B)(i) the country has not sufficiently im -12
+plemented controls that are harmonized with  13
+those described in subparagraph (A) or (B) of  14
+paragraph (1); 15
+(ii) the Under Secretary of Commerce for  16
+Industry and Security and the Secretary of  17
+State have prioritized and pursued appropriate  18
+diplomatic engagement; and  19
+(iii) continued delay would materially un -20
+dermine the national security of the United  21
+States. 22
+(c) CONTROLS ON UNITED STATES EQUIPMENT AND 23
+EXTENSION OF CONTROLS.— 24
+ROS26J83 28T  S.L.C. 
+(1) A PPLICATION OF CONTROLS ON UNITED  1
+STATES EQUIPMENT .—Not later than 150 days after  2
+the date of the enactment of this Act, and annually  3
+thereafter for five years, the Under Secretary of  4
+Commerce for Industry and Security shall issue reg -5
+ulations that— 6
+(A) apply United States countrywide con -7
+trols to all key chokepoint semiconductor manu -8
+facturing equipment produced by United States  9
+companies, which shall include those identified  10
+pursuant to the review under subsection (a)(1);  11
+(B) ensure a license requirement for the  12
+servicing of any applicable item located in a  13
+covered facility located in a country of concern;  14
+and 15
+(C) ensure all covered facilities located in  16
+countries of concern are subject to United  17
+States comprehensive end-user or end-use re -18
+strictions prohibiting the export, reexport, or in-  19
+country transfer of an applicable item to any  20
+covered facility located in a country of concern.  21
+(2) E XTENSION OF CONTROLS TO ALLIED SUP -22
+PLIER COUNTRIES .—Except as provided in subpara -23
+graph (B), for any allied supplier country for which  24
+a certification is submitted under subsection  25
+ROS26J83 28T  S.L.C. 
+(b)(2)(B), the Under Secretary of Commerce for In -1
+dustry and Security shall issue regulations, not later  2
+than the date of the submission of such certification,  3
+that— 4
+(A) establish United States jurisdiction  5
+over key chokepoint semiconductor manufac -6
+turing equipment, as well as applicable items  7
+destined for a covered facility, exported, reex -8
+ported, or in-country transferred from, or pro -9
+duced in, such country; and  10
+(B) apply— 11
+(i) countrywide controls to all key  12
+chokepoint semiconductor manufacturing  13
+equipment produced in such allied supplier  14
+country, which shall include those that are  15
+identified pursuant to the review under  16
+subsection (a)(1); 17
+(ii) a license requirement for the serv -18
+icing of any applicable items located in a  19
+covered facility located in a country of con -20
+cern; and 21
+(iii) comprehensive end-user or end-  22
+use controls prohibiting the export, reex -23
+port, or in-country transfer of an applica -24
+ROS26J83 28T  S.L.C. 
+ble item to any covered facility located in  1
+a country of concern.  2
+(3) N ATIONAL SECURITY WAIVER .—The Under  3
+Secretary of Commerce for Industry and Security  4
+and the Secretary of State may jointly grant a one-  5
+time waiver to extend the 150-day deadline for the  6
+issuing of controls pursuant to paragraph (1) or  7
+paragraph (2) by not more than 90 days, if the  8
+Under Secretary of Commerce for Industry and Se -9
+curity and the Secretary of State jointly submit to  10
+the appropriate congressional committees a report  11
+certifying that exercising the waiver does not under -12
+mine United States national security and describing  13
+the interim steps taken to prevent stockpiling.  14
+(4) L IMITATION.—The Under Secretary of  15
+Commerce for Industry and Security and the Sec -16
+retary of State may not exercise the waiver authority  17
+under paragraph (3) in a manner that would allow  18
+allied suppler countries to not harmonize controls  19
+with those of the United States and thereby harm  20
+the technology leadership of United States compa -21
+nies in relation to companies from allied supplier  22
+countries. 23
+(d) DIPLOMATIC ENGAGEMENT REPORT.— 24
+ROS26J83 28T  S.L.C. 
+(1) I N GENERAL .—Not later than 120 days  1
+after the date of the enactment of this Act, and an -2
+nually thereafter for five years, the Under Secretary  3
+of Commerce for Industry and Security and the Sec -4
+retary of State shall jointly submit to the appro -5
+priate congressional committees a report that—  6
+(A) summarizes the diplomatic efforts to  7
+secure the adoption by allied supplier countries  8
+of the controls described in subsection (b)(1);  9
+(B) describes the status of negotiations  10
+and any agreements reached concerning the  11
+adoption of controls described in subsection  12
+(b)(1); 13
+(C) outlines any steps allied supplier coun -14
+tries have agreed to take to jointly control the  15
+key chokepoint semiconductor manufacturing  16
+equipment and covered facilities in subsection  17
+(a)(1) and any additional incentives the United  18
+States could provide or steps the United States  19
+could take to encourage adoption of these con -20
+trols; 21
+(D) outlines the scope of the export con -22
+trols imposed by the United States and allied  23
+supplier countries on any key chokepoint semi -24
+conductor manufacturing equipment and cov -25
+ROS26J83 28T  S.L.C. 
+ered facilities identified in the most recent re -1
+view submitted under subsection (a);  2
+(E) provides a summary of diplomatic en -3
+gagements and unilateral actions undertaken by  4
+the Secretary of State and Under Secretary of  5
+Commerce in the one-year period prior to the  6
+submission of the report to close any gap in  7
+countrywide controls imposed by allied supplier  8
+countries for key chokepoint semiconductor  9
+manufacturing equipment; and  10
+(F) includes a certification that the allied  11
+supplier countries have either harmonized or  12
+have not harmonized their controls to any new  13
+United States controls imposed pursuant to this  14
+section. 15
+(2) F ORM.—Each report submitted under para -16
+graph (1) shall be submitted in unclassified form but  17
+may include a classified annex.  18
+(e) N ONPUBLICATION OF CONFIDENTIAL CERTIFI-19
+CATIONS AND REPORTS.— 20
+(1) I N GENERAL .—The Under Secretary of  21
+Commerce for Industry and Security and the Sec -22
+retary of State, as applicable, may elect to submit to  23
+the appropriate congressional committees any certifi -24
+ROS26J83 28T  S.L.C. 
+cation and report described in this section in a con -1
+fidential manner, including with a classified annex.  2
+(2) C OMMITTEE SAFEGUARDS .—The appro -3
+priate congressional committees shall take such  4
+steps as may be necessary to ensure that any certifi -5
+cation or report described in this section and sub -6
+mitted in a confidential manner is not made publicly  7
+available. 8
+(f) C OMPLIANCE ASSISTANCE WITH EXTENSION OF  9
+CONTROLS.—Simultaneously with the issuing of regula -10
+tions under subsection (c)(2), the Under Secretary of  11
+Commerce for Industry and Security shall provide to the  12
+principal executive officers of any company that produces  13
+key chokepoint semiconductor manufacturing equipment  14
+in the allied supplier country targeted in such regulations  15
+a letter describing the regulations and the legal obligations  16
+imposed by the regulations, including any penalty that  17
+may be imposed under section 1760 of the Export Control  18
+Reform Act of 2018 (50 U.S.C. 4819) for a violation of  19
+such regulations. 20
+(g) N ONIMPOSITION, T ERMINATION, OR MODIFICA-21
+TION OF CONTROLS UPON ALLIED ACTION.— 22
+(1) I N GENERAL .—Notwithstanding subsection  23
+(c)(2)(A), the Under Secretary of Commerce for In -24
+dustry and Security may refrain from imposing, or  25
+ROS26J83 28T  S.L.C. 
+terminate, or modify, any control otherwise required  1
+under subsection (c)(2)(B)(ii), or controls required  2
+under subsection (c)(2)(B)(i) on servicing of items  3
+when not located in covered facilities, as identified in  4
+subsection (k)(8), if the allied supplier country has  5
+established controls, including licensing policies, that  6
+the Under Secretary of Commerce for Industry and  7
+Security and the Secretary of State jointly certify to  8
+the appropriate congressional committees cover sub -9
+stantial aspects of the controls otherwise required.  10
+For purposes of subsection (b)(2), the controls de -11
+scribed in subsection (b)(1)(B) shall be treated as  12
+implemented to the extent covered by such a certifi -13
+cation. 14
+(2) R EIMPOSITION.—If, after terminating or  15
+modifying a control under paragraph (1), the Under  16
+Secretary of Commerce for Industry and Security  17
+and the Secretary of State jointly determine that the  18
+allied supplier country has materially weakened, sus -19
+pended, or revoked the control that justified the ter -20
+mination or modification under paragraph (1), the  21
+Under Secretary of Commerce for Industry and Se -22
+curity shall, not later than 60 days after making  23
+such determination— 24
+ROS26J83 28T  S.L.C. 
+(A) notify the appropriate congressional  1
+committees of such determination; and  2
+(B) reimpose the control under subsection  3
+(c)(2) that was terminated or modified under  4
+paragraph (1). 5
+(h) A DMINISTRATIVE PROCEDURES.—The provisions 6
+of section 1762 of the Export Control Reform Act of 2018  7
+(50 U.S.C. 4821) shall apply to this section in the same  8
+manner and to the same extent as such provisions apply  9
+to the Export Control Reform Act of 2018 (50 U.S.C.  10
+4801 et seq.). 11
+(i) R ULE OF CONSTRUCTION.—Nothing in this sec -12
+tion may be construed to direct the Under Secretary of  13
+Commerce for Industry and Security or the Secretary of  14
+State to enact United States controls or licensing policies  15
+on United States companies that would result in allied  16
+supplier country companies not being subjected to either  17
+identical United States controls and licensing policies or  18
+harmonized controls and licensing policies by allied sup -19
+plier countries. 20
+(j) SUNSET.— 21
+(1) I N GENERAL .—This section shall cease to  22
+have effect beginning on the date that is five years  23
+after the date of the enactment of this Act.  24
+ROS26J83 28T  S.L.C. 
+(2) C ONTINUATION OF PRIOR OBLIGATIONS .— 1
+The expiration of this section under paragraph (1)  2
+shall not affect any action, proceeding, or obligation  3
+that was commenced or incurred prior to the date of  4
+such expiration. 5
+(k) DEFINITIONS.—In this section— 6
+(1) the term ‘‘advanced-node integrated cir -7
+cuits’’ has the meaning given that term in section  8
+772.1 of the Export Administration Regulations as  9
+in effect on January 1, 2026;  10
+(2) the term ‘‘allied supplier country’’ means  11
+any country that—  12
+(A) is not a country of concern; and  13
+(B) is engaged in the production of key  14
+chokepoint semiconductor manufacturing equip -15
+ment; 16
+(3) the term ‘‘applicable item’’ means any item  17
+that is or can be made subject to the Export Admin -18
+istration Regulations, including—  19
+(A) a United States-origin item;  20
+(B) a foreign-produced item (including an  21
+integrated circuit) that is the direct product of,  22
+or produced by plants or major components  23
+that are the direct product of, United States-or -24
+ROS26J83 28T  S.L.C. 
+igin software or technology subject to the Ex -1
+port Administration Regulations;  2
+(C) a foreign-produced item with more  3
+than zero percent de minimis United States-ori -4
+gin content; and  5
+(D) a foreign-produced item that contains  6
+United States-origin or foreign-produced inte -7
+grated circuits that are presumptively designed  8
+or produced, directly or indirectly, with tech -9
+nology, software, or equipment that is subject  10
+to the Export Administration Regulations.  11
+(4) the term ‘‘appropriate congressional com -12
+mittees’’ means— 13
+(A) the Committee on Banking, Housing,  14
+and Urban Affairs and the Committee on For -15
+eign Relations of the Senate; and  16
+(B) the Committee on Foreign Affairs of  17
+the House of Representatives;  18
+(5) the term ‘‘capabilities comparable to those  19
+of the product sold by the United States or allied  20
+supplier countries’’ means, considering cost,  21
+throughput, reliability, precision, and any other rel -22
+evant factors— 23
+(A) advanced-node integrated circuit mak -24
+ers headquartered outside of countries of con -25
+ROS26J83 28T  S.L.C. 
+cern, when selecting a tool for use in high-vol -1
+ume manufacturing, would be indifferent about  2
+using, or would prefer to use, the tool produced  3
+by the country of concern, rather than any tool  4
+sold by companies headquartered in the United  5
+States or in allied supplier countries used to ac -6
+complish the same function; and  7
+(B) a tool described in subparagraph (A) if  8
+the tool is used for high-volume manufacturing  9
+of advanced-node integrated circuits and would  10
+not result in any alteration in output by an ad -11
+vanced-node integrated circuit manufacturing  12
+facility in a country of concern compared to  13
+using the tool sold by the company with the  14
+greatest share of the global market for tools  15
+used to accomplish the same function;  16
+(6) the term ‘‘country of concern’’ has the  17
+meaning given the term ‘‘covered nation’’ in section  18
+4872(f) of title 10, United States Code;  19
+(7) the term ‘‘countrywide controls’’ means,  20
+with respect to key chokepoint semiconductor manu -21
+facturing equipment, a licensing requirement, sub -22
+ject to a presumption of denial, for the export, reex -23
+port, or in-country transfer of the item to or in a  24
+country of concern, and a licensing requirement for  25
+ROS26J83 28T  S.L.C. 
+the servicing of the item located in a country of con -1
+cern, excluding exports, reexports, in-country trans -2
+fers or servicing where the destination is a manufac -3
+turing facility that existed as of the date of the en -4
+actment of this Act and remains owned and operated  5
+by a company headquartered, and the ultimate par -6
+ent company of which is headquartered, outside of  7
+any country of concern;  8
+(8) the term ‘‘covered facility’’ means—  9
+(A) a facility engaged in the manufac -10
+turing of advanced-node integrated circuits  11
+which is owned or operated by an entity  12
+headquartered in, or whose ultimate parent  13
+company is headquartered in, a country of con -14
+cern; 15
+(B) any semiconductor manufacturing fa -16
+cility located in a country of concern, that is re -17
+stricted by United States end-user or end-use  18
+controls as of October 1, 2026, of an entity that  19
+is headquartered in, or the ultimate parent  20
+company of which is headquartered in a country  21
+of concern, and is not a manufacturing facility  22
+that existed as of the date of the enactment of  23
+this Act and remains owned and operated by a  24
+company which is headquartered and has an ul -25
+ROS26J83 28T  S.L.C. 
+timate parent company headquartered outside  1
+of any country of concern; or  2
+(C) any producer, manufacturer, or devel -3
+oper of semiconductor manufacturing equip -4
+ment that is restricted by United States end-  5
+user or end-use controls that is located in a  6
+country of concern and is headquartered in, or  7
+the ultimate parent company of which is  8
+headquartered in, a country of concern;  9
+(9) the terms ‘‘export’’, ‘‘in-country transfer’’,  10
+‘‘reexport’’, and ‘‘Export Administration Regula -11
+tions’’ have the meanings given such terms in sec -12
+tion 1742 of the Export Control Reform Act of 2018  13
+(50 U.S.C. 4801);  14
+(10) the term ‘‘harmonized’’ means that United  15
+States controls and licensing policies on United  16
+States company equipment and services may exist  17
+under technically different legal and regulatory  18
+frameworks than the legal and regulatory frame -19
+works governing allied supplier country controls and  20
+licensing policy for allied supplier country company  21
+equipment and services, but the controls and licens -22
+ing policies of allied supplier countries must be simi -23
+lar to those of the United States in terms of items  24
+ROS26J83 28T  S.L.C. 
+and servicing restricted, which could be achieved  1
+through the license administration process;  2
+(11) the term ‘‘in sufficient volumes’’ means in  3
+volumes demonstrated through actual, sustained pro -4
+duction volumes to be sufficient both to meet 75 per -5
+cent of current and reasonably foreseeable demand  6
+from countries of concern; and  7
+(12) the term ‘‘servicing’’—  8
+(A) means any servicing of equipment or  9
+components, whether in-person or remote, in -10
+cluding installation, calibration, repair, over -11
+hauling, refurbishing, testing, diagnosing, up -12
+dating software or firmware, training, field  13
+services, application support engineering,  14
+customization, technical assistance, process ad -15
+justments, troubleshooting, and transfer of in -16
+dustry best practices for maintenance; and  17
+(B) does not include the replacement of  18
+key chokepoint semiconductor manufacturing  19
+equipment; and 20
+(13) the term ‘‘United States company’’  21
+means— 22
+(A) an entity located or incorporated in the  23
+United States; or  24
+ROS26J83 28T  S.L.C. 
+(B) an entity whose ultimate parent com -1
+pany is headquartered in the United States.  2
+SEC. 4. CHIP SECURITY. 3
+(a) S ENSE OF CONGRESS.—It is the sense of Con -4
+gress that— 5
+(1) technology developed in the United States  6
+should serve as the foundation for the global eco -7
+system of artificial intelligence to advance the for -8
+eign policy and national security objectives of the  9
+United States and the allies and partners of the  10
+United States; 11
+(2) the United States can foster goodwill,  12
+strengthen relationships, and support innovative re -13
+search around the world by providing allies and  14
+partners of the United States with advanced com -15
+puting capabilities; 16
+(3) advanced integrated circuits and computing  17
+hardware that are exported from the United States  18
+must be protected from diversion, theft, and other  19
+unauthorized use or exploitation in order to bolster  20
+the competitiveness of the United States and protect  21
+the national security of the United States;  22
+(4) illegal diversion of advanced integrated cir -23
+cuits and computing hardware, particularly illegal  24
+diversion to the People’s Republic of China and the  25
+ROS26J83 28T  S.L.C. 
+Russian Federation, is a significant and growing  1
+issue that undermines the United States’ export con -2
+trols and threatens the United States’ national secu -3
+rity; 4
+(5) implementing chip security mechanisms will  5
+improve enforcement of export control laws of the  6
+United States, assist allies and partners with guard -7
+ing computing hardware, and enhance protections  8
+from bad actors looking to access, divert, or tamper  9
+with advanced integrated circuits and computing  10
+hardware; and 11
+(6) implementing chip security mechanisms may  12
+help with the detection of smuggling or exploitation  13
+of advanced integrated circuits and computing hard -14
+ware, thereby allowing for increased flexibility in ex -15
+port controls and opening the door for more inter -16
+national partners to receive streamlined and larger  17
+shipments of advanced computing hardware.  18
+(b) DEFINITIONS.—In this section: 19
+(1) A PPROPRIATE CONGRESSIONAL COMMIT -20
+TEES.—The term ‘‘appropriate congressional com -21
+mittees’’ means— 22
+(A) the Committee on Banking, Housing,  23
+and Urban Affairs of the Senate; and  24
+ROS26J83 28T  S.L.C. 
+(B) the Committee on Foreign Affairs of  1
+the House of Representatives.  2
+(2) C HIP SECURITY MECHANISM .—The term  3
+‘‘chip security mechanism’’ means, with respect to a  4
+covered integrated circuit product, a software-,  5
+firmware-, or hardware-enabled security mechanism  6
+or a physical security mechanism, that the Under  7
+Secretary determines can verifiably demonstrate  8
+with significant confidence that the covered inte -9
+grated circuit product has not been illegally diverted  10
+to a destination of concern, including—  11
+(A) periodic on-site audits or inventories at  12
+the end-user’s approved destination for the cov -13
+ered integrated circuit product;  14
+(B) periodic attestations by a U.S.-  15
+headquartered entity or its subsidiaries con -16
+firming that all covered integrated circuit prod -17
+ucts are accounted for, provided the Under Sec -18
+retary determines that the U.S.-headquartered  19
+entity or its subsidiaries verifiably certifies that  20
+the U.S.-headquartered entity or its subsidiaries  21
+maintains continuous and sufficiently secure  22
+control, operation, repair (to the extent such re -23
+pair is conducted by or under the direct super -24
+ROS26J83 28T  S.L.C. 
+vision of such entity or subsidiary), and dis -1
+posal of the covered integrated circuit products;  2
+(C) ping-based location verification  3
+through a trusted landmark server utilizing se -4
+cure software- or firmware-enabled mechanisms;  5
+or 6
+(D) various other mechanism, or combina -7
+tions of mechanisms.  8
+(3) C OVERED INTEGRATED CIRCUIT PROD -9
+UCT.— 10
+(A) I N GENERAL .—The term ‘‘covered in -11
+tegrated circuit product’’ means an integrated  12
+circuit, computer, or other product classified  13
+under Export Control Classification Number  14
+3A090, 4A090, 5A002.z, related .z Export Con -15
+trol Classification Numbers on the date of en -16
+actment of this Act, or other functionally equiv -17
+alent or substantially similar items.  18
+(B) M ODIFICATION.—The Under Secretary  19
+shall routinely modify the definition of the term  20
+‘‘covered integrated circuit product’’ under sub -21
+paragraph (A) for the purposes of this section  22
+to ensure only integrated circuits, computers,  23
+electronic assembly, or components designed or  24
+ROS26J83 28T  S.L.C. 
+marketed for datacenter use are subject to the  1
+requirements of this section.  2
+(C) E XCLUSION.—The term ‘‘covered inte -3
+grated circuit’’ does not include—  4
+(i) covered integrated circuits or prod -5
+ucts containing a covered integrated circuit  6
+that are not designed or marketed for use  7
+in a data center;  8
+(ii) microprocessor microcircuits, such  9
+as central processing units, that are not  10
+graphics processing units or similar prod -11
+ucts; or 12
+(iii) network switch integrated circuits  13
+whose dominant function is routing traffic  14
+over a computing network.  15
+(4) D ESTINATION OF CONCERN .—The term  16
+‘‘destination of concern’’ means—  17
+(A) a country subject to a United States  18
+arms embargo as described in section 126.1 of  19
+title 22, Code of Federal Regulations on the  20
+date of enactment of this Act; or  21
+(B) any other country determined by the  22
+Under Secretary. 23
+(5) E XPORT, IN-COUNTRY TRANSFER , AND RE -24
+EXPORT.—The terms ‘‘export’’, ‘‘in-country trans -25
+ROS26J83 28T  S.L.C. 
+fer’’, and ‘‘reexport’’ have the meanings given those  1
+terms in section 1742 of the Export Control Reform  2
+Act of 2018 (50 U.S.C. 4801).  3
+(6) E XPORT ADMINISTRATION REGULATIONS .— 4
+The term ‘‘Export Administration Regulations’’  5
+means the regulations set forth in subchapter C of  6
+chapter VII of title 15, Code of Federal Regulations.  7
+(7) U NDER SECRETARY .—The term ‘‘Under  8
+Secretary’’ means the Under Secretary of Commerce  9
+for Industry and Security.  10
+(c) RULES OF CONSTRUCTION.—Nothing in this sec -11
+tion may be construed to direct the Under Secretary—  12
+(1) to require any chip security mechanisms  13
+that— 14
+(A) may hinder the capability or  15
+functionality of a covered integrated circuit  16
+product, such as a kill switch or geofencing  17
+mechanism; or 18
+(B) meaningfully undermine the cybersecu -19
+rity of the covered integrated circuit product;  20
+(2) to mandate the incorporation of a location  21
+verification mechanism on a covered integrated cir -22
+cuit product that requires physical changes to hard -23
+ware; 24
+ROS26J83 28T  S.L.C. 
+(3) to consider any chip security mechanism re -1
+quirements of this section as applicable to a person  2
+that fabricates covered integrated circuit products,  3
+unless the person also designs the respective covered  4
+integrated circuit products;  5
+(4) to require chip security mechanisms for ex -6
+ports of integrated circuits, computers, electronic as -7
+semblies, or components that are not designed or  8
+marketed for artificial intelligence datacenter use;  9
+(5) to limit any other enforcement authority of  10
+the Under Secretary or the head of any other Fed -11
+eral department or agency under the Export Control  12
+Reform Act of 2018 (50 U.S.C. 4801 et seq.) or any  13
+other provision of law; or  14
+(6) to apply any requirements or regulations  15
+under this section to any covered integrated circuit  16
+products in the United States.  17
+(d) I NITIAL REPORT TO CONGRESS ON CHIP SECU-18
+RITY MECHANISMS.— 19
+(1) A SSESSMENT.—On the date of the enact -20
+ment of this Act, the Under Secretary, in consulta -21
+tion with the Director of the National Institute of  22
+Standards and Technology, the Secretary of State,  23
+the Secretary of Defense, and the Secretary of En -24
+ergy, in robust consultation with the public in a  25
+ROS26J83 28T  S.L.C. 
+manner determined appropriate by the Under Sec -1
+retary and in consultation with the head of any  2
+other relevant Federal department or agency, shall  3
+initiate an assessment—  4
+(A) to identify potential chip security  5
+mechanisms to enable reliable verification of  6
+whether a covered integrated circuit product  7
+has been illegally diverted or accessed;  8
+(B) to develop incentives for facilitating in -9
+dustry-wide incorporation of such chip security  10
+mechanisms; 11
+(C) to conduct an analysis of the potential  12
+costs associated with implementing such chip  13
+security mechanisms; and  14
+(D) to recommend a set of chip security  15
+mechanisms that would effectively detect diver -16
+sion and smuggling and is technically feasible,  17
+cost-effective, and ensures the technology lead -18
+ership of the United States.  19
+(2) S TAKEHOLDER ENGAGEMENT .—In carrying  20
+out the requirements under paragraph (1), the  21
+Under Secretary shall undertake a robust stake -22
+holder engagement process to inform the develop -23
+ment and implementation of chip security mecha -24
+nisms, which shall include—  25
+ROS26J83 28T  S.L.C. 
+(A) soliciting input from relevant stake -1
+holders, including— 2
+(i) private sector entities involved in  3
+the covered integrated circuit product sup -4
+ply chain; 5
+(ii) experts in software, firmware,  6
+hardware security, cybersecurity, privacy,  7
+export compliance, national security, and  8
+advanced artificial intelligence; and  9
+(iii) individuals from academic institu -10
+tions, federally funded research and devel -11
+opment centers, Federal departments and  12
+agencies, and other research organizations  13
+with relevant expertise; and  14
+(B) incorporating stakeholder feedback to  15
+ensure that required chip security mechanisms  16
+are operationally effective, scalable, and aligned  17
+with best practices in security, privacy, and ex -18
+port compliance. 19
+(3) REPORT TO CONGRESS .— 20
+(A) I N GENERAL .—Not later than 210  21
+days after the date of the enactment of this  22
+Act, the Under Secretary shall submit to the  23
+appropriate congressional committees a report  24
+ROS26J83 28T  S.L.C. 
+on the results of the assessment required by  1
+paragraph (1), including—  2
+(i) an identification of the chip secu -3
+rity mechanisms the Under Secretary plans  4
+to propose pursuant to implementing sub -5
+section (e); 6
+(ii) an identification of future re -7
+search and development directions that  8
+could be used to enhance robustness of  9
+chip security mechanisms and incentives to  10
+promote such research and development di -11
+rections; 12
+(iii) a roadmap for the timely imple -13
+mentation of the chip security mechanisms;  14
+and 15
+(iv) any recommendations for poten -16
+tial modifications to relevant export con -17
+trols with respect to countries in which  18
+covered integrated circuit products may be  19
+exported, reexported, or in-country-trans -20
+ferred if the products include chip security  21
+mechanisms, to ensure the orderly and ef -22
+fective implementation of such rules pro -23
+mulgated pursuant to this section.  24
+ROS26J83 28T  S.L.C. 
+(B) F ORM.—The report required in this  1
+paragraph shall be submitted in unclassified  2
+form but may include a classified annex.  3
+(e) R EQUIREMENTS FOR CHIP SECURITY MECHA-4
+NISMS FOR EXPORT, RE-EXPORT, OR IN-COUNTRY TRANS-5
+FER OF COVERED INTEGRATED CIRCUIT PRODUCTS.— 6
+(1) PRIMARY REQUIREMENTS.— 7
+(A) IN GENERAL.—Not later than one year  8
+after the date of the enactment of this Act, the  9
+Under Secretary, in consultation with the Sec -10
+retary of State, the Secretary of Defense, and  11
+the Secretary of Energy, shall require any cov -12
+ered integrated circuit product that is exported,  13
+reexported, or in-country transferred to or with -14
+in a foreign country to be secured by a chip se -15
+curity mechanism that enables reliable  16
+verification of whether the product has been il -17
+legally diverted to destinations of concern (in -18
+cluding activities in violation of the Export Ad -19
+ministration Regulations), to the extent con -20
+sistent with the recommendations transmitted  21
+pursuant to subsection (d), using techniques  22
+that are feasible and appropriate on such date  23
+of enactment. 24
+ROS26J83 28T  S.L.C. 
+(B) A DAPTATION OF REQUIREMENT FOR  1
+GEOGRAPHICAL DIFFERENCES .—In imple -2
+menting the requirements of subparagraph (A),  3
+the Under Secretary may select various chip se -4
+curity mechanisms tailored for different geo -5
+graphical regions and parties, as the Under  6
+Secretary, in consultation with the Secretary of  7
+State, the Secretary of Defense, and the Sec -8
+retary of Energy, deems appropriate to support  9
+national security and foreign policy.  10
+(C) DIRECTED RULEMAKING.— 11
+(i) PROPOSED REGULATIONS.— 12
+(I) I N GENERAL .—Not later than  13
+270 days after the date of the enact -14
+ment of this Act, the Under Secretary  15
+shall promulgate proposed regulations  16
+implementing the requirements of  17
+subparagraph (A). 18
+(II) R EQUIREMENTS.—In pro -19
+mulgating the proposed regulations  20
+under subclause (I), the Under Sec -21
+retary shall— 22
+(aa) solicit public feedback  23
+on potential guidance to clarify  24
+the categories of persons subject  25
+ROS26J83 28T  S.L.C. 
+to this requirement, how informa -1
+tion should be securely shared  2
+between entities, and the proce -3
+dures for submission of such no -4
+tifications, in order to ensure  5
+clarity regarding compliance obli -6
+gations and implementation; and  7
+(bb) issue guidance to clar -8
+ify how the regulations can be  9
+applied in nations with data lo -10
+calization laws or data privacy  11
+laws, providing flexibility if such  12
+laws require novel or flexible ap -13
+proaches. 14
+(ii) INTERIM FINAL RULE .— 15
+(I) I N GENERAL .—Not later than  16
+one year after the date of the enact -17
+ment of this Act, the Under Sec -18
+retary, in robust consultation with the  19
+public in a manner determined appro -20
+priate by the Under Secretary and in  21
+consultation with the heads of other  22
+relevant Federal departments and  23
+agencies, shall promulgate an interim  24
+ROS26J83 28T  S.L.C. 
+final rule implementing the require -1
+ments of subparagraph (A).  2
+(II) R EPORTING REQUIRE -3
+MENT.—The interim final rule shall  4
+include a requirement to report to the  5
+Under Secretary when a chip security  6
+mechanism fails to confirm that a cov -7
+ered integrated circuit product has  8
+not been illegally diverted to a des -9
+tination of concern, taking into ac -10
+count reasonable time for persons to  11
+verify or repair the chip security  12
+mechanism identified in the interim  13
+final rule, including instances in which  14
+there is evidence that a product has  15
+been subjected to tampering or an at -16
+tempt at tampering, including efforts  17
+to disable, spoof, falsify, manipulate,  18
+mislead, or circumvent chip security  19
+mechanisms. 20
+(iii) S TAKEHOLDER ENGAGEMENT .— 21
+In carrying out this paragraph, the Under  22
+Secretary shall undertake a robust stake -23
+holder engagement process to inform the  24
+ROS26J83 28T  S.L.C. 
+development and implementation of chip  1
+security mechanisms, which shall include—  2
+(I) soliciting input from relevant  3
+stakeholders, including— 4
+(aa) private sector entities  5
+involved in the covered integrated  6
+circuit product supply chain;  7
+(bb) experts in software,  8
+firmware, and hardware security,  9
+cybersecurity, privacy, export  10
+compliance, national security,  11
+and advanced artificial intel -12
+ligence; and 13
+(cc) individuals from aca -14
+demic institutions, federally fund -15
+ed research and development cen -16
+ters, Federal departments and  17
+agencies with relevant technical  18
+expertise, and other research or -19
+ganizations with relevant exper -20
+tise; and 21
+(II) incorporating stakeholder  22
+feedback to ensure that required chip  23
+security mechanisms are operationally  24
+effective, scalable, and aligned with  25
+ROS26J83 28T  S.L.C. 
+best practices in security, privacy, and  1
+export compliance. 2
+(2) E NHANCEMENTS TO CHIP SECURITY MECH -3
+ANISMS.— 4
+(A) ASSESSMENT.— 5
+(i) I N GENERAL .—Not later than two  6
+years after the date of the enactment of  7
+this Act, and annually thereafter for three  8
+years, the Under Secretary, in consultation  9
+with the Secretary of State, the Secretary  10
+of Defense, and the Secretary of Energy,  11
+shall— 12
+(I) conduct an assessment, in ro -13
+bust consultation with the public in a  14
+manner determined appropriate by the  15
+Under Secretary and in consultation  16
+with the heads of other relevant Fed -17
+eral departments and agencies, to  18
+identify what enhancements, if any,  19
+should be used to improve the chip se -20
+curity mechanisms implemented under  21
+paragraph (1)— 22
+(aa) to enhance compliance  23
+with the requirements of the Ex -24
+ROS26J83 28T  S.L.C. 
+port Control Reform Act of 2018  1
+(50 U.S.C. 4801 et seq.);  2
+(bb) to detect the illegal di -3
+version of covered integrated cir -4
+cuit products; 5
+(cc) to identify and monitor  6
+smuggling intermediaries; 7
+(dd) to ensure United States  8
+technology leadership; 9
+(ee) to ensure the orderly  10
+and effective implementation of  11
+the chip security mechanism; and  12
+(ff) to address industry feed -13
+back about the implementation of  14
+the chip security mechanism;  15
+(II) if the Under Secretary iden -16
+tifies any such enhancements, develop  17
+incentives for facilitating industry-  18
+wide incorporation of such enhance -19
+ments for covered integrated circuit  20
+products; and 21
+(III) where necessary to expedite  22
+the implementation of such enhance -23
+ments, identify and support research  24
+activities such as—  25
+ROS26J83 28T  S.L.C. 
+(aa) updating and clarifying  1
+relevant vulnerability and threat  2
+models; 3
+(bb) developing definitions,  4
+assets, and other practices to  5
+support traceability and prove -6
+nance of materials and data  7
+across the product lifecycle;  8
+(cc) developing updated  9
+databases of existing trust and  10
+assurance data practices; and  11
+(dd) developing practices for  12
+implementing chip security mech -13
+anisms and sharing relevant in -14
+formation across the product life  15
+cycle while protecting confidential  16
+intellectual property. 17
+(ii) E LEMENTS.—The assessment re -18
+quired by clause (i) shall include—  19
+(I) an examination of the feasi -20
+bility, reliability, and effectiveness  21
+of— 22
+(aa) methods and strategies  23
+that prevent the tampering, dis -24
+abling, or other manipulating of  25
+ROS26J83 28T  S.L.C. 
+covered integrated circuit prod -1
+ucts; and 2
+(bb) any other method the  3
+Under Secretary determines ap -4
+propriate for the prevention of  5
+unauthorized use, access, or ex -6
+ploitation of covered integrated  7
+circuit products; 8
+(II) an analysis of—  9
+(aa) the potential costs asso -10
+ciated with implementing each  11
+method examined under sub -12
+clause (I), including an analysis  13
+of— 14
+(AA) the potential im -15
+pact of the method on the  16
+performance of covered inte -17
+grated circuit products; and  18
+(BB) the potential for  19
+the introduction of new  20
+vulnerabilities into the prod -21
+ucts; 22
+(bb) the potential benefits of  23
+implementing the methods exam -24
+ined under subclause (I), includ -25
+ROS26J83 28T  S.L.C. 
+ing an analysis of the potential  1
+increase— 2
+(AA) in compliance of  3
+covered integrated circuit  4
+products with the require -5
+ments of the Export Control  6
+Reform Act of 2018 (50  7
+U.S.C. 4801 et seq.);  8
+(BB) in detecting and  9
+deterring illegal diversion of  10
+the covered integrated cir -11
+cuit products; and  12
+(CC) in enhancing per -13
+sons’ global inventory man -14
+agement; and 15
+(cc) the susceptibility of the  16
+methods examined under sub -17
+clause (I) to tampering, dis -18
+abling, or other forms of manipu -19
+lation; and 20
+(III) an estimate of the expected  21
+costs to implement at-scale methods  22
+to tamper with, disable, or manipulate  23
+a covered integrated circuit product,  24
+ROS26J83 28T  S.L.C. 
+or otherwise circumvent the methods  1
+examined under subclause (I).  2
+(B) REPORT TO CONGRESS .— 3
+(i) I N GENERAL .—Not later than two  4
+years after the date of the enactment of  5
+this Act, and annually thereafter for three  6
+years, the Under Secretary shall submit to  7
+the appropriate congressional committees a  8
+report on the results of the assessment re -9
+quired by subparagraph (A), including—  10
+(I) an identification of the chip  11
+security mechanisms, if any, to be in -12
+cluded in the requirements for en -13
+hanced chip security mechanisms;  14
+(II) an identification of research  15
+and development directions that could  16
+be used to improve the robustness of  17
+chip security mechanisms and incen -18
+tives to promote such research and  19
+development directions; 20
+(III) if applicable, a roadmap for  21
+the timely implementation of the en -22
+hanced chip security mechanisms; and  23
+(IV) any recommendations for  24
+modifications to relevant export con -25
+ROS26J83 28T  S.L.C. 
+trols to allow for more flexibility with  1
+respect to the countries to or in which  2
+covered integrated circuit products  3
+may be exported, reexported, or in-  4
+country transferred if the products in -5
+clude enhanced chip security mecha -6
+nisms. 7
+(ii) F ORM.—The report required by  8
+subparagraph (A) shall be submitted in  9
+unclassified form, but may include a classi -10
+fied annex. 11
+(C) IMPLEMENTATION.— 12
+(i) I N GENERAL .—If any enhanced  13
+chip security mechanisms identified pursu -14
+ant to subparagraph (A)(i) are determined  15
+by the Under Secretary to be appropriate,  16
+the Under Secretary may, not later than  17
+two years after the date on which the  18
+Under Secretary completes the assessment  19
+required by subparagraph (A), require any  20
+covered integrated circuit product to incor -21
+porate the enhanced chip security mecha -22
+nisms, or for additional mechanisms to be  23
+otherwise implemented, at the time the  24
+ROS26J83 28T  S.L.C. 
+product is exported, reexported, or in-coun -1
+try transferred to or in a foreign country.  2
+(ii) P RIVACY AND CYBERSECURITY .— 3
+In assessing and developing requirements  4
+for enhanced chip security mechanisms  5
+under this paragraph, the Under Secretary  6
+shall prioritize mitigation of confidentiality  7
+and cybersecurity risk.  8
+(3) ENFORCEMENT AUTHORITY.—In addition to  9
+the penalty and enforcement authorities granted to  10
+the Under Secretary under the Export Control Re -11
+form Act of 2018 (50 U.S.C. 4801 et seq.) or other -12
+wise provided by law, in carrying out this subsection,  13
+the Under Secretary may—  14
+(A) verify, in a manner the Under Sec -15
+retary determines appropriate, the ownership  16
+and location of a covered integrated circuit  17
+product that has been exported, reexported, or  18
+in-country transferred to or in a foreign coun -19
+try; 20
+(B) maintain a record of covered inte -21
+grated circuit products and include in the  22
+record the location and current end-user of each  23
+such product; and  24
+ROS26J83 28T  S.L.C. 
+(C) require any person involved in the de -1
+sign, manufacture, sale, physical security, over -2
+sight, distribution, export, or licensed transfer  3
+of a covered integrated circuit product being ex -4
+ported, re-exported, or in-country-transferred to  5
+a foreign country to provide the information  6
+needed to maintain the record (such as essential  7
+information relating to the chip security mecha -8
+nisms, or the end-user of covered integrated cir -9
+cuit products located outside of the United  10
+States). 11
+(4) F OREIGN COMPETITIVENESS ASSESSMENT  12
+AND RELATED AUTHORITIES .— 13
+(A) I N GENERAL .—The Under Secretary  14
+shall annually assess the competitiveness of for -15
+eign covered integrated circuit products in rela -16
+tion to United States covered integrated circuit  17
+products. 18
+(B) W AIVER.—The Under Secretary, in  19
+consultation with the Secretary of State, the  20
+Secretary of Defense, and the Secretary of En -21
+ergy, may waive any requirements of this sec -22
+tion if the Under Secretary, in consultation  23
+with such Secretaries, determines that the im -24
+plementation of chip security mechanisms poses  25
+ROS26J83 28T  S.L.C. 
+an undue burden on United States competitive -1
+ness, is inconsistent with the national security  2
+interests of the United States, and that the  3
+Under Secretary exercised any and all relevant  4
+authorities under the Export Control Reform  5
+Act of 2018 (50 U.S.C. 4801 et seq.) and found  6
+that it insufficiently addressed issues arising  7
+from the presence of sufficient volume of for -8
+eign covered integrated circuit products not cov -9
+ered by the requirements of this section.  10
+(C) C ONGRESSIONAL NOTIFICATION .—Not 11
+later than 30 days before the date on which a  12
+waiver is issued under subparagraph (B), the  13
+Under Secretary shall provide a written notifi -14
+cation to the appropriate congressional commit -15
+tees containing a detailed quantitative analysis  16
+demonstrating the rationale for the waiver and  17
+that the Under Secretary exercised any and all  18
+relevant authorities under the Export Control  19
+Reform Act of 2018 (50 U.S.C. 4801 et seq.)  20
+and found that it insufficiently addressed issues  21
+arising from the presence of sufficient volume  22
+of foreign covered integrated circuit products  23
+not covered by the requirements of this section.  24
+ROS26J83 28T  S.L.C. 
+(5) E NFORCEMENT.—A violation of any provi -1
+sion of this section, or of any regulation, order, li -2
+cense, or other authorization issued pursuant to this  3
+section shall be deemed a violation of the Export  4
+Control Reform Act of 2018 (50 U.S.C. 4801 et  5
+seq.). 6
+(6) A DMINISTRATIVE PROCEDURES AND CON -7
+FIDENTIALITY OF INFORMATION .—The provisions of  8
+sections 1762 and 1761(h) of the Export Control  9
+Reform Act of 2018 (50 U.S.C. 4821 and 4820(h))  10
+shall apply to this section in the same manner and  11
+to the same extent as such provisions apply to the  12
+Export Control Reform Act of 2018.  13
+SEC. 5. STRENGTHENING ENFORCEMENT, LICENSE PROC -14
+ESSING, AND IMPACT ASSESSMENTS UNDER  15
+THE EXPORT CONTROL REFORM ACT OF 2018.  16
+(a) INCREASE IN CIVIL PENALTIES.— 17
+(1) IN GENERAL .—Section 1760(c)(1)(A) of the  18
+Export Control Reform Act of 2018 (50 U.S.C.  19
+4819(c)(1)(A)) is amended—  20
+(A) by striking ‘‘$300,000’’ and inserting  21
+‘‘$1,200,000’’; and 22
+(B) by striking ‘‘twice the value of the  23
+transaction’’ and inserting ‘‘four times the  24
+value of the transaction’’.  25
+ROS26J83 28T  S.L.C. 
+(2) A PPLICABILITY.—This subsection, and the  1
+amendments made by this subsection, shall apply  2
+with respect to a violation of the Export Control Re -3
+form Act of 2018 (50 U.S.C. 4801 et seq.) or any  4
+regulation, order, or license issued under such Act,  5
+committed on or after the date of the enactment of  6
+this Act. 7
+(b) E XPEDITIOUS PROCESSING OF LICENSE APPLI-8
+CATIONS.— 9
+(1) L ICENSING TIMELINE ; LICENSING RE -10
+VIEWS.—Section 1756 of the Export Control Reform  11
+Act of 2018 (50 U.S.C. 4815) is amended—  12
+(A) by redesignating subsection (e) as sub -13
+section (g); 14
+(B) in subsection (g), as so redesignated,  15
+in the header, by striking ‘‘R EPORT’’ and in -16
+serting ‘‘A NNUAL REPORT ON END USE 17
+CHECKS’’; and 18
+(C) by inserting after subsection (d) the  19
+following new subsections:  20
+‘‘(e) LICENSING TIMELINE.— 21
+‘‘(1) I N GENERAL .—Not later than 90 days  22
+after the date on which an application for a license  23
+under this section is submitted, the Secretary should  24
+ROS26J83 28T  S.L.C. 
+make a licensing decision and notify the applicant of  1
+such decision. 2
+‘‘(2) D ELAYED APPLICATION .—If no licensing  3
+decision is made not later than 120 days after the  4
+date on which an application for a license under this  5
+section was submitted, the Secretary shall notify the  6
+applicant of the status of such application, the rea -7
+son such a decision has not been made, and request  8
+any additional information necessary to make such  9
+a decision. 10
+‘‘(f) L ICENSING REVIEWS.—Licensing officers with  11
+relevant subject matter expertise shall play an essential  12
+role in conducting license reviews of all applications for  13
+a license under this section.’’. 14
+(2) Q UARTERLY REPORT ON LICENSE PROC -15
+ESSING.—Section 1756 of the Export Control Re -16
+form Act of 2018 (50 U.S.C. 4815) is amended by  17
+adding at the end the following:  18
+‘‘(f) Q UARTERLY REPORT ON LICENSE PROC-19
+ESSING.— 20
+‘‘(1) I N GENERAL .—Not later than 180 days  21
+after the date of the enactment of this subsection,  22
+and not less frequently than quarterly thereafter, the  23
+Secretary shall submit to the appropriate congres -24
+sional committees a report detailing the processing  25
+ROS26J83 28T  S.L.C. 
+of license applications and other requests for author -1
+ization for the export, reexport, release, and in-coun -2
+try transfer of items controlled under this section.  3
+‘‘(2) ELEMENTS.— 4
+‘‘(A) I NITIAL REPORT .—The first report  5
+required by paragraph (1) shall include, with  6
+respect to the preceding one-year period, the  7
+following: 8
+‘‘(i) The total number of license appli -9
+cations submitted. 10
+‘‘(ii) On the date on which such re -11
+port is submitted, the total number of li -12
+cense applications in the below statuses on  13
+the: 14
+‘‘(I) Received. 15
+‘‘(II) On hold (i.e., on hold with -16
+out action). 17
+‘‘(III) Referred to another de -18
+partment or agency.  19
+‘‘(IV) Signed off by a Licensing  20
+Officer. 21
+‘‘(V) Countersigned. 22
+‘‘(VI) Validated. 23
+ROS26J83 28T  S.L.C. 
+‘‘(iii) A breakdown of the total num -1
+ber of licenses approved, denied, and re -2
+turned without action.  3
+‘‘(iv) The average and median proc -4
+essing time for all license applications, in  5
+calendar days from the date on which an  6
+application is first submitted to the date  7
+on which a decision on an application is  8
+communicated to the applicant.  9
+‘‘(v) The average and median proc -10
+essing time of license applications broken  11
+out by— 12
+‘‘(I) end-user country (for license  13
+applications with multiple end-user  14
+countries listed, such applications  15
+shall be included in the calculation of  16
+each country); 17
+‘‘(II) Export Control Classifica -18
+tion Number (‘ECCN’) (for license  19
+applications with multiple ECCNs list -20
+ed, such applications shall be included  21
+in the calculation of each ECCN); and  22
+‘‘(III) whether the license appli -23
+cation was for an export, re-export,  24
+deemed export, or in-country transfer.  25
+ROS26J83 28T  S.L.C. 
+‘‘(vi) The total number of license ap -1
+plications referred to—  2
+‘‘(I) the Department of State;  3
+‘‘(II) the Department of Defense;  4
+or 5
+‘‘(III) the Department of Energy.  6
+‘‘(vii) The number of license applica -7
+tions that remained pending for not less  8
+than 90 calendar days and a summary of  9
+the reasons for such delays, including  10
+interagency referral, pre-license check, or  11
+administrative backlog. 12
+‘‘(B) S UBSEQUENT REPORTS .—Each sub -13
+sequent report required by paragraph (1) shall  14
+include, with respect to the preceding quarter,  15
+the information described in subparagraph  16
+(A)(i) through (A)(vii).  17
+‘‘(3) DEFINITIONS.—In this subsection—  18
+‘‘(A) the term ‘appropriate congressional  19
+committees’ means— 20
+‘‘(i) the Committee on Foreign Affairs  21
+of the House of Representatives; and  22
+‘‘(ii) the Committee on Banking,  23
+Housing, and Urban Affairs of the Senate;  24
+and’’. 25
+ROS26J83 28T  S.L.C. 
+(3) A UDIT AND REPORT BY COMPTROLLER  1
+GENERAL OF THE UNITED STATES .— 2
+(A) I N GENERAL .—Not later than 90 days  3
+after the date of the enactment of this Act, the  4
+Comptroller General of the United States shall  5
+commence an audit of the license review process  6
+of the Bureau of Industry and Security of the  7
+Department of Commerce.  8
+(B) CONTENTS.—The audit required under  9
+paragraph (1) should analyze whether licensing  10
+decisions under the Export Control Reform Act  11
+of 2018 (50 U.S.C. 4801 et seq.) have been  12
+made in an expeditious manner in the preceding  13
+calendar year consistent with the procedures  14
+and timelines mandated by such Act and iden -15
+tify any bottlenecks that may impact the timing  16
+of licensing decisions.  17
+(C) R EPORT.—Not later than one year  18
+after the enactment of this Act, the Comptroller  19
+General of the United States shall—  20
+(i) submit a report with the findings  21
+from the audit required by paragraph (1)  22
+to the Committee on Foreign Affairs of the  23
+House of Representatives and the Com -24
+ROS26J83 28T  S.L.C. 
+mittee on Banking, Housing, and Urban  1
+Affairs of the Senate; and  2
+(ii) post the report on a publicly avail -3
+able website of the United States Govern -4
+ment Accountability Office.  5
+(c) EXPORT CONTROL OFFICER PROGRAM.— 6
+(1) ESTABLISHMENT.— 7
+(A) I N GENERAL .—Not later than 90 days  8
+after the date of the enactment of this Act, the  9
+Secretary of Commerce, acting through the  10
+Under Secretary of Commerce for Industry and  11
+Security, shall establish for a period of 5 years  12
+an Export Control Officer Program (hereinafter  13
+the ‘‘Program’’) to station not less than 30 ex -14
+port control officers at United States diplomatic  15
+or consular posts.  16
+(B) PROGRAM DIRECTOR.— 17
+(i) APPOINTMENT.—Not later than 90  18
+days after the date of the enactment of  19
+this Act, the Secretary of Commerce shall  20
+appoint, from among the full-time equiva -21
+lent employees of the Department of Com -22
+merce, a Director to lead the Program.  23
+(ii) R ESPONSIBILITIES.—The Director 24
+shall be responsible for overseeing the hir -25
+ROS26J83 28T  S.L.C. 
+ing of the export control officers in the  1
+Program and coordinating with the Sec -2
+retary of State to strategically station the  3
+officers in a manner that ensures geo -4
+graphic coverage for every region of the  5
+world. 6
+(2) DUTIES.—Each export control officer within  7
+the Program shall fulfill, within the geographic re -8
+gion the officer is stationed, the following duties:  9
+(A) Managing and conducting end-use  10
+checks with persons involved in transactions of  11
+items subject to the export controls policies  12
+under the administrative jurisdiction of the Bu -13
+reau, to improve the scope and effectiveness of  14
+such checks. 15
+(B) Informing and advising United States  16
+diplomatic or consular posts on the export con -17
+trols policies under the administrative jurisdic -18
+tion of the Bureau.  19
+(C) Performing industry outreach to en -20
+hance compliance with the export controls poli -21
+cies under the administrative jurisdiction of the  22
+Bureau. 23
+(D) Liaising with foreign governments to  24
+enhance cooperation and coordination with the  25
+ROS26J83 28T  S.L.C. 
+United States with respect to the export control  1
+policies under the administrative jurisdiction of  2
+the Bureau and the enforcement practices of  3
+the Bureau. 4
+(E) Sharing information with the Bureau’s  5
+officials regarding the enforcement challenges,  6
+trends, and priorities of the Bureau.  7
+(F) Identifying the best targets with re -8
+spect to who the Bureau should conduct end-  9
+use checks on.  10
+(d) T EN-YEAR STATUTE OF LIMITATIONS FOR EX-11
+PORT CONTROL VIOLATIONS.—Section 1760 of the Ex -12
+port Control Reform Act of 2018 (50 U.S.C. 4819) is  13
+amended by adding at the end the following: 14
+‘‘(g) STATUTE OF LIMITATIONS.— 15
+‘‘(1) T IME FOR COMMENCING PROCEEDINGS .— 16
+‘‘(A) I N GENERAL .—An action, suit, or  17
+proceeding for the enforcement of any civil fine,  18
+penalty, or forfeiture, pecuniary or otherwise,  19
+under this section shall not be entertained if  20
+commenced later than 10 years after the date  21
+of the violation upon which the civil fine, pen -22
+alty, or forfeiture is based.  23
+‘‘(B) C OMMENCEMENT.—For purposes of  24
+this paragraph, the commencement of an ac -25
+ROS26J83 28T  S.L.C. 
+tion, suit, or proceeding includes the issuance of  1
+a charging letter.  2
+‘‘(2) T IME FOR INDICTMENT .—No person shall  3
+be prosecuted, tried, or punished for any offense  4
+under subsection (a) unless the indictment is found  5
+or the information is instituted within 10 years after  6
+the latest date of the violation upon which the in -7
+dictment or information is based.’’.  8
+(e) R EPORT ON IMPACT AND EFFECTIVENESS OF  9
+SEMICONDUCTOR AND ADVANCED COMPUTING EXPORT 10
+CONTROLS.— 11
+(1) I N GENERAL .—Not later than 360 days  12
+after the date of the enactment of this Act, the  13
+Under Secretary of Commerce for Industry and Se -14
+curity (in this section referred to as the ‘‘Under Sec -15
+retary’’), in coordination with other Federal agencies  16
+as appropriate, shall submit to the appropriate con -17
+gressional committees a report on the impact and ef -18
+fectiveness of United States semiconductor export  19
+controls on the PRC.  20
+(2) E LEMENTS.—The report required by para -21
+graph (1) shall include a comprehensive inventory of  22
+all United States export controls concerning semi -23
+conductors and semiconductor manufacturing equip -24
+ment (SME), semiconductor materials, and related  25
+ROS26J83 28T  S.L.C. 
+consumable inputs destined for the PRC. For each  1
+such control, the report should detail the following:  2
+(A) A short description of the control and  3
+when it was imposed.  4
+(B) Whether the control constitutes a tech -5
+nology control, an end-use control, or an end-  6
+user control. 7
+(C) Whether such control is unilateral in  8
+nature or has been implemented by any inter -9
+national partners and allies.  10
+(D) An analysis, including quantitative  11
+data and evidence to the maximum extent prac -12
+ticable, on— 13
+(i) the intended goal or stated purpose  14
+of the control when it was originally im -15
+posed; 16
+(ii) the impact of the control on the  17
+PRC’s military, intelligence, and surveil -18
+lance capabilities; 19
+(iii) the impact of the control on the  20
+PRC’s ability to develop, manufacture, and  21
+acquire advanced integrated circuits;  22
+(iv) the impact of the control on the  23
+broader PRC indigenous semiconductor in -24
+ROS26J83 28T  S.L.C. 
+dustry, its revenue, and global market  1
+share; 2
+(v) the impact of the control on PRC  3
+artificial intelligence capabilities, including,  4
+but not limited to computing capacity,  5
+model usage, and data-processing capacity;  6
+(vi) the impact of the control on the  7
+revenue and global market share of United  8
+States companies, and if negatively im -9
+pacted, whether that revenue went to com -10
+panies headquartered in allied countries or  11
+to PRC companies;  12
+(vii) the impact of the control on  13
+United States long-term technology leader -14
+ship and global competitiveness; and  15
+(viii) a determination as to whether  16
+the control has been and remains effective  17
+in achieving its stated national security ob -18
+jective. 19
+(E) An analysis of whether the availability  20
+of comparable items, software, or technology  21
+from sources outside the United States has un -22
+dermined the effectiveness of the control. In de -23
+tailing such foreign availability, the Under Sec -24
+retary shall include whether the foreign avail -25
+ROS26J83 28T  S.L.C. 
+ability originates from within the PRC or from  1
+allies and partners of the United States.  2
+(3) A DDITIONAL ELEMENTS .—The report re -3
+quired by paragraph (1) shall also identify—  4
+(A) controls that have been the most suc -5
+cessful in constraining the PRC’s strategic ca -6
+pabilities; 7
+(B) a list of controls, if any, that have  8
+failed to constrain the PRC and disproportion -9
+ately harm United States industry without a  10
+corresponding advancement in United States  11
+national security and foreign policy, and the  12
+reason for why the control has failed to con -13
+strain the PRC;  14
+(C) recommendations on how to bolster co -15
+operation with United States industry to en -16
+hance compliance with the controls and the  17
+overall effectiveness of controls; and  18
+(D) a set of recommendations to improve  19
+the efficacy of the export control regime, includ -20
+ing— 21
+(i) specific refinements to existing  22
+controls; 23
+(ii) methods for bolstering enforce -24
+ment efforts; and  25
+ROS26J83 28T  S.L.C. 
+(iii) recommendations for closing di -1
+version loopholes. 2
+(4) S TAKEHOLDER ENGAGEMENT .—In carrying  3
+out the requirements under paragraph (1), the  4
+Under Secretary shall engage relevant stakeholders  5
+to inform the assessment of United States export  6
+controls, including— 7
+(A) relevant Federal departments and  8
+agencies; 9
+(B) private sector entities from the United  10
+States and allied semiconductor, semiconductor  11
+manufacturing equipment, and advanced com -12
+puting sectors, as well as other participants in  13
+the semiconductor supply chainb; and  14
+(C) individuals from academic institutions,  15
+think tanks, and other research organizations  16
+with relevant expertise;  17
+(5) F ORM.—The report required by paragraph  18
+(1) shall be submitted in unclassified form and post -19
+ed on the Department’s website. The Under Sec -20
+retary may include a classified annex as appropriate.  21
+(6) D EFINED TERM .—In this subsection, the  22
+term ‘‘appropriate congressional committees’’  23
+means— 24
+ROS26J83 28T  S.L.C. 
+(A) the Committee on Foreign Affairs of  1
+the House of Representatives; and  2
+(B) the Committee on Foreign Relations  3
+and the Committee on Banking, Housing, and  4
+Urban Affairs of the Senate.  5
+SEC. 6. BLOCKING LARGE-SCALE ADVERSARIAL DISTILLA -6
+TION EFFORTS. 7
+(a) S ENSE OF CONGRESS.—It is the sense of Con -8
+gress that— 9
+(1) artificial intelligence models owned by  10
+United States private sector entities are essential for  11
+advancing economic and national security interests  12
+of the United States;  13
+(2) many of the most advanced artificial intel -14
+ligence models owned by United States entities are  15
+‘‘closed-source models’’ whose unique technical char -16
+acteristics are not openly shared or published;  17
+(3) the unauthorized acquisition of model capa -18
+bilities, such as model weights, model architectures,  19
+and other technical characteristics of closed-source  20
+artificial intelligence models, by persons of concern  21
+through model extraction attacks represents a threat  22
+to the national security and foreign policy interests  23
+of the United States, as well as the intellectual prop -24
+ROS26J83 28T  S.L.C. 
+erty rights and economic competitiveness of United  1
+States entities; 2
+(4) the United States Government, in coopera -3
+tion with private owners of closed-source artificial  4
+intelligence models, should take steps to identify,  5
+punish, and deter model extraction attacks on the  6
+protected capabilities of closed-source artificial intel -7
+ligence models by persons of concern;  8
+(5) model extraction attacks against United  9
+States closed-source artificial intelligence models  10
+allow foreign adversaries a short cut to acquiring ad -11
+vanced artificial intelligence capabilities; and  12
+(6) authorized model training practices that ad -13
+here to the terms of service or are otherwise con -14
+sistent with contractual terms set by the owners of  15
+closed-source artificial intelligence models are a le -16
+gitimate research method that play an important  17
+role in artificial intelligence research and are fun -18
+damentally distinct from model extraction attacks  19
+addressed by this section.  20
+(b) A SSESSMENT OF MODEL EXTRACTION ATTACKS 21
+AND FRAUDULENT ACCOUNT NETWORK PROVIDERS.— 22
+(1) I N GENERAL .—Not later than 90 days after  23
+the date of the enactment of this Act, the President  24
+shall complete an assessment to determine—  25
+ROS26J83 28T  S.L.C. 
+(A) which, if any, persons of concern have  1
+conducted or are currently conducting model ex -2
+traction attacks against closed-source artificial  3
+intelligence models owned by United States per -4
+sons; 5
+(B) which, if any, entities are fraudulent  6
+account network providers; and  7
+(C) which, if any, artificial intelligence  8
+models have been derived from model extraction  9
+attacks by persons of concern against closed-  10
+source artificial intelligence models owned by  11
+United States persons or have benefitted from  12
+activities of entities acting as fraudulent ac -13
+count network providers.  14
+(2) M ATTERS TO BE INCLUDED .—The assess -15
+ment required by paragraph (1) shall include the fol -16
+lowing: 17
+(A) A determination of which persons of  18
+concern have either previously engaged in or  19
+are currently engaging in model extraction at -20
+tacks. 21
+(B) A determination of which entities are  22
+fraudulent account network providers.  23
+(C) A determination of the countries, if  24
+any— 25
+ROS26J83 28T  S.L.C. 
+(i) from which model extraction at -1
+tacks have originated; and  2
+(ii) in which fraudulent account net -3
+work providers exist.  4
+(D) An identification of which, if any,  5
+agencies or instrumentalities of governments of  6
+countries of concern or persons have provided  7
+or are providing material assistance to persons  8
+of concern identified pursuant to subparagraph  9
+(A) or entities identified pursuant to subpara -10
+graph (B). 11
+(E) An analysis of the methods employed  12
+by persons of concern identified pursuant to  13
+subparagraph (A) and entities identified pursu -14
+ant to subparagraph (B), including—  15
+(i) the role of fraudulent account net -16
+work providers in model extraction attacks,  17
+including, to the extent possible, the phys -18
+ical location of offices and data centers  19
+used by such providers; and  20
+(ii) a determination, to the extent pos -21
+sible, of the number of attempted model  22
+extraction attacks that occurred during the  23
+two calendar years preceding the date on  24
+ROS26J83 28T  S.L.C. 
+which the President begins the assessment  1
+required by paragraph (1).  2
+(F) An examination of the strengths and  3
+weaknesses of various detection approaches that  4
+can be used to determine whether a model ex -5
+traction attack has occurred or is occurring.  6
+(G) An assessment of the economic and  7
+national security consequences of successful  8
+model extraction attacks by persons of concern  9
+that occurred during the two calendar years  10
+preceding the date on which the President be -11
+gins the assessment required by paragraph (1).  12
+(H) Steps detailing how the United States  13
+Government is assisting owners of closed-source  14
+artificial intelligence models that have been the  15
+target or victim of model extraction attacks in  16
+detecting model extraction attacks, deterring  17
+future model extraction attacks, punishing per -18
+sons of concern that engage in model extraction  19
+attacks, and punishing entities that are fraudu -20
+lent account network providers.  21
+(I) A diplomatic strategy, in coordination  22
+with the Secretary of State, to leverage allies  23
+and partners of the United States in detecting  24
+ROS26J83 28T  S.L.C. 
+and preventing model extraction attacks by per -1
+sons of concern.  2
+(3) PUBLIC CONSULTATION.— 3
+(A) I N GENERAL .—In conducting the as -4
+sessment required by paragraph (1), the Presi -5
+dent shall consult with owners of closed-source  6
+artificial intelligence models that have been the  7
+targets or victims of model extraction attacks,  8
+cloud hosting platforms that host closed-source  9
+artificial intelligence models, academic experts,  10
+industry fora, and other appropriate entities—  11
+(i) to identify patterns of behavior  12
+and methods of attackers to better inform  13
+efforts of the United States Government  14
+and the private sector to detect model ex -15
+traction attacks; 16
+(ii) to develop best practices for de -17
+fending against model extraction attacks;  18
+and 19
+(iii) to develop best practices for iden -20
+tifying activities of fraudulent account net -21
+work providers that facilitate model extrac -22
+tion attacks. 23
+(B) V OLUNTARY PARTICIPATION .—The 24
+participation of owners of closed-source artifi -25
+ROS26J83 28T  S.L.C. 
+cial intelligence models and cloud hosting plat -1
+forms described in subparagraph (A) in con -2
+sultations under that subparagraph shall be vol -3
+untary. 4
+(4) REPORT.— 5
+(A) I N GENERAL .—Not later than 210  6
+days after the date of the enactment of this  7
+Act, the President shall submit to the appro -8
+priate congressional committees a report that  9
+contains the findings of the assessment required  10
+by paragraph (1).  11
+(B) U PDATES.—Not later than one year  12
+after submitting the report required by sub -13
+paragraph (A), and annually thereafter for  14
+three years, the President shall submit to the  15
+appropriate congressional committees an update  16
+to the report listing any additional persons of  17
+concern identified pursuant to paragraph (1).  18
+(C) F ORM.—The report required by sub -19
+paragraph (A), and each update required by  20
+subparagraph (B), shall be submitted in unclas -21
+sified form, but may contain a classified annex.  22
+(5) R OUTINE ASSESSMENT .—The President  23
+shall routinely assess for—  24
+ROS26J83 28T  S.L.C. 
+(A) trends or developments in model ex -1
+traction attacks directed against owners of  2
+closed-source artificial intelligence models that  3
+occur after the date of completion of the assess -4
+ment required by paragraph (1), including  5
+available information on the effectiveness of the  6
+best practices to detect, prevent, and respond to  7
+model extraction attacks under paragraph (8);  8
+(B) the extent to which fraudulent account  9
+network providers may continue to facilitate  10
+model extraction attacks after that date;  11
+(C) the extent to which model extraction  12
+attacks or activities by entities acting as fraud -13
+ulent account network providers contribute to  14
+the development of artificial intelligence models  15
+by persons of concern; and  16
+(D) any material changes related to the  17
+national security of the United States and to  18
+other matters specified in paragraph (2).  19
+(6) I NDUSTRY COORDINATION .—The Secretary  20
+of Commerce, in coordination with the heads of such  21
+other Federal departments and agencies as the  22
+President determines appropriate, shall establish an  23
+information-sharing mechanism that allows owners  24
+of closed-source artificial intelligence models to vol -25
+ROS26J83 28T  S.L.C. 
+untarily, quickly, and confidentially share informa -1
+tion about model extraction attacks and fraudulent  2
+account network providers with the Department of  3
+Commerce. 4
+(7) AI MODEL EXTRACTION ATTACKERS LIST .— 5
+(A) I N GENERAL .—The Secretary of Com -6
+merce, in coordination with the heads of such  7
+other departments or agencies of the Federal  8
+Government as the President determines appro -9
+priate, shall— 10
+(i) maintain a list, to be known as the  11
+‘‘AI Model Extraction Attackers List’’,  12
+that displays information about—  13
+(I) specific persons of concern  14
+identified pursuant to an assessment  15
+required by paragraph (1) or (5) as  16
+having conducted or directed model  17
+extraction attacks in the past year;  18
+and 19
+(II) artificial intelligence models  20
+that have been derived from model ex -21
+traction attacks by persons of concern  22
+against closed-source artificial intel -23
+ligence models owned by United  24
+States persons or have benefitted  25
+ROS26J83 28T  S.L.C. 
+from activities of entities acting as  1
+fraudulent account network providers;  2
+and 3
+(ii) publish the list on a publicly avail -4
+able website of the Department of Com -5
+merce. 6
+(B) P ROTECTION OF CONFIDENTIAL IN -7
+FORMATION.—The Secretary of Commerce may  8
+not, in publishing the list required by subpara -9
+graph (A) on a publicly available website of the  10
+Department of Commerce, disclose confidential  11
+information provided by the owner of a closed-  12
+source artificial intelligence model without the  13
+express permission of the owner.  14
+(C) D UE PROCESS .—Before including any  15
+person or model on the list under subparagraph  16
+(A), the Secretary shall provide the affected  17
+person or organization notice of the proposed  18
+designation, a summary of the supporting evi -19
+dence, and a reasonable opportunity to respond,  20
+subject to the protection of classified and con -21
+fidential information. The Secretary shall also  22
+offer opportunities after publication for any af -23
+fected person or organization with an ex-post  24
+opportunity to present evidence that inclusion  25
+ROS26J83 28T  S.L.C. 
+in the list under subparagraph (A) was wrong -1
+ful. 2
+(8) PUBLIC GUIDANCE.— 3
+(A) I N GENERAL .—Not later than 210  4
+days after the date of the enactment of this  5
+Act, the President shall publish a report com -6
+prising of best practices to detect, prevent, and  7
+respond to model extraction attacks.  8
+(B) P UBLIC ACCESS .—The report required  9
+by subparagraph (A) shall be made publicly  10
+available. 11
+(C) P ROTECTION OF CONFIDENTIAL IN -12
+FORMATION.— 13
+(i) IN GENERAL .—Any confidential in -14
+formation provided to the President by the  15
+owner of a closed-source artificial intel -16
+ligence model shall be exempt from disclo -17
+sure under section 552(b)(3) of title 5,  18
+United States Code (commonly referred to  19
+as the ‘‘Freedom of Information Act’’), un -20
+less the owner expressly consents to the  21
+disclosure. 22
+(ii) M ATTERS INCLUDED .—Confiden-23
+tial information protected from disclosure  24
+pursuant to clause (i) includes, but is not  25
+ROS26J83 28T  S.L.C. 
+limited to, competitively sensitive informa -1
+tion, which may include any document or  2
+other tangible thing or oral transmission  3
+that contains financial, business, commer -4
+cial, scientific, technical, economic, or engi -5
+neering information or data, including, but  6
+not limited to—  7
+(I) nonpublic customer and sup -8
+plier lists; 9
+(II) specific price and other  10
+terms of sale to customers;  11
+(III) sales records, projections,  12
+and forecasts; 13
+(IV) inventory levels;  14
+(V) capacity and capacity utiliza -15
+tion; 16
+(VI) nonaggregated cost informa -17
+tion; 18
+(VII) sourcing and procurement  19
+information; 20
+(VIII) manufacturing and pro -21
+duction information; 22
+(IX) systems and data designs;  23
+(X) trade secrets; and  24
+ROS26J83 28T  S.L.C. 
+(XI) methods, techniques, proc -1
+esses, procedures, programs, codes, or  2
+similar information, whether tangible  3
+or intangible, and regardless of the  4
+method of storage, compilation, or  5
+recordation, if the owner thereof has  6
+taken reasonable measures to protect  7
+the information from disclosure to the  8
+public or competitors.  9
+(9) T ERMINATION.—The provisions of this sub -10
+section, and any actions taken pursuant to this sub -11
+section, shall terminate on the date that is five years  12
+after the date of the enactment of this Act.  13
+(c) EXPORT CONTROL ACTION AGAINST MODEL EX-14
+TRACTION ATTACKERS AND FRAUDULENT ACCOUNT NET-15
+WORK PROVIDERS.— 16
+(1) I N GENERAL .—Not later than 210 days  17
+after the date of the enactment of this Act, the  18
+Under Secretary of Commerce for Industry and Se -19
+curity, in coordination with the head of each agency  20
+that is a member of the End-User Review Com -21
+mittee, shall make a determination, by majority vote  22
+of the Committee, with respect to whether each enti -23
+ty described in paragraph (2) should be added to the  24
+Entity List maintained by the Bureau of Industry  25
+ROS26J83 28T  S.L.C. 
+and Security and set forth in Supplement No. 4 to  1
+part 744 of title 15, Code of Federal Regulations, or  2
+any successor regulations.  3
+(2) E NTITIES DESCRIBED .—An entity described  4
+in this paragraph is a person of concern or entity  5
+identified as a fraudulent account network provider  6
+under paragraph (1) or (5) of subsection (b).  7
+(d) A UTHORIZATION OF THE IMPOSITION OF SANC-8
+TIONS WITH RESPECT TO MODEL EXTRACTION ATTACKS 9
+AND FRAUDULENT ACCOUNT NETWORK PROVIDERS.— 10
+(1) I N GENERAL .—The President may impose  11
+the sanctions described in paragraph (2) with re -12
+spect to any foreign person that the President deter -13
+mines is a foreign person identified as a fraudulent  14
+account network provider under paragraph (1) or  15
+(5) of subsection (b) and that knowingly and materi -16
+ally facilitates a model extraction attack or an at -17
+tempt to conduct such an attack.  18
+(2) S ANCTIONS DESCRIBED .—The President  19
+may exercise all of the powers granted to the Presi -20
+dent under the International Emergency Economic  21
+Powers Act (50 U.S.C. 1701 et seq.) to the extent  22
+necessary to block and prohibit all transactions in  23
+property and interests in property of a foreign per -24
+son described in paragraph (1) if such property and  25
+ROS26J83 28T  S.L.C. 
+interests in property are in the United States, come  1
+within the United States, or are or come within the  2
+possession or control of a United States person.  3
+(3) EXCEPTIONS.— 4
+(A) E XCEPTION RELATING TO THE PROVI -5
+SION OF HUMANITARIAN ASSISTANCE .—Sanc-6
+tions under this subsection shall not apply to—  7
+(i) the conduct of facilitation of a  8
+transaction for the provision of agricultural  9
+commodities, food, medicine, medical de -10
+vices, or humanitarian assistance, or for  11
+humanitarian purposes; or  12
+(ii) transactions that are necessary for  13
+or related to the activities described in  14
+clause (i). 15
+(B) E XCEPTION FOR INTELLIGENCE , LAW 16
+ENFORCEMENT, AND NATIONAL SECURITY AC -17
+TIVITIES.—Sanctions under this subsection  18
+shall not apply to any authorized intelligence,  19
+law enforcement, or national security activities  20
+of the United States.  21
+(C) E XCEPTION TO COMPLY WITH UNITED  22
+NATIONS HEADQUARTERS AGREEMENT AND  23
+LAW ENFORCEMENT ACTIVITIES .—Sanctions 24
+under this subsection shall not apply with re -25
+ROS26J83 28T  S.L.C. 
+spect to an alien if admitting or paroling the  1
+alien into the United States is necessary—  2
+(i) to permit the United States to  3
+comply with the Agreement regarding the  4
+Headquarters of the United Nations,  5
+signed at Lake Success June 26, 1947,  6
+and entered into force November 21, 1947,  7
+between the United Nations and the  8
+United States, or other applicable inter -9
+national obligations of the United States;  10
+or 11
+(ii) to carry out or assist authorized  12
+law enforcement activity in the United  13
+States. 14
+(D) E XCEPTION RELATING TO THE IMPOR -15
+TATION OF GOODS .— 16
+(i) I N GENERAL .—The authority and  17
+requirements to impose sanctions under  18
+this subsection shall not include any au -19
+thority to impose sanctions on the importa -20
+tion of goods or related to sanctions on the  21
+importation of goods.  22
+(ii) G OODS DEFINED .—In this sub -23
+paragraph, the term ‘‘good’’ means any ar -24
+ticle, natural or manmade substance, mate -25
+ROS26J83 28T  S.L.C. 
+rial, supply, or manufactured product, in -1
+cluding inspection and test equipment and  2
+excluding technical data.  3
+(4) I MPLEMENTATION.—The President may ex -4
+ercise all authorities provided under sections 203  5
+and 205 of the International Emergency Economic  6
+Powers Act (50 U.S.C. 1702 and 1704) to carry out  7
+this subsection. 8
+(5) P ENALTIES.—A person that violates, at -9
+tempts to violate, conspires to violate, or causes a  10
+violation of this subsection or any regulation, license,  11
+or order issued to carry out this subsection shall be  12
+subject to the penalties set forth in subsections (b)  13
+and (c) of section 206 of the International Emer -14
+gency Economic Powers Act (50 U.S.C. 1705) to the  15
+same extent as a person that commits an unlawful  16
+act described in subsection (a) of that section.  17
+(6) T ERMINATION.—This subsection and any  18
+sanction imposed pursuant to this subsection shall  19
+terminate on the date that is five years after the  20
+date of the enactment of this Act.  21
+(e) DEFINITIONS.—In this section: 22
+(1) A PPROPRIATE CONGRESSIONAL COMMIT -23
+TEES.—The term ‘‘appropriate congressional com -24
+mittees’’ means— 25
+ROS26J83 28T  S.L.C. 
+(A) the Committee on Commerce, Science,  1
+and Transportation, the Committee on Bank -2
+ing, Housing, and Urban Affairs, the Com -3
+mittee on Foreign Relations, the Committee on  4
+the Judiciary, and the Select Committee on In -5
+telligence of the Senate; and  6
+(B) the Committee on Foreign Affairs, the  7
+Committee on the Judiciary, the Permanent Se -8
+lect Committee on Intelligence, and the Com -9
+mittee on Energy and Commerce of the House  10
+of Representatives. 11
+(2) C LOSED-SOURCE ARTIFICIAL INTELLIGENCE  12
+MODEL.—The term ‘‘closed-source artificial intel -13
+ligence model’’ means any artificial intelligence  14
+model with all of the following characteristics:  15
+(A) Proprietary key technical information,  16
+such as underlying model weights, that are nec -17
+essary to reproduce and independently recreate  18
+the model and that are not willingly shared with  19
+third parties or otherwise made publicly avail -20
+able by the owner of the model;  21
+(B) Access and use governed by terms of  22
+service or contractual agreements that are es -23
+tablished by the owner of the model; and  24
+ROS26J83 28T  S.L.C. 
+(C) Access that is provided via an applica -1
+tion program interface or another consumer-  2
+facing, owner-controlled interface without ena -3
+bling third parties to obtain, modify, or host the  4
+closed-source artificial intelligence model on  5
+their own data servers or other technology un -6
+less specifically authorized by the owner of the  7
+model. 8
+(3) C OUNTRY OF CONCERN .—The term ‘‘coun -9
+try of concern’’ means—  10
+(A) the People’s Republic of China, includ -11
+ing the Hong Kong and Macau Special Admin -12
+istrative Regions; 13
+(B) the Russian Federation; and  14
+(C) any other foreign country listed in  15
+Country Group D:5 in Supplement No. 1 to  16
+part 740 of title 15, Code of Federal Regula -17
+tions, as published on January 1, 2026, that is  18
+designated by the Secretary of Commerce, in  19
+consultation with the Secretary of State, as a  20
+country of concern for purposes of this sub -21
+section and for which notice of such designation  22
+has been published in the Federal Register.  23
+(4) P ERSON OF CONCERN .—The term ‘‘person  24
+of concern’’ means any foreign person that—  25
+ROS26J83 28T  S.L.C. 
+(A) is located or headquartered in, or the  1
+ultimate parent company of which is  2
+headquartered in, a country of concern;  3
+(B) is operating under the direction or  4
+control of any entity located or headquartered  5
+in, or the ultimate parent company of which is  6
+headquartered in, a country of concern; and  7
+(C) is conducting or attempting to conduct  8
+a model extraction attack against closed-source  9
+artificial intelligence models owned by United  10
+States persons and outside of authorized model  11
+training practices. 12
+(5) F OREIGN PERSON .—The term ‘‘foreign per -13
+son’’ means a person that is not a United States  14
+person. 15
+(6) F RAUDULENT ACCOUNT NETWORK PRO -16
+VIDER.— 17
+(A) I N GENERAL .—The term ‘‘fraudulent  18
+account network provider’’ means any foreign  19
+person that knowingly and intentionally creates,  20
+obtains, maintains, sells, brokers, or otherwise  21
+provides access to an account that allows a per -22
+son of concern to access a closed-source artifi -23
+cial intelligence model that the entity would  24
+otherwise be prohibited from accessing as a re -25
+ROS26J83 28T  S.L.C. 
+sult of location restrictions in the terms of serv -1
+ice or a contractual agreement created by the  2
+owner of the model.  3
+(B) E XCEPTION.—For purposes of sub -4
+paragraph (A), an entity that creates or trans -5
+mits location information to enable persons  6
+within countries of concern to access the inter -7
+net for purposes of freedom of expression is  8
+not, on the basis of that activity alone, a fraud -9
+ulent account network provider.  10
+(7) MODEL EXTRACTION ATTACK .— 11
+(A) I N GENERAL .—The term ‘‘model ex -12
+traction attack’’ means the unauthorized, indus -13
+trial-scale extracting of the capabilities of a  14
+closed-source artificial intelligence model to rep -15
+licate, develop, train, or improve another artifi -16
+cial intelligence model, if such extraction—  17
+(i) circumvents technical access con -18
+trols, identity verification requirements, or  19
+geographic access restrictions implemented  20
+by the owner of the model;  21
+(ii) is conducted through fraudulent,  22
+misrepresented, or unauthorized creden -23
+tials; or 24
+ROS26J83 28T  S.L.C. 
+(iii) evades suspensions or revocations  1
+of access imposed by the owner or author -2
+ized provider for violating the terms, condi -3
+tions, or restrictions governing access to or  4
+use of the model, as established by the  5
+owner or authorized provider, that specifi -6
+cally prohibit the use of model outputs or  7
+interactions to replicate, develop, train, or  8
+improve another artificial intelligence  9
+model, provided that a violation of such  10
+terms, conditions, or restrictions alone  11
+shall not constitute a model extraction at -12
+tack under this paragraph.  13
+(B) I NDUSTRIAL-SCALE.—For purposes of  14
+subparagraph (A), the term ‘‘industrial-scale’’  15
+means systematic extraction activity that sig -16
+nificantly exceeds the scale or scope of legiti -17
+mate research or development activities, as de -18
+termined based on the totality of circumstances,  19
+including— 20
+(i) the volume, structure, pattern, co -21
+ordination, or timing of the extraction ac -22
+tivity; 23
+(ii) the concentration of extractions on  24
+specific advanced model capabilities;  25
+ROS26J83 28T  S.L.C. 
+(iii) the use of multiple accounts in a  1
+coordinated manner; and  2
+(iv) the correlation of extraction activ -3
+ity within the development timeline of an -4
+other artificial intelligence model.  5
+(C) E XCLUSION.—For purposes of sub -6
+paragraph (A), the term ‘‘model extraction at -7
+tack’’ does not include—  8
+(i) model training activities conducted  9
+in compliance with the terms, conditions,  10
+and restrictions governing access to and  11
+use of a closed-source artificial intelligence  12
+model, or otherwise conducted within a  13
+permitted exception or the express author -14
+ization of the owner of the model; or  15
+(ii) model training activities, such as  16
+for academic research, cybersecurity test -17
+ing (including independent benchmarking,  18
+safety, and security research), or evalua -19
+tions of artificial intelligence model capa -20
+bilities, that are not conducted by, at the  21
+direction of, in collaboration with, or to the  22
+benefit of a person of concern for the pur -23
+pose of facilitating a model extraction at -24
+tack, do not evade the technical measures  25
+ROS26J83 28T  S.L.C. 
+described in subparagraph (A)(iii), and do  1
+not otherwise pose any material risk to the  2
+national security of the United States.  3
+(8) O WNER.—The term ‘‘owner’’ means, with  4
+respect to a closed-source artificial intelligence  5
+model, the person that—  6
+(A) holds intellectual property rights (in -7
+cluding trade secret, copyright, patent, or other  8
+proprietary rights), contractual rights, or a  9
+combination thereof, sufficient to authorize or  10
+restrict third-party access to, use of, extraction  11
+from, or reproduction of the model, or any  12
+version, instance, or deployment the model,  13
+whether such rights were obtained through de -14
+velopment, acquisition, assignment, license, or  15
+otherwise; and 16
+(B) is a United States person.  17
+(9) P ERSON.—The term ‘‘person’’ means indi -18
+vidual or entity.  19
+(10) U NITED STATES PERSON .—The term  20
+‘‘United States person’’ means—  21
+(A) a United States citizen or an alien law -22
+fully admitted for permanent residence to the  23
+United States; 24
+ROS26J83 28T  S.L.C. 
+(B) an entity organized under the laws of  1
+the United States or any jurisdiction within the  2
+United States, including a foreign branch of  3
+such an entity; or  4
+(C) any person located in the United  5
+States. 6
+SEC. 7. EXTENSION OF FENTANYL SANCTIONS ACT.  7
+Section 7234 of the Fentanyl Sanctions Act (21  8
+U.S.C. 2334) is amended by striking ‘‘the date that is 7  9
+years after the date of the enactment of this Act’’ and  10
+inserting ‘‘December 31, 2033’’. 11

@@ -1,0 +1,266 @@
+{
+  "legis_num": "S. 6088",
+  "title": "Export Controls Modernization Act",
+  "text_sha256": "36200338c38fd030daefeb4820466a1ebddfede09f1db6f087368e711fd1435e",
+  "text_path": "texts/2026-12-21/s-6088.txt",
+  "source_url": "http://docs.house.gov/billsthisweek/20261221/ROS26J83.pdf",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "cabc544c702dea5310051b606807a3077bddb893b4611b692ec4d63d5eee9012",
+  "analyzed_at": "2026-12-22T02:44:44+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "This bill writes into law and tightens U.S. export controls on advanced AI chips. It requires licenses for exports and cloud access to China and other countries of concern, bans the most powerful chips outright for those countries, and pushes allies to match U.S. controls on chipmaking equipment, extending U.S. rules to allied equipment if they do not. It also requires location-verification security mechanisms on exported AI chips, raises export-control penalties and lengthens the time limit for enforcement, and sets up sanctions against foreign actors who illicitly copy U.S. AI models. It also extends the Fentanyl Sanctions Act through 2033.",
+    "key_provisions": [
+      {
+        "description": "Requires a license, with no general licenses allowed, for exports of advanced data-center AI chips to entities in or owned from countries of concern.",
+        "quote": "Under Secretary may not issue a general license for"
+      },
+      {
+        "description": "Requires denial of all licenses for the most powerful ('restricted') AI chips to countries of concern and to listed Chinese military companies.",
+        "quote": "for Export Policy, shall deny all licenses for the export,"
+      },
+      {
+        "description": "Caps licensed shipments of a covered chip to China and Macau at half of what is shipped to U.S. customers.",
+        "quote": "of China and Macau will be not more than 50"
+      },
+      {
+        "description": "Requires licenses for remote or cloud access to covered chips by persons tied to countries of concern.",
+        "quote": "through the internet or a cloud computing service,"
+      },
+      {
+        "description": "Imposes U.S. controls on key chipmaking equipment and its servicing in Chinese and other facilities of concern, and seeks matching controls from allies.",
+        "quote": "servicing of any applicable item located in a"
+      },
+      {
+        "description": "Directs diplomatic efforts to get allied equipment-producing countries to adopt matching controls.",
+        "quote": "of State shall jointly seek to secure agreements with"
+      },
+      {
+        "description": "Requires chip security mechanisms on exported AI chips and lets the agency track each chip's location and end user.",
+        "quote": "record the location and current end-user of each"
+      },
+      {
+        "description": "Quadruples the maximum civil penalty for export-control violations.",
+        "quote": "(B) by striking ‘‘twice the value of the"
+      },
+      {
+        "description": "Sets a 10-year statute of limitations for civil and criminal export-control enforcement.",
+        "quote": "commenced later than 10 years after the date"
+      },
+      {
+        "description": "Sets a nonbinding 90-day goal for license decisions and orders a GAO audit of license processing.",
+        "quote": "commence an audit of the license review process"
+      },
+      {
+        "description": "Creates a public list of foreign AI model extraction attackers and requires consideration of adding them to the Entity List.",
+        "quote": "Entity List maintained by the Bureau of Industry"
+      },
+      {
+        "description": "Extends the Fentanyl Sanctions Act through December 31, 2033.",
+        "quote": "U.S.C. 2334) is amended by striking ‘‘the date that is 7"
+      }
+    ],
+    "untouched": [
+      "integrity",
+      "health_costs",
+      "prices",
+      "housing",
+      "fiscal",
+      "safety",
+      "environment",
+      "immigration",
+      "security",
+      "jobs",
+      "democracy",
+      "education",
+      "energy",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "infrastructure",
+      "public_health",
+      "consumers",
+      "disasters",
+      "children",
+      "small_business",
+      "rural",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "addiction",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Extends sanctions authority against foreign fentanyl traffickers through 2033, keeping a modest supply-side enforcement tool in place.",
+        "reasoning": "Without the extension, the Fentanyl Sanctions Act's authorities would expire. Keeping them lets the government keep sanctioning foreign suppliers of fentanyl and its precursors. Sanctions are one tool among many, so the effect on overdose deaths is likely limited.",
+        "evidence": "Evidence that trafficker sanctions measurably reduce drug supply or overdoses is thin. Supply-side interventions often see substitution and adaptation by traffickers.",
+        "quotes": [
+          "U.S.C. 2334) is amended by striking ‘‘the date that is 7"
+        ]
+      },
+      {
+        "id": "growth",
+        "direction": "worsens",
+        "size": "moderate",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Cuts U.S. chip and chipmaking-equipment sales to China, reducing revenue for a major export sector.",
+        "reasoning": "Countrywide controls on key chipmaking equipment, under a presumption of denial, plus licensing for servicing would shut U.S. equipment makers out of much of the Chinese market, which has been a large share of their revenue. Chip makers also face bans and caps on data-center chip sales to China. The bill's push for allied matching controls and its U.S.-supply-first conditions partly offset the losses to foreign competitors and could support U.S. AI buildout, but the net near-term economic effect on the sector is negative.",
+        "evidence": "Industry financial reports and trade analyses of earlier semiconductor controls show meaningful revenue losses and some market shift to foreign competitors. Estimates of the economy-wide effect vary and are debated.",
+        "quotes": [
+          "servicing of any applicable item located in a",
+          "of China and Macau will be not more than 50"
+        ]
+      },
+      {
+        "id": "foreign",
+        "direction": "improves",
+        "size": "large",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Writes into law and tightens limits on China's access to advanced AI chips, cloud compute and chipmaking tools.",
+        "reasoning": "Writing chip controls into statute removes executive discretion to loosen them. The bill bans top-tier chips to countries of concern, closes the cloud-access loophole, and adds chip tracking and overseas end-use officers to fight smuggling. These steps would slow adversaries' access to frontier AI compute and military-relevant technology. Extending U.S. jurisdiction over allied equipment makers that do not match the controls could strain partnerships, and the controls may speed China's domestic substitution, which lowers confidence.",
+        "evidence": "Many national-security analyses conclude that chip and equipment controls have constrained China's advanced AI compute. Others document smuggling, stockpiling and accelerated Chinese domestic production, so evidence on long-run effectiveness is divided.",
+        "quotes": [
+          "for Export Policy, shall deny all licenses for the export,",
+          "through the internet or a cloud computing service,",
+          "of State shall jointly seek to secure agreements with"
+        ]
+      },
+      {
+        "id": "efficiency",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Adds license-processing goals, quarterly reporting and a GAO audit to speed and track export license decisions.",
+        "reasoning": "The bill sets a 90-day target for license decisions and requires status notices after 120 days. It also requires detailed quarterly processing data and a GAO review of bottlenecks. The 90-day timeline is phrased as 'should' rather than a mandate, and the bill adds new licensing workload, so the net gain in agency performance is modest.",
+        "evidence": "GAO and inspector general reviews have repeatedly found export-license processing delays. Reporting and audit requirements generally improve oversight, but their effect on speed depends on staffing.",
+        "quotes": [
+          "make a licensing decision and notify the applicant of",
+          "commence an audit of the license review process"
+        ]
+      },
+      {
+        "id": "ai",
+        "direction": "improves",
+        "size": "moderate",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Requires tracking of exported AI chips and sanctions on illicit copying of U.S. AI models, limiting uncontrolled spread of frontier AI.",
+        "reasoning": "Chip security mechanisms and a record of each exported chip's location create compute-tracking infrastructure that AI governance researchers widely see as a foundation for managing frontier AI risks. Sanctions and listing of industrial-scale model extraction attackers make it harder to replicate advanced models without the safeguards of their developers. The bill excludes legitimate research and safety testing from 'model extraction,' but restricting access abroad also narrows how widely AI benefits are shared.",
+        "evidence": "Policy research on compute governance supports chip-level verification as feasible and useful, but real-world implementation is untested. Evidence on how much model-extraction enforcement slows capability diffusion is very limited.",
+        "quotes": [
+          "record the location and current end-user of each",
+          "(i) maintain a list, to be known as the"
+        ]
+      },
+      {
+        "id": "science",
+        "direction": "mixed",
+        "size": "moderate",
+        "horizon": "long",
+        "confidence": "low",
+        "headline": "Preserves the U.S. lead in AI computing but reduces chip-industry revenue that funds R&D and may spur Chinese alternatives.",
+        "reasoning": "Prioritizing U.S. customers for chips and denying top-tier compute to rivals helps keep U.S. AI research ahead. Lost China sales reduce revenue that U.S. chip and equipment firms reinvest in R&D. Researchers also disagree on whether tight controls push China to build competitive domestic suppliers faster. These effects plausibly offset, and the evidence does not clearly favor one side.",
+        "evidence": "Economic studies of earlier controls find both reduced revenue for U.S. suppliers and constraints on Chinese capability. The long-run net effect on U.S. technological leadership is genuinely contested.",
+        "quotes": [
+          "of China and Macau will be not more than 50"
+        ]
+      },
+      {
+        "id": "civil_liberties",
+        "direction": "worsens",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "medium",
+        "headline": "Doubles the time limit for export-control prosecutions to 10 years, lengthening defendants' legal exposure.",
+        "reasoning": "The bill sets a 10-year limit for both civil enforcement and criminal indictments, versus the general five-year federal default. Longer limitation periods weaken a standard procedural protection against stale charges. The effect falls on a narrow group of exporters and individuals. The model-extraction list does include notice-and-response due process protections.",
+        "evidence": "Statutes of limitations are a recognized fair-process safeguard. The direction is clear, but the affected population is small.",
+        "quotes": [
+          "commenced later than 10 years after the date",
+          "or the information is instituted within 10 years after"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "Regulating exports and foreign commerce and authorizing sanctions on foreign persons fall within Congress's foreign-commerce and national-security powers. The extended statute of limitations raises ex post facto issues only if applied to revive already-expired charges, which the text does not direct. The model-extraction list includes notice and an opportunity to respond.",
+      "quotes": []
+    },
+    "case_for": "Advanced AI chips and chipmaking tools are the key inputs to frontier AI and modern military capability. Writing firm controls into law, closing cloud and smuggling loopholes, and requiring allies to match U.S. rules would keep adversaries from cheaply catching up while ensuring American buyers are served first. Stronger penalties, overseas enforcement officers, chip tracking and action against model theft give the government real tools to enforce rules that have often been evaded.",
+    "case_against": "Rigid statutory bans and caps remove flexibility to adjust to fast-changing technology and cost U.S. chip and equipment makers large revenues that fund their R&D, possibly handing market share to foreign rivals and speeding China's own chip industry. Reaching into allied countries' equipment makers could strain key partnerships. Mandatory chip-tracking mechanisms are unproven at scale and add compliance burdens, and the longer statute of limitations erodes a basic legal protection.",
+    "uncertainties": [
+      "Whether tighter controls durably slow China's AI and chip progress or mainly accelerate its domestic substitution.",
+      "Whether allies such as the Netherlands and Japan would harmonize their controls or resist the extension of U.S. jurisdiction over their companies.",
+      "How technically feasible and tamper-resistant the required chip security mechanisms will be.",
+      "What aggregate compute threshold the agency sets for remote-access licensing, which determines how broad the cloud controls are.",
+      "Whether the agency has the staffing to meet licensing timelines and the new review workload."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"This bill writes into law and tightens U.S. export controls on advanced AI chips. It requires licenses for exports and cloud access to China and other countries of concern, bans the most powerful chips outright for those countries, and pushes allies to match U.S. controls on chipmaking equipment, extending U.S. rules to allied equipment if they do not. It also requires location-verification security mechanisms on exported AI chips, raises export-control penalties and lengthens the time limit for enforcement, and sets up sanctions against foreign actors who illicitly copy U.S. AI models. It also extends the Fentanyl Sanctions Act through 2033.\",\"key_provisions\":[{\"description\":\"Requires a license, with no general licenses allowed, for exports of advanced data-center AI chips to entities in or owned from countries of concern.\",\"quote\":\"Under Secretary may not issue a general license for\"},{\"description\":\"Requires denial of all licenses for the most powerful ('restricted') AI chips to countries of concern and to listed Chinese military companies.\",\"quote\":\"for Export Policy, shall deny all licenses for the export,\"},{\"description\":\"Caps licensed shipments of a covered chip to China and Macau at half of what is shipped to U.S. customers.\",\"quote\":\"of China and Macau will be not more than 50\"},{\"description\":\"Requires licenses for remote or cloud access to covered chips by persons tied to countries of concern.\",\"quote\":\"through the internet or a cloud computing service,\"},{\"description\":\"Imposes U.S. controls on key chipmaking equipment and its servicing in Chinese and other facilities of concern, and seeks matching controls from allies.\",\"quote\":\"servicing of any applicable item located in a\"},{\"description\":\"Directs diplomatic efforts to get allied equipment-producing countries to adopt matching controls.\",\"quote\":\"of State shall jointly seek to secure agreements with\"},{\"description\":\"Requires chip security mechanisms on exported AI chips and lets the agency track each chip's location and end user.\",\"quote\":\"record the location and current end-user of each\"},{\"description\":\"Quadruples the maximum civil penalty for export-control violations.\",\"quote\":\"(B) by striking ‘‘twice the value of the\"},{\"description\":\"Sets a 10-year statute of limitations for civil and criminal export-control enforcement.\",\"quote\":\"commenced later than 10 years after the date\"},{\"description\":\"Sets a nonbinding 90-day goal for license decisions and orders a GAO audit of license processing.\",\"quote\":\"commence an audit of the license review process\"},{\"description\":\"Creates a public list of foreign AI model extraction attackers and requires consideration of adding them to the Entity List.\",\"quote\":\"Entity List maintained by the Bureau of Industry\"},{\"description\":\"Extends the Fentanyl Sanctions Act through December 31, 2033.\",\"quote\":\"U.S.C. 2334) is amended by striking ‘‘the date that is 7\"}],\"untouched\":[\"integrity\",\"health_costs\",\"prices\",\"housing\",\"fiscal\",\"safety\",\"environment\",\"immigration\",\"security\",\"jobs\",\"democracy\",\"education\",\"energy\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"infrastructure\",\"public_health\",\"consumers\",\"disasters\",\"children\",\"small_business\",\"rural\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"addiction\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Extends sanctions authority against foreign fentanyl traffickers through 2033, keeping a modest supply-side enforcement tool in place.\",\"reasoning\":\"Without the extension, the Fentanyl Sanctions Act's authorities would expire. Keeping them lets the government keep sanctioning foreign suppliers of fentanyl and its precursors. Sanctions are one tool among many, so the effect on overdose deaths is likely limited.\",\"evidence\":\"Evidence that trafficker sanctions measurably reduce drug supply or overdoses is thin. Supply-side interventions often see substitution and adaptation by traffickers.\",\"quotes\":[\"U.S.C. 2334) is amended by striking ‘‘the date that is 7\"]},{\"id\":\"growth\",\"direction\":\"worsens\",\"size\":\"moderate\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Cuts U.S. chip and chipmaking-equipment sales to China, reducing revenue for a major export sector.\",\"reasoning\":\"Countrywide controls on key chipmaking equipment, under a presumption of denial, plus licensing for servicing would shut U.S. equipment makers out of much of the Chinese market, which has been a large share of their revenue. Chip makers also face bans and caps on data-center chip sales to China. The bill's push for allied matching controls and its U.S.-supply-first conditions partly offset the losses to foreign competitors and could support U.S. AI buildout, but the net near-term economic effect on the sector is negative.\",\"evidence\":\"Industry financial reports and trade analyses of earlier semiconductor controls show meaningful revenue losses and some market shift to foreign competitors. Estimates of the economy-wide effect vary and are debated.\",\"quotes\":[\"servicing of any applicable item located in a\",\"of China and Macau will be not more than 50\"]},{\"id\":\"foreign\",\"direction\":\"improves\",\"size\":\"large\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Writes into law and tightens limits on China's access to advanced AI chips, cloud compute and chipmaking tools.\",\"reasoning\":\"Writing chip controls into statute removes executive discretion to loosen them. The bill bans top-tier chips to countries of concern, closes the cloud-access loophole, and adds chip tracking and overseas end-use officers to fight smuggling. These steps would slow adversaries' access to frontier AI compute and military-relevant technology. Extending U.S. jurisdiction over allied equipment makers that do not match the controls could strain partnerships, and the controls may speed China's domestic substitution, which lowers confidence.\",\"evidence\":\"Many national-security analyses conclude that chip and equipment controls have constrained China's advanced AI compute. Others document smuggling, stockpiling and accelerated Chinese domestic production, so evidence on long-run effectiveness is divided.\",\"quotes\":[\"for Export Policy, shall deny all licenses for the export,\",\"through the internet or a cloud computing service,\",\"of State shall jointly seek to secure agreements with\"]},{\"id\":\"efficiency\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Adds license-processing goals, quarterly reporting and a GAO audit to speed and track export license decisions.\",\"reasoning\":\"The bill sets a 90-day target for license decisions and requires status notices after 120 days. It also requires detailed quarterly processing data and a GAO review of bottlenecks. The 90-day timeline is phrased as 'should' rather than a mandate, and the bill adds new licensing workload, so the net gain in agency performance is modest.\",\"evidence\":\"GAO and inspector general reviews have repeatedly found export-license processing delays. Reporting and audit requirements generally improve oversight, but their effect on speed depends on staffing.\",\"quotes\":[\"make a licensing decision and notify the applicant of\",\"commence an audit of the license review process\"]},{\"id\":\"ai\",\"direction\":\"improves\",\"size\":\"moderate\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Requires tracking of exported AI chips and sanctions on illicit copying of U.S. AI models, limiting uncontrolled spread of frontier AI.\",\"reasoning\":\"Chip security mechanisms and a record of each exported chip's location create compute-tracking infrastructure that AI governance researchers widely see as a foundation for managing frontier AI risks. Sanctions and listing of industrial-scale model extraction attackers make it harder to replicate advanced models without the safeguards of their developers. The bill excludes legitimate research and safety testing from 'model extraction,' but restricting access abroad also narrows how widely AI benefits are shared.\",\"evidence\":\"Policy research on compute governance supports chip-level verification as feasible and useful, but real-world implementation is untested. Evidence on how much model-extraction enforcement slows capability diffusion is very limited.\",\"quotes\":[\"record the location and current end-user of each\",\"(i) maintain a list, to be known as the\"]},{\"id\":\"science\",\"direction\":\"mixed\",\"size\":\"moderate\",\"horizon\":\"long\",\"confidence\":\"low\",\"headline\":\"Preserves the U.S. lead in AI computing but reduces chip-industry revenue that funds R&D and may spur Chinese alternatives.\",\"reasoning\":\"Prioritizing U.S. customers for chips and denying top-tier compute to rivals helps keep U.S. AI research ahead. Lost China sales reduce revenue that U.S. chip and equipment firms reinvest in R&D. Researchers also disagree on whether tight controls push China to build competitive domestic suppliers faster. These effects plausibly offset, and the evidence does not clearly favor one side.\",\"evidence\":\"Economic studies of earlier controls find both reduced revenue for U.S. suppliers and constraints on Chinese capability. The long-run net effect on U.S. technological leadership is genuinely contested.\",\"quotes\":[\"of China and Macau will be not more than 50\"]},{\"id\":\"civil_liberties\",\"direction\":\"worsens\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"medium\",\"headline\":\"Doubles the time limit for export-control prosecutions to 10 years, lengthening defendants' legal exposure.\",\"reasoning\":\"The bill sets a 10-year limit for both civil enforcement and criminal indictments, versus the general five-year federal default. Longer limitation periods weaken a standard procedural protection against stale charges. The effect falls on a narrow group of exporters and individuals. The model-extraction list does include notice-and-response due process protections.\",\"evidence\":\"Statutes of limitations are a recognized fair-process safeguard. The direction is clear, but the affected population is small.\",\"quotes\":[\"commenced later than 10 years after the date\",\"or the information is instituted within 10 years after\"]}],\"constitutional_concerns\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"Regulating exports and foreign commerce and authorizing sanctions on foreign persons fall within Congress's foreign-commerce and national-security powers. The extended statute of limitations raises ex post facto issues only if applied to revive already-expired charges, which the text does not direct. The model-extraction list includes notice and an opportunity to respond.\",\"quotes\":[]},\"case_for\":\"Advanced AI chips and chipmaking tools are the key inputs to frontier AI and modern military capability. Writing firm controls into law, closing cloud and smuggling loopholes, and requiring allies to match U.S. rules would keep adversaries from cheaply catching up while ensuring American buyers are served first. Stronger penalties, overseas enforcement officers, chip tracking and action against model theft give the government real tools to enforce rules that have often been evaded.\",\"case_against\":\"Rigid statutory bans and caps remove flexibility to adjust to fast-changing technology and cost U.S. chip and equipment makers large revenues that fund their R&D, possibly handing market share to foreign rivals and speeding China's own chip industry. Reaching into allied countries' equipment makers could strain key partnerships. Mandatory chip-tracking mechanisms are unproven at scale and add compliance burdens, and the longer statute of limitations erodes a basic legal protection.\",\"uncertainties\":[\"Whether tighter controls durably slow China's AI and chip progress or mainly accelerate its domestic substitution.\",\"Whether allies such as the Netherlands and Japan would harmonize their controls or resist the extension of U.S. jurisdiction over their companies.\",\"How technically feasible and tamper-resistant the required chip security mechanisms will be.\",\"What aggregate compute threshold the agency sets for remote-access licensing, which determines how broad the cloud controls are.\",\"Whether the agency has the staffing to meet licensing timelines and the new review workload.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 11729
+      },
+      "cost_usd": 0.4697,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"horizon\": when most of the effect would be felt: \"near\" (within about 2 years of enactment), \"medium\" (2 to 10 years) or \"long\" (more than 10 years). Judge by when the outcome changes, not when the law takes effect: a research program's benefits are usually long, a price cap's near.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.4697
+}

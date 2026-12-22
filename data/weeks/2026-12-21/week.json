@@ -13,7 +13,7 @@
       "legis_num": "S. 2440",
       "title": "A bill to direct the Secretary of Agriculture to convey certain National Forest System land located in Franklin County, Mississippi",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "S. 1262",
@@ -91,15 +91,19 @@
       "legis_num": "Senate Amendment to H.R. 6504",
       "title": "An act to treat amounts received as a result of the Texas Smokehouse Creek Fire and the Texas Windy Deuce Fire as qualified wildfire relief payments",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     },
     {
       "legis_num": "S. 6088",
       "title": "Export Controls Modernization Act",
       "category": "Items that may be considered under suspension of the rules",
-      "picked": false
+      "picked": true
     }
   ],
-  "picked": [],
-  "updated": "2026-12-21T21:44:24+00:00"
+  "picked": [
+    "s-2440",
+    "senate-amendment-to-h-r-6504",
+    "s-6088"
+  ],
+  "updated": "2026-12-22T02:44:44+00:00"
 }
