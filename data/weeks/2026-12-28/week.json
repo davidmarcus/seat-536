@@ -1,0 +1,183 @@
+{
+  "week_of": "2026-12-28",
+  "schedule_url": "https://docs.house.gov/billsthisweek/20261228/20261228.xml",
+  "curation_rule": "Each week Seat 536 takes the House floor schedule published at docs.house.gov and keeps every bill or joint resolution that is not listed under suspension of the rules, up to 5 a week in schedule order. These are the ones that get debated, and they are analyzed before the vote. Bills under suspension are usually uncontroversial and often pass by voice vote, so one is added only once the House holds a recorded vote on passing it; these are analyzed after that vote, without its result. Simple House resolutions (H. Res.) are left out, because they are mostly procedural rules or concern individual members, and so are concurrent resolutions (H. Con. Res., S. Con. Res.), which don't become law. Items later removed from the schedule are dropped.",
+  "considered": [
+    {
+      "legis_num": "",
+      "title": "[The legislation listed below is being made available on this page because H. Res. 5 provides for their consideration, please refer to leadership updates regarding when these items may be considered.]",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 1",
+      "title": "Protecting Healthcare and Lowering Costs Act of 2027",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
+      "legis_num": "H.R. ___",
+      "title": "INSULIN Act of 2027",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
+      "legis_num": "H.R. ___",
+      "title": "Restoring Healthcare Tax Credits for Working Families Act",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.J. Res. ___",
+      "title": "To direct the removal of United States Armed Forces from hostilities within or against the Islamic Republic of Iran that have not been authorized by Congress.",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
+      "legis_num": "H.J. Res. ___",
+      "title": "To direct the removal of United States Armed Forces from hostilities within or against Cuba that have not been authorized by Congress.",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. ___",
+      "title": "Congressional Stock Trading Ban Act",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Res. ___",
+      "title": "Affirming that the American people have fundamental rights in the age of advanced AI, and that these rights should inform commonsense and ironclad legislation as soon as possible.",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.J. Res. ___",
+      "title": "Proposing an amendment to the Constitution of the United States relating to contributions and expenditures intended to affect elections.",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. ___",
+      "title": "Restoring U.S.-Canada Economic Partnership Act of 2027",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. ___",
+      "title": "Revoking Harmful Tariff Authorities Act of 2027",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. ___",
+      "title": "No SLUSH FUND Act",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. ___",
+      "title": "Housing Financial Literacy Act of 2027",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. ___",
+      "title": "Executive Branch Stock Trading Ban Act",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. ___",
+      "title": "Judicial Branch Stock Trading Ban Act",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. ___",
+      "title": "Restoring SNAP Benefits Act of 2027",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 10",
+      "title": "Richard L. Trumka Protecting the Right to Organize Act of 2027",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
+      "legis_num": "H.R. 7",
+      "title": "American Family Act",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": true
+    },
+    {
+      "legis_num": "H.R. ___",
+      "title": "No Secrets for Data Centers Act of 2027",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. ___",
+      "title": "Protect America's Workforce Act",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 2",
+      "title": "Women's Health Protection Act of 2027",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. ___",
+      "title": "ICE and CBP Reform and Accountability Act",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 6",
+      "title": "American Dream and Promise Act of 2027",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. ___",
+      "title": "Break the Cycle of Violence Act",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. 8",
+      "title": "Universal Background Checks Act",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H.R. ___",
+      "title": "West Bank Violence Prevention and Accountability Act of 2027",
+      "category": "Items that may be considered pursuant to a rule",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Res. 5",
+      "title": "Adopting the Rules of the House of Representatives for the One Hundred Twentieth Congress, and for other purposes.",
+      "category": "Items that may be considered",
+      "picked": false
+    },
+    {
+      "legis_num": "H. Res. ___",
+      "title": "Amending the Rules of the House of Representatives to prohibit Members of the House from engaging in sexual relationships with House employees, require the development of standardized sexual misconduct policy language, and for other purposes.",
+      "category": "Items that may be considered",
+      "picked": false
+    }
+  ],
+  "picked": [
+    "h-r-1",
+    "h-r",
+    "h-j-res",
+    "h-r-10",
+    "h-r-7"
+  ],
+  "updated": "2027-01-02T02:06:58+00:00"
+}

@@ -1,0 +1,296 @@
+{
+  "legis_num": "H.R. 10",
+  "title": "Richard L. Trumka Protecting the Right to Organize Act of 2027",
+  "text_sha256": "1b89c311950c6523454ccb6b5d777c9b03923a268d019fe95db4186afb495108",
+  "text_path": "texts/2026-12-28/h-r-10.txt",
+  "source_url": "http://docs.house.gov/billsthisweek/20261228/BILLS-119hr10.pdf",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "cabc544c702dea5310051b606807a3077bddb893b4611b692ec4d63d5eee9012",
+  "analyzed_at": "2027-01-02T02:05:14+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "The bill is a broad rewrite of private-sector labor law that makes it easier for workers to form unions and bargain, and harder for employers to resist. It widens who counts as an employee and a joint employer, lets unions win bargaining rights without a new election when employers break the rules, requires binding arbitration for first contracts, bans permanent striker replacement and class-action waivers in employment contracts, and overrides state right-to-work laws for union fees. It adds civil penalties, private lawsuits and double damages against employers, and gives the labor board stronger enforcement powers, greater deference from courts and the ability to act with fewer than three members.",
+    "key_provisions": [
+      {
+        "description": "Expands the joint-employer definition so companies with indirect or reserved control over workers' terms can share bargaining obligations.",
+        "quote": "be employers with respect to an employee if each such"
+      },
+      {
+        "description": "Requires a union to be certified without a new election if the employer interfered and a majority had signed authorization cards.",
+        "quote": "that the violation or other interference is unlikely to have"
+      },
+      {
+        "description": "Creates mediation and then binding arbitration for first contracts, with the arbitration decision binding for two years.",
+        "quote": "shall be binding upon the parties for a period of"
+      },
+      {
+        "description": "Bans employers from requiring workers to attend anti-union meetings.",
+        "quote": "an employee to attend or participate in such"
+      },
+      {
+        "description": "Voids pre-dispute agreements that bar workers from joining class or collective claims.",
+        "quote": "not to pursue, bring, join, litigate, or support any"
+      },
+      {
+        "description": "Allows union-security fee agreements notwithstanding state right-to-work laws.",
+        "quote": "in a bargaining unit shall contribute fees to a labor"
+      },
+      {
+        "description": "Adds civil penalties of up to $100,000 per violation, with possible personal liability for directors and officers.",
+        "quote": "an amount not to exceed $100,000 for each violation,"
+      },
+      {
+        "description": "Requires full back pay without offset for interim earnings, plus double liquidated damages.",
+        "quote": "shall award the employee back pay without any reduction"
+      },
+      {
+        "description": "Requires courts to defer to the labor board's interpretations of the Act unless they are clearly contrary to it.",
+        "quote": "unless such interpretation is clearly contrary to this"
+      },
+      {
+        "description": "Lets one or two board members form a quorum when vacancies occur.",
+        "quote": "a quorum shall consist of the number of the"
+      },
+      {
+        "description": "Protects intermittent and partial strikes.",
+        "quote": "strikes shall not render such strike or strikes unprotected"
+      },
+      {
+        "description": "Requires the board to offer internet or telephone voting in union elections.",
+        "quote": "a representation election may choose to cast a vote"
+      }
+    ],
+    "untouched": [
+      "health_costs",
+      "prices",
+      "housing",
+      "fiscal",
+      "addiction",
+      "safety",
+      "environment",
+      "immigration",
+      "security",
+      "education",
+      "foreign",
+      "energy",
+      "ai",
+      "fair_treatment",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "infrastructure",
+      "public_health",
+      "consumers",
+      "disasters",
+      "children",
+      "rural",
+      "science",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "integrity",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Expands public disclosure of anti-union consultants, board recusal records and labor-law whistleblower protections.",
+        "reasoning": "The bill narrows the exemption for employer consultants so more persuader arrangements must be reported, and requires that reports be publicly searchable. It restores detailed annual board reports that list ethics recusal advice. It also protects employees of employers or unions who report violations of union financial and governance law. These are real transparency gains, but they apply to a narrow slice of government and private conduct.",
+        "evidence": "Disclosure and whistleblower protections are generally associated with better detection of misconduct. Evidence specific to labor-relations disclosure is limited.",
+        "quotes": [
+          "list each case in which the Designated Agency",
+          "available to the public in a readily accessible and",
+          "relating to any violation of, or any act or omission"
+        ]
+      },
+      {
+        "id": "jobs",
+        "direction": "improves",
+        "size": "large",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Makes unionizing and winning first contracts easier, likely raising pay and job security for many workers, though some contract work may shrink.",
+        "reasoning": "The bill adds card-based bargaining orders, first-contract arbitration, a ban on permanent striker replacement, heavy damages for illegal firings, a ban on class-action waivers and an override of right-to-work laws. Together these would likely raise union coverage and strengthen workers' leverage across the private sector. Unionized workers typically earn more and have better benefits. Offsetting risks include possible job losses at higher-cost firms and reduced independent-contractor work under the stricter ABC test, though the bill limits that test to labor-law coverage.",
+        "evidence": "Research consistently finds a union wage premium. Studies of how much new organizing raises wages and how it affects employment are mixed, and no direct evidence exists on how much this combined package would raise union density.",
+        "quotes": [
+          "shall be binding upon the parties for a period of",
+          "shall award the employee back pay without any reduction",
+          "not to pursue, bring, join, litigate, or support any"
+        ]
+      },
+      {
+        "id": "growth",
+        "direction": "worsens",
+        "size": "moderate",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Raises labor and litigation costs and strike risk, which may modestly reduce business investment and flexibility.",
+        "reasoning": "The bill protects intermittent strikes, repeals limits on secondary boycotts and the related damages action, and expands joint-employer liability. It also adds penalties, private lawsuits and binding contract arbitration, all of which raise uncertainty and costs for employers. Studies generally find unionized firms invest somewhat less in physical capital and research, while productivity effects are mixed. The net effect on national growth is likely negative but modest and uncertain.",
+        "evidence": "Economic research on unions and investment leans toward modest negative effects, while findings on productivity are divided. The evidence supports direction more than size.",
+        "quotes": [
+          "strikes shall not render such strike or strikes unprotected",
+          "in a bargaining unit shall contribute fees to a labor"
+        ]
+      },
+      {
+        "id": "democracy",
+        "direction": "worsens",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Weakens judicial checks on the labor board by requiring deference to its interpretations and letting one member wield full board power.",
+        "reasoning": "The bill directs courts to uphold the board's reading of the Act unless it is clearly contrary to it, shifting interpretive power from courts to the agency. It also lets a one- or two-member board exercise nearly all board powers during vacancies, reducing the multi-member check the current quorum rule provides. These changes affect one agency, so the national effect on checks and balances is limited.",
+        "evidence": "This rests on the legal structure of the provisions rather than empirical outcome studies. Whether broad deference is good or bad governance is debated.",
+        "quotes": [
+          "unless such interpretation is clearly contrary to this",
+          "to interpret terms and provisions of this Act, provided that"
+        ]
+      },
+      {
+        "id": "efficiency",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "low",
+        "headline": "Keeps the labor board working during vacancies and makes its orders self-enforcing, speeding case resolution.",
+        "reasoning": "Board orders would take effect on issuance rather than waiting for a court enforcement petition. The quorum change prevents the agency from stalling when seats are empty. Elections would also move on fixed timelines with electronic voting. Offsetting this, new private lawsuits, arbitration panels and penalty actions add workload and litigation, so the net gain is modest.",
+        "evidence": "Past periods without a board quorum did halt decisions, which supports the quorum fix. Evidence on the net administrative effect of the new litigation channels is thin.",
+        "quotes": [
+          "a quorum shall consist of the number of the",
+          "upon issuance of such order, unless otherwise directed",
+          "a representation election may choose to cast a vote"
+        ]
+      },
+      {
+        "id": "free_speech",
+        "direction": "mixed",
+        "size": "moderate",
+        "horizon": "near",
+        "confidence": "low",
+        "headline": "Expands workers' organizing speech and picketing while restricting employer-required meetings and requiring union fees in right-to-work states.",
+        "reasoning": "Workers gain the right to use employer email and devices for organizing, protection for intermittent strikes, and freedom from bans on secondary picketing. Employers lose the ability to require attendance at anti-union meetings and face broader disclosure of consultant messaging. Workers in right-to-work states could also be required to pay union fees, which burdens their freedom not to associate. These expansions and restrictions fall on different speakers and are of broadly similar weight, so the net is mixed.",
+        "evidence": "This is a legal and structural assessment. Courts have treated captive-audience limits, persuader disclosure and private-sector union fees differently, and empirical evidence on net speech effects is absent.",
+        "quotes": [
+          "an employee to attend or participate in such",
+          "in activities protected under section 7 if such employer has",
+          "or draft or revise employer personnel policies, speeches,"
+        ]
+      },
+      {
+        "id": "small_business",
+        "direction": "worsens",
+        "size": "moderate",
+        "horizon": "medium",
+        "confidence": "medium",
+        "headline": "Raises legal exposure for franchisees, contractors and smaller firms through joint-employer rules, penalties and the ABC contractor test.",
+        "reasoning": "The broader joint-employer standard could make franchisors and contracting firms share liability, pressuring franchise and subcontracting models that many small operators rely on. The ABC test narrows who counts as an independent contractor for labor-law purposes, affecting self-employed individuals. New penalties, double damages, private lawsuits and personal liability for officers raise compliance and legal costs that weigh more heavily on small firms. The bill keeps the board's existing size-based jurisdictional thresholds, which limits the effect on the smallest businesses.",
+        "evidence": "Evidence from state ABC tests and past joint-employer shifts suggests added costs and reduced contracting, though these studies are limited and the effects depend on how the rules are enforced.",
+        "quotes": [
+          "be employers with respect to an employee if each such",
+          "an amount not to exceed $100,000 for each violation,",
+          "that measure the size of a business with respect to"
+        ]
+      },
+      {
+        "id": "civil_liberties",
+        "direction": "worsens",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Limits employers' procedural rights in labor cases and requires handing workers' home addresses and personal contacts to unions.",
+        "reasoning": "In injunction cases, courts must resolve all factual disputes in the board's favor and bar discovery for all parties. Employers also lose standing in union election proceedings. Separately, employers must give petitioning unions employees' home addresses, personal phone numbers and personal emails without employee consent, though a rule of construction says employee privacy is not affected. These changes narrow fair-process protections and personal privacy in a specific legal setting.",
+        "evidence": "This rests on the text's procedural design. There is little empirical evidence on outcomes.",
+        "quotes": [
+          "of material facts in favor of the Board and",
+          "shall have standing as a party or to intervene in any",
+          "personal email addresses; the voter list must be provided"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "possible",
+      "rights_involved": [
+        "First Amendment (employer speech and compelled association)",
+        "Fifth Amendment due process",
+        "Seventh Amendment jury trial",
+        "Separation of powers and Article II"
+      ],
+      "reasoning": "Banning required employer meetings and expanding persuader disclosure could be challenged as restricting employer speech, and overriding right-to-work laws raises association arguments, though private-sector fee agreements have generally not been treated as state action. Requiring courts to resolve all factual disputes in the board's favor and bar discovery in injunction cases raises due process questions. Letting the agency award double liquidated damages, which resemble legal remedies, without a jury could face Seventh Amendment challenges. Statutory deference and one-member quorums may be challenged on separation-of-powers grounds. Reasonable arguments exist on both sides.",
+      "quotes": [
+        "an employee to attend or participate in such",
+        "of material facts in favor of the Board and",
+        "amount as liquidated damages equal to 2 times the",
+        "unless such interpretation is clearly contrary to this"
+      ]
+    },
+    "case_for": "Current labor law has weak penalties, so employers can fire organizers or delay first contracts at little cost. The result is a wide gap between how many workers say they want a union and how many have one. The bill adds real remedies, faster elections and first-contract arbitration so workers' choices can be carried out. Supporters say stronger unions raise wages and benefits, and ending forced arbitration and class waivers lets workers recover stolen wages.",
+    "case_against": "The bill tilts labor law sharply toward unions. It overrides state right-to-work choices, limits employer speech, and lets unions win bargaining rights without a secret-ballot win. The broad joint-employer and contractor rules threaten franchising, freelancing and gig work that many people choose, and heavy penalties, private lawsuits and strike protections could raise costs and reduce investment. Critics also object that it weakens court review of the agency and procedural fairness for employers.",
+    "uncertainties": [
+      "How much union membership would actually rise under the combined provisions is unknown.",
+      "How broadly the board and courts would apply the joint-employer and ABC contractor tests, given the bill's limits to labor-law coverage, is uncertain.",
+      "The employment and price effects of higher union coverage and first-contract arbitration are debated in the research.",
+      "Courts may strike down some provisions, such as agency-awarded damages, injunction procedures or deference, which would change the bill's practical impact.",
+      "How often secondary boycotts and intermittent strikes would be used after the repeal of current limits is hard to predict."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill is a broad rewrite of private-sector labor law that makes it easier for workers to form unions and bargain, and harder for employers to resist. It widens who counts as an employee and a joint employer, lets unions win bargaining rights without a new election when employers break the rules, requires binding arbitration for first contracts, bans permanent striker replacement and class-action waivers in employment contracts, and overrides state right-to-work laws for union fees. It adds civil penalties, private lawsuits and double damages against employers, and gives the labor board stronger enforcement powers, greater deference from courts and the ability to act with fewer than three members.\",\"key_provisions\":[{\"description\":\"Expands the joint-employer definition so companies with indirect or reserved control over workers' terms can share bargaining obligations.\",\"quote\":\"be employers with respect to an employee if each such\"},{\"description\":\"Requires a union to be certified without a new election if the employer interfered and a majority had signed authorization cards.\",\"quote\":\"that the violation or other interference is unlikely to have\"},{\"description\":\"Creates mediation and then binding arbitration for first contracts, with the arbitration decision binding for two years.\",\"quote\":\"shall be binding upon the parties for a period of\"},{\"description\":\"Bans employers from requiring workers to attend anti-union meetings.\",\"quote\":\"an employee to attend or participate in such\"},{\"description\":\"Voids pre-dispute agreements that bar workers from joining class or collective claims.\",\"quote\":\"not to pursue, bring, join, litigate, or support any\"},{\"description\":\"Allows union-security fee agreements notwithstanding state right-to-work laws.\",\"quote\":\"in a bargaining unit shall contribute fees to a labor\"},{\"description\":\"Adds civil penalties of up to $100,000 per violation, with possible personal liability for directors and officers.\",\"quote\":\"an amount not to exceed $100,000 for each violation,\"},{\"description\":\"Requires full back pay without offset for interim earnings, plus double liquidated damages.\",\"quote\":\"shall award the employee back pay without any reduction\"},{\"description\":\"Requires courts to defer to the labor board's interpretations of the Act unless they are clearly contrary to it.\",\"quote\":\"unless such interpretation is clearly contrary to this\"},{\"description\":\"Lets one or two board members form a quorum when vacancies occur.\",\"quote\":\"a quorum shall consist of the number of the\"},{\"description\":\"Protects intermittent and partial strikes.\",\"quote\":\"strikes shall not render such strike or strikes unprotected\"},{\"description\":\"Requires the board to offer internet or telephone voting in union elections.\",\"quote\":\"a representation election may choose to cast a vote\"}],\"untouched\":[\"health_costs\",\"prices\",\"housing\",\"fiscal\",\"addiction\",\"safety\",\"environment\",\"immigration\",\"security\",\"education\",\"foreign\",\"energy\",\"ai\",\"fair_treatment\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"infrastructure\",\"public_health\",\"consumers\",\"disasters\",\"children\",\"rural\",\"science\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"integrity\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Expands public disclosure of anti-union consultants, board recusal records and labor-law whistleblower protections.\",\"reasoning\":\"The bill narrows the exemption for employer consultants so more persuader arrangements must be reported, and requires that reports be publicly searchable. It restores detailed annual board reports that list ethics recusal advice. It also protects employees of employers or unions who report violations of union financial and governance law. These are real transparency gains, but they apply to a narrow slice of government and private conduct.\",\"evidence\":\"Disclosure and whistleblower protections are generally associated with better detection of misconduct. Evidence specific to labor-relations disclosure is limited.\",\"quotes\":[\"list each case in which the Designated Agency\",\"available to the public in a readily accessible and\",\"relating to any violation of, or any act or omission\"]},{\"id\":\"jobs\",\"direction\":\"improves\",\"size\":\"large\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Makes unionizing and winning first contracts easier, likely raising pay and job security for many workers, though some contract work may shrink.\",\"reasoning\":\"The bill adds card-based bargaining orders, first-contract arbitration, a ban on permanent striker replacement, heavy damages for illegal firings, a ban on class-action waivers and an override of right-to-work laws. Together these would likely raise union coverage and strengthen workers' leverage across the private sector. Unionized workers typically earn more and have better benefits. Offsetting risks include possible job losses at higher-cost firms and reduced independent-contractor work under the stricter ABC test, though the bill limits that test to labor-law coverage.\",\"evidence\":\"Research consistently finds a union wage premium. Studies of how much new organizing raises wages and how it affects employment are mixed, and no direct evidence exists on how much this combined package would raise union density.\",\"quotes\":[\"shall be binding upon the parties for a period of\",\"shall award the employee back pay without any reduction\",\"not to pursue, bring, join, litigate, or support any\"]},{\"id\":\"growth\",\"direction\":\"worsens\",\"size\":\"moderate\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Raises labor and litigation costs and strike risk, which may modestly reduce business investment and flexibility.\",\"reasoning\":\"The bill protects intermittent strikes, repeals limits on secondary boycotts and the related damages action, and expands joint-employer liability. It also adds penalties, private lawsuits and binding contract arbitration, all of which raise uncertainty and costs for employers. Studies generally find unionized firms invest somewhat less in physical capital and research, while productivity effects are mixed. The net effect on national growth is likely negative but modest and uncertain.\",\"evidence\":\"Economic research on unions and investment leans toward modest negative effects, while findings on productivity are divided. The evidence supports direction more than size.\",\"quotes\":[\"strikes shall not render such strike or strikes unprotected\",\"in a bargaining unit shall contribute fees to a labor\"]},{\"id\":\"democracy\",\"direction\":\"worsens\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Weakens judicial checks on the labor board by requiring deference to its interpretations and letting one member wield full board power.\",\"reasoning\":\"The bill directs courts to uphold the board's reading of the Act unless it is clearly contrary to it, shifting interpretive power from courts to the agency. It also lets a one- or two-member board exercise nearly all board powers during vacancies, reducing the multi-member check the current quorum rule provides. These changes affect one agency, so the national effect on checks and balances is limited.\",\"evidence\":\"This rests on the legal structure of the provisions rather than empirical outcome studies. Whether broad deference is good or bad governance is debated.\",\"quotes\":[\"unless such interpretation is clearly contrary to this\",\"to interpret terms and provisions of this Act, provided that\"]},{\"id\":\"efficiency\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"low\",\"headline\":\"Keeps the labor board working during vacancies and makes its orders self-enforcing, speeding case resolution.\",\"reasoning\":\"Board orders would take effect on issuance rather than waiting for a court enforcement petition. The quorum change prevents the agency from stalling when seats are empty. Elections would also move on fixed timelines with electronic voting. Offsetting this, new private lawsuits, arbitration panels and penalty actions add workload and litigation, so the net gain is modest.\",\"evidence\":\"Past periods without a board quorum did halt decisions, which supports the quorum fix. Evidence on the net administrative effect of the new litigation channels is thin.\",\"quotes\":[\"a quorum shall consist of the number of the\",\"upon issuance of such order, unless otherwise directed\",\"a representation election may choose to cast a vote\"]},{\"id\":\"free_speech\",\"direction\":\"mixed\",\"size\":\"moderate\",\"horizon\":\"near\",\"confidence\":\"low\",\"headline\":\"Expands workers' organizing speech and picketing while restricting employer-required meetings and requiring union fees in right-to-work states.\",\"reasoning\":\"Workers gain the right to use employer email and devices for organizing, protection for intermittent strikes, and freedom from bans on secondary picketing. Employers lose the ability to require attendance at anti-union meetings and face broader disclosure of consultant messaging. Workers in right-to-work states could also be required to pay union fees, which burdens their freedom not to associate. These expansions and restrictions fall on different speakers and are of broadly similar weight, so the net is mixed.\",\"evidence\":\"This is a legal and structural assessment. Courts have treated captive-audience limits, persuader disclosure and private-sector union fees differently, and empirical evidence on net speech effects is absent.\",\"quotes\":[\"an employee to attend or participate in such\",\"in activities protected under section 7 if such employer has\",\"or draft or revise employer personnel policies, speeches,\"]},{\"id\":\"small_business\",\"direction\":\"worsens\",\"size\":\"moderate\",\"horizon\":\"medium\",\"confidence\":\"medium\",\"headline\":\"Raises legal exposure for franchisees, contractors and smaller firms through joint-employer rules, penalties and the ABC contractor test.\",\"reasoning\":\"The broader joint-employer standard could make franchisors and contracting firms share liability, pressuring franchise and subcontracting models that many small operators rely on. The ABC test narrows who counts as an independent contractor for labor-law purposes, affecting self-employed individuals. New penalties, double damages, private lawsuits and personal liability for officers raise compliance and legal costs that weigh more heavily on small firms. The bill keeps the board's existing size-based jurisdictional thresholds, which limits the effect on the smallest businesses.\",\"evidence\":\"Evidence from state ABC tests and past joint-employer shifts suggests added costs and reduced contracting, though these studies are limited and the effects depend on how the rules are enforced.\",\"quotes\":[\"be employers with respect to an employee if each such\",\"an amount not to exceed $100,000 for each violation,\",\"that measure the size of a business with respect to\"]},{\"id\":\"civil_liberties\",\"direction\":\"worsens\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Limits employers' procedural rights in labor cases and requires handing workers' home addresses and personal contacts to unions.\",\"reasoning\":\"In injunction cases, courts must resolve all factual disputes in the board's favor and bar discovery for all parties. Employers also lose standing in union election proceedings. Separately, employers must give petitioning unions employees' home addresses, personal phone numbers and personal emails without employee consent, though a rule of construction says employee privacy is not affected. These changes narrow fair-process protections and personal privacy in a specific legal setting.\",\"evidence\":\"This rests on the text's procedural design. There is little empirical evidence on outcomes.\",\"quotes\":[\"of material facts in favor of the Board and\",\"shall have standing as a party or to intervene in any\",\"personal email addresses; the voter list must be provided\"]}],\"constitutional_concerns\":{\"concern\":\"possible\",\"rights_involved\":[\"First Amendment (employer speech and compelled association)\",\"Fifth Amendment due process\",\"Seventh Amendment jury trial\",\"Separation of powers and Article II\"],\"reasoning\":\"Banning required employer meetings and expanding persuader disclosure could be challenged as restricting employer speech, and overriding right-to-work laws raises association arguments, though private-sector fee agreements have generally not been treated as state action. Requiring courts to resolve all factual disputes in the board's favor and bar discovery in injunction cases raises due process questions. Letting the agency award double liquidated damages, which resemble legal remedies, without a jury could face Seventh Amendment challenges. Statutory deference and one-member quorums may be challenged on separation-of-powers grounds. Reasonable arguments exist on both sides.\",\"quotes\":[\"an employee to attend or participate in such\",\"of material facts in favor of the Board and\",\"amount as liquidated damages equal to 2 times the\",\"unless such interpretation is clearly contrary to this\"]},\"case_for\":\"Current labor law has weak penalties, so employers can fire organizers or delay first contracts at little cost. The result is a wide gap between how many workers say they want a union and how many have one. The bill adds real remedies, faster elections and first-contract arbitration so workers' choices can be carried out. Supporters say stronger unions raise wages and benefits, and ending forced arbitration and class waivers lets workers recover stolen wages.\",\"case_against\":\"The bill tilts labor law sharply toward unions. It overrides state right-to-work choices, limits employer speech, and lets unions win bargaining rights without a secret-ballot win. The broad joint-employer and contractor rules threaten franchising, freelancing and gig work that many people choose, and heavy penalties, private lawsuits and strike protections could raise costs and reduce investment. Critics also object that it weakens court review of the agency and procedural fairness for employers.\",\"uncertainties\":[\"How much union membership would actually rise under the combined provisions is unknown.\",\"How broadly the board and courts would apply the joint-employer and ABC contractor tests, given the bill's limits to labor-law coverage, is uncertain.\",\"The employment and price effects of higher union coverage and first-contract arbitration are debated in the research.\",\"Courts may strike down some provisions, such as agency-awarded damages, injunction procedures or deference, which would change the bill's practical impact.\",\"How often secondary boycotts and intermittent strikes would be used after the repeal of current limits is hard to predict.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 15187
+      },
+      "cost_usd": 0.4901,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"horizon\": when most of the effect would be felt: \"near\" (within about 2 years of enactment), \"medium\" (2 to 10 years) or \"long\" (more than 10 years). Judge by when the outcome changes, not when the law takes effect: a research program's benefits are usually long, a price cap's near.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.4901
+}

@@ -1,0 +1,272 @@
+{
+  "legis_num": "H.R. 1",
+  "title": "Protecting Healthcare and Lowering Costs Act of 2027",
+  "text_sha256": "cc2f35169e16a3f0f3abcd8f202b0fac859b9bec04b45a2c92cc2138e985bac0",
+  "text_path": "texts/2026-12-28/h-r-1.txt",
+  "source_url": "http://docs.house.gov/billsthisweek/20261228/BILLS-119hr1.pdf",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "cabc544c702dea5310051b606807a3077bddb893b4611b692ec4d63d5eee9012",
+  "analyzed_at": "2027-01-02T02:01:16+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "The bill repeals subtitle B of title VII of Public Law 119-21, the 2025 budget reconciliation law, and restores the affected laws as if that subtitle had never been enacted. The bill text does not list what that subtitle contains; this analysis relies on that law, where the subtitle is the health title. It includes Medicaid work requirements, more frequent eligibility checks, limits on state provider taxes and directed payments, narrower Medicaid, Medicare and marketplace eligibility for some lawfully present immigrants, premium tax credit restrictions, health savings account expansions, and a rural health fund. The bill contains no offsetting spending cuts or revenue.",
+    "key_provisions": [
+      {
+        "description": "Repeals the health subtitle (subtitle B of title VII) of the 2025 reconciliation law, Public Law 119-21.",
+        "quote": "title VII of an Act to provide for reconciliation"
+      },
+      {
+        "description": "Repeals both the subtitle's standalone provisions and its amendments to other laws.",
+        "quote": "The provisions of, and the amendments made by,"
+      },
+      {
+        "description": "Restores the amended laws to their prior form, as though the subtitle had never been enacted.",
+        "quote": "such subtitle are restored as if such subtitle had never"
+      }
+    ],
+    "untouched": [
+      "prices",
+      "housing",
+      "safety",
+      "environment",
+      "immigration",
+      "security",
+      "growth",
+      "democracy",
+      "education",
+      "foreign",
+      "energy",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "veterans",
+      "infrastructure",
+      "consumers",
+      "disasters",
+      "small_business",
+      "science",
+      "civil_liberties",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "integrity",
+        "direction": "worsens",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Removes recent anti-fraud checks in Medicaid and marketplace coverage, such as duplicate-enrollment and pre-enrollment verification.",
+        "reasoning": "The repealed subtitle included program-integrity measures, such as checks for people enrolled in more than one state, checks for deceased enrollees, and pre-enrollment verification for premium tax credits. Repealing them removes some safeguards against improper payments and fraudulent enrollment. These measures are a small share of program spending, so the effect is limited.",
+        "evidence": "GAO has long flagged improper payments in Medicaid and marketplace subsidies. Evidence on how much these specific new checks would reduce fraud, versus screening out eligible people, is thin.",
+        "quotes": [
+          "are repealed, and the provisions of law amended by"
+        ]
+      },
+      {
+        "id": "health_costs",
+        "direction": "improves",
+        "size": "large",
+        "horizon": "medium",
+        "confidence": "high",
+        "headline": "Restores Medicaid and marketplace coverage that the 2025 law was projected to strip from roughly ten million people.",
+        "reasoning": "CBO projected that the 2025 law would raise the number of uninsured by about ten million people within a decade, mostly through this health subtitle. The main drivers were Medicaid work requirements, six-month redeterminations, tighter immigrant eligibility, and premium tax credit restrictions. Repealing the subtitle removes these barriers and the new cost-sharing for expansion adults. It would also undo the subtitle's health savings account expansions, a smaller offsetting loss for some insured people.",
+        "evidence": "This rests on CBO coverage estimates for the 2025 law. Research on Arkansas's work requirement and on past redetermination changes found large coverage losses, much of it procedural. The evidence is strong.",
+        "quotes": [
+          "such subtitle are restored as if such subtitle had never",
+          "The provisions of, and the amendments made by,"
+        ]
+      },
+      {
+        "id": "fiscal",
+        "direction": "worsens",
+        "size": "large",
+        "horizon": "medium",
+        "confidence": "high",
+        "headline": "Increases federal deficits by roughly $1 trillion over ten years, with no offsets in the bill.",
+        "reasoning": "CBO estimated that the health subtitle's Medicaid and marketplace changes cut federal spending by roughly $1 trillion over ten years. The rural health fund and some tax provisions partly offset those savings. Repealing the subtitle reverses the net savings, and the bill contains no spending cuts or revenue to pay for it.",
+        "evidence": "This rests on CBO's cost estimate for the 2025 reconciliation law. The exact repeal cost depends on timing and on what has already taken effect, but its direction and rough size are well supported.",
+        "quotes": [
+          "are repealed, and the provisions of law amended by"
+        ]
+      },
+      {
+        "id": "addiction",
+        "direction": "improves",
+        "size": "moderate",
+        "horizon": "medium",
+        "confidence": "medium",
+        "headline": "Preserves Medicaid coverage that pays for much addiction treatment, including medication for opioid use disorder.",
+        "reasoning": "Medicaid is the largest payer for substance use disorder treatment, and much of it goes to expansion adults, the group most affected by work requirements and frequent redeterminations. Repeal keeps more people with addiction enrolled and in treatment.",
+        "evidence": "Multiple studies link Medicaid expansion to greater use of buprenorphine and other treatment. Some studies find lower overdose deaths, though findings on mortality are less consistent.",
+        "quotes": [
+          "such subtitle are restored as if such subtitle had never"
+        ]
+      },
+      {
+        "id": "jobs",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Sustains health-sector jobs by reversing deep Medicaid funding cuts, while dropping work requirements that showed little employment gain.",
+        "reasoning": "Reversing about $1 trillion in Medicaid and marketplace cuts keeps more revenue flowing to hospitals, clinics and other providers, which supports health-sector employment. Removing work requirements is unlikely to reduce employment much, since past requirements did not measurably raise work.",
+        "evidence": "A peer-reviewed evaluation of Arkansas's work requirement found no significant employment gains. Projections of health-sector job effects from Medicaid funding changes are model-based and uncertain.",
+        "quotes": [
+          "are repealed, and the provisions of law amended by"
+        ]
+      },
+      {
+        "id": "efficiency",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Eliminates new work-reporting and six-month eligibility paperwork that adds administrative costs for states and enrollees.",
+        "reasoning": "Work requirements and more frequent redeterminations require states to build verification systems and process more paperwork. Much of the resulting coverage loss comes from eligible people failing procedural steps rather than being found ineligible. Repeal removes this administrative burden.",
+        "evidence": "GAO and state experience with Arkansas's work requirement and the post-pandemic Medicaid unwinding show high administrative costs and many procedural disenrollments. The evidence is reasonably strong.",
+        "quotes": [
+          "such subtitle are restored as if such subtitle had never"
+        ]
+      },
+      {
+        "id": "retirement",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "medium",
+        "headline": "Restores Medicare drug price negotiation for certain orphan drugs and Medicare eligibility for some lawfully present immigrants.",
+        "reasoning": "The subtitle widened the exemption of orphan drugs from Medicare price negotiation and narrowed Medicare eligibility for some lawfully present immigrants. Repeal reverses both, modestly lowering Medicare drug costs and restoring benefits for a small group. It would also undo a one-time physician payment increase in the subtitle.",
+        "evidence": "CBO scored the orphan drug change as a modest Medicare cost of several billion dollars. The effects on Medicare's finances are small relative to the program.",
+        "quotes": [
+          "The provisions of, and the amendments made by,"
+        ]
+      },
+      {
+        "id": "public_health",
+        "direction": "improves",
+        "size": "moderate",
+        "horizon": "medium",
+        "confidence": "medium",
+        "headline": "Protects health coverage linked to lower mortality and better access to mental health and preventive care.",
+        "reasoning": "Keeping millions insured improves access to preventive care, chronic disease management and mental health services, where Medicaid is a dominant payer. Studies of coverage expansions link them to lower death rates among low-income adults, so preventing large coverage losses has a noticeable population health effect.",
+        "evidence": "Several peer-reviewed studies link Medicaid expansion to reduced adult mortality and better access to care. The Oregon experiment found clear mental health and financial benefits but less certain physical health effects.",
+        "quotes": [
+          "such subtitle are restored as if such subtitle had never"
+        ]
+      },
+      {
+        "id": "children",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Reduces coverage losses among parents and eases pressure on states to cut children's Medicaid and CHIP services.",
+        "reasoning": "Most cuts target adults, but parents losing coverage and state budget strain from provider tax limits can spill over to children's coverage and family finances. Research finds children are more likely to stay insured when their parents are covered. The direct effect on children is limited.",
+        "evidence": "Research shows parental coverage increases children's enrollment and use of care. How states would respond to the provider tax limits is uncertain.",
+        "quotes": [
+          "are repealed, and the provisions of law amended by"
+        ]
+      },
+      {
+        "id": "rural",
+        "direction": "improves",
+        "size": "moderate",
+        "horizon": "medium",
+        "confidence": "medium",
+        "headline": "Reverses Medicaid cuts that hit rural hospitals hardest, though it also eliminates the law's rural health fund.",
+        "reasoning": "Rural hospitals depend heavily on Medicaid and were projected to lose substantial revenue from the subtitle's coverage and financing cuts. Repeal also ends the roughly $50 billion rural health fund, but analyses estimated rural Medicaid losses well above that amount, so the net effect favors rural providers.",
+        "evidence": "Nonpartisan health policy analyses estimated that rural Medicaid reductions exceeded the fund's size. Evidence links Medicaid expansion to better rural hospital finances and fewer closures.",
+        "quotes": [
+          "such subtitle are restored as if such subtitle had never"
+        ]
+      },
+      {
+        "id": "abortion_access",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "low",
+        "headline": "Repeals the one-year bar on Medicaid payments to certain abortion-providing entities, though it had largely expired.",
+        "reasoning": "The subtitle barred Medicaid payments for one year to certain nonprofit providers that perform abortions. That bar had run its course by 2027, so repeal mainly matters for any payments withheld during that year. The forward-looking effect is small.",
+        "evidence": "This rests on the statutory design of the one-year provision. Whether repeal would allow recovery of withheld payments is legally uncertain.",
+        "quotes": [
+          "The provisions of, and the amendments made by,"
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "Repealing a prior statute and restoring earlier law is squarely within Congress's spending and lawmaking powers and does not burden any constitutional right.",
+      "quotes": []
+    },
+    "case_for": "The 2025 health cuts were projected to leave roughly ten million more Americans uninsured, largely through paperwork barriers that evidence shows remove eligible people without raising employment. Repealing them protects coverage, addiction and mental health treatment, and the finances of rural hospitals. It also restores the system many states and providers had built their budgets around.",
+    "case_against": "The repeal adds roughly $1 trillion to deficits with no offsets at a time of high federal debt. It also scraps program-integrity checks, state financing reforms aimed at provider tax arrangements, work expectations for able-bodied adults, and expanded health savings account options. It eliminates the dedicated rural health fund and reverses reforms that some view as necessary to keep Medicaid sustainable.",
+    "uncertainties": [
+      "The bill text does not describe the subtitle's contents; this analysis relies on the enacted structure of Public Law 119-21, whose subtitle B of title VII is the health subtitle.",
+      "It is unclear how restoring laws 'as if such subtitle had never been enacted' applies to actions already taken, such as coverage terminations, funds already awarded from the rural health fund, or payments withheld.",
+      "Cost and coverage effects depend on when repeal is enacted relative to the phase-in of work requirements, provider tax limits and directed-payment limits.",
+      "Later laws or regulations affecting the same provisions, such as the separate expiration of enhanced premium tax credits, could change the net effect."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill repeals subtitle B of title VII of Public Law 119-21, the 2025 budget reconciliation law, and restores the affected laws as if that subtitle had never been enacted. The bill text does not list what that subtitle contains; this analysis relies on that law, where the subtitle is the health title. It includes Medicaid work requirements, more frequent eligibility checks, limits on state provider taxes and directed payments, narrower Medicaid, Medicare and marketplace eligibility for some lawfully present immigrants, premium tax credit restrictions, health savings account expansions, and a rural health fund. The bill contains no offsetting spending cuts or revenue.\",\"key_provisions\":[{\"description\":\"Repeals the health subtitle (subtitle B of title VII) of the 2025 reconciliation law, Public Law 119-21.\",\"quote\":\"title VII of an Act to provide for reconciliation\"},{\"description\":\"Repeals both the subtitle's standalone provisions and its amendments to other laws.\",\"quote\":\"The provisions of, and the amendments made by,\"},{\"description\":\"Restores the amended laws to their prior form, as though the subtitle had never been enacted.\",\"quote\":\"such subtitle are restored as if such subtitle had never\"}],\"untouched\":[\"prices\",\"housing\",\"safety\",\"environment\",\"immigration\",\"security\",\"growth\",\"democracy\",\"education\",\"foreign\",\"energy\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"veterans\",\"infrastructure\",\"consumers\",\"disasters\",\"small_business\",\"science\",\"civil_liberties\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"integrity\",\"direction\":\"worsens\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Removes recent anti-fraud checks in Medicaid and marketplace coverage, such as duplicate-enrollment and pre-enrollment verification.\",\"reasoning\":\"The repealed subtitle included program-integrity measures, such as checks for people enrolled in more than one state, checks for deceased enrollees, and pre-enrollment verification for premium tax credits. Repealing them removes some safeguards against improper payments and fraudulent enrollment. These measures are a small share of program spending, so the effect is limited.\",\"evidence\":\"GAO has long flagged improper payments in Medicaid and marketplace subsidies. Evidence on how much these specific new checks would reduce fraud, versus screening out eligible people, is thin.\",\"quotes\":[\"are repealed, and the provisions of law amended by\"]},{\"id\":\"health_costs\",\"direction\":\"improves\",\"size\":\"large\",\"horizon\":\"medium\",\"confidence\":\"high\",\"headline\":\"Restores Medicaid and marketplace coverage that the 2025 law was projected to strip from roughly ten million people.\",\"reasoning\":\"CBO projected that the 2025 law would raise the number of uninsured by about ten million people within a decade, mostly through this health subtitle. The main drivers were Medicaid work requirements, six-month redeterminations, tighter immigrant eligibility, and premium tax credit restrictions. Repealing the subtitle removes these barriers and the new cost-sharing for expansion adults. It would also undo the subtitle's health savings account expansions, a smaller offsetting loss for some insured people.\",\"evidence\":\"This rests on CBO coverage estimates for the 2025 law. Research on Arkansas's work requirement and on past redetermination changes found large coverage losses, much of it procedural. The evidence is strong.\",\"quotes\":[\"such subtitle are restored as if such subtitle had never\",\"The provisions of, and the amendments made by,\"]},{\"id\":\"fiscal\",\"direction\":\"worsens\",\"size\":\"large\",\"horizon\":\"medium\",\"confidence\":\"high\",\"headline\":\"Increases federal deficits by roughly $1 trillion over ten years, with no offsets in the bill.\",\"reasoning\":\"CBO estimated that the health subtitle's Medicaid and marketplace changes cut federal spending by roughly $1 trillion over ten years. The rural health fund and some tax provisions partly offset those savings. Repealing the subtitle reverses the net savings, and the bill contains no spending cuts or revenue to pay for it.\",\"evidence\":\"This rests on CBO's cost estimate for the 2025 reconciliation law. The exact repeal cost depends on timing and on what has already taken effect, but its direction and rough size are well supported.\",\"quotes\":[\"are repealed, and the provisions of law amended by\"]},{\"id\":\"addiction\",\"direction\":\"improves\",\"size\":\"moderate\",\"horizon\":\"medium\",\"confidence\":\"medium\",\"headline\":\"Preserves Medicaid coverage that pays for much addiction treatment, including medication for opioid use disorder.\",\"reasoning\":\"Medicaid is the largest payer for substance use disorder treatment, and much of it goes to expansion adults, the group most affected by work requirements and frequent redeterminations. Repeal keeps more people with addiction enrolled and in treatment.\",\"evidence\":\"Multiple studies link Medicaid expansion to greater use of buprenorphine and other treatment. Some studies find lower overdose deaths, though findings on mortality are less consistent.\",\"quotes\":[\"such subtitle are restored as if such subtitle had never\"]},{\"id\":\"jobs\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Sustains health-sector jobs by reversing deep Medicaid funding cuts, while dropping work requirements that showed little employment gain.\",\"reasoning\":\"Reversing about $1 trillion in Medicaid and marketplace cuts keeps more revenue flowing to hospitals, clinics and other providers, which supports health-sector employment. Removing work requirements is unlikely to reduce employment much, since past requirements did not measurably raise work.\",\"evidence\":\"A peer-reviewed evaluation of Arkansas's work requirement found no significant employment gains. Projections of health-sector job effects from Medicaid funding changes are model-based and uncertain.\",\"quotes\":[\"are repealed, and the provisions of law amended by\"]},{\"id\":\"efficiency\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Eliminates new work-reporting and six-month eligibility paperwork that adds administrative costs for states and enrollees.\",\"reasoning\":\"Work requirements and more frequent redeterminations require states to build verification systems and process more paperwork. Much of the resulting coverage loss comes from eligible people failing procedural steps rather than being found ineligible. Repeal removes this administrative burden.\",\"evidence\":\"GAO and state experience with Arkansas's work requirement and the post-pandemic Medicaid unwinding show high administrative costs and many procedural disenrollments. The evidence is reasonably strong.\",\"quotes\":[\"such subtitle are restored as if such subtitle had never\"]},{\"id\":\"retirement\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"medium\",\"headline\":\"Restores Medicare drug price negotiation for certain orphan drugs and Medicare eligibility for some lawfully present immigrants.\",\"reasoning\":\"The subtitle widened the exemption of orphan drugs from Medicare price negotiation and narrowed Medicare eligibility for some lawfully present immigrants. Repeal reverses both, modestly lowering Medicare drug costs and restoring benefits for a small group. It would also undo a one-time physician payment increase in the subtitle.\",\"evidence\":\"CBO scored the orphan drug change as a modest Medicare cost of several billion dollars. The effects on Medicare's finances are small relative to the program.\",\"quotes\":[\"The provisions of, and the amendments made by,\"]},{\"id\":\"public_health\",\"direction\":\"improves\",\"size\":\"moderate\",\"horizon\":\"medium\",\"confidence\":\"medium\",\"headline\":\"Protects health coverage linked to lower mortality and better access to mental health and preventive care.\",\"reasoning\":\"Keeping millions insured improves access to preventive care, chronic disease management and mental health services, where Medicaid is a dominant payer. Studies of coverage expansions link them to lower death rates among low-income adults, so preventing large coverage losses has a noticeable population health effect.\",\"evidence\":\"Several peer-reviewed studies link Medicaid expansion to reduced adult mortality and better access to care. The Oregon experiment found clear mental health and financial benefits but less certain physical health effects.\",\"quotes\":[\"such subtitle are restored as if such subtitle had never\"]},{\"id\":\"children\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Reduces coverage losses among parents and eases pressure on states to cut children's Medicaid and CHIP services.\",\"reasoning\":\"Most cuts target adults, but parents losing coverage and state budget strain from provider tax limits can spill over to children's coverage and family finances. Research finds children are more likely to stay insured when their parents are covered. The direct effect on children is limited.\",\"evidence\":\"Research shows parental coverage increases children's enrollment and use of care. How states would respond to the provider tax limits is uncertain.\",\"quotes\":[\"are repealed, and the provisions of law amended by\"]},{\"id\":\"rural\",\"direction\":\"improves\",\"size\":\"moderate\",\"horizon\":\"medium\",\"confidence\":\"medium\",\"headline\":\"Reverses Medicaid cuts that hit rural hospitals hardest, though it also eliminates the law's rural health fund.\",\"reasoning\":\"Rural hospitals depend heavily on Medicaid and were projected to lose substantial revenue from the subtitle's coverage and financing cuts. Repeal also ends the roughly $50 billion rural health fund, but analyses estimated rural Medicaid losses well above that amount, so the net effect favors rural providers.\",\"evidence\":\"Nonpartisan health policy analyses estimated that rural Medicaid reductions exceeded the fund's size. Evidence links Medicaid expansion to better rural hospital finances and fewer closures.\",\"quotes\":[\"such subtitle are restored as if such subtitle had never\"]},{\"id\":\"abortion_access\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"low\",\"headline\":\"Repeals the one-year bar on Medicaid payments to certain abortion-providing entities, though it had largely expired.\",\"reasoning\":\"The subtitle barred Medicaid payments for one year to certain nonprofit providers that perform abortions. That bar had run its course by 2027, so repeal mainly matters for any payments withheld during that year. The forward-looking effect is small.\",\"evidence\":\"This rests on the statutory design of the one-year provision. Whether repeal would allow recovery of withheld payments is legally uncertain.\",\"quotes\":[\"The provisions of, and the amendments made by,\"]}],\"constitutional_concerns\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"Repealing a prior statute and restoring earlier law is squarely within Congress's spending and lawmaking powers and does not burden any constitutional right.\",\"quotes\":[]},\"case_for\":\"The 2025 health cuts were projected to leave roughly ten million more Americans uninsured, largely through paperwork barriers that evidence shows remove eligible people without raising employment. Repealing them protects coverage, addiction and mental health treatment, and the finances of rural hospitals. It also restores the system many states and providers had built their budgets around.\",\"case_against\":\"The repeal adds roughly $1 trillion to deficits with no offsets at a time of high federal debt. It also scraps program-integrity checks, state financing reforms aimed at provider tax arrangements, work expectations for able-bodied adults, and expanded health savings account options. It eliminates the dedicated rural health fund and reverses reforms that some view as necessary to keep Medicaid sustainable.\",\"uncertainties\":[\"The bill text does not describe the subtitle's contents; this analysis relies on the enacted structure of Public Law 119-21, whose subtitle B of title VII is the health subtitle.\",\"It is unclear how restoring laws 'as if such subtitle had never been enacted' applies to actions already taken, such as coverage terminations, funds already awarded from the rural health fund, or payments withheld.\",\"Cost and coverage effects depend on when repeal is enacted relative to the phase-in of work requirements, provider tax limits and directed-payment limits.\",\"Later laws or regulations affecting the same provisions, such as the separate expiration of enhanced premium tax credits, could change the net effect.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 9408
+      },
+      "cost_usd": 0.2204,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"horizon\": when most of the effect would be felt: \"near\" (within about 2 years of enactment), \"medium\" (2 to 10 years) or \"long\" (more than 10 years). Judge by when the outcome changes, not when the law takes effect: a research program's benefits are usually long, a price cap's near.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.2204
+}

@@ -1,0 +1,402 @@
+..................................................................... 
+(Original Signature of Member) 
+120TH CONGRESS 
+1ST SESSION H. R. ll 
+To amend title XXVII of the Public Health Service Act, the Internal Revenue 
+Code of 1986, and the Employee Retirement Income Security Act of 
+1974 to establish requirements with respect to cost-sharing for certain 
+insulin products, and for other purposes. 
+IN THE HOUSE OF REPRESENTATIVES 
+Ms. SCHRIER introduced the following bill; which was referred to the 
+Committee on lllllllllllllll 
+A BILL 
+To amend title XXVII of the Public Health Service Act, 
+the Internal Revenue Code of 1986, and the Employee 
+Retirement Income Security Act of 1974 to establish 
+requirements with respect to cost-sharing for certain in-
+sulin products, and for other purposes. 
+Be it enacted by the Senate and House of Representa-1
+tives of the United States of America in Congress assembled, 2
+SECTION 1. SHORT TITLE. 3
+This Act may be cited as the ‘‘Improving Needed 4
+Safeguards for Users of Lifesaving Insulin Now Act of 5
+2027’’ or the ‘‘INSULIN Act of 2027’’. 6
+VerDate Nov 24 2008 13:24 Dec 30, 2026 Jkt 000000 PO 00000 Frm 00001 Fmt 6652 Sfmt 6201 C:\USERS\AWILSON3\APPDATA\ROAMING\SOFTQUAD\XMETAL\11.0\GEN\C\INSULIN-C
+December 30, 2026 (1:24 p.m.)
+G:\FR\XML\P\20\H\ECD\INSULIN-CAP_01.XML
+L:\VA\123026\A123026.004.xml           (1101212|7)
+SEC. 2. REQUIREMENTS WITH RESPECT TO COST-SHARING 1
+FOR INSULIN PRODUCTS. 2
+(a) PHSA.—Part D of title XXVII of the Public 3
+Health Service Act (42 U.S.C. 300gg–111 et seq.) is 4
+amended by adding at the end the following new section: 5
+‘‘SEC. 2799A–12. REQUIREMENTS WITH RESPECT TO COST- 6
+SHARING FOR CERTAIN INSULIN PRODUCTS. 7
+‘‘(a) I N GENERAL.—For plan years beginning on or 8
+after January 1, 2028, a group health plan or health in-9
+surance issuer offering group or individual health insur-10
+ance coverage shall provide coverage of selected insulin 11
+products, and with respect to such products— 12
+‘‘(1) shall not apply any deductible; and 13
+‘‘(2) shall not impose any other cost-sharing re-14
+quirements in excess of the lesser of, per 30-day 15
+supply— 16
+‘‘(A) $35; or 17
+‘‘(B) the amount equal to 25 percent of 18
+the negotiated price of the selected insulin prod-19
+uct net of all price concessions received by or on 20
+behalf of the plan or coverage, including price 21
+concessions received by or on behalf of third- 22
+party entities providing services to the plan or 23
+coverage, such as pharmacy benefit manage-24
+ment services. 25
+‘‘(b) DEFINITIONS.—In this section: 26
+VerDate Nov 24 2008 13:24 Dec 30, 2026 Jkt 000000 PO 00000 Frm 00002 Fmt 6652 Sfmt 6201 C:\USERS\AWILSON3\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\INSULIN-C
+December 30, 2026 (1:24 p.m.)
+G:\FR\XML\P\20\H\ECD\INSULIN-CAP_01.XML
+L:\VA\123026\A123026.004.xml           (1101212|7)
+‘‘(1) SELECTED INSULIN PRODUCTS .—The term 1
+‘selected insulin products’ means at least one of each 2
+dosage form (such as vial, pump, or inhaler dosage 3
+forms) licensed and marketed in the manner de-4
+scribed in paragraph (2) of each different type (such 5
+as rapid-acting, short-acting, intermediate-acting, 6
+long-acting, ultra long-acting, and premixed) of insu-7
+lin (as defined in such paragraph), as selected by the 8
+group health plan or health insurance issuer. 9
+‘‘(2) I NSULIN.—The term ‘insulin’ means insu-10
+lin that is licensed under subsection (a) or (k) of 11
+section 351 and continues to be marketed under 12
+such section, including any insulin product that has 13
+been deemed to be licensed under section 351(a) 14
+pursuant to section 7002(e)(4) of the Biologics Price 15
+Competition and Innovation Act of 2009 and con-16
+tinues to be marketed pursuant to such licensure. 17
+‘‘(c) O UT-OF-NETWORK PROVIDERS.—Nothing in 18
+this section requires a plan or issuer that has a network 19
+of providers to provide benefits for selected insulin prod-20
+ucts described in this section that are delivered by an out- 21
+of-network provider, or precludes a plan or issuer that has 22
+a network of providers from imposing a deductible or high-23
+er cost-sharing than the levels specified in subsection (a) 24
+VerDate Nov 24 2008 13:24 Dec 30, 2026 Jkt 000000 PO 00000 Frm 00003 Fmt 6652 Sfmt 6201 C:\USERS\AWILSON3\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\INSULIN-C
+December 30, 2026 (1:24 p.m.)
+G:\FR\XML\P\20\H\ECD\INSULIN-CAP_01.XML
+L:\VA\123026\A123026.004.xml           (1101212|7)
+for selected insulin products described in this section that 1
+are delivered by an out-of-network provider. 2
+‘‘(d) RULE OF CONSTRUCTION.—Subsection (a) shall 3
+not be construed to require coverage of, or prevent a group 4
+health plan or health insurance issuer from imposing a 5
+deductible or cost-sharing other than the levels specified 6
+in subsection (a) on, insulin that is not a selected insulin 7
+product, to the extent that such coverage is not otherwise 8
+required and such cost-sharing is otherwise permitted 9
+under Federal and applicable State law. 10
+‘‘(e) A PPLICATION OF COST-SHARING TOWARDS 11
+DEDUCTIBLES AND OUT-OF-POCKET MAXIMUMS.—Any 12
+cost-sharing payments made pursuant to subsection (a)(2) 13
+shall be counted toward any deductible or out-of-pocket 14
+maximum that applies under the plan or coverage.’’. 15
+(b) IRC.— 16
+(1) I N GENERAL .—Subchapter B of chapter 17
+100 of the Internal Revenue Code of 1986 is amend-18
+ed by adding at the end the following new section: 19
+‘‘SEC. 9827. REQUIREMENTS WITH RESPECT TO COST-SHAR-20
+ING FOR CERTAIN INSULIN PRODUCTS. 21
+‘‘(a) I N GENERAL.—For plan years beginning on or 22
+after January 1, 2028, a group health plan shall provide 23
+coverage of selected insulin products, and with respect to 24
+such products— 25
+VerDate Nov 24 2008 13:24 Dec 30, 2026 Jkt 000000 PO 00000 Frm 00004 Fmt 6652 Sfmt 6201 C:\USERS\AWILSON3\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\INSULIN-C
+December 30, 2026 (1:24 p.m.)
+G:\FR\XML\P\20\H\ECD\INSULIN-CAP_01.XML
+L:\VA\123026\A123026.004.xml           (1101212|7)
+‘‘(1) shall not apply any deductible; and 1
+‘‘(2) shall not impose any other cost-sharing re-2
+quirements in excess of the lesser of, per 30-day 3
+supply— 4
+‘‘(A) $35; or 5
+‘‘(B) the amount equal to 25 percent of 6
+the negotiated price of the selected insulin prod-7
+uct net of all price concessions received by or on 8
+behalf of the plan, including price concessions 9
+received by or on behalf of third-party entities 10
+providing services to the plan, such as phar-11
+macy benefit management services. 12
+‘‘(b) DEFINITIONS.—In this section: 13
+‘‘(1) SELECTED INSULIN PRODUCTS .—The term 14
+‘selected insulin products’ means at least one of each 15
+dosage form (such as vial, pump, or inhaler dosage 16
+forms) licensed and marketed in the manner de-17
+scribed in paragraph (2) of each different type (such 18
+as rapid-acting, short-acting, intermediate-acting, 19
+long-acting, ultra long-acting, and premixed) of insu-20
+lin (as defined in such paragraph), as selected by the 21
+group health plan. 22
+‘‘(2) I NSULIN.—The term ‘insulin’ means insu-23
+lin that is licensed under subsection (a) or (k) of 24
+section 351 of the Public Health Service Act and 25
+VerDate Nov 24 2008 13:24 Dec 30, 2026 Jkt 000000 PO 00000 Frm 00005 Fmt 6652 Sfmt 6201 C:\USERS\AWILSON3\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\INSULIN-C
+December 30, 2026 (1:24 p.m.)
+G:\FR\XML\P\20\H\ECD\INSULIN-CAP_01.XML
+L:\VA\123026\A123026.004.xml           (1101212|7)
+continues to be marketed under such section, includ-1
+ing any insulin product that has been deemed to be 2
+licensed under section 351(a) of such Act pursuant 3
+to section 7002(e)(4) of the Biologics Price Competi-4
+tion and Innovation Act of 2009 and continues to be 5
+marketed pursuant to such licensure. 6
+‘‘(c) O UT-OF-NETWORK PROVIDERS.—Nothing in 7
+this section requires a plan that has a network of providers 8
+to provide benefits for selected insulin products described 9
+in this section that are delivered by an out-of-network pro-10
+vider, or precludes a plan that has a network of providers 11
+from imposing a deductible or higher cost-sharing than the 12
+levels specified in subsection (a) for selected insulin prod-13
+ucts described in this section that are delivered by an out- 14
+of-network provider. 15
+‘‘(d) RULE OF CONSTRUCTION.—Subsection (a) shall 16
+not be construed to require coverage of, or prevent a group 17
+health plan from imposing a deductible or cost-sharing 18
+other than the levels specified in subsection (a) on, insulin 19
+that is not a selected insulin product, to the extent that 20
+such coverage is not otherwise required and such cost- 21
+sharing is otherwise permitted under Federal and applica-22
+ble State law. 23
+‘‘(e) A PPLICATION OF COST-SHARING TOWARDS 24
+DEDUCTIBLES AND OUT-OF-POCKET MAXIMUMS.—Any 25
+VerDate Nov 24 2008 13:24 Dec 30, 2026 Jkt 000000 PO 00000 Frm 00006 Fmt 6652 Sfmt 6201 C:\USERS\AWILSON3\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\INSULIN-C
+December 30, 2026 (1:24 p.m.)
+G:\FR\XML\P\20\H\ECD\INSULIN-CAP_01.XML
+L:\VA\123026\A123026.004.xml           (1101212|7)
+cost-sharing payments made pursuant to subsection (a)(2) 1
+shall be counted toward any deductible or out-of-pocket 2
+maximum that applies under the plan.’’. 3
+(2) C LERICAL AMENDMENT .—The table of sec-4
+tions for subchapter B of chapter 100 of the Inter-5
+nal Revenue Code of 1986 is amended by adding at 6
+the end the following new item: 7
+‘‘Sec. 9827. Requirements with respect to cost-sharing for certain insulin prod-
+ucts.’’. 
+(c) ERISA.— 8
+(1) I N GENERAL .—Subpart B of part 7 of sub-9
+title B of title I of the Employee Retirement Income 10
+Security Act of 1974 (29 U.S.C. 1185 et seq.) is 11
+amended by adding at the end the following: 12
+‘‘SEC. 727. REQUIREMENTS WITH RESPECT TO COST-SHAR-13
+ING FOR CERTAIN INSULIN PRODUCTS. 14
+‘‘(a) I N GENERAL.—For plan years beginning on or 15
+after January 1, 2028, a group health plan or health in-16
+surance issuer offering group health insurance coverage 17
+shall provide coverage of selected insulin products, and 18
+with respect to such products— 19
+‘‘(1) shall not apply any deductible; and 20
+‘‘(2) shall not impose any other cost-sharing re-21
+quirements in excess of the lesser of, per 30-day 22
+supply— 23
+‘‘(A) $35; or 24
+VerDate Nov 24 2008 13:24 Dec 30, 2026 Jkt 000000 PO 00000 Frm 00007 Fmt 6652 Sfmt 6201 C:\USERS\AWILSON3\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\INSULIN-C
+December 30, 2026 (1:24 p.m.)
+G:\FR\XML\P\20\H\ECD\INSULIN-CAP_01.XML
+L:\VA\123026\A123026.004.xml           (1101212|7)
+‘‘(B) the amount equal to 25 percent of 1
+the negotiated price of the selected insulin prod-2
+uct net of all price concessions received by or on 3
+behalf of the plan or coverage, including price 4
+concessions received by or on behalf of third- 5
+party entities providing services to the plan or 6
+coverage, such as pharmacy benefit manage-7
+ment services. 8
+‘‘(b) DEFINITIONS.—In this section: 9
+‘‘(1) SELECTED INSULIN PRODUCTS .—The term 10
+‘selected insulin products’ means at least one of each 11
+dosage form (such as vial, pump, or inhaler dosage 12
+forms) licensed and marketed in the manner de-13
+scribed in paragraph (2) of each different type (such 14
+as rapid-acting, short-acting, intermediate-acting, 15
+long-acting, ultra long-acting, and premixed) of insu-16
+lin (as defined in such paragraph), as selected by the 17
+group health plan or health insurance issuer. 18
+‘‘(2) I NSULIN.—The term ‘insulin’ means insu-19
+lin that is licensed under subsection (a) or (k) of 20
+section 351 of the Public Health Service Act and 21
+continues to be marketed under such section, includ-22
+ing any insulin product that has been deemed to be 23
+licensed under section 351(a) of such Act pursuant 24
+to section 7002(e)(4) of the Biologics Price Competi-25
+VerDate Nov 24 2008 13:24 Dec 30, 2026 Jkt 000000 PO 00000 Frm 00008 Fmt 6652 Sfmt 6201 C:\USERS\AWILSON3\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\INSULIN-C
+December 30, 2026 (1:24 p.m.)
+G:\FR\XML\P\20\H\ECD\INSULIN-CAP_01.XML
+L:\VA\123026\A123026.004.xml           (1101212|7)
+tion and Innovation Act of 2009 and continues to be 1
+marketed pursuant to such licensure. 2
+‘‘(c) O UT-OF-NETWORK PROVIDERS.—Nothing in 3
+this section requires a plan or issuer that has a network 4
+of providers to provide benefits for selected insulin prod-5
+ucts described in this section that are delivered by an out- 6
+of-network provider, or precludes a plan or issuer that has 7
+a network of providers from imposing a deductible or high-8
+er cost-sharing than the levels specified in subsection (a) 9
+for selected insulin products described in this section that 10
+are delivered by an out-of-network provider. 11
+‘‘(d) RULE OF CONSTRUCTION.—Subsection (a) shall 12
+not be construed to require coverage of, or prevent a group 13
+health plan or health insurance issuer from imposing a 14
+deductible or cost-sharing other than the levels specified 15
+in subsection (a) on, insulin that is not a selected insulin 16
+product, to the extent that such coverage is not otherwise 17
+required and such cost-sharing is otherwise permitted 18
+under Federal and applicable State law. 19
+‘‘(e) A PPLICATION OF COST-SHARING TOWARDS 20
+DEDUCTIBLES AND OUT-OF-POCKET MAXIMUMS.—Any 21
+cost-sharing payments made pursuant to subsection (a)(2) 22
+shall be counted toward any deductible or out-of-pocket 23
+maximum that applies under the plan or coverage.’’. 24
+VerDate Nov 24 2008 13:24 Dec 30, 2026 Jkt 000000 PO 00000 Frm 00009 Fmt 6652 Sfmt 6201 C:\USERS\AWILSON3\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\INSULIN-C
+December 30, 2026 (1:24 p.m.)
+G:\FR\XML\P\20\H\ECD\INSULIN-CAP_01.XML
+L:\VA\123026\A123026.004.xml           (1101212|7)
+(2) C LERICAL AMENDMENT .—The table of con-1
+tents in section 1 of the Employee Retirement In-2
+come Security Act of 1974 (29 U.S.C. 1001 et seq.) 3
+is amended by inserting after the item relating to 4
+section 726 the following: 5
+‘‘Sec. 727. Requirements with respect to cost-sharing for certain insulin prod-
+ucts.’’. 
+(d) NO EFFECT ON OTHER COST-SHARING.—Section 6
+1302(d)(2) of the Patient Protection and Affordable Care 7
+Act (42 U.S.C. 18022(d)(2)) is amended by adding at the 8
+end the following new subparagraph: 9
+‘‘(D) S PECIAL RULE RELATING TO INSU -10
+LIN COVERAGE .—The exemption of coverage of 11
+selected insulin products (as defined in section 12
+2799A–12(b) of the Public Health Service Act) 13
+from the application of any deductible pursuant 14
+to section 2799A–12(a)(1) of such Act, section 15
+727(a)(1) of the Employee Retirement Income 16
+Security Act of 1974, or section 9827(a)(1) of 17
+the Internal Revenue Code of 1986 shall not be 18
+considered when determining the actuarial value 19
+of a qualified health plan under this sub-20
+section.’’. 21
+(e) C OVERAGE OF CERTAIN INSULIN PRODUCTS 22
+UNDER CATASTROPHIC PLANS.—Section 23
+1302(e)(1)(B)(i) of the Patient Protection and Affordable 24
+VerDate Nov 24 2008 13:24 Dec 30, 2026 Jkt 000000 PO 00000 Frm 00010 Fmt 6652 Sfmt 6201 C:\USERS\AWILSON3\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\INSULIN-C
+December 30, 2026 (1:24 p.m.)
+G:\FR\XML\P\20\H\ECD\INSULIN-CAP_01.XML
+L:\VA\123026\A123026.004.xml           (1101212|7)
+Care Act (42 U.S.C. 18022(e)(1)(B)(i)) is amended by 1
+striking ‘‘section 2713’’ and inserting ‘‘sections 2713 and 2
+2799A–12’’. 3
+SEC. 3. PILOT PROGRAM FOR PROVIDING AFFORDABLE IN-4
+SULIN TO UNINSURED INDIVIDUALS. 5
+Part P of title III of the Public Health Service Act 6
+(42 U.S.C. 280g et seq.) is amended by adding at the end 7
+the following: 8
+‘‘SEC. 399V–8. PILOT PROGRAM FOR PROVIDING AFFORD-9
+ABLE INSULIN TO UNINSURED INDIVIDUALS. 10
+‘‘(a) IN GENERAL.—The Secretary shall conduct a 5- 11
+year pilot program under which the Secretary awards 12
+grants to States for purposes of providing affordable insu-13
+lin to uninsured individuals. 14
+‘‘(b) A WARDS.—The Secretary shall award a grant 15
+under this section to each State that submits an applica-16
+tion to the Secretary, at such time, in such manner, and 17
+containing such information as the Secretary may require. 18
+‘‘(c) U SE OF FUNDS.—A State shall use the grant 19
+funds received under this section for any of the following 20
+purposes: 21
+‘‘(1) To assist in the purchase or dispensing of 22
+insulin, through Federally-qualified health centers 23
+and retail community pharmacies, for uninsured in-24
+dividuals. 25
+VerDate Nov 24 2008 13:24 Dec 30, 2026 Jkt 000000 PO 00000 Frm 00011 Fmt 6652 Sfmt 6201 C:\USERS\AWILSON3\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\INSULIN-C
+December 30, 2026 (1:24 p.m.)
+G:\FR\XML\P\20\H\ECD\INSULIN-CAP_01.XML
+L:\VA\123026\A123026.004.xml           (1101212|7)
+‘‘(2) To provide assistance to individuals in pro-1
+grams under which drug manufacturers provide fi-2
+nancial or medication assistance to low-income indi-3
+viduals, in order to assist such individuals in obtain-4
+ing insulin. 5
+‘‘(3) To support Federally-qualified health cen-6
+ters in establishing new, or maintaining or expand-7
+ing existing, on-site pharmacies owned and operated 8
+by the health center that provide low-cost insulin to 9
+patients, and to support retail community phar-10
+macies in providing low-cost insulin to patients. 11
+‘‘(4) To engage in other activities to assist un-12
+insured individuals in obtaining insulin, as the Sec-13
+retary determines appropriate. 14
+‘‘(d) FORMULA.—The Secretary shall establish a for-15
+mula for purposes of determining the grant amount under 16
+this section for each State. Such formula shall— 17
+‘‘(1) provide for a minimum amount that will 18
+be provided to each State; and 19
+‘‘(2) take into account the rates of individuals 20
+with type 1 or type 2, insulin-dependent diabetes, 21
+and the number of uninsured individuals in each 22
+State for purposes of determining any additional 23
+amounts provided to a State. 24
+VerDate Nov 24 2008 13:24 Dec 30, 2026 Jkt 000000 PO 00000 Frm 00012 Fmt 6652 Sfmt 6201 C:\USERS\AWILSON3\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\INSULIN-C
+December 30, 2026 (1:24 p.m.)
+G:\FR\XML\P\20\H\ECD\INSULIN-CAP_01.XML
+L:\VA\123026\A123026.004.xml           (1101212|7)
+‘‘(e) A CCOUNTABILITY AND OVERSIGHT.—A State 1
+receiving a grant under this section shall, not later than 2
+year after receiving the grant, submit a report to the 3
+Secretary that includes— 4
+‘‘(1) a description of the purposes for which the 5
+grant funds received by the State were expended in 6
+the preceding fiscal year, and the activities of the 7
+State under the grant during such year; and 8
+‘‘(2) the number of individuals served through 9
+the grant. 10
+‘‘(f) DEFINITIONS.—In this section: 11
+‘‘(1) A FFORDABLE.—The term ‘affordable’, 12
+with respect to insulin, means that the out-of-pocket 13
+cost to the individual for the insulin is not more 14
+than $35 per 1-month supply. 15
+‘‘(2) F EDERALLY-QUALIFIED HEALTH CEN -16
+TER.—The term ‘Federally-qualified health center’ 17
+has the meaning given such term in section 18
+1905(l)(2) of the Social Security Act. 19
+‘‘(3) I NSULIN.—The term ‘insulin’ means insu-20
+lin that is licensed under subsection (a) or (k) of 21
+section 351 and continues to be marketed under 22
+such section, including any insulin product that has 23
+been deemed to be licensed under section 351(a) 24
+pursuant to section 7002(e)(4) of the Biologics Price 25
+VerDate Nov 24 2008 13:24 Dec 30, 2026 Jkt 000000 PO 00000 Frm 00013 Fmt 6652 Sfmt 6201 C:\USERS\AWILSON3\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\INSULIN-C
+December 30, 2026 (1:24 p.m.)
+G:\FR\XML\P\20\H\ECD\INSULIN-CAP_01.XML
+L:\VA\123026\A123026.004.xml           (1101212|7)
+Competition and Innovation Act of 2009 and con-1
+tinues to be marketed pursuant to such licensure. 2
+‘‘(4) R ETAIL COMMUNITY PHARMACY .—The 3
+term ‘retail community pharmacy’ has the meaning 4
+given such term in section 1927(k)(10) of the Social 5
+Security Act. 6
+‘‘(5) U NINSURED INDIVIDUAL .—The term ‘un-7
+insured individual’ means an individual who is not 8
+enrolled in— 9
+‘‘(A) a Federal health care program (as 10
+defined in section 1128B(f) of the Social Secu-11
+rity Act); or 12
+‘‘(B) a group health plan or health insur-13
+ance coverage offered by a health insurance 14
+issuer in the group or individual market (as 15
+such terms are defined in section 2791 of the 16
+Public Health Service Act), or a health plan of-17
+fered under chapter 89 of title 5, United States 18
+Code. 19
+‘‘(g) A UTHORIZATION OF APPROPRIATIONS.—To 20
+carry out this section, there is authorized to be appro-21
+priated $100,000,000 for fiscal year 2027, to remain 22
+available until expended.’’. 23
+VerDate Nov 24 2008 13:24 Dec 30, 2026 Jkt 000000 PO 00000 Frm 00014 Fmt 6652 Sfmt 6201 C:\USERS\AWILSON3\APPDATA\ROAMING\SOFTQUAD\XM ETAL\11.0\GEN\C\INSULIN-C
+December 30, 2026 (1:24 p.m.)
+G:\FR\XML\P\20\H\ECD\INSULIN-CAP_01.XML
+L:\VA\123026\A123026.004.xml           (1101212|7)

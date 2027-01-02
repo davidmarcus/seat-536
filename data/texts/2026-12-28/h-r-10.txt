@@ -1,0 +1,1664 @@
+..................................................................... 
+(Original Signature of Member) 
+120TH CONGRESS 
+1ST SESSION H. R. ll 
+To amend the National Labor Relations Act, the Labor Management Rela-
+tions Act, 1947, and the Labor-Management Reporting and Disclosure 
+Act of 1959, and for other purposes. 
+IN THE HOUSE OF REPRESENTATIVES 
+Mrs. HAYES of Connecticut introduced the following bill; which was referred 
+to the Committee on llllllllllllll 
+A BILL 
+To amend the National Labor Relations Act, the Labor 
+Management Relations Act, 1947, and the Labor-Man-
+agement Reporting and Disclosure Act of 1959, and 
+for other purposes. 
+Be it enacted by the Senate and House of Representa-1
+tives of the United States of America in Congress assembled, 2
+SECTION 1. SHORT TITLE; TABLE OF CONTENTS. 3
+(a) S HORT TITLE.—This Act may be cited as the 4
+‘‘Richard L. Trumka Protecting the Right to Organize Act 5
+of 2027’’. 6
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+(b) TABLE OF CONTENTS.—The table of contents for 1
+this Act is as follows: 2
+Sec. 1. Short title; table of contents. 
+TITLE I—AMENDMENTS TO THE NATIONAL LABOR RELATIONS 
+ACT 
+Sec. 101. Definitions. 
+Sec. 102. Quorum and tenure; reports. 
+Sec. 103. Appointment. 
+Sec. 104. Unfair labor practices. 
+Sec. 105. Representatives and elections. 
+Sec. 106. Damages for unfair labor practices. 
+Sec. 107. Enforcing compliance with orders of the board. 
+Sec. 108. Injunctions against unfair labor practices involving discharge or other 
+serious economic harm. 
+Sec. 109. Penalties. 
+Sec. 110. Limitations on the right to strike. 
+Sec. 111. Fair share agreements permitted. 
+Sec. 112. Delegation of authority. 
+TITLE J—AMENDMENTS TO THE LABOR MANAGEMENT RELA-
+TIONS ACT, 1947, AND THE LABOR-MANAGEMENT REPORTING 
+AND DISCLOSURE ACT OF 1959 
+Sec. 201. Conforming amendments to the Labor Management Relations Act, 
+1947. 
+Sec. 202. Amendments to the Labor-Management Reporting and Disclosure Act 
+of 1959. 
+TITLE K—OTHER MATTERS 
+Sec. 301. Electronic voting in Union elections. 
+Sec. 302. GAO report on sectoral bargaining. 
+Sec. 303. Severability. 
+Sec. 304. Authorization of appropriations. 
+Sec. 305. Rule of Construction. 
+Sec. 306. Rule of Construction. 
+Sec. 307. Rule of Construction. 
+Sec. 308. Rule of Construction. 
+Sec. 309. GAO Report. 
+TITLE I—AMENDMENTS TO THE 3
+NATIONAL LABOR RELATIONS 4
+ACT 5
+SEC. 101. DEFINITIONS. 6
+(a) JOINT EMPLOYER.—Section 2(2) of the National 7
+Labor Relations Act (29 U.S.C. 152(2)) is amended by 8
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+adding at the end the following: ‘‘2 or more persons shall 1
+be employers with respect to an employee if each such per-2
+son codetermines or shares control over the employee’s es-3
+sential terms and conditions of employment. In deter-4
+mining whether such control exists, the Board or a court 5
+of competent jurisdiction shall consider as relevant direct 6
+control and indirect control over such terms and condi-7
+tions, reserved authority to control such terms and condi-8
+tions, and control over such terms and conditions exercised 9
+by a person in fact: Provided, That nothing herein pre-10
+cludes a finding that indirect or reserved control standing 11
+alone can be sufficient given specific facts and cir-12
+cumstances.’’. 13
+(b) EMPLOYEE.—Section 2(3) of the National Labor 14
+Relations Act (29 U.S.C. 152(3)) is amended by adding 15
+at the end the following: ‘‘An individual performing any 16
+service shall be considered an employee (except as pro-17
+vided in the previous sentence) and not an independent 18
+contractor, unless— 19
+‘‘(A) the individual is free from control and 20
+direction in connection with the performance of 21
+the service, both under the contract for the per-22
+formance of service and in fact; 23
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+‘‘(B) the service is performed outside the 1
+usual course of the business of the employer; 2
+and 3
+‘‘(C) the individual is customarily engaged 4
+in an independently established trade, occupa-5
+tion, profession, or business of the same nature 6
+as that involved in the service performed.’’. 7
+(c) S UPERVISOR.—Section 2(11) of the National 8
+Labor Relations Act (29 U.S.C. 152(11)) is amended— 9
+(1) by inserting ‘‘and for a majority of the indi-10
+vidual’s worktime’’ after ‘‘interest of the employer’’; 11
+(2) by striking ‘‘assign,’’; and 12
+(3) by striking ‘‘or responsibly to direct them,’’. 13
+SEC. 102. QUORUM AND TENURE; REPORTS. 14
+(a) Q UORUM AND TENURE.—Section 3 of the Na-15
+tional Labor Relations Act (29 U.S.C. 153) is amended 16
+(1) in subsection (a), by striking the period at 17
+the end of the third sentence and inserting the fol-18
+lowing: ‘‘Upon the expiration of the term of office of 19
+any member, such member shall continue to serve 20
+until the successor of the member is appointed and 21
+qualified.’’; and 22
+(2) in subsection (b)— 23
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+(A) by striking ‘‘at all times’’ and inserting 1
+‘‘except as provided in the following sentence’’; 2
+and 3
+(B) by inserting before the last sentence 4
+the following: ‘‘If vacancies cause the number of 5
+members of the Board to fall to less than three, 6
+a quorum shall consist of the number of the 7
+members then in office. Such one- or two-mem-8
+ber quorum may exercise all the powers of the 9
+Board in accordance with law, except a three- 10
+member voting majority is, in all cases, required 11
+to overrule any prior precedential decision of 12
+the Board or engage in rulemaking.’’. 13
+(b) R EPORTS.—Section 3(c) of the National Labor 14
+Relations Act (29 U.S.C. 153(c)) is amended— 15
+(1) by striking ‘‘The Board’’ and inserting ‘‘(1) 16
+The Board’’; and 17
+(2) by adding at the end the following: 18
+‘‘(2) Effective January 1, 2027, section 3003 of the 19
+Federal Reports Elimination and Sunset Act of 1995 20
+(Public Law 104–66; 31 U.S.C. 1113 note) shall not apply 21
+with respect to reports required under this subsection. 22
+‘‘(3) Each report issued under this subsection shall— 23
+‘‘(A) include no less detail than reports issued by the 24
+Board prior to the termination of such reports under sec-25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+tion 3003 of the Federal Reports Elimination and Sunset 1
+Act of 1995 (Public Law 104–66; 31 U.S.C. 1113 note); 2
+‘‘(B) list each case in which the Designated Agency 3
+Ethics Official provided advice regarding whether a Mem-4
+ber should be recused from participating in a case or rule-5
+making; and 6
+‘‘(C) list each case in which the Designated Agency 7
+Ethics Official determined that a Member should be 8
+recused from participating in a case or rulemaking.’’. 9
+SEC. 103. APPOINTMENT. 10
+Section 4(a) of the National Labor Relations Act (29 11
+U.S.C. 154(a)) is amended by striking ‘‘, or for economic 12
+analysis’’. 13
+SEC. 104. UNFAIR LABOR PRACTICES. 14
+Section 8 of the National Labor Relations Act (29 15
+U.S.C. 158) is amended— 16
+(1) in subsection (a)— 17
+(A) in paragraph (5), by striking the pe-18
+riod and inserting ‘‘;’’; and 19
+(B) by adding at the end the following: 20
+‘‘(6) to promise, threaten, or take any action— 21
+‘‘(A) to permanently replace an employee 22
+who participates in a strike as defined by sec-23
+tion 501(2) of the Labor Management Rela-24
+tions Act, 1947 (29 U.S.C. 142(2)); 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+‘‘(B) to discriminate against an employee 1
+who is working or has unconditionally offered to 2
+return to work for the employer because the 3
+employee supported or participated in such a 4
+strike; or 5
+‘‘(C) to lockout, suspend, or otherwise 6
+withhold employment from employees in order 7
+to influence the position of such employees or 8
+the representative of such employees in collec-9
+tive bargaining prior to a strike; and 10
+‘‘(7) to communicate or misrepresent to an em-11
+ployee under section 2(3) that such employee is ex-12
+cluded from the definition of employee under section 13
+2(3).’’; 14
+(2) in subsection (b)— 15
+(A) by striking paragraphs (4) and (7); 16
+(B) by redesignating paragraphs (5) and 17
+(6) as paragraphs (4) and (5), respectively; 18
+(C) in paragraph (4), as so redesignated, 19
+by striking ‘‘affected;’’ and inserting ‘‘affected; 20
+and’’; and 21
+(D) in paragraph (5), as so redesignated, 22
+by striking ‘‘; and’’ and inserting a period; 23
+(3) in subsection (c), by striking the period at 24
+the end and inserting the following: ‘‘: Provided, 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+That it shall be an unfair labor practice under sub-1
+section (a)(1) for any employer to require or coerce 2
+an employee to attend or participate in such employ-3
+er’s campaign activities unrelated to the employee’s 4
+job duties, including activities that are subject to the 5
+requirements under section 203(b) of the Labor- 6
+Management Reporting and Disclosure Act of 1959 7
+(29 U.S.C. 433(b)).’’; 8
+(4) in subsection (d)— 9
+(A) by redesignating paragraphs (1) 10
+through (4) as subparagraphs (A) through (D), 11
+respectively; 12
+(B) by striking ‘‘For the purposes of this 13
+section’’ and inserting ‘‘(1) For purposes of this 14
+section’’; 15
+(C) by inserting ‘‘and to maintain current 16
+wages, hours, and terms and conditions of em-17
+ployment pending an agreement’’ after ‘‘arising 18
+thereunder’’; 19
+(D) by inserting ‘‘ Provided, That an em-20
+ployer’s duty to collectively bargain shall con-21
+tinue absent decertification of the labor organi-22
+zation following an election conducted pursuant 23
+to section 9:’’ after ‘‘making of a concession:’’; 24
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+(E) by inserting ‘‘ further’’ before ‘‘, That 1
+where there is in effect’’; 2
+(F) by striking ‘‘The duties imposed’’ and 3
+inserting ‘‘(2) The duties imposed’’; 4
+(G) by striking ‘‘by paragraphs (2), (3), 5
+and (4)’’ and inserting ‘‘by subparagraphs (B), 6
+(C), and (D) of paragraph (1)’’; 7
+(H) by striking ‘‘section 8(d)(1)’’ and in-8
+serting ‘‘paragraph (1)(A)’’; 9
+(I) by striking ‘‘section 8(d)(3)’’ and in-10
+serting ‘‘paragraph (1)(C)’’ in each place it ap-11
+pears; 12
+(J) by striking ‘‘section 8(d)(4)’’ and in-13
+serting ‘‘paragraph (1)(D)’’; and 14
+(K) by adding at the end the following: 15
+‘‘(3) Whenever collective bargaining is for the pur-16
+pose of establishing an initial collective bargaining agree-17
+ment following certification or recognition of a labor orga-18
+nization, the following shall apply: 19
+‘‘(A) Not later than 10 days after receiving a 20
+written request for collective bargaining from an in-21
+dividual or labor organization that has been newly 22
+recognized or certified as a representative as defined 23
+in section 9(a), or within such further period as the 24
+parties agree upon, the parties shall meet and com-25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+mence to bargain collectively and shall make every 1
+reasonable effort to conclude and sign a collective 2
+bargaining agreement. 3
+‘‘(B)(i) If after the expiration of the 90-day pe-4
+riod beginning on the date on which bargaining is 5
+commenced, or such additional period as the parties 6
+may agree upon, the parties have failed to reach an 7
+agreement, either party may notify the Federal Me-8
+diation and Conciliation Service of the existence of 9
+a dispute and request mediation. Whenever such a 10
+request is received, it shall be the duty of the Service 11
+promptly to put itself in communication with the 12
+parties and to use its best efforts, by mediation and 13
+conciliation, to bring them to agreement. 14
+‘‘(ii) In the event the Service fails to promptly 15
+assign a mediator to a dispute, either party may re-16
+quest that mediations requested or ongoing at more 17
+than one location of the same employer be combined 18
+into a single consolidated dispute for purposes of 19
+mediation. In the event that more than one dispute 20
+has been so combined into a single consolidated dis-21
+pute for purposes of mediation under this subpara-22
+graph, the disputes shall remain so combined for 23
+purposes of any arbitration under subparagraph (C). 24
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+‘‘(C) If after the expiration of the 30-day period 1
+beginning on the date on which the request for me-2
+diation is made under subparagraph (B), or such ad-3
+ditional period as the parties may agree upon, the 4
+Service is not able to bring the parties to agreement 5
+by conciliation, the Service shall refer the dispute to 6
+a tripartite arbitration panel established in accord-7
+ance with such regulations as may be prescribed by 8
+the Service, with 1 member selected by the labor or-9
+ganization, 1 member selected by the employer, and 10
+neutral member mutually agreed to by the parties. 11
+Where more than 1 dispute has been combined into 12
+a single consolidated dispute for purposes of medi-13
+ation under subparagraph (B), the disputes shall re-14
+main combined for purposes of arbitration under 15
+this subparagraph. The labor organization and em-16
+ployer shall each select the members of the tripartite 17
+arbitration panel within 14 days of the Service’s re-18
+ferral; if the labor organization or employer fail to 19
+do so, the Service shall designate any members not 20
+selected by the labor organization or the employer. 21
+A majority of the tripartite arbitration panel shall 22
+render a decision settling the dispute as soon as 23
+practicable and, absent extraordinary circumstances 24
+or by agreement or permission of the parties, not 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+later than 120 days after the date on which the 1
+Service refers the dispute to the panel. Such decision 2
+shall be binding upon the parties for a period of 2 3
+years, unless amended during such period by written 4
+consent of the parties. Such decision shall be based 5
+on— 6
+‘‘(i) the employer’s financial status and 7
+prospects; 8
+‘‘(ii) the size and type of the employer’s 9
+operations and business; 10
+‘‘(iii) the employees’ cost of living; 11
+‘‘(iv) the employees’ ability to sustain 12
+themselves, their families, and their dependents 13
+on the wages and benefits they earn from the 14
+employer; and 15
+‘‘(v) the wages and benefits other employ-16
+ers in the same business provide their employ-17
+ees.’’; 18
+(5) by amending subsection (e) to read as fol-19
+lows: 20
+‘‘(e) Notwithstanding chapter 1 of title 9, United 21
+States Code (commonly known as the ‘Federal Arbitration 22
+Act’), or any other provision of law, it shall be an unfair 23
+labor practice under subsection (a)(1) for any employer— 24
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+‘‘(1) to enter into or attempt to enforce any 1
+agreement, express or implied, whereby prior to a 2
+dispute to which the agreement applies, an employee 3
+undertakes or promises not to pursue, bring, join, 4
+litigate, or support any kind of joint, class, or collec-5
+tive claim arising from or relating to the employ-6
+ment of such employee in any forum that, but for 7
+such agreement, is of competent jurisdiction; 8
+‘‘(2) to coerce an employee into undertaking or 9
+promising not to pursue, bring, join, litigate, or sup-10
+port any kind of joint, class, or collective claim aris-11
+ing from or relating to the employment of such em-12
+ployee; or 13
+‘‘(3) to retaliate or threaten to retaliate against 14
+an employee for refusing to undertake or promise 15
+not to pursue, bring, join, litigate, or support any 16
+kind of joint, class, or collective claim arising from 17
+or relating to the employment of such employee: 18
+Provided, That any agreement that violates this sub-19
+section or results from a violation of this subsection 20
+shall be to such extent unenforceable and void: Pro-21
+vided further, That this subsection shall not apply to 22
+any agreement embodied in or expressly permitted 23
+by a contract between an employer and a labor orga-24
+nization.’’; 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+(6) in subsection (g), by striking ‘‘clause (B) of 1
+the last sentence of section 8(d) of this Act’’ and in-2
+serting ‘‘subsection (d)(2)(B)’’; and 3
+(7) by adding at the end the following: 4
+‘‘(h)(1) The Board shall promulgate regulations re-5
+quiring each employer to post and maintain, in con-6
+spicuous places where notices to employees and applicants 7
+for employment are customarily posted both physically and 8
+electronically, a notice setting forth the rights and protec-9
+tions afforded employees under this Act. The Board shall 10
+make available to the public the form and text of such 11
+notice. The Board shall promulgate regulations requiring 12
+employers to notify each new employee of the information 13
+contained in the notice described in the preceding 2 sen-14
+tences and to ensure that such notice is provided to em-15
+ployees in a language spoken by such employees. 16
+‘‘(2) Whenever the Board directs an election under 17
+section 9(c) or approves an election agreement, the em-18
+ployer of employees in the bargaining unit shall, not later 19
+than 2 business days after the Board directs such election 20
+or approves such election agreement, provide a voter list 21
+to a labor organization that has petitioned to represent 22
+such employees. Such voter list shall include the names 23
+of all employees in the bargaining unit and such employ-24
+ees’ home addresses, work locations, shifts, job classifica-25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+tions, and, if available to the employer, personal landline 1
+and mobile telephone numbers, work email addresses, and 2
+personal email addresses; the voter list must be provided 3
+in a searchable electronic format generally approved by the 4
+Board unless the employer certifies that the employer does 5
+not possess the capacity to produce the list in the required 6
+form. Not later than 9 months after the date of enactment 7
+of the Richard L. Trumka Protecting the Right to Orga-8
+nize Act of 2027, the Board shall promulgate regulations 9
+implementing the requirements of this paragraph. 10
+‘‘(i) The rights of an employee under section 7 in-11
+clude the right to use electronic communication devices 12
+and systems (including computers, laptops, tablets, inter-13
+net access, email, cellular telephones, or other company 14
+equipment) of the employer of such employee to engage 15
+in activities protected under section 7 if such employer has 16
+given such employee access to such devices and systems 17
+in the course of the work of such employee, absent a com-18
+pelling business rationale for denying or limiting such 19
+use.’’. 20
+SEC. 105. REPRESENTATIVES AND ELECTIONS. 21
+Section 9 of the National Labor Relations Act (29 22
+U.S.C. 159) is amended— 23
+(1) in subsection (c)— 24
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+(A) by amending paragraph (1) to read as 1
+follows: 2
+‘‘(1) Whenever a petition shall have been filed, in ac-3
+cordance with such regulations as may be prescribed by 4
+the Board, by an employee or group of employees or any 5
+individual or labor organization acting in their behalf al-6
+leging that a substantial number of employees (i) wish to 7
+be represented for collective bargaining and that their em-8
+ployer declines to recognize their representative as the rep-9
+resentative defined in section 9(a), or (ii) assert that the 10
+individual or labor organization, which has been certified 11
+or is being recognized by their employer as the bargaining 12
+representative, is no longer a representative as defined in 13
+section 9(a), the Board shall investigate such petition and 14
+if it has reasonable cause to believe that a question of rep-15
+resentation affecting commerce exists shall provide for an 16
+appropriate hearing upon due notice. Such hearing may 17
+be conducted by an officer or employee of the regional of-18
+fice, who shall not make any recommendations with re-19
+spect thereto. If the Board finds upon the record of such 20
+hearing that such a question of representation exists, it 21
+shall direct an election by secret ballot and shall certify 22
+the results thereof. The Board shall find the labor organi-23
+zation’s proposed unit to be appropriate if the employees 24
+in the proposed unit share a community of interest, and 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+if the employees outside the unit do not share an over-1
+whelming community of interest with employees inside. At 2
+the request of the labor organization, the Board shall di-3
+rect that the election be conducted through mail, electroni-4
+cally, at the work location, or at a location other than 1 5
+owned or controlled by the employer. No employer shall 6
+have standing as a party or to intervene in any representa-7
+tion proceeding under this section.’’; 8
+(B) in paragraph (3), by striking ‘‘an eco-9
+nomic strike who are not entitled to reinstate-10
+ment’’ and inserting ‘‘a strike’’; 11
+(C) by redesignating paragraphs (4) and 12
+(5) as paragraphs (6) and (7), respectively; 13
+(D) by inserting after paragraph (3) the 14
+following: 15
+‘‘(4) If the Board finds that, in an election under 16
+paragraph (1), a majority of the valid votes cast in a unit 17
+appropriate for purposes of collective bargaining have been 18
+cast in favor of representation by the labor organization, 19
+the Board shall certify the labor organization as the rep-20
+resentative of the employees in such unit and shall issue 21
+an order requiring the employer of such employees to col-22
+lectively bargain with the labor organization in accordance 23
+with section 8(d). This order shall be deemed an order 24
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+under section 10(c) of this Act, without need for a deter-1
+mination of an unfair labor practice. 2
+‘‘(5)(A) If the Board finds that, in an election under 3
+paragraph (1), a majority of the valid votes cast in a unit 4
+appropriate for purposes of collective bargaining have not 5
+been cast in favor of representation by the labor organiza-6
+tion, the Board shall certify the results of the election, 7
+subject to subparagraphs (B) and (C). 8
+‘‘(B) In any case in which a majority of the valid 9
+votes cast in a unit appropriate for purposes of collective 10
+bargaining have not been cast in favor of representation 11
+by the labor organization and the Board determines, fol-12
+lowing a post-election hearing, that the employer has com-13
+mitted a violation of this Act or otherwise interfered with 14
+a fair election, and the employer has not demonstrated 15
+that the violation or other interference is unlikely to have 16
+affected the outcome of the election, the Board shall, with-17
+out ordering a new election, set aside the election and cer-18
+tify the labor organization as the representative of the em-19
+ployees in such unit and issue an order requiring the em-20
+ployer to bargain with the labor organization in accord-21
+ance with section 8(d) if, at any time during the period 22
+beginning 1 year preceding the date of the commencement 23
+of the election and ending on the date upon which the 24
+Board makes the determination of a violation or other in-25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+terference, a majority of the employees in the bargaining 1
+unit have signed authorizations designating the labor or-2
+ganization as their collective bargaining representative. 3
+‘‘(C) In any case where the Board determines that 4
+an election under this paragraph should be set aside, the 5
+Board shall direct a new election with appropriate addi-6
+tional safeguards necessary to ensure a fair election proc-7
+ess, except in cases where the Board issues a bargaining 8
+order under subparagraph (B).’’; and 9
+(E) by inserting after paragraph (7), as so 10
+redesignated, the following: 11
+‘‘(8) Except under extraordinary circumstances— 12
+‘‘(A) a pre-election hearing under this sub-13
+section shall begin not later than 8 days after a no-14
+tice of such hearing is served on the labor organiza-15
+tion and shall continue from day to day until com-16
+pleted; 17
+‘‘(B) a regional director shall transmit the no-18
+tice of election at the same time as the direction of 19
+election, and shall transmit such notice and such di-20
+rection electronically (including transmission by 21
+email or facsimile) or by overnight mail if electronic 22
+transmission is unavailable; 23
+‘‘(C) not later than 2 days after the service of 24
+the notice of hearing, the employer shall— 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+‘‘(i) post the Notice of Petition for Elec-1
+tion in conspicuous places, including all places 2
+where notices to employees are customarily 3
+posted; 4
+‘‘(ii) if the employer customarily commu-5
+nicates with employees electronically, distribute 6
+such Notice electronically; and 7
+‘‘(iii) maintain such posting until the peti-8
+tion is dismissed or withdrawn or the Notice of 9
+Petition for Election is replaced by the Notice 10
+of Election; 11
+‘‘(D) regional directors shall schedule elections 12
+for the earliest date practicable, but not later than 13
+the 20th business day after the direction of election; 14
+and 15
+‘‘(E) a post-election hearing under this sub-16
+section shall begin not later than 14 days after the 17
+filing of objections, if any.’’; 18
+(2) in subsection (d), by striking ‘‘(e) or’’ and 19
+inserting ‘‘(d) or’’; and 20
+(3) by adding at the end the following: 21
+‘‘(f) The Board shall dismiss any petition for an elec-22
+tion with respect to a bargaining unit or any subdivision 23
+if, during the 12-month period ending on the date on 24
+which the petition is filed— 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+‘‘(1) the employer has recognized a labor orga-1
+nization without an election and in accordance with 2
+this Act; 3
+‘‘(2) the labor organization and employer en-4
+gaged in their first bargaining session following the 5
+issuance of a bargaining order by the Board; or 6
+‘‘(3) the labor organization and successor em-7
+ployer engaged in their first bargaining session fol-8
+lowing a succession. 9
+‘‘(g) The Board shall dismiss any petition for an elec-10
+tion with respect to a bargaining unit or any subdivision 11
+if there is in effect a lawful written collective bargaining 12
+agreement between the employer and an exclusive rep-13
+resentative covering any employees in the unit specified 14
+in the petition, unless the petition is filed— 15
+‘‘(1) on or after the date that is 3 years after 16
+the date on which the collective bargaining agree-17
+ment took effect; or 18
+‘‘(2) during the 30-day period beginning on the 19
+date that is 90 days before the date that is 3 years 20
+after the date on which the collective bargaining 21
+agreement took effect. 22
+‘‘(h) The Board shall suspend the processing of any 23
+petition for an election with respect to a bargaining unit 24
+or any subdivision if a labor organization files an unfair 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+labor practice charge alleging a violation of section 8(a) 1
+and requesting the suspension of a pending petition until 2
+the unlawful conduct, if any, is remedied or the charge 3
+is dismissed unless the Board determines that employees 4
+can, under the circumstances, exercise free choice in an 5
+election despite the unlawful conduct alleged in the 6
+charge.’’. 7
+SEC. 106. DAMAGES FOR UNFAIR LABOR PRACTICES. 8
+Section 10(c) of the National Labor Relations Act 9
+(29 U.S.C. 160(c)) is amended by striking ‘‘suffered by 10
+him’’ and inserting ‘‘suffered by such employee: Provided 11
+further, That if the Board finds that an employer has dis-12
+criminated against an employee in violation of paragraph 13
+(3) or (4) of section 8(a) or has committed a violation 14
+of section 8(a) that results in the discharge of an employee 15
+or other serious economic harm to an employee, the Board 16
+shall award the employee back pay without any reduction 17
+(including any reduction based on the employee’s interim 18
+earnings or failure to earn interim earnings), front pay 19
+(when appropriate), full compensation for all direct or 20
+foreseeable pecuniary harms suffered as a result of the 21
+respondent’s unfair labor practice, and an additional 22
+amount as liquidated damages equal to 2 times the 23
+amount of damages awarded: Provided further, no relief 24
+under this subsection shall be denied on the basis that the 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+employee is, or was during the time of relevant employ-1
+ment or during the back pay period, an unauthorized alien 2
+as defined in section 274A(h)(3) of the Immigration and 3
+Nationality Act (8 U.S.C. 1324a(h)(3)) or any other pro-4
+vision of Federal law relating to the unlawful employment 5
+of aliens’’. 6
+SEC. 107. ENFORCING COMPLIANCE WITH ORDERS OF THE 7
+BOARD. 8
+(a) IN GENERAL.—Section 10 of the National Labor 9
+Relations Act (29 U.S.C. 160) is further amended— 10
+(1) by striking subsection (e); 11
+(2) by redesignating subsection (d) as sub-12
+section (e); 13
+(3) by inserting after subsection (c) the fol-14
+lowing: 15
+‘‘(d)(1) Each order of the Board shall be self-enforc-16
+ing upon issuance of such order, unless otherwise directed 17
+by the Board, and shall remain self-enforcing unless modi-18
+fied by the Board or unless a court of competent jurisdic-19
+tion issues a superseding order. 20
+‘‘(2) Any person who fails or neglects to obey an 21
+order of the Board shall forfeit and pay to the Board a 22
+civil penalty of not more than $10,000 for each violation, 23
+which shall accrue to the United States and may be recov-24
+ered in a civil action brought by the Board to the district 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+court of the United States in which the unfair labor prac-1
+tice or other subject of the order occurred, or in which 2
+such person or entity resides or transacts business. No ac-3
+tion by the Board under this paragraph may be made until 4
+days following the issuance of an order. Each separate 5
+violation of such an order shall be a separate offense, ex-6
+cept that, in the case of a violation in which a person fails 7
+to obey or neglects to obey a final order of the Board, 8
+each day such failure or neglect continues shall be deemed 9
+a separate offense. 10
+‘‘(3) If, after having provided a person or entity with 11
+notice and an opportunity to be heard regarding a civil 12
+action under paragraph (2) for the enforcement of an 13
+order, the court determines that the order was regularly 14
+made and duly served, and that the person or entity is 15
+in disobedience of the same, the court shall enforce obedi-16
+ence to such order by an injunction or other proper proc-17
+ess, mandatory or otherwise, to— 18
+‘‘(A) restrain such person or entity or the offi-19
+cers, agents, or representatives of such person or en-20
+tity, from further disobedience to such order; or 21
+‘‘(B) enjoin such person or entity, officers, 22
+agents, or representatives to obedience to the 23
+same.’’; 24
+(4) in subsection (f)— 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+(A) by striking ‘‘proceed in the same man-1
+ner as in the case of an application by the 2
+Board under subsection (e) of this section,’’ and 3
+inserting ‘‘proceed as provided under paragraph 4
+(2) of this subsection’’; 5
+(B) by striking ‘‘Any’’ and inserting the 6
+following: 7
+‘‘(1) Within 30 days of the issuance of an 8
+order, any’’; 9
+(C) by inserting ‘‘primarily and substan-10
+tially’’ before ‘‘engaged in’’; 11
+(D) by striking ‘‘or wherein such person 12
+resides or transacts business,’’; and 13
+(E) by adding at the end the following: 14
+‘‘(2) No objection that has not been urged before the 15
+Board, its member, agent, or agency shall be considered 16
+by a court, unless the failure or neglect to urge such objec-17
+tion shall be excused because of extraordinary cir-18
+cumstances. The findings of the Board with respect to 19
+questions of fact if supported by substantial evidence on 20
+the record considered as a whole shall be conclusive. If 21
+either party shall apply to the court for leave to adduce 22
+additional evidence and shall show to the satisfaction of 23
+the court that such additional evidence is material and 24
+that there were reasonable grounds for the failure to ad-25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+duce such evidence in the hearing before the Board, its 1
+member, agent, or agency, the court may order such addi-2
+tional evidence to be taken before the Board, its member, 3
+agent, or agency, and to be made a part of the record. 4
+The Board may modify its findings as to the facts, or 5
+make new findings, by reason of additional evidence so 6
+taken and filed, and it shall file such modified or new find-7
+ings, which findings with respect to questions of fact if 8
+supported by substantial evidence on the record considered 9
+as a whole shall be conclusive, and shall file its rec-10
+ommendations, if any, for the modification or setting aside 11
+of its original order. Upon the filing of the record with 12
+it the jurisdiction of the court shall be exclusive and its 13
+judgment and decree shall be final, except that the same 14
+shall be subject to review by the appropriate United States 15
+court of appeals if application was made to the district 16
+court, and by the Supreme Court of the United States 17
+upon writ of certiorari or certification as provided in sec-18
+tion 1254 of title 28, United States Code.’’; and 19
+(5) in subsection (g), by striking ‘‘subsection 20
+(e) or (f) of this section’’ and inserting ‘‘subsection 21
+(d) or (f)’’. 22
+(b) C ONFORMING AMENDMENT.—Section 18 of the 23
+National Labor Relations Act (29 U.S.C. 168) is amended 24
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+by striking ‘‘section 10(e) or (f)’’ and inserting ‘‘sub-1
+section (d) or (f) of section 10’’. 2
+SEC. 108. INJUNCTIONS AGAINST UNFAIR LABOR PRAC-3
+TICES INVOLVING DISCHARGE OR OTHER SE-4
+RIOUS ECONOMIC HARM. 5
+Section 10 of the National Labor Relations Act (29 6
+U.S.C. 160) is amended— 7
+(1) in subsection (j)— 8
+(A) by striking ‘‘as it deems just and prop-9
+er’’; and 10
+(B) by adding at the end the following: 11
+‘‘Notwithstanding subsection (m), whenever it 12
+is charged that an employer has engaged in an 13
+unfair labor practice within the meaning of sec-14
+tion 8(a) that significantly interferes with, re-15
+strains, or coerces employees in the exercise of 16
+the rights guaranteed under section 7, or in-17
+volves discharge or other serious economic harm 18
+to an employee, the preliminary investigation of 19
+such charge shall be made forthwith and given 20
+priority over all other cases except cases of like 21
+character in the office where it is filed or to 22
+which it is referred. If, after such investigation, 23
+the officer or regional attorney to whom the 24
+matter may be referred has reasonable cause to 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+believe such charge is true and that a complaint 1
+should issue, such officer or attorney shall bring 2
+a petition for appropriate temporary relief or 3
+restraining order as set forth in this subsection. 4
+The district court shall grant the relief re-5
+quested unless the court concludes that there is 6
+no reasonable likelihood that the Board will 7
+succeed on the merits of the Board’s claim. In 8
+evaluating whether the respondent has shown 9
+no reasonable likelihood that the Board will 10
+succeed on the merits of the Board’s claim, the 11
+district court shall resolve all genuine disputes 12
+of material facts in favor of the Board and pro-13
+hibit any discovery for all parties.’’; and 14
+(2) by repealing subsections (k) and (l). 15
+SEC. 109. PENALTIES. 16
+(a) IN GENERAL.—Section 12 of the National Labor 17
+Relations Act (29 U.S.C. 162) is amended— 18
+(1) by striking ‘‘ SEC. 12. Any person’’ and in-19
+serting the following: 20
+‘‘SEC. 12. PENALTIES. 21
+‘‘(a) V IOLATIONS FOR INTERFERENCE WITH 22
+BOARD.— 23
+‘‘(1) IN GENERAL .—Any person’’; and 24
+(2) by adding at the end the following: 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+‘‘(2) AUTHORITY FOR CIVIL ACTION .—The Gen-1
+eral Counsel has the authority to seek the punish-2
+ment described in paragraph (1) by bringing a civil 3
+action in the appropriate district court of the United 4
+States. 5
+‘‘(b) VIOLATIONS FOR POSTING REQUIREMENTS AND  6
+VOTER LIST.— 7
+‘‘(1) I N GENERAL .—If the Board, or any agent 8
+or agency designated by the Board for such pur-9
+poses, determines that an employer has violated sec-10
+tion 8(h) or regulations issued thereunder, the 11
+Board shall— 12
+‘‘(A) state the findings of fact supporting 13
+such determination; 14
+‘‘(B) issue and cause to be served on such 15
+employer an order requiring that such employer 16
+comply with section 8(h) or regulations issued 17
+thereunder; and 18
+‘‘(C) impose a civil penalty in an amount 19
+determined appropriate by the Board or a court 20
+under paragraph (2), except that in no case 21
+shall the amount of such penalty exceed $500 22
+for each such violation. 23
+‘‘(2) AUTHORITY FOR CIVIL ACTION .—The Gen-24
+eral Counsel has the authority to seek a civil penalty 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+described in paragraph (1)(C) by bringing a civil ac-1
+tion in the appropriate district court of the United 2
+States. 3
+‘‘(c) CIVIL PENALTIES FOR CERTAIN UNFAIR LABOR 4
+PRACTICES.— 5
+‘‘(1) IN GENERAL .—Any employer who commits 6
+an unfair labor practice within the meaning of sec-7
+tion 8(a) shall, in addition to any remedy ordered by 8
+the Board or a court, be subject to a civil penalty, 9
+assessed by a court under subsection (d), in an 10
+amount not to exceed $100,000 for each violation, 11
+except that, with respect to an unfair labor practice 12
+within the meaning of paragraph (3) or (4) of sec-13
+tion 8(a) or a violation of section 8(a) that results 14
+in the discharge of an employee or other serious eco-15
+nomic harm to an employee, the court shall double 16
+the amount of such penalty, to an amount not to ex-17
+ceed $200,000, in any case where the employer has 18
+within the preceding 5 years committed another 19
+such violation. 20
+‘‘(2) R ECOVERY EXCLUSIVELY BY CIVIL AC -21
+TION.—A civil penalty under this subsection may be 22
+assessed only by a court in a civil action brought 23
+under subsection (d) and recovered only through 24
+such a civil action. The Board shall not assess, im-25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+pose, or order the payment of a civil penalty under 1
+this subsection. 2
+‘‘(3) C ONSIDERATIONS.—In determining the 3
+amount of any civil penalty under this subsection, 4
+the court shall consider— 5
+‘‘(A) the gravity of the unfair labor prac-6
+tice; 7
+‘‘(B) the impact of the unfair labor prac-8
+tice on the charging party, on other persons 9
+seeking to exercise rights guaranteed by this 10
+Act, and on the public interest; and 11
+‘‘(C) the gross income of the employer. 12
+‘‘(4) D IRECTOR AND OFFICER LIABILITY .—If, 13
+in an action for a civil penalty brought against an 14
+employer under this subsection, a court determines, 15
+based on the particular facts and circumstances pre-16
+sented, that the personal liability of a director or of-17
+ficer of the employer is warranted, a civil penalty for 18
+a violation described in this subsection may also be 19
+assessed against any director or officer of the em-20
+ployer who— 21
+‘‘(A) directed or committed the violation; 22
+‘‘(B) had established a policy that led to 23
+such a violation; or 24
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+‘‘(C) had actual or constructive knowledge 1
+of, and the authority to prevent, the violation 2
+and failed to prevent the violation. 3
+‘‘(d) RIGHT TO CIVIL ACTION FOR CERTAIN UNFAIR 4
+LABOR PRACTICES.— 5
+‘‘(1) IN GENERAL .— 6
+‘‘(A) A CTION BY INJURED PERSONS FOR  7
+CERTAIN EMPLOYER UNFAIR LABOR PRAC -8
+TICES.—Any person who is injured by reason of 9
+a violation of paragraph (1), (3), or (4) of sec-10
+tion 8(a) may, after the filing of a charge with 11
+the Board alleging an unfair labor practice by 12
+an employer, bring a civil action in the appro-13
+priate district court of the United States 14
+against the employer for any relief described in 15
+paragraph (2) (and, with respect to a civil pen-16
+alty described in paragraph (2)(F), against any 17
+director or officer with respect to the employer 18
+as described in subsection (c)(4)). 19
+‘‘(B) A CTION BY GENERAL COUNSEL FOR  20
+EMPLOYER UNFAIR LABOR PRACTICES .— 21
+‘‘(i) I N GENERAL .—The General 22
+Counsel may, upon finding reasonable 23
+cause to issue a complaint under section 24
+10(b) against an employer for a violation 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+of any paragraph of section 8(a), bring a 1
+civil action in the appropriate district court 2
+of the United States against the employer 3
+for any relief described in paragraph (2) 4
+(and, with respect to a civil penalty de-5
+scribed in paragraph (2)(F), against any 6
+director or officer with respect to the em-7
+ployer as described in subsection (c)(4)). 8
+‘‘(ii) E XCEPTION.—Notwithstanding 9
+clause (i), the General Counsel may not 10
+bring a civil action under such clause with 11
+respect to a violation of paragraph (1), (3), 12
+or (4) of section 8(a) by an employer if a 13
+person has already brought an action with 14
+respect to such violation under subpara-15
+graph (A) and— 16
+‘‘(I) such action is pending before 17
+the district court; or 18
+‘‘(II) the district court has issued 19
+a decision on the merits of the viola-20
+tion. 21
+‘‘(2) AVAILABLE RELIEF .—Relief granted in an 22
+action under paragraph (1) may include— 23
+‘‘(A) back pay without any reduction, in-24
+cluding any reduction based on the employee’s 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+interim earnings or failure to earn interim earn-1
+ings; 2
+‘‘(B) front pay (when appropriate); 3
+‘‘(C) consequential damages; 4
+‘‘(D) an additional amount as liquidated 5
+damages equal to two times the cumulative 6
+amount of damages awarded under subpara-7
+graphs (A) through (C); 8
+‘‘(E) in appropriate cases, punitive dam-9
+ages in accordance with paragraph (4); 10
+‘‘(F) a civil penalty in accordance with 11
+subsection (c); and 12
+‘‘(G) any other relief authorized by section 13
+706(g) of the Civil Rights Act of 1964 (42 14
+U.S.C. 2000e–5(g)) or by section 1977A(b) of 15
+the Revised Statutes (42 U.S.C. 1981a(b)). 16
+‘‘(3) A TTORNEY’S FEES .—In any civil action 17
+under this subsection, the court may allow the pre-18
+vailing party a reasonable attorney’s fee (including 19
+expert fees) and other reasonable costs associated 20
+with maintaining the action. 21
+‘‘(4) P UNITIVE DAMAGES .—In awarding puni-22
+tive damages under paragraph (2)(E), the court 23
+shall consider— 24
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+‘‘(A) the gravity of the unfair labor prac-1
+tice; 2
+‘‘(B) the impact of the unfair labor prac-3
+tice on the charging party, on other persons 4
+seeking to exercise rights guaranteed by this 5
+Act, and on the public interest; and 6
+‘‘(C) the gross income of the employer. 7
+‘‘(5) R ULE OF CONSTRUCTION .—No relief 8
+under this subsection shall be denied on the basis 9
+that the employee is, or was during the time of rel-10
+evant employment or during the back pay period, an 11
+unauthorized alien as defined in section 274A(h)(3) 12
+of the Immigration and Nationality Act (8 U.S.C. 13
+1324a(h)(3)) or any other provision of Federal law 14
+relating to the unlawful employment of aliens.’’. 15
+(b) C ONFORMING AMENDMENTS.—Section 10(b) of 16
+the National Labor Relations Act (29 U.S.C. 160(b)) is 17
+amended— 18
+(1) by striking ‘‘six months’’ and inserting 19
+‘‘180 days’’; and 20
+(2) by striking ‘‘the six-month period’’ and in-21
+serting ‘‘the 180-day period’’. 22
+SEC. 110. LIMITATIONS ON THE RIGHT TO STRIKE. 23
+Section 13 of the National Labor Relations Act (29 24
+U.S.C. 163) is amended by striking the period at the end 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+and inserting the following: ‘‘: Provided, That the dura-1
+tion, scope, frequency, or intermittence of any strike or 2
+strikes shall not render such strike or strikes unprotected 3
+or prohibited.’’. 4
+SEC. 111. FAIR SHARE AGREEMENTS PERMITTED. 5
+Section 14(b) of the National Labor Relations Act 6
+(29 U.S.C. 164(b)) is amended by striking the period at 7
+the end and inserting the following: ‘‘: Provided, That col-8
+lective bargaining agreements providing that all employees 9
+in a bargaining unit shall contribute fees to a labor organi-10
+zation for the cost of representation, collective bargaining, 11
+contract enforcement, and related expenditures as a condi-12
+tion of employment shall be valid and enforceable notwith-13
+standing any State or Territorial law.’’. 14
+SEC. 112. DELEGATION OF AUTHORITY. 15
+Section 14 of the National Labor Relations Act (29 16
+U.S.C. 164) is amended by adding at the end the fol-17
+lowing: 18
+‘‘(d) D ELEGATION OF DISCRETIONARY AUTHORITY 19
+TO THE BOARD.—In exercising its authorities under this 20
+Act, the Board shall have broad discretionary authority 21
+to interpret terms and provisions of this Act, provided that 22
+any such interpretation is in furtherance of the policies 23
+described in section 1. 24
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+‘‘(e) S TANDARD OF REVIEW.—A court shall uphold 1
+the Board’s interpretation of terms and provisions of this 2
+Act when the Board exercises any of its authorities under 3
+this Act, unless such interpretation is clearly contrary to 4
+this Act or to the policies described in section 1. 5
+‘‘(f) RULE OF CONSTRUCTION.—In the case of a con-6
+flict between a provision of this Act and any other Federal 7
+law, the provision of this Act shall apply.’’. 8
+TITLE J—AMENDMENTS TO THE 9
+LABOR MANAGEMENT RELA-10
+TIONS ACT, 1947, AND THE 11
+LABOR-MANAGEMENT RE-12
+PORTING AND DISCLOSURE 13
+ACT OF 1959 14
+SEC. 201. CONFORMING AMENDMENTS TO THE LABOR MAN-15
+AGEMENT RELATIONS ACT, 1947. 16
+The Labor Management Relations Act, 1947, is 17
+amended— 18
+(1) in section 213(a) (29 U.S.C. 183(a)), by 19
+striking ‘‘clause (A) of the last sentence of section 20
+8(d) (which is required by clause (3) of such section 21
+8(d)), or within 10 days after the notice under 22
+clause (B)’’ and inserting ‘‘section 8(d)(2)(A) of the 23
+National Labor Relations Act (which is required by 24
+section 8(d)(1)(C) of such Act), or within 10 days 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+after the notice under section 8(d)(2)(B) of such 1
+Act’’; and 2
+(2) by repealing section 303 (29 U.S.C. 187). 3
+SEC. 202. AMENDMENTS TO THE LABOR-MANAGEMENT RE-4
+PORTING AND DISCLOSURE ACT OF 1959. 5
+(a) IN GENERAL.—Section 203(c) of the Labor-Man-6
+agement Reporting and Disclosure Act of 1959 (29 U.S.C. 7
+433(c)) is amended by striking the period at the end and 8
+inserting the following ‘‘: Provided, That this subsection 9
+shall not exempt from the requirements of this section any 10
+arrangement or part of an arrangement in which a party 11
+agrees, for an object described in subsection (b)(1), to plan 12
+or conduct employee meetings; train supervisors or em-13
+ployer representatives to conduct meetings; coordinate or 14
+direct activities of supervisors or employer representatives; 15
+establish or facilitate employee committees; identify em-16
+ployees for disciplinary action, reward, or other targeting; 17
+or draft or revise employer personnel policies, speeches, 18
+presentations, or other written, recorded, or electronic 19
+communications to be delivered or disseminated to employ-20
+ees.’’. 21
+(b) W HISTLEBLOWER PROTECTIONS.—The Labor- 22
+Management Reporting and Disclosure Act of 1959 (29 23
+U.S.C. 401 et seq.) is further amended— 24
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+(1) by redesignating section 611 (29 U.S.C. 1
+531) as section 612; and 2
+(2) by inserting after section 610 (29 U.S.C. 3
+530), the following new section: 4
+‘‘SEC. 611. WHISTLEBLOWER PROTECTIONS. 5
+‘‘(a) I N GENERAL.—No employer or labor organiza-6
+tion shall terminate or in any other way discriminate 7
+against, or cause to be terminated or discriminated 8
+against, any applicant, covered employee, or former cov-9
+ered employee, of the employer or the labor organization 10
+by reason of the fact that such applicant, covered em-11
+ployee, or former covered employee does, or the employer 12
+or labor organization perceives the employee to do, any 13
+of the following: 14
+‘‘(1) Provide, cause to be provided, or is about 15
+to provide or cause to be provided, information to 16
+the labor organization, the employer, the Depart-17
+ment of Labor, or any other State, local, or Federal 18
+Government authority or law enforcement agency re-19
+lating to any violation of, or any act or omission 20
+that such employee reasonably believes to be a viola-21
+tion of, any provision of this Act. 22
+‘‘(2) Testify or plan to testify or otherwise par-23
+ticipate in any proceeding resulting from the admin-24
+istration or enforcement of any provision of this Act. 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+‘‘(3) File, institute, or cause to be filed or insti-1
+tuted, any proceeding under this Act. 2
+‘‘(4) Assist in any activity described in para-3
+graphs (1) through (3). 4
+‘‘(5) Object to, or refuse to participate in, any 5
+activity, policy, practice, or assigned task that such 6
+covered employee reasonably believes to be in viola-7
+tion of any provision of this Act. 8
+‘‘(b) DEFINITION OF COVERED EMPLOYEE.—For the 9
+purposes of this section, the term ‘covered employee’ 10
+means any employee or agent of an employer or labor or-11
+ganization, including any person with management re-12
+sponsibilities on behalf of the employer or labor organiza-13
+tion. 14
+‘‘(c) PROCEDURES AND TIMETABLES.— 15
+‘‘(1) COMPLAINT.— 16
+‘‘(A) I N GENERAL .—An applicant, covered 17
+employee, or former covered employee who be-18
+lieves that he or she has been terminated or in 19
+any other way discriminated against by any 20
+person in violation of subsection (a) may file (or 21
+have any person file on his or her behalf) a 22
+complaint with the Secretary of Labor alleging 23
+such violation. Such a complaint must be filed 24
+not later than either— 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+‘‘(i) 180 days after the date on which 1
+such alleged violation occurs; or 2
+‘‘(ii) 180 days after the date upon 3
+which the employee knows or should rea-4
+sonably have known that such alleged vio-5
+lation in subsection (a) occurred. 6
+‘‘(B) A CTIONS OF SECRETARY OF  7
+LABOR.—Upon receipt of such a complaint, the 8
+Secretary of Labor shall notify, in writing, the 9
+person named in the complaint who is alleged 10
+to have committed the violation, of— 11
+‘‘(i) the filing of the complaint; 12
+‘‘(ii) the allegations contained in the 13
+complaint; 14
+‘‘(iii) the substance of evidence sup-15
+porting the complaint; and 16
+‘‘(iv) opportunities that will be af-17
+forded to such person under paragraph 18
+(2). 19
+‘‘(2) I NVESTIGATION BY SECRETARY OF  20
+LABOR.— 21
+‘‘(A) I N GENERAL .—Not later than 60 22
+days after the date of receipt of a complaint 23
+filed under paragraph (1), and after affording 24
+the complainant and the person named in the 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+complaint who is alleged to have committed the 1
+violation that is the basis for the complaint an 2
+opportunity to submit to the Secretary of Labor 3
+a written response to the complaint and an op-4
+portunity to meet with a representative of the 5
+Secretary of Labor to present statements from 6
+witnesses, the Secretary of Labor shall— 7
+‘‘(i) initiate an investigation and de-8
+termine whether there is reasonable cause 9
+to believe that the complaint has merit; 10
+and 11
+‘‘(ii) notify the complainant and the 12
+person alleged to have committed the viola-13
+tion of subsection (a), in writing, of such 14
+determination. 15
+‘‘(B) G ROUNDS FOR DETERMINATION OF  16
+COMPLAINTS.—The Secretary of Labor shall 17
+dismiss a complaint filed under this subsection, 18
+and shall not conduct an investigation otherwise 19
+required under subparagraph (A), unless the 20
+complainant makes a prima facie showing that 21
+any behavior described in paragraphs (1) 22
+through (5) of subsection (a) was a contrib-23
+uting factor in the unfavorable personnel action 24
+alleged in the complaint. 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+‘‘(3) BURDENS OF PROOF .— 1
+‘‘(A) C RITERIA FOR DETERMINATION .—In 2
+making a determination or adjudicating a com-3
+plaint pursuant to this subsection, the Sec-4
+retary, an administrative law judge, or a court 5
+may determine that a violation of subsection (a) 6
+has occurred only if the complainant dem-7
+onstrates that any conduct described in sub-8
+section (a) with respect to the complainant was 9
+a contributing factor in the adverse action al-10
+leged in the complaint. 11
+‘‘(B) PROHIBITION.—Notwithstanding sub-12
+paragraph (A), a decision or order that is favor-13
+able to the complainant shall not be issued in 14
+any administrative or judicial action pursuant 15
+to this subsection if the respondent dem-16
+onstrates by clear and convincing evidence that 17
+the respondent would have taken the same ad-18
+verse action in the absence of such conduct. 19
+‘‘(C) N OTICE OF RELIEF AVAILABLE .—If 20
+the Secretary of Labor concludes that there is 21
+reasonable cause to believe that a violation of 22
+subsection (a) has occurred, the Secretary of 23
+Labor shall, together with the notice under 24
+paragraph (2)(A)(ii), issue a preliminary order 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+providing the relief prescribed by paragraph 1
+(4)(B). 2
+‘‘(D) R EQUEST FOR HEARING .—Not later 3
+than 30 days after the date of receipt of notifi-4
+cation of a determination of the Secretary of 5
+Labor under this paragraph, either the person 6
+alleged to have committed the violation or the 7
+complainant may file objections to the findings 8
+or preliminary order, or both, and request a 9
+hearing on the record. The filing of such objec-10
+tions shall not operate to stay any reinstate-11
+ment remedy contained in the preliminary 12
+order. Any such hearing shall be conducted ex-13
+peditiously, and if a hearing is not requested in 14
+such 30-day period, the preliminary order shall 15
+be deemed a final order that is not subject to 16
+judicial review. 17
+‘‘(E) PROCEDURES.— 18
+‘‘(i) I N GENERAL .—A hearing re-19
+quested under this paragraph shall be con-20
+ducted expeditiously and in accordance 21
+with rules established by the Secretary for 22
+hearings conducted by administrative law 23
+judges. 24
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+‘‘(ii) S UBPOENAS; PRODUCTION OF  1
+EVIDENCE.— In conducting any such hear-2
+ing, the administrative law judge may issue 3
+subpoenas. The respondent or complainant 4
+may request the issuance of subpoenas 5
+that require the deposition of, or the at-6
+tendance and testimony of, witnesses and 7
+the production of any evidence (including 8
+any books, papers, documents, or record-9
+ings) relating to the matter under consid-10
+eration. 11
+‘‘(4) I SSUANCE OF FINAL ORDERS ; REVIEW 12
+PROCEDURES.— 13
+‘‘(A) T IMING.—Not later than 120 days 14
+after the date of conclusion of any hearing 15
+under paragraph (2), the Secretary of Labor 16
+shall issue a final order providing the relief pre-17
+scribed by this paragraph or denying the com-18
+plaint. At any time before issuance of a final 19
+order, a proceeding under this subsection may 20
+be terminated on the basis of a settlement 21
+agreement entered into by the Secretary of 22
+Labor, the complainant, and the person alleged 23
+to have committed the violation. 24
+‘‘(B) AVAILABLE RELIEF .— 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+‘‘(i) O RDER OF SECRETARY OF  1
+LABOR.—If, in response to a complaint 2
+filed under paragraph (1), the Secretary of 3
+Labor determines that a violation of sub-4
+section (a) has occurred, the Secretary of 5
+Labor shall order the person who com-6
+mitted such violation— 7
+‘‘(I) to take affirmative action to 8
+abate the violation; 9
+‘‘(II) to reinstate the complain-10
+ant to his or her former position, to-11
+gether with compensation (including 12
+back pay with interest) and restore 13
+the terms, conditions, and privileges 14
+associated with his or her employ-15
+ment; 16
+‘‘(III) to provide compensatory 17
+damages to the complainant; and 18
+‘‘(IV) expungement of all warn-19
+ings, reprimands, or derogatory ref-20
+erences that have been placed in 21
+paper or electronic records or data-22
+bases of any type relating to the ac-23
+tions by the complainant that gave 24
+rise to the unfavorable personnel ac-25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+tion, and, at the complainant’s direc-1
+tion, transmission of a copy of the de-2
+cision on the complaint to any person 3
+whom the complainant reasonably be-4
+lieves may have received such unfavor-5
+able information. 6
+‘‘(ii) C OSTS AND EXPENSES .—If an 7
+order is issued under clause (i), the Sec-8
+retary of Labor, at the request of the com-9
+plainant, shall assess against the person 10
+against whom the order is issued, a sum 11
+equal to the aggregate amount of all costs 12
+and expenses (including attorney fees and 13
+expert witness fees) reasonably incurred, 14
+as determined by the Secretary of Labor, 15
+by the complainant for, or in connection 16
+with, the bringing of the complaint upon 17
+which the order was issued. 18
+‘‘(C) F RIVOLOUS CLAIMS .—If the Sec-19
+retary of Labor finds that a complaint under 20
+paragraph (1) is frivolous or has been brought 21
+in bad faith, the Secretary of Labor may award 22
+to the prevailing employer or labor organization 23
+a reasonable attorney fee, not exceeding $1,000, 24
+to be paid by the complainant. 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+‘‘(D) DE NOVO REVIEW .— 1
+‘‘(i) F AILURE OF THE SECRETARY TO  2
+ACT.—If the Secretary of Labor has not 3
+issued a final order within 270 days after 4
+the date of filing of a complaint under this 5
+subsection, or within 90 days after the 6
+date of receipt of a written determination, 7
+the complainant may bring an action at 8
+law or equity for de novo review in the ap-9
+propriate district court of the United 10
+States having jurisdiction, which shall have 11
+jurisdiction over such an action without re-12
+gard to the amount in controversy, and 13
+which action shall, at the request of either 14
+party to such action, be tried by the court 15
+with a jury. 16
+‘‘(ii) P ROCEDURES.—A proceeding 17
+under clause (i) shall be governed by the 18
+same legal burdens of proof specified in 19
+paragraph (3). The court shall have juris-20
+diction to grant all relief necessary to 21
+make the employee whole, including injunc-22
+tive relief and compensatory damages, in-23
+cluding— 24
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+‘‘(I) reinstatement with the same 1
+seniority status that the employee 2
+would have had, but for the discharge 3
+or discrimination; 4
+‘‘(II) the amount of back pay, 5
+with interest; 6
+‘‘(III) compensation for any spe-7
+cial damages sustained as a result of 8
+the discharge or discrimination, in-9
+cluding litigation costs, expert witness 10
+fees, and reasonable attorney fees; 11
+and 12
+‘‘(IV) expungement of all warn-13
+ings, reprimands, or derogatory ref-14
+erences that have been placed in 15
+paper or electronic records or data-16
+bases of any type relating to the ac-17
+tions by the complainant that gave 18
+rise to the unfavorable personnel ac-19
+tion, and, at the complainant’s direc-20
+tion, transmission of a copy of the de-21
+cision on the complaint to any person 22
+whom the complainant reasonably be-23
+lieves may have received such unfavor-24
+able information. 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+‘‘(E) O THER APPEALS .—Unless the com-1
+plainant brings an action under subparagraph 2
+(D), any person adversely affected or aggrieved 3
+by a final order issued under subparagraph (A) 4
+may file a petition for review of the order in the 5
+United States Court of Appeals for the circuit 6
+in which the violation with respect to which the 7
+order was issued, allegedly occurred or the cir-8
+cuit in which the complainant resided on the 9
+date of such violation, not later than 60 days 10
+after the date of the issuance of the final order 11
+of the Secretary of Labor under subparagraph 12
+(A). Review shall conform to chapter 7 of title 13
+5, United States Code. The commencement of 14
+proceedings under this subparagraph shall not, 15
+unless ordered by the court, operate as a stay 16
+of the order. An order of the Secretary of 17
+Labor with respect to which review could have 18
+been obtained under this subparagraph shall 19
+not be subject to judicial review in any criminal 20
+or other civil proceeding. 21
+‘‘(5) FAILURE TO COMPLY WITH ORDER .— 22
+‘‘(A) A CTIONS BY THE SECRETARY .—If 23
+any person has failed to comply with a final 24
+order issued under paragraph (4), the Secretary 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+of Labor may file a civil action in the United 1
+States district court for the district in which 2
+the violation was found to have occurred, or in 3
+the United States district court for the District 4
+of Columbia, to enforce such order. In actions 5
+brought under this paragraph, the district 6
+courts shall have jurisdiction to grant all appro-7
+priate relief including injunctive relief, compen-8
+satory and punitive damages. 9
+‘‘(B) C IVIL ACTIONS TO COMPEL COMPLI -10
+ANCE.—A person on whose behalf an order was 11
+issued under paragraph (4) may commence a 12
+civil action against the person to whom such 13
+order was issued to require compliance with 14
+such order. The appropriate United States dis-15
+trict court shall have jurisdiction, without re-16
+gard to the amount in controversy or the citi-17
+zenship of the parties, to enforce such order. 18
+‘‘(C) A WARD OF COSTS AUTHORIZED .— 19
+The court, in issuing any final order under this 20
+paragraph, may award costs of litigation (in-21
+cluding reasonable attorney and expert witness 22
+fees) to any party, whenever the court deter-23
+mines such award is appropriate. 24
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+‘‘(D) M ANDAMUS PROCEEDINGS .—Any 1
+nondiscretionary duty imposed by this section 2
+shall be enforceable in a mandamus proceeding 3
+brought under section 1361 of title 28, United 4
+States Code. 5
+‘‘(d) U NENFORCEABILITY OF CERTAIN AGREE-6
+MENTS.—Notwithstanding any other provision of law, the 7
+rights and remedies provided for in this section may not 8
+be waived by any agreement, policy, form, or condition of 9
+employment, including by any predispute arbitration 10
+agreement. 11
+‘‘(e) SAVINGS.—Nothing in this section shall be con-12
+strued to diminish the rights, privileges, or remedies of 13
+any employee who exercises rights under any Federal or 14
+State law or common law, or under any collective bar-15
+gaining agreement.’’. 16
+(c) P UBLIC AVAILABILITY OF INFORMATION.—Sec-17
+tion 203(b) of the Labor-Management Reporting and Dis-18
+closure Act of 1959 (29 U.S.C. 433(b)) is amended in the 19
+matter following paragraph (2) by striking the period at 20
+the end and inserting ‘‘and shall make such information 21
+available to the public in a readily accessible and search-22
+able electronic format, and through a secure software ap-23
+plication for use on an electronic device.’’. 24
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+TITLE K—OTHER MATTERS 1
+SEC. 301. ELECTRONIC VOTING IN UNION ELECTIONS. 2
+(a) IN GENERAL.— 3
+(1) E LECTRONIC VOTING SYSTEM .—Notwith-4
+standing any other provision of law, subject to the 5
+provisions of this section, not later than 1 year after 6
+the date of the enactment of this Act, the National 7
+Labor Relations Board shall implement a system 8
+and procedures to conduct representation elections 9
+remotely using an electronic voting system. 10
+(2) PROCEDURES.—The procedures under para-11
+graph (1) shall ensure that each employee voting in 12
+a representation election may choose to cast a vote 13
+using either an internet voting system or a telephone 14
+voting system. 15
+(b) R EPORT.—Not later than 1 year after the date 16
+of the enactment of this Act, and in each subsequent re-17
+port under section 3(c) of the National Labor Relations 18
+Act (29 U.S.C. 153(c)), the Board shall submit to Con-19
+gress a report containing a description of the following: 20
+(1) For each representation petition under sec-21
+tion 9 of the National Labor Relations Act filed— 22
+(A) the case name and case number; 23
+(B) the number of days between the peti-24
+tion and the election; 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+(C) the number of days between the stipu-1
+lation or direction of election and the election; 2
+(D) the method of the election; 3
+(E) the results of the election; and 4
+(F) the number of eligible voters, the num-5
+ber of voters participating in the election, and 6
+the method by which each of the voters sub-7
+mitted their vote. 8
+(2) The total cost of conducting all elections the 9
+Board conducted through the system and procedures 10
+required by subsection (a). 11
+(c) DEFINITIONS.—In this section: 12
+(1) E LECTRONIC VOTING SYSTEM .—The term 13
+‘‘electronic voting system’’— 14
+(A) includes an internet voting system and 15
+a telephone voting system; and 16
+(B) does not include machines used for 17
+casting votes at a polling site or an electronic 18
+tabulation system where votes are cast non-elec-19
+tronically but counted electronically (such as a 20
+punch card or optical scanning system). 21
+(2) I NTERNET VOTING SYSTEM .—The term 22
+‘‘internet voting system’’ means an internet-based 23
+voting system that allows a participant to cast a bal-24
+lot remotely using a personal computer or other mo-25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+bile electronic device that is connected to the inter-1
+net. 2
+(3) T ELEPHONE VOTING SYSTEM .—The term 3
+‘‘telephone voting system’’ means a voting system in 4
+which participants may cast a vote remotely using a 5
+telephone. 6
+(4) R EMOTELY.—The term ‘‘remotely’’, used 7
+with respect to voting in a representation election, 8
+means a vote may be cast at any site chosen by a 9
+participant in such election. 10
+(5) R EPRESENTATION ELECTION .—The term 11
+‘‘representation election’’ means a representation 12
+election under section 9 of the National Labor Rela-13
+tions Act (29 U.S.C. 159). 14
+SEC. 302. GAO REPORT ON SECTORAL BARGAINING. 15
+(a) I N GENERAL.—Not later than 3 years after the 16
+date of enactment of this Act, the Comptroller General 17
+shall conduct a review of collective bargaining at the sec-18
+toral level in a geographically diverse set of countries 19
+where sectoral bargaining is facilitated and prepare and 20
+submit to Congress a report with respect to such countries 21
+that— 22
+(1) identifies, analyzes, and compares— 23
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+(A) the laws and policies governing or re-1
+lated to collective bargaining at the sectoral 2
+level; 3
+(B) the administrative systems facilitating 4
+such bargaining; and 5
+(C) the procedures involved in sectoral bar-6
+gaining; 7
+(2) to the extent practicable, consider reported 8
+effects of the policies and procedures described in 9
+paragraph (1) on— 10
+(A) the wages and compensation of em-11
+ployees; 12
+(B) the number of full-time and part-time 13
+employees; 14
+(C) prices, sales, and revenues; 15
+(D) employee turnover and retention; 16
+(E) hiring and training costs; 17
+(F) productivity and absenteeism; and 18
+(G) the development of emerging indus-19
+tries, including those that engage their 20
+workforces through technology; and 21
+(3) describes the methodology used to generate 22
+the information in the report. 23
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+SEC. 303. SEVERABILITY. 1
+If any provision of this Act, an amendment made by 2
+this Act, or the application of such provision or amend-3
+ment to any person or circumstance is held invalid, the 4
+remainder of this Act and the amendments made by this 5
+Act, or the application of that provision or amendment to 6
+persons or circumstances other than those as to which it 7
+is held invalid, is not affected thereby. 8
+SEC. 304. AUTHORIZATION OF APPROPRIATIONS. 9
+There are authorized to be appropriated such sums 10
+as may be necessary to carry out the provisions of this 11
+Act and the amendments made by this Act. 12
+SEC. 305. RULE OF CONSTRUCTION. 13
+The amendments made under this Act shall not be 14
+construed to amend section 274A of the Immigration and 15
+Nationality Act (8 U.S.C. 1324a). 16
+SEC. 306. RULE OF CONSTRUCTION. 17
+The amendments made by this Act shall not be con-18
+strued to affect the jurisdictional standards of the Na-19
+tional Labor Relations Board, including any standards 20
+that measure the size of a business with respect to reve-21
+nues, that are used to determine whether an industry is 22
+affecting commerce for purposes of determining coverage 23
+under the National Labor Relations Act (29 U.S.C. 151 24
+et seq.). 25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+SEC. 307. RULE OF CONSTRUCTION. 1
+Nothing in this Act or the amendments made by this 2
+Act shall be construed to affect the privacy of employees 3
+with respect to voter lists provided to labor organizations 4
+by employers pursuant to elections directed by the Board. 5
+SEC. 308. RULE OF CONSTRUCTION. 6
+The amendments made under this Act shall not be 7
+construed to affect the definitions of ‘‘employer’’ or ‘‘em-8
+ployee’’ under the laws of any State that govern the wages, 9
+work hours, workers’ compensation, or unemployment in-10
+surance of employees. 11
+SEC. 309. GAO REPORT. 12
+(a) I N GENERAL.—The Comptroller General of the 13
+United States shall 1 year after the date of enactment of 14
+this Act commence a study on the impact of section 101(a) 15
+and section 101(b) of this Act regarding— 16
+(1) the effect on coverage of employees under of 17
+the National Labor Relations Act, and the impact 18
+from such change in coverage, on their capacity in 19
+various sectors to form unions and collectively bar-20
+gain as a means to improve wages, benefits, work-21
+place safety, and other working conditions; and 22
+(2) the effect on employers and other enter-23
+prises regarding the right of employees to organize 24
+and collectively bargain over wages, benefits, work-25
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+place safety, and other working conditions in such 1
+sectors. 2
+(b) F ACTORS.—Such study shall identify, compare, 3
+and analyze impacts from changes implicated by section 4
+101(a) and section 101(b) on— 5
+(1) flexibility for employees with respect to 6
+hours, shifts, assignments and working arrange-7
+ments; 8
+(2) rates of compensation, health care, and em-9
+ployee benefits; 10
+(3) resolution of grievances and disputes, in-11
+cluding employers’ ability to terminate and employ-12
+ees’ right to due process; 13
+(4) use of technology or algorithms, including 14
+the adoption of new technology and algorithms; and 15
+(5) workplace safety and health. 16
+(c) STAKEHOLDER INPUT.—In preparing the report, 17
+the Comptroller General of the United States shall gather 18
+information from impacted stakeholders, including various 19
+business enterprises and labor organizations. In devel-20
+oping a list of stakeholders, the Comptroller General of 21
+the United States shall consult with the House Committee 22
+on Education and Workforce and the Senate Committee 23
+on Health, Education, Labor, and Pensions. 24
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)
+(d) C ONGRESSIONAL REPORT.—6 months after the 1
+commencement of the study, the Comptroller General of 2
+the United States shall transmit the findings and report 3
+to the Committee on Education and Workforce of the 4
+House of Representatives and the Committee on Health, 5
+Education, Labor, and Pensions of the Senate, and con-6
+sistent with the policies of the Comptroller General of the 7
+United States, make the findings and report available to 8
+the public. 9
+(e) PRESIDENTIAL CONSIDERATION.—The President, 10
+in consultation with the Department of Labor and other 11
+agencies as the President deems appropriate, shall, subse-12
+quent to the issuance of such report, consider such find-13
+ings, and within 60 days may recommend that the House 14
+of Representatives and the Senate modify section 101(a) 15
+or section 101(b), or both or make no recommendations. 16
+(f) S ENSE OF CONGRESS.—It is the sense of Con-17
+gress that Congress shall consider whether to accept, re-18
+ject, or modify any recommendations received under (e), 19
+as it deems appropriate. 20
+December 28, 2026 (11:02 a.m.)
+G:\M\20\HAYECT\HAYECT_103.XML
+g:\VHLD\122826\D122826.002.xml           (1103935|1)

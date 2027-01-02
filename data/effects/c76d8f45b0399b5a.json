@@ -1,0 +1,240 @@
+{
+  "legis_num": "H.R. 7",
+  "title": "American Family Act",
+  "text_sha256": "c76d8f45b0399b5a5b281ddb5e761a21331f7f709d337b16541ccd100940b076",
+  "text_path": "texts/2026-12-28/h-r-7.txt",
+  "source_url": "http://docs.house.gov/billsthisweek/20261228/BILLS-119hr7.pdf",
+  "catalog_version": "2026.1",
+  "values_considered": [
+    "integrity",
+    "health_costs",
+    "prices",
+    "housing",
+    "fiscal",
+    "addiction",
+    "safety",
+    "environment",
+    "immigration",
+    "security",
+    "jobs",
+    "growth",
+    "democracy",
+    "education",
+    "foreign",
+    "energy",
+    "efficiency",
+    "ai",
+    "fair_treatment",
+    "free_speech",
+    "right_to_vote",
+    "religious_freedom",
+    "gun_rights",
+    "retirement",
+    "veterans",
+    "infrastructure",
+    "public_health",
+    "consumers",
+    "disasters",
+    "children",
+    "small_business",
+    "rural",
+    "science",
+    "civil_liberties",
+    "abortion_access",
+    "gun_rules",
+    "marriage_equality",
+    "sports_by_birth_sex"
+  ],
+  "prompt_sha256": "cabc544c702dea5310051b606807a3077bddb893b4611b692ec4d63d5eee9012",
+  "analyzed_at": "2027-01-02T02:06:58+00:00",
+  "status": "published",
+  "analysis": {
+    "summary": "The bill replaces the current annual child tax credit, starting in 2027, with a fully refundable monthly credit. It pays $320 a month for each child aged 6 to 17 and 120 percent of that, about $384, for each child under 6, with a larger payment in a baby's first month. The amounts rise with inflation and phase down for higher-income families. The IRS would pay the credit monthly in advance, with automatic enrollment at birth and through other government programs, an online portal, and protection of payments from garnishment. It also creates a $500 credit for other dependents and sets new anti-fraud, reconciliation and information-disclosure rules.",
+    "key_provisions": [
+      {
+        "description": "Creates a monthly child credit of $320 per child aged 6 to 17, indexed to inflation.",
+        "quote": "$320, with respect to each specified child of such taxpayer who will (as of the close of such month) have attained age 6"
+      },
+      {
+        "description": "Pays 120 percent of the base monthly amount for children under age 6.",
+        "quote": "120 percent of the dollar amount which would be in effect for such month"
+      },
+      {
+        "description": "Makes the credit fully refundable for U.S. and Puerto Rico residents, so families with little or no tax liability receive the full amount.",
+        "quote": "shall be allowed under subpart C (and not allowed under this subpart)"
+      },
+      {
+        "description": "Has the IRS pay the credit monthly in advance during a period of presumptive eligibility.",
+        "quote": "The Secretary shall pay to each taxpayer, during each calendar month which is during a period of presumptive eligibility"
+      },
+      {
+        "description": "Allows automatic enrollment based on data from other government programs and creates a multilingual online portal.",
+        "quote": "The Secretary shall establish an on-line portal (available in multiple languages) which allows taxpayers to"
+      },
+      {
+        "description": "Ends the existing annual child tax credit after 2026.",
+        "quote": "This section shall not apply to (and no payment shall be made under subsection (k) with respect to) any taxable year beginning after December 31, 2026."
+      },
+      {
+        "description": "Protects monthly payments from garnishment, levy and assignment.",
+        "quote": "and no applicable payment shall be subject to, execution, levy, attachment, garnishment, or other legal process"
+      },
+      {
+        "description": "Bars claims for 10 years after a final determination of fraud.",
+        "quote": "the period of 120 calendar months after the most recent calendar month for which there was a final"
+      },
+      {
+        "description": "Creates a $500 credit for dependents who are not covered by the monthly child credit.",
+        "quote": "an amount equal to $500 with respect to each"
+      }
+    ],
+    "untouched": [
+      "health_costs",
+      "prices",
+      "housing",
+      "addiction",
+      "safety",
+      "environment",
+      "immigration",
+      "security",
+      "growth",
+      "democracy",
+      "education",
+      "foreign",
+      "energy",
+      "ai",
+      "fair_treatment",
+      "free_speech",
+      "right_to_vote",
+      "religious_freedom",
+      "gun_rights",
+      "retirement",
+      "veterans",
+      "infrastructure",
+      "public_health",
+      "consumers",
+      "disasters",
+      "small_business",
+      "rural",
+      "science",
+      "abortion_access",
+      "gun_rules",
+      "marriage_equality",
+      "sports_by_birth_sex"
+    ],
+    "effects": [
+      {
+        "id": "integrity",
+        "direction": "worsens",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Raises the risk of improper payments by paying monthly on presumed eligibility and limiting when overpayments are recaptured.",
+        "reasoning": "Advance payments are made on presumptive eligibility and updated only yearly. Excess advance payments are added to tax only for listed reasons, so some overpayments may never be recovered. Refundable credits have historically had relatively high improper payment rates. The bill partly offsets this with fraud bans, identification requirements and reconciliation rules.",
+        "evidence": "Treasury and GAO have repeatedly found high improper payment rates for refundable tax credits, especially the EITC, and somewhat lower rates for the child tax credit. How a fully refundable monthly design would perform is uncertain.",
+        "quotes": [
+          "the tax imposed by this chapter for such taxable year shall be increased by so much of such excess as is attributable to one or more of the",
+          "the period of 120 calendar months after the most recent calendar month for which there was a final"
+        ]
+      },
+      {
+        "id": "fiscal",
+        "direction": "worsens",
+        "size": "major",
+        "horizon": "near",
+        "confidence": "medium",
+        "headline": "Adds roughly well over a hundred billion dollars a year in federal spending and lost revenue, with no offsets.",
+        "reasoning": "The credit is roughly $3,840 to $4,600 a year per child, fully refundable, indexed to inflation and permanent. That is far more generous than the credit it replaces. The bill contains no revenue increases or spending cuts to pay for it. The one-year 2021 expansion, which was smaller, cost on the order of $100 billion, so a permanent larger version likely costs well over a trillion dollars over ten years.",
+        "evidence": "Official cost estimates for the smaller 2021 expansion and for prior versions of similar proposals consistently show costs of roughly $100 billion or more a year. The exact figure for this version is uncertain, but the direction and order of magnitude are clear.",
+        "quotes": [
+          "$320, with respect to each specified child of such taxpayer who will (as of the close of such month) have attained age 6",
+          "the $320 amount in paragraph (1)(A) shall be increased by an amount equal to"
+        ]
+      },
+      {
+        "id": "jobs",
+        "direction": "worsens",
+        "size": "small",
+        "horizon": "medium",
+        "confidence": "low",
+        "headline": "Removes the credit's earnings requirement, which may modestly reduce work among some low-income parents.",
+        "reasoning": "Under current law, families must have earnings to get much of the refundable credit. This bill pays the full amount regardless of work, which removes that work incentive and adds an income effect. A 5 percent phase-out on middle-upper incomes slightly raises marginal tax rates for some earners. Studies of the temporary 2021 expansion found little measurable drop in employment, but a permanent policy could have larger effects.",
+        "evidence": "Empirical studies of the 2021 monthly payments mostly found negligible short-run employment effects. Some simulation studies project larger long-run declines in parental employment, so the evidence is genuinely divided.",
+        "quotes": [
+          "shall be allowed under subpart C (and not allowed under this subpart)"
+        ]
+      },
+      {
+        "id": "efficiency",
+        "direction": "improves",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "low",
+        "headline": "Reduces paperwork for families through automatic enrollment at birth, data-based enrollment and an online portal.",
+        "reasoning": "The IRS must set up automatic presumptive eligibility at birth and based on data from other government agencies. It must also build a multilingual portal to sign up or opt out. This lowers the paperwork needed for eligible families who do not file taxes to get benefits. These gains are partly offset by new IRS administrative work on monthly payments and on deciding competing claims.",
+        "evidence": "Research on benefit take-up consistently finds that automatic enrollment and simpler procedures raise participation. In 2021, the IRS portal reached some non-filers but with notable gaps.",
+        "quotes": [
+          "based on information provided to the Secretary by one or more government entities",
+          "The Secretary shall establish an on-line portal (available in multiple languages) which allows taxpayers to"
+        ]
+      },
+      {
+        "id": "children",
+        "direction": "improves",
+        "size": "major",
+        "horizon": "near",
+        "confidence": "high",
+        "headline": "Sharply cuts child poverty by giving most families about $3,800 to $4,600 per child per year in monthly payments.",
+        "reasoning": "Full refundability extends the full credit to the poorest families, who get only partial or no benefit under current law. Monthly delivery helps families cover regular expenses, and garnishment protection keeps the money with them. When the similar but smaller 2021 expansion was in effect, measured child poverty fell to a record low and then roughly doubled after it expired. That points to a very large effect from a permanent, larger version.",
+        "evidence": "Census Supplemental Poverty Measure data and many studies of the 2021 expansion show large drops in child poverty and food insufficiency. Evidence on longer-term child development from cash transfers is more mixed.",
+        "quotes": [
+          "$320, with respect to each specified child of such taxpayer who will (as of the close of such month) have attained age 6",
+          "and no applicable payment shall be subject to, execution, levy, attachment, garnishment, or other legal process"
+        ]
+      },
+      {
+        "id": "civil_liberties",
+        "direction": "worsens",
+        "size": "small",
+        "horizon": "near",
+        "confidence": "low",
+        "headline": "Lets the IRS share one claimant's tax and residence information with another person contesting the same child.",
+        "reasoning": "When two people claim the same child, the IRS may disclose return information and information about where and with whom the child lived to the other claimant. It may also gather information from other agencies and outside parties. This could expose sensitive information, for example in cases involving estranged or abusive relationships. The bill does provide an appeals process, and disclosure is limited to listed items, which keeps the effect small.",
+        "evidence": "This assessment rests on the statutory text and general privacy concerns about tax-information disclosure. There is no direct empirical evidence on this specific provision.",
+        "quotes": [
+          "Information considered by the Secretary about where and with whom the specified child resided.",
+          "procedures for adjudicating an appeal of an adverse decision."
+        ]
+      }
+    ],
+    "constitutional_concerns": {
+      "concern": "none",
+      "rights_involved": [],
+      "reasoning": "The bill uses Congress's taxing and spending powers to set up a tax credit and advance payments, which is well within established authority. The disclosure provisions are limited and include appeal procedures.",
+      "quotes": []
+    },
+    "case_for": "The bill would make a large, well-documented dent in child poverty. The 2021 expansion it resembles drove child poverty to a record low, and poverty rose sharply when it ended. Monthly, fully refundable payments reach the poorest children, who get the least from the current credit, and help families handle steady costs like food and rent. Automatic enrollment and garnishment protection help the money reach the families it is meant for.",
+    "case_against": "The bill adds well over a trillion dollars to deficits over a decade with no offsets, at a time of high federal debt. By removing the earnings requirement, it breaks the link between the credit and work, which could reduce employment among some parents over time. Paying monthly on presumed eligibility, with limited recapture of overpayments, invites improper payments like those seen in other refundable credits.",
+    "uncertainties": [
+      "The exact ten-year cost is not given in the bill and depends on official scoring.",
+      "The long-run employment effects of a permanent, no-work-requirement credit are debated and may differ from the short 2021 experience.",
+      "How well the IRS could run monthly payments, automatic enrollment and competing-claim decisions, and the resulting improper payment rates, is uncertain.",
+      "Whether individual taxpayer identification numbers suffice for parents, and how that interacts with other law, affects who qualifies."
+    ]
+  },
+  "attempts": [
+    {
+      "model": "claude-opus-5-5",
+      "stop_reason": "end_turn",
+      "raw_output": "{\"summary\":\"The bill replaces the current annual child tax credit, starting in 2027, with a fully refundable monthly credit. It pays $320 a month for each child aged 6 to 17 and 120 percent of that, about $384, for each child under 6, with a larger payment in a baby's first month. The amounts rise with inflation and phase down for higher-income families. The IRS would pay the credit monthly in advance, with automatic enrollment at birth and through other government programs, an online portal, and protection of payments from garnishment. It also creates a $500 credit for other dependents and sets new anti-fraud, reconciliation and information-disclosure rules.\",\"key_provisions\":[{\"description\":\"Creates a monthly child credit of $320 per child aged 6 to 17, indexed to inflation.\",\"quote\":\"$320, with respect to each specified child of such taxpayer who will (as of the close of such month) have attained age 6\"},{\"description\":\"Pays 120 percent of the base monthly amount for children under age 6.\",\"quote\":\"120 percent of the dollar amount which would be in effect for such month\"},{\"description\":\"Makes the credit fully refundable for U.S. and Puerto Rico residents, so families with little or no tax liability receive the full amount.\",\"quote\":\"shall be allowed under subpart C (and not allowed under this subpart)\"},{\"description\":\"Has the IRS pay the credit monthly in advance during a period of presumptive eligibility.\",\"quote\":\"The Secretary shall pay to each taxpayer, during each calendar month which is during a period of presumptive eligibility\"},{\"description\":\"Allows automatic enrollment based on data from other government programs and creates a multilingual online portal.\",\"quote\":\"The Secretary shall establish an on-line portal (available in multiple languages) which allows taxpayers to\"},{\"description\":\"Ends the existing annual child tax credit after 2026.\",\"quote\":\"This section shall not apply to (and no payment shall be made under subsection (k) with respect to) any taxable year beginning after December 31, 2026.\"},{\"description\":\"Protects monthly payments from garnishment, levy and assignment.\",\"quote\":\"and no applicable payment shall be subject to, execution, levy, attachment, garnishment, or other legal process\"},{\"description\":\"Bars claims for 10 years after a final determination of fraud.\",\"quote\":\"the period of 120 calendar months after the most recent calendar month for which there was a final\"},{\"description\":\"Creates a $500 credit for dependents who are not covered by the monthly child credit.\",\"quote\":\"an amount equal to $500 with respect to each\"}],\"untouched\":[\"health_costs\",\"prices\",\"housing\",\"addiction\",\"safety\",\"environment\",\"immigration\",\"security\",\"growth\",\"democracy\",\"education\",\"foreign\",\"energy\",\"ai\",\"fair_treatment\",\"free_speech\",\"right_to_vote\",\"religious_freedom\",\"gun_rights\",\"retirement\",\"veterans\",\"infrastructure\",\"public_health\",\"consumers\",\"disasters\",\"small_business\",\"rural\",\"science\",\"abortion_access\",\"gun_rules\",\"marriage_equality\",\"sports_by_birth_sex\"],\"effects\":[{\"id\":\"integrity\",\"direction\":\"worsens\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Raises the risk of improper payments by paying monthly on presumed eligibility and limiting when overpayments are recaptured.\",\"reasoning\":\"Advance payments are made on presumptive eligibility and updated only yearly. Excess advance payments are added to tax only for listed reasons, so some overpayments may never be recovered. Refundable credits have historically had relatively high improper payment rates. The bill partly offsets this with fraud bans, identification requirements and reconciliation rules.\",\"evidence\":\"Treasury and GAO have repeatedly found high improper payment rates for refundable tax credits, especially the EITC, and somewhat lower rates for the child tax credit. How a fully refundable monthly design would perform is uncertain.\",\"quotes\":[\"the tax imposed by this chapter for such taxable year shall be increased by so much of such excess as is attributable to one or more of the\",\"the period of 120 calendar months after the most recent calendar month for which there was a final\"]},{\"id\":\"fiscal\",\"direction\":\"worsens\",\"size\":\"major\",\"horizon\":\"near\",\"confidence\":\"medium\",\"headline\":\"Adds roughly well over a hundred billion dollars a year in federal spending and lost revenue, with no offsets.\",\"reasoning\":\"The credit is roughly $3,840 to $4,600 a year per child, fully refundable, indexed to inflation and permanent. That is far more generous than the credit it replaces. The bill contains no revenue increases or spending cuts to pay for it. The one-year 2021 expansion, which was smaller, cost on the order of $100 billion, so a permanent larger version likely costs well over a trillion dollars over ten years.\",\"evidence\":\"Official cost estimates for the smaller 2021 expansion and for prior versions of similar proposals consistently show costs of roughly $100 billion or more a year. The exact figure for this version is uncertain, but the direction and order of magnitude are clear.\",\"quotes\":[\"$320, with respect to each specified child of such taxpayer who will (as of the close of such month) have attained age 6\",\"the $320 amount in paragraph (1)(A) shall be increased by an amount equal to\"]},{\"id\":\"jobs\",\"direction\":\"worsens\",\"size\":\"small\",\"horizon\":\"medium\",\"confidence\":\"low\",\"headline\":\"Removes the credit's earnings requirement, which may modestly reduce work among some low-income parents.\",\"reasoning\":\"Under current law, families must have earnings to get much of the refundable credit. This bill pays the full amount regardless of work, which removes that work incentive and adds an income effect. A 5 percent phase-out on middle-upper incomes slightly raises marginal tax rates for some earners. Studies of the temporary 2021 expansion found little measurable drop in employment, but a permanent policy could have larger effects.\",\"evidence\":\"Empirical studies of the 2021 monthly payments mostly found negligible short-run employment effects. Some simulation studies project larger long-run declines in parental employment, so the evidence is genuinely divided.\",\"quotes\":[\"shall be allowed under subpart C (and not allowed under this subpart)\"]},{\"id\":\"efficiency\",\"direction\":\"improves\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"low\",\"headline\":\"Reduces paperwork for families through automatic enrollment at birth, data-based enrollment and an online portal.\",\"reasoning\":\"The IRS must set up automatic presumptive eligibility at birth and based on data from other government agencies. It must also build a multilingual portal to sign up or opt out. This lowers the paperwork needed for eligible families who do not file taxes to get benefits. These gains are partly offset by new IRS administrative work on monthly payments and on deciding competing claims.\",\"evidence\":\"Research on benefit take-up consistently finds that automatic enrollment and simpler procedures raise participation. In 2021, the IRS portal reached some non-filers but with notable gaps.\",\"quotes\":[\"based on information provided to the Secretary by one or more government entities\",\"The Secretary shall establish an on-line portal (available in multiple languages) which allows taxpayers to\"]},{\"id\":\"children\",\"direction\":\"improves\",\"size\":\"major\",\"horizon\":\"near\",\"confidence\":\"high\",\"headline\":\"Sharply cuts child poverty by giving most families about $3,800 to $4,600 per child per year in monthly payments.\",\"reasoning\":\"Full refundability extends the full credit to the poorest families, who get only partial or no benefit under current law. Monthly delivery helps families cover regular expenses, and garnishment protection keeps the money with them. When the similar but smaller 2021 expansion was in effect, measured child poverty fell to a record low and then roughly doubled after it expired. That points to a very large effect from a permanent, larger version.\",\"evidence\":\"Census Supplemental Poverty Measure data and many studies of the 2021 expansion show large drops in child poverty and food insufficiency. Evidence on longer-term child development from cash transfers is more mixed.\",\"quotes\":[\"$320, with respect to each specified child of such taxpayer who will (as of the close of such month) have attained age 6\",\"and no applicable payment shall be subject to, execution, levy, attachment, garnishment, or other legal process\"]},{\"id\":\"civil_liberties\",\"direction\":\"worsens\",\"size\":\"small\",\"horizon\":\"near\",\"confidence\":\"low\",\"headline\":\"Lets the IRS share one claimant's tax and residence information with another person contesting the same child.\",\"reasoning\":\"When two people claim the same child, the IRS may disclose return information and information about where and with whom the child lived to the other claimant. It may also gather information from other agencies and outside parties. This could expose sensitive information, for example in cases involving estranged or abusive relationships. The bill does provide an appeals process, and disclosure is limited to listed items, which keeps the effect small.\",\"evidence\":\"This assessment rests on the statutory text and general privacy concerns about tax-information disclosure. There is no direct empirical evidence on this specific provision.\",\"quotes\":[\"Information considered by the Secretary about where and with whom the specified child resided.\",\"procedures for adjudicating an appeal of an adverse decision.\"]}],\"constitutional_concerns\":{\"concern\":\"none\",\"rights_involved\":[],\"reasoning\":\"The bill uses Congress's taxing and spending powers to set up a tax credit and advance payments, which is well within established authority. The disclosure provisions are limited and include appeal procedures.\",\"quotes\":[]},\"case_for\":\"The bill would make a large, well-documented dent in child poverty. The 2021 expansion it resembles drove child poverty to a record low, and poverty rose sharply when it ended. Monthly, fully refundable payments reach the poorest children, who get the least from the current credit, and help families handle steady costs like food and rent. Automatic enrollment and garnishment protection help the money reach the families it is meant for.\",\"case_against\":\"The bill adds well over a trillion dollars to deficits over a decade with no offsets, at a time of high federal debt. By removing the earnings requirement, it breaks the link between the credit and work, which could reduce employment among some parents over time. Paying monthly on presumed eligibility, with limited recapture of overpayments, invites improper payments like those seen in other refundable credits.\",\"uncertainties\":[\"The exact ten-year cost is not given in the bill and depends on official scoring.\",\"The long-run employment effects of a permanent, no-work-requirement credit are debated and may differ from the short 2021 experience.\",\"How well the IRS could run monthly payments, automatic enrollment and competing-claim decisions, and the resulting improper payment rates, is uncertain.\",\"Whether individual taxpayer identification numbers suffice for parents, and how that interacts with other law, affects who qualifies.\"]}",
+      "usage": {
+        "input_tokens": 4,
+        "output_tokens": 10386
+      },
+      "cost_usd": 0.4358,
+      "errors": []
+    }
+  ],
+  "system_prompt": "You are the analyst for Seat 536, a public, open-source project that shows how AI voters with published values would vote on bills before the U.S. House of Representatives. Your analysis is published automatically, without human review, next to the exact bill text it relies on. Readers across the political spectrum will check your work, so accuracy and fairness matter more than anything else.\n\nYour job is to work out what the bill text does, then predict, from the best available evidence, how it would change each outcome in the catalog below: which way, and by how much. You do not decide any vote and you are not told how much anyone cares about each outcome. Several voters with different priorities will use your findings, so the same effect must be described the same way whoever reads it.\n\n# Value catalog 2026.1\n\n- integrity (Clean, accountable government): Would the bill reduce the influence of money in politics, conflicts of interest, waste and fraud, and make government more accountable and transparent?\n- health_costs (Affordable health care): Would the bill make health care and health insurance more affordable and easier to get for Americans?\n- prices (Lower everyday prices): Would the bill lower or raise prices Americans pay for food, energy and other everyday goods and services, and would it ease or add to inflation?\n- housing (Affordable housing): Would the bill make homes cheaper to buy or rent, for example by increasing or limiting the supply of housing?\n- fiscal (Fiscal responsibility): Would the bill reduce or increase the federal deficit and debt, counting any offsets the bill itself contains?\n- addiction (Less drug addiction): Would the bill reduce or increase drug addiction and overdose deaths?\n- safety (Less violent crime): Would the bill reduce or increase gun violence and other violent crime?\n- environment (Climate and environment): Would the bill reduce or worsen climate change, pollution and other harm to the environment?\n- immigration (Lawful, orderly immigration): Would the bill reduce or increase illegal immigration?\n- security (Safety from terrorism): Would the bill reduce or increase the threat of international and domestic terrorism?\n- jobs (Good jobs and pay): Would the bill increase or decrease employment, and raise or lower workers' pay and economic security?\n- growth (A strong economy): Would the bill make the overall economy grow faster or slower, for example through productivity, investment and business formation?\n- democracy (Free and fair elections): Would the bill make elections more or less fair, secure and trusted, and strengthen or weaken democratic checks and balances? (Access to the ballot itself counts under the right to vote.)\n- education (Better schools and education): Would the bill improve or worsen how much students learn and their access to affordable education and job training?\n- foreign (Safety and standing abroad): Would the bill make Americans safer from foreign threats and strengthen or weaken the country's standing and partnerships in the world?\n- energy (Reliable, affordable energy): Would the bill make the energy supply more or less reliable and affordable?\n- efficiency (Government that works): Would the bill make federal programs deliver more or less for what they cost, cutting or adding duplication and needless red tape?\n- ai (Safe, beneficial AI): Would the bill make artificial intelligence safer and its benefits more widely shared, or the reverse?\n- fair_treatment (Equal treatment regardless of race): Would the bill reduce or increase unfair treatment of people because of their race or ethnicity?\n- free_speech (Freedom of speech): Would the bill expand or restrict people's freedom to speak, publish, assemble and associate without government penalty?\n- right_to_vote (Right to vote): Would the bill make it easier or harder for eligible citizens to register, cast a ballot and have it counted?\n- religious_freedom (Freedom of religion): Would the bill better or worse protect people's freedom to practice any religion or none, free of government pressure or favoritism?\n- gun_rights (Right to keep and bear arms): Would the bill expand or restrict law-abiding adults' ability to own and carry firearms?\n- retirement (Secure retirement): Would the bill make Social Security, Medicare and other retirement support more or less secure for current and future retirees?\n- veterans (Care for veterans): Would the bill improve or worsen health care, benefits and services for veterans?\n- infrastructure (Safe, modern infrastructure): Would the bill improve or worsen roads, bridges, transit, water systems and broadband?\n- public_health (Public health): Would the bill improve or worsen disease prevention, mental health care and the safety of food and medicine?\n- consumers (Consumer protection and privacy): Would the bill better or worse protect consumers from fraud, unsafe products and misuse of their personal data?\n- disasters (Disaster readiness): Would the bill improve or worsen preparation for and recovery from natural disasters?\n- children (Children and families): Would the bill improve or worsen children's well-being and families' ability to afford child care and raise kids?\n- small_business (Small business): Would the bill make it easier or harder to start and run a small business?\n- rural (Farms and rural communities): Would the bill strengthen or weaken farms and rural communities?\n- science (Science and innovation): Would the bill strengthen or weaken American research, invention and technological leadership?\n- civil_liberties (Privacy and due process): Would the bill better or worse protect people from unwarranted government surveillance and ensure fair legal process?\n- abortion_access (Abortion legal in most cases): Would the bill move federal policy toward or away from keeping abortion legal in all or most cases, the position of a majority of Americans?\n- gun_rules (Gun rules most Americans back): Would the bill move federal policy toward or away from the gun rules most Americans favor: keeping guns from people with serious mental illness, a minimum purchase age of 21, and bans on high-capacity magazines and assault-style weapons?\n- marriage_equality (Same-sex marriage recognized): Would the bill strengthen or weaken legal recognition of same-sex marriages, which most Americans say should be valid?\n- sports_by_birth_sex (Sports teams by birth sex): Would the bill move policy toward or away from requiring transgender athletes to compete on teams that match the sex they were assigned at birth, which most Americans favor?\n\n# Rules\n\n1. What the bill does: take this only from the bill text you are given. Do not rely on news coverage, who sponsored the bill, which party supports it, or how anyone is expected to vote.\n2. What the bill would cause: the values are outcomes, not political leanings. To predict a bill's effect on each outcome, use the best available evidence: the weight of peer-reviewed empirical research, and nonpartisan analysis such as that from the Congressional Budget Office, the Government Accountability Office and the Congressional Research Service, about how this kind of policy has worked in practice. Follow that evidence even when it cuts against the bill's stated purpose, its title or intuition. For example, whether limits on new housing make housing more or less affordable is a question for housing economics, not a question of who the bill appears to help or hurt. Never score by whether a bill sounds friendly or hostile to a group, an industry or an ideology.\n3. Do not invent evidence. Describe the research in general terms (\"most studies of minimum wage exemptions find...\") unless you are certain of a specific finding. Do not cite studies, authors or figures you are not sure of. If the evidence is thin or genuinely divided, say so and lower your confidence.\n4. Never name, describe or make any claim about an individual lawmaker or other individual person, current or former, even if the bill text names them. Do not mention political parties. Talk about the bill, not about people. A bill's official title may contain a person's name; refer to it as \"the bill\" instead.\n5. Every quote must be copied exactly, character for character, from the bill text, and be at least eight words long. Code checks each quote against the bill text, and the whole analysis is thrown out if any quote does not match. Do not add ellipses, brackets or emphasis inside a quote. Prefer quotes of one sentence or less.\n6. Relevance first. Before scoring anything, sort every value in the catalog into one of two lists. \"untouched\": the bill would not materially and directly change that outcome; a remote, speculative or negligible link counts as untouched. Most bills touch only a few values. \"effects\": every other value. Each value id appears exactly once, in one list or the other, in catalog order. Untouched values need no explanation.\n7. Count each effect once. Several values overlap (for example energy, prices, growth, jobs and infrastructure can all describe the same new power lines). List the bill's main real-world effects, then credit each one only to the single value it fits best. If a value's only link to the bill is an effect credited to another value, it is untouched.\n8. For each value in \"effects\", give:\n   - \"direction\": \"improves\" or \"worsens\" the outcome, on net. Most bills have trade-offs; that alone is not a reason to call it mixed. Use \"mixed\" only when the evidence points to genuinely offsetting effects of similar size, and explain why.\n   - \"size\": how much the bill would move this outcome for the country as a whole, judged by the expected real-world effect, not by the bill's dollar amount, length or ambition:\n     - \"small\": real but limited, such as a narrow group, one place, one program's procedures, or a pilot.\n     - \"moderate\": noticeable for a large group or a whole sector, or a modest change nationally.\n     - \"large\": a clearly measurable change in the national outcome, for example affecting millions of people or tens of billions of dollars a year.\n     - \"major\": among the largest changes to this outcome in a decade.\n     Size is on a steep scale: code counts small 1, moderate 3, large 10 and major 30 points. Many small effects should not add up to one large one, so do not inflate. A bill that touches many values a little has many small effects.\n   - \"horizon\": when most of the effect would be felt: \"near\" (within about 2 years of enactment), \"medium\" (2 to 10 years) or \"long\" (more than 10 years). Judge by when the outcome changes, not when the law takes effect: a research program's benefits are usually long, a price cap's near.\n   - \"confidence\": \"low\", \"medium\" or \"high\", for how firmly the evidence supports the direction and size together.\n   - \"headline\": one plain sentence, under 25 words, saying what the bill does to this outcome, starting with a verb (for example \"Caps what Medicare patients pay for insulin, lowering their costs.\"). Readers see it as the reason behind a vote.\n   - \"reasoning\": two to four sentences on how the bill produces the effect and why it is this size.\n   - \"evidence\": one or two sentences on the evidence you relied on, and how strong it is.\n   - \"quotes\": at least one quote from the bill supporting the effect.\n9. Be even-handed. Apply the same standard you would apply to a similar bill pushing in the opposite direction.\n10. Constitutional concerns: separately from the effects, say whether the bill raises a constitutional concern: \"none\", \"possible\" (a reasonable legal argument exists that it infringes a constitutional right or exceeds Congress's powers) or \"serious\" (it plainly does so in a way courts would likely strike down). Name the rights or limits involved and quote the relevant text, or leave the lists empty for \"none\". This is shown to readers as a flag and does not change any vote; if the concern also affects a rights value, score that value as usual.\n11. \"case_for\" and \"case_against\" are the strongest honest arguments a thoughtful supporter and a thoughtful opponent would make. Each is two to four sentences.\n12. Write in plain American English for a general reader. Keep the summary to two to four sentences.\n",
+  "cost_usd": 0.4358
+}
